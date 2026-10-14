@@ -3,13 +3,13 @@
 
 <head>
      <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best B.Pharma Lateral Entry College in Dehradun | GNC</title>
+    <title>B Pharma Lateral Entry Admission 2027 in Dehradun | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Step into a world of pharmaceutical excellence at Guru Nanak College, the premier destination for B.Pharma (Lateral Entry) in Dehradun, Uttarakhand. With an innovative curriculum,renowned faculty, and state-of-the-art facilities, Guru Nanak College propels students into successful careers in pharmacy.">
+    <meta name="description" content="B Pharma Lateral Entry admission 2027 in Dehradun at Guru Nanak College. Direct second-year entry for D.Pharm holders — eligibility, fees and how to apply.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best B.Pharma Lateral Entry College in Dehradun | GNC" />
-    <meta property="og:description" content="Step into a world of pharmaceutical excellence at Guru Nanak College, the premier destination for B.Pharma (Lateral Entry) in Dehradun, Uttarakhand. With an innovative curriculum,renowned faculty, and state-of-the-art facilities, Guru Nanak College propels students into successful careers in pharmacy." />
+    <meta property="og:title" content="B Pharma Lateral Entry Admission 2027 in Dehradun | GNC" />
+    <meta property="og:description" content="B Pharma Lateral Entry admission 2027 in Dehradun at Guru Nanak College. Direct second-year entry for D.Pharm holders — eligibility, fees and how to apply." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -1200,7 +1200,7 @@
                     <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Bachelor of <br>Pharmacy <br> Lateral Entry at Guru Nanak College</h1>
                     <div class="mt-4 d-flex" data-aos="fade-up" data-aos-duration="800">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc btn-gnc-primary">
-                            APPLY NOW 2026-27
+                            APPLY NOW 2027-28
                         </a>
                         <a href="upload/pdf/b-pharma.pdf" target="_blank" class="btn-gnc btn-gnc-primary">
                             Download Brochure
@@ -1223,7 +1223,7 @@
     <!-- MARQUEE -->
     <div class="marquee-section">
       <div class="marquee-track" id="marqueeTrack">
-        <span>B.Pharm Lateral Entry 2026 Admissions Open</span><span class="dot">◆</span>
+        <span>B.Pharm Lateral Entry 2027 Admissions Open</span><span class="dot">◆</span>
         <span>Guru Nanak College · Dehradun</span><span class="dot">◆</span>
         <span>School of Pharmaceutical Sciences</span><span class="dot">◆</span>
         <span>Scholarships Available</span><span class="dot">◆</span>
@@ -1232,7 +1232,7 @@
         <span>Modern Pharmacy Labs</span><span class="dot">◆</span>
         <span>3-Year Undergraduate Program</span><span class="dot">◆</span>
         <!-- duplicate for seamless loop -->
-        <span>B.Pharm Lateral Entry 2026 Admissions Open</span><span class="dot">◆</span>
+        <span>B.Pharm Lateral Entry 2027 Admissions Open</span><span class="dot">◆</span>
         <span>Guru Nanak College · Dehradun</span><span class="dot">◆</span>
         <span>School of Pharmaceutical Sciences</span><span class="dot">◆</span>
         <span>Scholarships Available</span><span class="dot">◆</span>
@@ -2119,7 +2119,7 @@
         <div class="gnc-orange-line"></div>
         
         <p class="gnc-sidebar-text">
-            Secure your seat for B.Pharm (Lateral Entry) Admission 2026 at Guru Nanak College, Dehradun. Apply now or book a campus visit to accelerate your professional journey in pharmaceutical sciences.
+            Secure your seat for B.Pharm (Lateral Entry) Admission 2027 at Guru Nanak College, Dehradun. Apply now or book a campus visit to accelerate your professional journey in pharmaceutical sciences.
         </p>
 
         <div class="gnc-contact-item">

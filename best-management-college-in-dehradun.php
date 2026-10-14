@@ -3,14 +3,14 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College - Best BBA College in Dehradun, Uttarakhand</title>
-    <meta name="description" content="Best BBA college in Dehradun, Uttarakhand at Guru Nanak College. UTU affiliated BBA program with 100% placement support and top industry exposure.">
+    <title>School of Management, GNC Dehradun | BBA &amp; Management Courses</title>
+    <meta name="description" content="School of Management at Guru Nanak College, Dehradun. Explore the BBA programme, faculty, industry exposure and placements. Admissions 2027 open.">
     <meta name="keywords" content="Best BBA College in Dehradun, BBA College in 
 Uttarakhand" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Guru Nanak College - Best BBA College in Dehradun, Uttarakhand" />
-    <meta property="og:description" content="Best BBA college in Dehradun, Uttarakhand at Guru Nanak College. UTU affiliated BBA program with 100% placement support and top industry exposure." />
+    <meta property="og:title" content="School of Management, GNC Dehradun | BBA &amp; Management Courses" />
+    <meta property="og:description" content="School of Management at Guru Nanak College, Dehradun. Explore the BBA programme, faculty, industry exposure and placements. Admissions 2027 open." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -380,7 +380,7 @@ Uttarakhand" />
                         <div class="col-lg-6 col-xl-7">
                             <div class="pageBanner-inner__content inner-content banner-section">
                                 <div class="upper-content animate__animated animate__fadeInDown text-left">
-                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">School of <br><span>Management</span> <br><big>Guru Nanak College</big></h1>
+                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">School of <br><span>Management</span> <br><big>– Guru Nanak College, Dehradun</big></h1>
                                     <p class="animate__animated animate__fadeInDown animate__delay-2s text-dark">Guru Nanak College fosters an inclusive learning environment, integrating academic excellence, research initiatives, and extracurricular engagement. The School of Management emphasizes leadership skills, strategic thinking, and holistic development for future business professionals.</p>
                                     <div class="mt-2 animate__animated animate__fadeInDown animate__delay-2s">
                                         <a href="https://application.gnc.edu.in/" class="btn btn-md btn-primary">Apply Today</a>
@@ -1014,7 +1014,7 @@ Uttarakhand" />
             <div class="p-5 rounded-4 text-white shadow-xl text-start" style="background: linear-gradient(135deg, #00b7ff 0%, #0084ff 100%); border: none;">
                 <div class="row align-items-center">
                     <div class="col-lg-8">
-                        <h3 class="fw-black text-white">Business & Management Admission 2026</h3>
+                        <h3 class="fw-black text-white">Business & Management Admission 2027</h3>
                         <p class="mb-4 fw-bold opacity-90">Start your management career with one of Uttarakhand’s leading Business & Management institutions. Admissions for future business leaders and entrepreneurs are now open.</p>
 
                         <ul class="fw-bold space-y-2 list-unstyled">
@@ -1041,7 +1041,7 @@ Uttarakhand" />
                     </div>
                     <div class="col-lg-4 mt-4 mt-lg-0 text-center">
                         <a href="https://application.gnc.edu.in/" class="btn btn-light btn-lg w-100 py-3 fw-black shadow-lg" style="color: #00b7ff; border-radius: 8px;">
-                            APPLY FOR 2026 SESSION
+                            APPLY FOR 2027 SESSION
                         </a>
                     </div>
                 </div>

@@ -3,14 +3,14 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best Paramedical College in Dehradun, Uttarakhand | GNC</title>
+    <title>Best Paramedical College in Dehradun | Admission 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Study paramedical courses at Guru Nanak College Dehradun — BMLT, BMRIT, BPT, Optometry & OT Technology with modern labs & 100% placement. Apply 2026." />
+    <meta name="description" content="Paramedical admission 2027 in Dehradun at Guru Nanak College — BMLT, BMRIT, BPT, Optometry and OT Technology. Allied health sciences courses after 12th." />
     <meta name="keywords" content="Best Paramedical College in Dehradun, Paramedical College in Uttarakhand" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best Paramedical College in Dehradun, Uttarakhand | GNC" />
-    <meta property="og:description" content="Study paramedical courses at Guru Nanak College Dehradun — BMLT, BMRIT, BPT, Optometry & OT Technology with modern labs & 100% placement. Apply 2026." />
+    <meta property="og:title" content="Best Paramedical College in Dehradun | Admission 2027 | GNC" />
+    <meta property="og:description" content="Paramedical admission 2027 in Dehradun at Guru Nanak College — BMLT, BMRIT, BPT, Optometry and OT Technology. Allied health sciences courses after 12th." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -871,7 +871,7 @@
                         <div class="col-lg-6 col-xl-7">
                             <div class="pageBanner-inner__content inner-content banner-section">
                                 <div class="upper-content animate__animated animate__fadeInDown text-left">
-                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">School of <br><span>Paramedical</span> <br><big>Guru Nanak College</big></h1>
+                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">Best <span>Paramedical</span> College in Dehradun, Uttarakhand <br><big>– Guru Nanak College</big></h1>
                                     <p class="animate__animated animate__fadeInDown animate__delay-2s text-dark">Guru Nanak College fosters an inclusive learning environment, integrating academic excellence, research initiatives, and extracurricular engagement. The School of Paramedical Sciences focuses on skill-based training, clinical expertise, and holistic development for future healthcare support professionals.</p>
                                     <div class="mt-2 animate__animated animate__fadeInDown animate__delay-2s">
                                         <a href="https://application.gnc.edu.in/" class="btn btn-md btn-primary">Apply Today</a>
@@ -2239,8 +2239,8 @@
             <div class="bg-gnc-blue p-5 rounded-4 text-white shadow-xl">
                 <div class="row align-items-center">
                     <div class="col-lg-8 text-start">
-                        <h3 class="fw-black">Admission Process 2026</h3>
-                        <p class="mb-4 fw-bold">Admissions for Undergraduate and Postgraduate Paramedical Courses are now open for the 2026 academic session.</p>
+                        <h3 class="fw-black">Admission Process 2027</h3>
+                        <p class="mb-4 fw-bold">Admissions for Undergraduate and Postgraduate Paramedical Courses are now open for the 2027 academic session.</p>
                         <ol class="fw-bold space-y-2">
                             <li>Apply online at www.gnc.edu.in</li>
                             <li>Upload required academic documents and ID proof</li>
@@ -2261,12 +2261,12 @@
         <div class="container py-3">
             <div class="row align-items-center">
                 <div class="col-lg-8 text-white">
-                    <h2 class="fw-black mb-3" style="font-weight: 900; font-family: 'Montserrat', sans-serif;">Apply Now for Paramedical Admission 2026</h2>
+                    <h2 class="fw-black mb-3" style="font-weight: 900; font-family: 'Montserrat', sans-serif;">Apply Now for Paramedical Admission 2027</h2>
                     <div class="mb-4 opacity-90 leading-relaxed" style="font-weight: 500; font-size: 1.05rem; line-height: 1.6;">
                         <p class="mb-2">Apply now for paramedical admission in Dehradun at Guru Nanak College.</p>
                         <p class="mb-1"><i class="fas fa-phone-alt me-2"></i><strong>Call:</strong> 7300900900</p>
                         <p class="mb-1"><i class="fas fa-map-marker-alt me-2"></i><strong>Visit:</strong> Jhajhra, Chakrata Road, Dehradun, Uttarakhand</p>
-                        <p class="mt-3 fw-bold" style="color: #fff; font-size: 1.1rem;">Admissions open for 2026. Limited seats available.</p>
+                        <p class="mt-3 fw-bold" style="color: #fff; font-size: 1.1rem;">Admissions open for 2027. Limited seats available.</p>
                     </div>
                     <div class="d-flex flex-wrap gap-3">
                         <a href="upload/gnc-brochure.pdf" class="btn btn-white bg-white px-5 py-3 fw-black" style="color: #ff5722; font-weight: 900; border-radius: 4px;">DOWNLOAD BROCHURE</a>

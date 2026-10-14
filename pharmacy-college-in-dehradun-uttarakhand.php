@@ -3,21 +3,21 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best Pharmacy College in Dehradun | B.Pharm & D.Pharm</title>
+    <title>Top Pharmacy Colleges in Dehradun 2027 | GNC Pharmacy College</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College is a leading pharmacy college in Dehradun offering PCI-aligned B.Pharm, D.Pharm & B.Pharm Lateral Entry (UTU affiliated). Apply 2026." />
+    <meta name="description" content="GNC Pharmacy College, Dehradun offers B.Pharm, D.Pharm and B.Pharm Lateral Entry (UTU affiliated). Compare courses, fees and placements. Admissions 2027 open." />
     <meta name="keywords" content="Best Pharmacy College in Dehradun, Pharmacy College in Uttarakhand" />
     <meta property="og:locale" content="en_US">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Best Pharmacy College in Dehradun | B.Pharm &amp; D.Pharm">
-    <meta property="og:description" content="Guru Nanak College is a leading pharmacy college in Dehradun offering PCI-aligned B.Pharm, D.Pharm & B.Pharm Lateral Entry (UTU affiliated). Apply 2026.">
+    <meta property="og:title" content="Top Pharmacy Colleges in Dehradun 2027 | GNC Pharmacy College">
+    <meta property="og:description" content="GNC Pharmacy College, Dehradun offers B.Pharm, D.Pharm and B.Pharm Lateral Entry (UTU affiliated). Compare courses, fees and placements. Admissions 2027 open.">
     <meta property="og:site_name" content="GNC Dehradun">
     <meta property="og:image" content="https://gnc.edu.in/assets/images/pharmacy-campus.jpg">
     <meta property="og:image:type" content="image/webp">
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Best Pharmacy College in Dehradun | B.Pharm &amp; D.Pharm">
-    <meta name="twitter:description" content="Join Guru Nanak College, one of the best pharmacy colleges in Dehradun & Uttarakhand for B.Pharm & D.Pharm programs.">
+    <meta name="twitter:title" content="Top Pharmacy Colleges in Dehradun 2027 | GNC Pharmacy College">
+    <meta name="twitter:description" content="GNC Pharmacy College, Dehradun offers B.Pharm, D.Pharm and B.Pharm Lateral Entry (UTU affiliated). Compare courses, fees and placements. Admissions 2027 open.">
     <meta name="twitter:image" content="https://gnc.edu.in/assets/images/pharmacy-campus.jpg">
     <link rel="stylesheet" href="css/programs.css" />
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -459,7 +459,7 @@
                         <div class="col-lg-6 col-xl-7">
                             <div class="pageBanner-inner__content inner-content banner-section">
                                 <div class="upper-content animate__animated animate__fadeInDown text-left">
-                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">Best Pharmacy Colleges in Dehradun & Uttarakhand 2026</span> <br><big> - Guru Nanak College</big></h1>
+                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">Best Pharmacy College in Dehradun &amp; Uttarakhand 2027 <br><big>– Guru Nanak College (GNC)</big></h1>
                                     <p class="animate__animated animate__fadeInDown animate__delay-2s text-dark">Guru Nanak College fosters an inclusive learning environment, integrating academic excellence, research initiatives, and extracurricular engagement. The School of Pharmaceutical Sciences emphasizes innovation, practical training, and holistic development for aspiring pharmacy professionals.</p>
                                     <div class="mt-2 animate__animated animate__fadeInDown animate__delay-2s">
                                         <a href="https://application.gnc.edu.in/" class="btn btn-md btn-primary">Apply Today</a>
@@ -1486,8 +1486,8 @@
             <div class="bg-gnc-blue p-5 rounded-4 text-white shadow-xl" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
                 <div class="row align-items-center">
                     <div class="col-lg-8 text-start">
-                        <h3 class="fw-black">Admission Process 2026</h3>
-                        <p class="mb-4 fw-bold">Admissions for Bachelor of Pharmacy (B.Pharm) and Diploma in Pharmacy (D.Pharm) are now open for the 2026 academic session.</p>
+                        <h3 class="fw-black">Admission Process 2027</h3>
+                        <p class="mb-4 fw-bold">Admissions for Bachelor of Pharmacy (B.Pharm) and Diploma in Pharmacy (D.Pharm) are now open for the 2027 academic session.</p>
                         <ol class="fw-bold space-y-2">
                             <li>Apply online through our official portal: <a href="https://application.gnc.edu.in/" class="text-white text-decoration-underline">application.gnc.edu.in</a></li>
                             <li>Upload required academic documents (10th & 12th Marksheets) and ID proof.</li>
@@ -1499,7 +1499,7 @@
                         </div>
                     </div>
                     <div class="col-lg-4 mt-4 mt-lg-0">
-                        <a href="https://application.gnc.edu.in/" class="btn btn-light btn-lg w-100 py-3 fw-black text-info shadow-lg">START APPLICATION 2026</a>
+                        <a href="https://application.gnc.edu.in/" class="btn btn-light btn-lg w-100 py-3 fw-black text-info shadow-lg">START APPLICATION 2027</a>
                     </div>
                 </div>
             </div>

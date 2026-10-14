@@ -3,14 +3,14 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Top BPT College in Dehradun | Physiotherapy Course at GNC</title>
+    <title>Best BPT College in Dehradun | BPT Admission 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Enrol in a BPT program at one of Dehradun's top physiotherapy colleges and build expertise in rehabilitation, manual therapy, and clinical practice.">
+    <meta name="description" content="BPT admission 2027 in Dehradun at Guru Nanak College. Bachelor of Physiotherapy with clinical practice and placement support. Check eligibility, fees and apply.">
     <meta name="keywords" content="BPT Course, Bachelor of Physiotherapy, best bpt colleges in dehradun, best physiotherapy colleges in dehradun, best physiotherapy colleges in dehradun">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Top BPT College in Dehradun | Physiotherapy Course at GNC" />
-    <meta property="og:description" content="Enrol in a BPT program at one of Dehradun's top physiotherapy colleges and build expertise in rehabilitation, manual therapy, and clinical practice." />
+    <meta property="og:title" content="Best BPT College in Dehradun | BPT Admission 2027 | GNC" />
+    <meta property="og:description" content="BPT admission 2027 in Dehradun at Guru Nanak College. Bachelor of Physiotherapy with clinical practice and placement support. Check eligibility, fees and apply." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh"/>
     <meta property="og:image" content="https://gnc.edu.in/upload/about-us-head.webp"/>
@@ -542,7 +542,7 @@
                 <div class="row align-items-center">
                     <div class="col-lg-7 animate__animated animate__fadeIn">
                         <span class="breadcrumb-custom text-uppercase">Department of Paramedical Sciences</span>
-                        <h1 class="display-6 fw-300 my-1">Guru Nanak College - Best BPT College in Dehradun, <span style="color:var(--accent)">Uttarakhand</span></h1>
+                        <h1 class="display-6 fw-300 my-1">Best BPT (Physiotherapy) College in Dehradun, <span style="color:var(--accent)">Uttarakhand</span> – Guru Nanak College</h1>
                         <p class="lead text-muted">
                 Guru Nanak College (GNC)</b> stands out as a top choice for aspiring physiotherapists. Known for its
                 strong academic foundation, hands-on clinical training, and placement-focused approach, GNC

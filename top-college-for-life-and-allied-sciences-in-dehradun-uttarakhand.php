@@ -3,15 +3,14 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College - Best Life Sciences College in Dehradun,
-        Uttarakhand</title>
-    <meta name="description" content="Best Life Sciences college in Dehradun, Uttarakhand. Guru Nanak College offers B.Sc & M.Sc in Microbiology, Biotech, Food Tech, Physics & Chemistry.">
+    <title>Best Life &amp; Allied Sciences College in Dehradun 2027 | GNC</title>
+    <meta name="description" content="Best Life &amp; Allied Sciences college in Dehradun, Uttarakhand. B.Sc and M.Sc in Microbiology, Biotechnology, Food Technology, Physics and Chemistry. Admissions 2027.">
     <meta name="keywords" content="Best Life Sciences College in Dehradun, 
 Microbiology College Uttarakhand" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Guru Nanak College - Best Life Sciences College in Dehradun, Uttarakhand" />
-    <meta property="og:description" content="Best Life Sciences college in Dehradun, Uttarakhand. Guru Nanak College offers B.Sc & M.Sc in Microbiology, Biotech, Food Tech, Physics & Chemistry." />
+    <meta property="og:title" content="Best Life &amp; Allied Sciences College in Dehradun 2027 | GNC" />
+    <meta property="og:description" content="Best Life &amp; Allied Sciences college in Dehradun, Uttarakhand. B.Sc and M.Sc in Microbiology, Biotechnology, Food Technology, Physics and Chemistry. Admissions 2027." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/upload/about-us-head.webp" />
@@ -736,7 +735,7 @@ Microbiology College Uttarakhand" />
                         <div class="col-lg-6 col-xl-7">
                             <div class="pageBanner-inner__content inner-content banner-section">
                                 <div class="upper-content animate__animated animate__fadeInDown text-left">
-                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">School of <br><span>Life &amp; Allied Sciences</span> <br><big>Guru Nanak College</big></h1>
+                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">School of <br><span>Life &amp; Allied Sciences</span> <br><big>– Guru Nanak College, Dehradun</big></h1>
                                     <p class="animate__animated animate__fadeInDown animate__delay-2s text-dark">Guru Nanak College promotes an inclusive environment, combining academic excellence, research opportunities, and extra-curricular activities. The School of Life & Allied Sciences offers a holistic approach to education and personal growth.</p>
                                     <div class="mt-2 animate__animated animate__fadeInDown animate__delay-2s">
                                         <a href="https://application.gnc.edu.in/" class="btn btn-md btn-primary">Apply Today</a>
@@ -1440,8 +1439,8 @@ Microbiology College Uttarakhand" />
             <div class="p-5 rounded-4 text-white shadow-xl text-start" style="background: linear-gradient(135deg, #00b7ff 0%, #0084ff 100%); border: none;">
                 <div class="row align-items-center">
                     <div class="col-lg-8">
-                        <h3 class="fw-black text-white">Life & Allied Sciences Admissions 2026</h3>
-                        <p class="mb-4 fw-bold opacity-90">Admissions for Undergraduate and Postgraduate Life & Allied Sciences Courses are now open for the 2026 academic session.</p>
+                        <h3 class="fw-black text-white">Life & Allied Sciences Admissions 2027</h3>
+                        <p class="mb-4 fw-bold opacity-90">Admissions for Undergraduate and Postgraduate Life & Allied Sciences Courses are now open for the 2027 academic session.</p>
 
                         <ul class="fw-bold space-y-2 list-unstyled">
                             <li class="mb-3">
@@ -1467,7 +1466,7 @@ Microbiology College Uttarakhand" />
                     </div>
                     <div class="col-lg-4 mt-4 mt-lg-0 text-center">
                         <a href="https://application.gnc.edu.in/" class="btn btn-light btn-lg w-100 py-3 fw-black shadow-lg" style="color: #00b7ff; border-radius: 8px;">
-                            APPLY FOR 2026 SESSION
+                            APPLY FOR 2027 SESSION
                         </a>
                     </div>
                 </div>

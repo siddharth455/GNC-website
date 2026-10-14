@@ -2,15 +2,15 @@
 <html>
 
 <head>
- <title>Best College in Dehradun, Uttarakhand | Guru Nanak College</title>
-  <meta name="description" content="Guru Nanak College (GNC), Dehradun — NAAC-accredited college for Nursing, Pharmacy, Paramedical, Agriculture, BCA, BBA & B.Tech. Admissions 2026 open." />
+ <title>Best College in Dehradun, Uttarakhand | Guru Nanak College (GNC)</title>
+  <meta name="description" content="Guru Nanak College (GNC), Dehradun — NAAC-accredited college for Nursing, Pharmacy, Paramedical, Agriculture, BCA, BBA &amp; B.Tech. Admissions 2027 open." />
   <meta name="keywords" content="Best College in Dehradun, Guru Nanak College Dehradun" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/webp" href="images/logog.webp">
   <meta property="og:locale" content="en_US" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Best College in Dehradun, Uttarakhand | Guru Nanak College" />
-  <meta property="og:description" content="Guru Nanak College (GNC), Dehradun — NAAC-accredited college for Nursing, Pharmacy, Paramedical, Agriculture, BCA, BBA & B.Tech. Admissions 2026 open." />
+  <meta property="og:title" content="Best College in Dehradun, Uttarakhand | Guru Nanak College (GNC)" />
+  <meta property="og:description" content="Guru Nanak College (GNC), Dehradun — NAAC-accredited college for Nursing, Pharmacy, Paramedical, Agriculture, BCA, BBA &amp; B.Tech. Admissions 2027 open." />
   <meta property="og:site_name" content="GNC Dehradun" />
   <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
   <meta property="og:image" content="https://www.gnc.edu.in/upload/about-us-head.webp" />
@@ -109,7 +109,7 @@
   <section id="about-gnc" class="about-section">
     <div class="container">
       <div class="about-content" data-aos="fade-up" data-aos-duration="1000">
-        <h1 class="about-title">Guru Nanak College, <span>Dehradun</span></h1>
+        <h1 class="about-title">Guru Nanak College (GNC), <span>Dehradun</span></h1>
         <h3 class="about-subtitle">Best College in Uttarakhand</h3>
         <p class="about-text">
           Guru Nanak College, situated in the serene and academically vibrant city of Dehradun, has established itself

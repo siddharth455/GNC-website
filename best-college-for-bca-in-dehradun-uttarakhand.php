@@ -3,14 +3,14 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best BCA College in Dehradun — Admission 2026</title>
+    <title>BCA Admission in Dehradun 2027 | Best BCA College | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Do BCA at Guru Nanak College Dehradun — industry-aligned curriculum, modern computer labs & strong placements. Admissions 2026 open. Apply online now.">
+    <meta name="description" content="BCA admission in Dehradun 2027 at Guru Nanak College (GNC). Industry-aligned curriculum, modern computer labs and placements. Check eligibility and apply online.">
     <meta property="og:locale" content="en_US" />
     <meta name="keywords" content="bca college in dehradun 2026 · BCA Admission in Dehradun 2026 · BCA college Admission in Dehradun 2026 · top 5 bca colleges in dehradun" />
     <meta property="og:type" content="website"/>
-    <meta property="og:title" content="Best BCA College in Dehradun — Admission 2026" />
-    <meta property="og:description" content="Do BCA at Guru Nanak College Dehradun — industry-aligned curriculum, modern computer labs & strong placements. Admissions 2026 open. Apply online now." />
+    <meta property="og:title" content="BCA Admission in Dehradun 2027 | Best BCA College | GNC" />
+    <meta property="og:description" content="BCA admission in Dehradun 2027 at Guru Nanak College (GNC). Industry-aligned curriculum, modern computer labs and placements. Check eligibility and apply online." />
     <meta property="og:site_name" content="Guru Nanak College,Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -88,8 +88,7 @@
                         <div class="paramedical-hero-content">
                             <div class="paramedical-hero-title-slider">
                                 <div class="w-100">
-                                    <h1 class="position-relative"><span>Bachelor Of</span> Computer Applications <div
-                                            class="hidethis">-</div> <small>Guru Nanak College</small></h1>
+                                    <h1 class="position-relative"><span>Best BCA College</span> in Dehradun 2027 <div class="hidethis">–</div> <small>BCA at Guru Nanak College (GNC)</small></h1>
                                 </div>
                                 <div class="w-100">
                                     <h2 class="position-relative"><span>Launch</span> Your Career with Top MNCs</h2>
@@ -219,7 +218,7 @@
         <div class="container">
             <div class="row flex-cr align-items-end">
                 <div class="subHeading text-center">    
-                    <h3 data-aos="fade-up" data-aos-duration="500" class="position-relative">Best BCA College in Dehradun — Admission 2026</h3>
+                    <h3 data-aos="fade-up" data-aos-duration="500" class="position-relative">Best BCA College in Dehradun — Admission 2027</h3>
                 </div>
                 <div class="col-lg-6">
                     <div class="dept-cover position-relative">

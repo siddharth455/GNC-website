@@ -3,13 +3,13 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best Master of Public Health College in Dehradun | GNC</title>
+    <title>Best MPH College in Dehradun | Public Health Admission 2027</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Best Master of Public Health (MPH) college in Dehradun, Uttarakhand at Guru Nanak College. Expert faculty, research exposure and 100% placement assistance.">
+    <meta name="description" content="Public health admission 2027 in Dehradun. Master of Public Health (MPH) at Guru Nanak College with research exposure and placement assistance. Apply online.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best Master of Public Health College in Dehradun | GNC" />
-    <meta property="og:description" content="Best Master of Public Health (MPH) college in Dehradun, Uttarakhand at Guru Nanak College. Expert faculty, research exposure and 100% placement assistance." />
+    <meta property="og:title" content="Best MPH College in Dehradun | Public Health Admission 2027" />
+    <meta property="og:description" content="Public health admission 2027 in Dehradun. Master of Public Health (MPH) at Guru Nanak College with research exposure and placement assistance. Apply online." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -859,7 +859,7 @@
                     </p>
 
                     <a href="https://application.gnc.edu.in/" target="_blank" class="mha-btn-apply">
-                        Begin Application 2026-27 <i class="fas fa-chevron-right"></i>
+                        Begin Application 2027-28 <i class="fas fa-chevron-right"></i>
                     </a>
                 </div>
 
@@ -2453,7 +2453,7 @@ function showSem(semId, btn) {
         <div class="gnc-orange-line"></div>
         
         <p class="gnc-sidebar-text">
-            Secure your seat for Master of Public Health (MPH) Admission 2026 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your professional journey in healthcare management.
+            Secure your seat for Master of Public Health (MPH) Admission 2027 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your professional journey in healthcare management.
         </p>
 
         <div class="gnc-contact-item">
@@ -2482,9 +2482,9 @@ function showSem(semId, btn) {
         <div class="gnc-faq-list">
             <!-- Q1 -->
             <details class="gnc-faq-item">
-                <summary>Is admission open for MPH 2026?</summary>
+                <summary>Is admission open for MPH 2027?</summary>
                 <div class="gnc-faq-answer">
-                    Yes, Master of Public Health (MPH) admission for the 2026 academic session is currently open. Candidates are encouraged to apply early to secure their preference in this specialized health leadership program.
+                    Yes, Master of Public Health (MPH) admission for the 2027 academic session is currently open. Candidates are encouraged to apply early to secure their preference in this specialized health leadership program.
                 </div>
             </details>
 

@@ -3,13 +3,13 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best B Pharma College in Dehradun | B.Pharm Admission 2026 – Guru Nanak College</title>
+    <title>Best B Pharma College in Dehradun | B.Pharm 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Join Guru Nanak College, one of the best B Pharma colleges in Dehradun. PCI-approved B.Pharm program with modern labs, expert faculty and top placements.">
+    <meta name="description" content="Study B.Pharm at Guru Nanak College, one of the best B Pharma colleges in Dehradun. Modern labs, experienced faculty and placement support. Admission 2027 open.">
     <meta property="og:locale" content="en_US"/>
     <meta property="og:type" content="website"/>
-    <meta property="og:title" content="Best B Pharma College in Dehradun | B.Pharm Admission 2026 – Guru Nanak College"/>
-    <meta property="og:description" content="Join Guru Nanak College, one of the best B Pharma colleges in Dehradun. PCI-approved B.Pharm program with modern labs, expert faculty and top placements." />
+    <meta property="og:title" content="Best B Pharma College in Dehradun | B.Pharm 2027 | GNC"/>
+    <meta property="og:description" content="Study B.Pharm at Guru Nanak College, one of the best B Pharma colleges in Dehradun. Modern labs, experienced faculty and placement support. Admission 2027 open." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -1196,7 +1196,7 @@
                     <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Bachelor of <br>Pharmacy <br> at Guru Nanak College</h1>
                     <div class="mt-4 d-flex" data-aos="fade-up" data-aos-duration="800">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc btn-gnc-primary">
-                            APPLY NOW 2026-27
+                            APPLY NOW 2027-28
                         </a>
                         <a href="upload/pdf/b-pharma.pdf" target="_blank" class="btn-gnc btn-gnc-primary">
                             Download Brochure
@@ -1219,7 +1219,7 @@
     <!-- MARQUEE -->
     <div class="marquee-section">
       <div class="marquee-track" id="marqueeTrack">
-        <span>B.Pharm 2026 Admissions Open</span><span class="dot">◆</span>
+        <span>B.Pharm 2027 Admissions Open</span><span class="dot">◆</span>
         <span>Guru Nanak College · Dehradun</span><span class="dot">◆</span>
         <span>School of Pharmaceutical Sciences</span><span class="dot">◆</span>
         <span>Scholarships Available</span><span class="dot">◆</span>
@@ -1228,7 +1228,7 @@
         <span>Modern Pharmacy Labs</span><span class="dot">◆</span>
         <span>4-Year Undergraduate Program</span><span class="dot">◆</span>
         <!-- duplicate for seamless loop -->
-        <span>B.Pharm 2026 Admissions Open</span><span class="dot">◆</span>
+        <span>B.Pharm 2027 Admissions Open</span><span class="dot">◆</span>
         <span>Guru Nanak College · Dehradun</span><span class="dot">◆</span>
         <span>School of Pharmaceutical Sciences</span><span class="dot">◆</span>
         <span>Scholarships Available</span><span class="dot">◆</span>
@@ -2119,7 +2119,7 @@
         <div class="gnc-orange-line"></div>
         
         <p class="gnc-sidebar-text">
-            Secure your seat for Bachelor of Pharmacy (B.Pharm) Admission 2026 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your professional journey in pharmaceutical sciences.
+            Secure your seat for Bachelor of Pharmacy (B.Pharm) Admission 2027 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your professional journey in pharmaceutical sciences.
         </p>
 
         <div class="gnc-contact-item">
@@ -2148,9 +2148,9 @@
         <div class="gnc-faq-list">
             <!-- Q1 -->
             <details class="gnc-faq-item">
-                <summary>Is admission open for B.Pharm 2026?</summary>
+                <summary>Is admission open for B.Pharm 2027?</summary>
                 <div class="gnc-faq-answer">
-                    Yes, Bachelor of Pharmacy (B.Pharm) admission for the 2026 academic session is currently open. Candidates are encouraged to apply early to secure their preference in this specialized pharmaceutical program.
+                    Yes, Bachelor of Pharmacy (B.Pharm) admission for the 2027 academic session is currently open. Candidates are encouraged to apply early to secure their preference in this specialized pharmaceutical program.
                 </div>
             </details>
 

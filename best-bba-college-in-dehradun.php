@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
      <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best BBA College in Dehradun, Uttarakhand | GNC</title>
+    <title>Best BBA College in Dehradun 2027 | GNC BBA College</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Study BBA at Guru Nanak College Dehradun with an industry-focused curriculum, experienced faculty & placement support. Admissions 2026 open. Apply now.">
+    <meta name="description" content="GNC BBA College, Dehradun — an industry-focused BBA with experienced faculty and placement support. See BBA fees, eligibility and placements. Admission 2027 open.">
     <meta property="og:locale" content="en_US"/>
     <meta name="keywords" content="BBA college in Dehradun, best BBA college in Dehradun, BBA admission Dehradun, BBA course Dehradun, BBA fees Dehradun"/>
     <meta property="og:type" content="website"/>
-    <meta property="og:title" content="Best BBA College in Dehradun, Uttarakhand | GNC" />
-    <meta property="og:description" content="Study BBA at Guru Nanak College Dehradun with an industry-focused curriculum, experienced faculty & placement support. Admissions 2026 open. Apply now." />
+    <meta property="og:title" content="Best BBA College in Dehradun 2027 | GNC BBA College" />
+    <meta property="og:description" content="GNC BBA College, Dehradun — an industry-focused BBA with experienced faculty and placement support. See BBA fees, eligibility and placements. Admission 2027 open." />
     <meta property="og:site_name" content="Guru Nanak College,Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -357,7 +357,7 @@
                 
                 <h2 class="fw-light">Department of <br><b>Management Studies</b></h2>
                 <p class="mt-4 mb-0 fw-bold">(BBA - Management)</p>
-                <h1>Bachelor of Business Administration <br> at Guru Nanak College</h1>
+                <h1>Best BBA College in Dehradun 2027 <br> – BBA at Guru Nanak College (GNC)</h1>
                 <div class="mt-4 d-flex gap-2">
                    <a href="https://application.gnc.edu.in/" target="_blank"> <button class="btn px-4 py-2 fw-bold text-white" style="background: var(--gnc-orange);">APPLY NOW</button></a>
                     <a href="upload/pdf/BBA.pdf" target="_blank" id="printButton1" target="_blank">

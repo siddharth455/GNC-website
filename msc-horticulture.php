@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College | Best M.Sc Horticulture College in Dehradun Uttarakhand</title>
+    <title>Best M.Sc Horticulture College in Dehradun | Admission 2027</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Best M.Sc Horticulture college in Dehradun, Uttarakhand at Guru Nanak College. State-of-the-art labs, expert faculty and innovative research.">
+    <meta name="description" content="M.Sc Horticulture admission 2027 in Uttarakhand at Guru Nanak College, Dehradun. Research-led teaching, labs and field work. Check eligibility and apply.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Guru Nanak College | Best M.Sc Horticulture College in Dehradun Uttarakhand" />
-    <meta property="og:description" content="Best M.Sc Horticulture college in Dehradun, Uttarakhand at Guru Nanak College. State-of-the-art labs, expert faculty and innovative research." />
+    <meta property="og:title" content="Best M.Sc Horticulture College in Dehradun | Admission 2027" />
+    <meta property="og:description" content="M.Sc Horticulture admission 2027 in Uttarakhand at Guru Nanak College, Dehradun. Research-led teaching, labs and field work. Check eligibility and apply." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh"/>
     <meta property="og:image" content="https://gnc.edu.in/upload/about-us-head.webp"/>
@@ -1787,7 +1787,7 @@
         <div class="gnc-orange-line"></div>
         
         <p class="gnc-sidebar-text">
-            Secure your seat for M.Sc Horticulture Admission 2026 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your journey in forest conservation and sustainable resource management.
+            Secure your seat for M.Sc Horticulture Admission 2027 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your journey in forest conservation and sustainable resource management.
         </p>
 
         <div class="gnc-contact-item">

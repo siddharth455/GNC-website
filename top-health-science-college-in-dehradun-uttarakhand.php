@@ -3,17 +3,13 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best Health Science College in Dehradun, Uttarakhand | Guru Nanak College</title>
+    <title>Best Health Science College in Dehradun, Uttarakhand | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="School of Health Sciences at Guru Nanak College, Dehradun a premier institution
-      for advanced healthcare education. Explore our Master of Hospital Administration (MHA) and Master of
-       Public Health (MPH) programs, designed to meet the challenges of the modern healthcare industry.">
+    <meta name="description" content="School of Health Sciences at Guru Nanak College, Dehradun. Explore the Master of Hospital Administration and Master of Public Health. Admissions 2027 open.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best Health Science College in Dehradun, Uttarakhand | Guru Nanak College" />
-    <meta property="og:description" content="School of Health Sciences at Guru Nanak College, Dehradun a premier institution
-          for advanced healthcare education. Explore our Master of Hospital Administration (MHA) and Master of
-          Public Health (MPH) programs, designed to meet the challenges of the modern healthcare industry." />
+    <meta property="og:title" content="Best Health Science College in Dehradun, Uttarakhand | GNC" />
+    <meta property="og:description" content="School of Health Sciences at Guru Nanak College, Dehradun. Explore the Master of Hospital Administration and Master of Public Health. Admissions 2027 open." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/upload/about-us-head.webp" />
@@ -429,7 +425,7 @@
                         <div class="col-lg-6 col-xl-7">
                             <div class="pageBanner-inner__content inner-content banner-section">
                                 <div class="upper-content animate__animated animate__fadeInDown text-left">
-                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">School of <br><span>Health Science</span> <br><big>Guru Nanak College</big></h1>
+                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">School of <br><span>Health Science</span> <br><big>– Guru Nanak College, Dehradun</big></h1>
                                     <p class="animate__animated animate__fadeInDown animate__delay-2s text-dark">Guru Nanak College fosters an inclusive learning environment, integrating academic excellence, research initiatives, and extracurricular engagement. The School of Health Sciences focuses on interdisciplinary learning, hands-on experience, and holistic development for future healthcare professionals.</p>
                                     <div class="mt-2 animate__animated animate__fadeInDown animate__delay-2s">
                                         <a href="https://application.gnc.edu.in/" class="btn btn-md btn-primary">Apply Today</a>
@@ -1010,7 +1006,7 @@
                         <div class="accordion-item">
                             <h2 class="accordion-header">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q5">
-                                    5. How can I apply for admission to the 2026 Batch?
+                                    5. How can I apply for admission to the 2027 Batch?
                                 </button>
                             </h2>
                             <div id="q5" class="accordion-collapse collapse" data-bs-parent="#gncFaqs">
@@ -1090,7 +1086,7 @@
             <div class="p-5 rounded-4 text-white shadow-xl text-start" style="background: linear-gradient(135deg, #00b7ff 0%, #0084ff 100%); border: none;">
                 <div class="row align-items-center">
                     <div class="col-lg-8">
-                        <h3 class="fw-black text-white">Health Science Admissions 2026</h3>
+                        <h3 class="fw-black text-white">Health Science Admissions 2027</h3>
                         <p class="mb-4 fw-bold opacity-90">Start your professional journey with one of Uttarakhand's premier healthcare institutions. Admissions are now open.</p>
 
                         <ul class="fw-bold space-y-2 list-unstyled">
@@ -1117,7 +1113,7 @@
                     </div>
                     <div class="col-lg-4 mt-4 mt-lg-0 text-center">
                         <a href="https://application.gnc.edu.in/" class="btn btn-light btn-lg w-100 py-3 fw-black shadow-lg" style="color: #00b7ff; border-radius: 8px;">
-                            APPLY FOR 2026 SESSION
+                            APPLY FOR 2027 SESSION
                         </a>
                     </div>
                 </div>

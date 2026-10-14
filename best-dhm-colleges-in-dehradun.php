@@ -3,13 +3,13 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best Diploma in Hotel Management College in Dehradun | GNC</title>
+    <title>Best DHM Colleges in Dehradun 2027 | Hotel Management Diploma</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Best Diploma in Hotel Management (DHM) college in Dehradun, Uttarakhand. Hands-on hospitality training, expert faculty and 100% placement support at GNC.">
+    <meta name="description" content="Diploma in Hotel Management (DHM) at Guru Nanak College, Dehradun. Hands-on hospitality training and placements. Hotel management admission 2027 open.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best Diploma in Hotel Management College in Dehradun | GNC" />
-    <meta property="og:description" content="Best Diploma in Hotel Management (DHM) college in Dehradun, Uttarakhand. Hands-on hospitality training, expert faculty and 100% placement support at GNC." />
+    <meta property="og:title" content="Best DHM Colleges in Dehradun 2027 | Hotel Management Diploma" />
+    <meta property="og:description" content="Diploma in Hotel Management (DHM) at Guru Nanak College, Dehradun. Hands-on hospitality training and placements. Hotel management admission 2027 open." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -91,7 +91,7 @@
             
             <!-- Left Text Content -->
             <div class="hero-content-left">
-                <h1 class="h2 fw-bold">Guru Nanak College - Best D.HM College in Dehradun, Uttarakhand</h1>
+                <h1 class="h2 fw-bold">Best DHM College in Dehradun 2027 – Diploma in Hotel Management at Guru Nanak College</h1>
                 <p>Welcome to our One-Year Diploma in Hotel Management! This program is designed for those seeking to dive into the vibrant world of hospitality. In just one year, you will gain a comprehensive understanding of hotel operations, including front office management, housekeeping, and food and beverage service.</p>
                         
                  <a href="https://application.gnc.edu.in/" target="_blank" class="hero-btn-apply">Apply Now <i class="fas fa-arrow-right ms-2"></i></a>

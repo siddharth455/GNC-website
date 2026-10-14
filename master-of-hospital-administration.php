@@ -3,13 +3,13 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best MHA College in Dehradun, Uttarakhand | GNC</title>
+    <title>Best MHA College in Dehradun, Uttarakhand | Admission 2027</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Master of Hospital Administration (MHA) at Guru Nanak College, Dehradun. Top MHA college in Uttarakhand offering expert faculty and hands-on clinical training.">
+    <meta name="description" content="Hospital administration admission 2027 in Dehradun. MHA at Guru Nanak College, a top MHA college in Uttarakhand, with hands-on hospital training. Apply online.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best MHA College in Dehradun, Uttarakhand | GNC" />
-    <meta property="og:description" content="Master of Hospital Administration (MHA) at Guru Nanak College, Dehradun. Top MHA college in Uttarakhand offering expert faculty and hands-on clinical training." />
+    <meta property="og:title" content="Best MHA College in Dehradun, Uttarakhand | Admission 2027" />
+    <meta property="og:description" content="Hospital administration admission 2027 in Dehradun. MHA at Guru Nanak College, a top MHA college in Uttarakhand, with hands-on hospital training. Apply online." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -858,7 +858,7 @@
                     </p>
 
                     <a href="https://application.gnc.edu.in/" target="_blank" class="mha-btn-apply">
-                        Begin Application 2026-27 <i class="fas fa-chevron-right"></i>
+                        Begin Application 2027-28 <i class="fas fa-chevron-right"></i>
                     </a>
                 </div>
 
@@ -2476,7 +2476,7 @@ function showSem(semId, btn) {
         <div class="gnc-orange-line"></div>
         
         <p class="gnc-sidebar-text">
-            Secure your seat for Master of Hospital Administration (MHA) Admission 2026 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your professional journey in healthcare management.
+            Secure your seat for Master of Hospital Administration (MHA) Admission 2027 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your professional journey in healthcare management.
         </p>
 
         <div class="gnc-contact-item">
@@ -2505,9 +2505,9 @@ function showSem(semId, btn) {
         <div class="gnc-faq-list">
             <!-- Q1 -->
             <details class="gnc-faq-item">
-                <summary>Is admission open for MHA 2026?</summary>
+                <summary>Is admission open for MHA 2027?</summary>
                 <div class="gnc-faq-answer">
-                    Yes, Master of Hospital Administration (MHA) admission for the 2026 academic session is currently open. Candidates are encouraged to apply early to secure their preference in this specialized healthcare leadership program.
+                    Yes, Master of Hospital Administration (MHA) admission for the 2027 academic session is currently open. Candidates are encouraged to apply early to secure their preference in this specialized healthcare leadership program.
                 </div>
             </details>
 

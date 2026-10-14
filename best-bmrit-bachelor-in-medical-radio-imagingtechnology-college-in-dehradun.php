@@ -3,13 +3,13 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best BMRIT College in Dehradun | Medical Radiology at GNC</title>
+    <title>Best BMRIT College in Dehradun | BMRIT Admission 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Discover the top Bachelor of Medical Radiology & Imaging Technology (BMRIT) program at GNC College in Dehradun, Uttarakhand. Offering advanced curriculum, hands-on training, and expert faculty, GNC prepares students for successful careers in radiology and medical imaging.">
+    <meta name="description" content="BMRIT admission 2027 in Dehradun at Guru Nanak College. A radiology and imaging technology course with hands-on training. Check eligibility, fees and apply.">
     <meta property="og:locale" content="en_US"/>
     <meta property="og:type" content="website"/>
-    <meta property="og:title" content="Best BMRIT College in Dehradun | Medical Radiology at GNC" />
-    <meta property="og:description" content="Discover the top Bachelor of Medical Radiology & Imaging Technology (BMRIT) program at GNC College in Dehradun, Uttarakhand. Offering advanced curriculum, hands-on training, and expert faculty, GNC prepares students for successful careers in radiology and medical imaging."/>
+    <meta property="og:title" content="Best BMRIT College in Dehradun | BMRIT Admission 2027 | GNC" />
+    <meta property="og:description" content="BMRIT admission 2027 in Dehradun at Guru Nanak College. A radiology and imaging technology course with hands-on training. Check eligibility, fees and apply."/>
     <meta property="og:site_name" content="GNC Dehradun"/>
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -361,7 +361,7 @@
                 <div class="row align-items-center">
                     <div class="col-lg-7 animate__animated animate__fadeIn">
                         <span class="breadcrumb-custom text-uppercase">Department of Paramedical Sciences</span>
-                        <h1 class="display-6 fw-300 my-1">Guru Nanak College - Best BMRIT College in Dehradun, <span style="color:var(--accent)">Uttarakhand</span></h1>
+                        <h1 class="display-6 fw-300 my-1">Best BMRIT College in Dehradun, <span style="color:var(--accent)">Uttarakhand</span> – Guru Nanak College</h1>
                         <p class="lead text-muted">A Bachelor of Medical Radio Diagnosis And Imaging Technology (BMRIT) is a three-year undergraduate program designed to train students to become medical imaging professionals who operate and maintain medical imaging equipment. Medical imaging is a field in healthcare that involves the use of technology to create images of the body for diagnostic and treatment purposes.</p>
                     </div>
                     <div class="col-lg-5 text-end animate__animated animate__fadeInRight">

@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
   <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best B.Sc Nursing College in Dehradun, Uttarakhand | GNC</title>
+    <title>Best B.Sc Nursing College in Dehradun | Admission 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College, the top B.Sc Nursing college in Dehradun, Uttarakhand. Known for its comprehensive curriculum, expert faculty, and state-of-the-art clinical training, Guru Nanak College prepares future nursing professionals to excel in the healthcare industry with compassion and excellence.">
+    <meta name="description" content="B.Sc Nursing admission 2027 in Dehradun at Guru Nanak College. Clinical training, experienced faculty and placement support. Check eligibility, fees and apply.">
     <meta property="og:locale" content="en_US"/>
     <meta property="og:type" content="website"/>
-    <meta property="og:title" content="Best B.Sc Nursing College in Dehradun, Uttarakhand | GNC"/>
-    <meta property="og:description" content="Guru Nanak College, the top B.Sc Nursing college in Dehradun, Uttarakhand. Known for its comprehensive curriculum, expert faculty, and state-of-the-art clinical training, Guru Nanak College prepares future nursing professionals to excel in the healthcare industry with compassion and excellence." />
+    <meta property="og:title" content="Best B.Sc Nursing College in Dehradun | Admission 2027 | GNC"/>
+    <meta property="og:description" content="B.Sc Nursing admission 2027 in Dehradun at Guru Nanak College. Clinical training, experienced faculty and placement support. Check eligibility, fees and apply." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -815,10 +815,10 @@ ul{list-style:none}
   <div class="hero-inner">
     <div>
       <div class="hero-badge"><i class="fas fa-award"></i> INC Approved · HNBGU Affiliated</div>
-      <h1>Bachelor of <span>Science in</span> <br><span class="acc">Nursing</span></h1>
+      <h1>Bachelor of <span>Science in</span> <br><span class="acc">Nursing</span> <br><small>– Guru Nanak College, Dehradun</small></h1>
       <p class="hero-desc">Join Guru Nanak College — Dehradun's most trusted name in healthcare education. A 4-year program built to transform you into a compassionate, clinically skilled nursing professional.</p>
       <div class="hero-btns">
-        <a href="https://application.gnc.edu.in/" target="_blank" class="g-btn g-btn-blue">Apply Now 2026 <i class="fas fa-arrow-right"></i></a>
+        <a href="https://application.gnc.edu.in/" target="_blank" class="g-btn g-btn-blue">Apply Now 2027 <i class="fas fa-arrow-right"></i></a>
         <a href="upload/pdf/nursing.pdf" target="_blank" class="g-btn g-btn-white"><i class="fas fa-download"></i> Download Brochure</a>
       </div>
       <div class="hero-pills">
@@ -1084,7 +1084,7 @@ ul{list-style:none}
 <section class="g-sec fee-sec">
   <div class="g-wrap">
     <div data-ani="up" style="margin-bottom:40px">
-      <p class="g-tag">Admissions 2026–27</p>
+      <p class="g-tag">Admissions 2027–28</p>
       <h2 class="g-heading">Eligibility &amp; <em>Fee Details</em></h2>
     </div>
     <div class="fee-grid">
@@ -1334,9 +1334,9 @@ ul{list-style:none}
 <section class="cta-sec" data-ani="scale">
   <div class="g-wrap">
     <h2>Start Your Nursing Journey Today 🩺</h2>
-    <p>Join Guru Nanak College — where compassion meets clinical excellence. Admissions open for 2026.</p>
+    <p>Join Guru Nanak College — where compassion meets clinical excellence. Admissions open for 2027.</p>
     <div class="cta-btns">
-      <a href="https://application.gnc.edu.in/" target="_blank" class="cta-btn-white">Apply Now for 2026 →</a>
+      <a href="https://application.gnc.edu.in/" target="_blank" class="cta-btn-white">Apply Now for 2027 →</a>
       <a href="upload/pdf/fee-structure-2026-27.pdf" target="_blank" class="cta-btn-dark"><i class="fas fa-download"></i> Fee Structure PDF</a>
     </div>
   </div>

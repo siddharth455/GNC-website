@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College | Best B.Sc Forestry College in Dehradun, Uttarakhand</title>
+    <title>Best B.Sc Forestry College in Dehradun | Admission 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Guru Nanak College, the top college for B.Sc. Forestry in Dehradun, Uttarakhand. Renowned for its comprehensive curriculum, expert faculty, and dedication to sustainable forestry practices, Guru Nanak College prepares students for leadership roles in environmental stewardship.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Guru Nanak College | Best B.Sc Forestry College in Dehradun, Uttarakhand" />
+    <meta property="og:title" content="Best B.Sc Forestry College in Dehradun | Admission 2027 | GNC" />
     <meta property="og:description" content="Guru Nanak College, the top college for B.Sc. Forestry in Dehradun, Uttarakhand. Renowned for its comprehensive curriculum, expert faculty, and dedication to sustainable forestry practices, Guru Nanak College prepares students for leadership roles in environmental stewardship." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh"/>
@@ -2120,7 +2120,7 @@
         <div class="gnc-orange-line"></div>
         
         <p class="gnc-sidebar-text">
-            Secure your seat for B.Sc. Forestry Admission 2026 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your journey in forest conservation and sustainable resource management.
+            Secure your seat for B.Sc. Forestry Admission 2027 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your journey in forest conservation and sustainable resource management.
         </p>
 
         <div class="gnc-contact-item">

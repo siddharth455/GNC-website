@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>B.Sc. Agriculture at Guru Nanak College Dehradun - Agronomy Expertise</title>
+    <title>B.Sc Agriculture in Dehradun 2027 | Admission &amp; Fees | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Cultivate a deep understanding of agriculture with the B.Sc. Agriculture program at Guru Nanak College, Dehradun, for a thriving career in agronomy.">
+    <meta name="description" content="B.Sc Agriculture at Guru Nanak College, Dehradun. Curriculum, eligibility, fees and career scope. B.Sc Agriculture admission 2027 open — apply online.">
     <meta property="og:locale" content="en_US"/>
     <meta property="og:type" content="website"/>
-    <meta property="og:title" content="B.Sc. Agriculture at Guru Nanak College Dehradun - Agronomy Expertise"/>
-    <meta property="og:description" content="Cultivate a deep understanding of agriculture with the B.Sc. Agriculture program at Guru Nanak College, Dehradun, for a thriving career in agronomy." />
+    <meta property="og:title" content="B.Sc Agriculture in Dehradun 2027 | Admission &amp; Fees | GNC"/>
+    <meta property="og:description" content="B.Sc Agriculture at Guru Nanak College, Dehradun. Curriculum, eligibility, fees and career scope. B.Sc Agriculture admission 2027 open — apply online." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -1951,7 +1951,7 @@
         <div class="gnc-orange-line"></div>
         
         <p class="gnc-sidebar-text">
-            Secure your seat for B.Sc. Agriculture Admission 2026 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your journey in agricultural sciences.
+            Secure your seat for B.Sc. Agriculture Admission 2027 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your journey in agricultural sciences.
         </p>
 
         <div class="gnc-contact-item">

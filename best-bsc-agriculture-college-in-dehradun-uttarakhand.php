@@ -3,14 +3,14 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best B.Sc Agriculture College in Dehradun | GNC</title>
+    <title>Best B.Sc Agriculture College in Dehradun 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Study B.Sc Agriculture, Forestry, M.Sc Agronomy & Horticulture at Guru Nanak College Dehradun. Expert faculty, modern farms & placements. Admissions 2026." />
+    <meta name="description" content="Agriculture college admission 2027 in Dehradun. B.Sc Agriculture, Forestry, M.Sc Agronomy and Horticulture at Guru Nanak College, with farms, labs and placements." />
     <meta name="keywords" content="Best Agriculture College in Dehradun, Agriculture College in Uttarakhand" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best B.Sc Agriculture College in Dehradun | GNC" />
-    <meta property="og:description" content="Study B.Sc Agriculture, Forestry, M.Sc Agronomy & Horticulture at Guru Nanak College Dehradun. Expert faculty, modern farms & placements. Admissions 2026." />
+    <meta property="og:title" content="Best B.Sc Agriculture College in Dehradun 2027 | GNC" />
+    <meta property="og:description" content="Agriculture college admission 2027 in Dehradun. B.Sc Agriculture, Forestry, M.Sc Agronomy and Horticulture at Guru Nanak College, with farms, labs and placements." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -468,7 +468,7 @@
                         <div class="col-lg-6 col-xl-7">
                             <div class="pageBanner-inner__content inner-content banner-section">
                                 <div class="upper-content animate__animated animate__fadeInDown text-left">
-                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">School of <br><span>Agriculture</span> Sciences <br><big>Guru Nanak College</big></h1>
+                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">Best <span>Agriculture</span> College in Dehradun, Uttarakhand 2027 <br><big>– Guru Nanak College</big></h1>
                                     <p class="animate__animated animate__fadeInDown animate__delay-2s text-dark">Guru Nanak College fosters an inclusive learning environment, integrating academic excellence, research initiatives, and extracurricular engagement. The School of Management emphasizes leadership skills, strategic thinking, and holistic development for future business professionals.</p>
                                     <div class="mt-2 animate__animated animate__fadeInDown animate__delay-2s">
                                         <a href="https://application.gnc.edu.in/" class="btn btn-md btn-primary">Apply Today</a>
@@ -1101,7 +1101,7 @@
             <div class="p-5 rounded-4 text-white shadow-xl text-start" style="background: linear-gradient(135deg, #00b7ff 0%, #0084ff 100%); border: none;">
                 <div class="row align-items-center">
                     <div class="col-lg-8">
-                        <h3 class="fw-black text-white">Agriculture Sciences Admission 2026</h3>
+                        <h3 class="fw-black text-white">Agriculture Sciences Admission 2027</h3>
                         <p class="mb-4 fw-bold opacity-90">Kickstart your career in modern farming and sustainable development with Uttarakhand’s leading School of Agriculture. Admissions for future agronomists, forestry experts, and agri-entrepreneurs are now open.</p>
 
                         <ul class="fw-bold space-y-2 list-unstyled">
@@ -1128,7 +1128,7 @@
                     </div>
                     <div class="col-lg-4 mt-4 mt-lg-0 text-center">
                         <a href="https://application.gnc.edu.in/" class="btn btn-light btn-lg w-100 py-3 fw-black shadow-lg" style="color: #00b7ff; border-radius: 8px;">
-                            APPLY FOR 2026 SESSION
+                            APPLY FOR 2027 SESSION
                         </a>
                     </div>
                 </div>

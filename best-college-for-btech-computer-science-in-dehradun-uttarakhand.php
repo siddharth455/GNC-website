@@ -3,7 +3,7 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>B.Tech CSE Admission 2026 in Dehradun | Guru Nanak College</title>
+    <title>B.Tech CSE Admission 2027 in Dehradun | Guru Nanak College</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
         content="Apply for B.Tech Computer Science Engineering Admission 2026 at Guru Nanak College Dehradun. AI, Data Science, placements and career support">
@@ -11,7 +11,7 @@
     <meta name="keywords"
         content="B.Tech CSE Admission 2026, B.Tech Computer Science Engineering Dehradun, Best BTech College in Dehradun, B.Tech CSE Guru Nanak College, engineering placements Dehradun" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="B.Tech CSE Admission 2026 in Dehradun | Guru Nanak College" />
+    <meta property="og:title" content="B.Tech CSE Admission 2027 in Dehradun | Guru Nanak College" />
     <meta property="og:description"
         content="Apply for B.Tech Computer Science Engineering Admission 2026 at Guru Nanak College Dehradun. AI, Data Science, placements and career support" />
     <meta property="og:site_name" content="Guru Nanak College,Dehradun" />
@@ -948,7 +948,7 @@
                     <div class="tab-content" id="gncTabsContent">
                         <!-- Tab 1: Fee Structure -->
                         <div class="tab-pane fade show active" id="fee-content" role="tabpanel">
-                            <p><strong>Eligibility Criteria (2026 Admission)</strong></p>
+                            <p><strong>Eligibility Criteria (2027 Admission)</strong></p>
                             <li>Merit-based scholarships up to 20 percent </li>
                             <li>Physics, Chemistry and Mathematics (PCM) mandatory </li>
                             <li>Minimum 45% marks for General/OBC </li>
@@ -1177,7 +1177,7 @@ f
                 <div class="tpNumbersCard">
                     <p class="fw-bold text-uppercase mb-1" style="color: #fff; opacity: 0.8; font-size: 12px;">Intake
                     </p>
-                    <span class="fs-5 fw-bold" style="color: #fff;">Admission 2026</span>
+                    <span class="fs-5 fw-bold" style="color: #fff;">Admission 2027</span>
                 </div>
                 <div class="tpNumbersCard">
                     <p class="fw-bold text-uppercase mb-1" style="color: #fff; opacity: 0.8; font-size: 12px;">Mode</p>
@@ -2354,7 +2354,7 @@ f
         <div class="gnc-orange-line"></div>
         
         <p class="gnc-sidebar-text">
-            Secure your seat for B.Tech CSE Admission 2026 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your journey in technology.
+            Secure your seat for B.Tech CSE Admission 2027 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your journey in technology.
         </p>
 
         <div class="gnc-contact-item">
@@ -2383,9 +2383,9 @@ f
         <div class="gnc-faq-list">
             <!-- Q1 -->
             <details class="gnc-faq-item">
-                <summary>Is admission open for 2026?</summary>
+                <summary>Is admission open for 2027?</summary>
                 <div class="gnc-faq-answer">
-                    Yes, B.Tech CSE admission for the 2026 academic session is currently open. Candidates are encouraged to apply early to secure their preference.
+                    Yes, B.Tech CSE admission for the 2027 academic session is currently open. Candidates are encouraged to apply early to secure their preference.
                 </div>
             </details>
 

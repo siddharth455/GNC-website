@@ -3,13 +3,13 @@
 
 <head>
      <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best D.Pharm College in Dehradun, Uttarakhand | GNC</title>
+    <title>D Pharma Admission 2027 Dehradun | D.Pharm College | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College, the best college for a Diploma in Pharmacy in Dehradun,Uttarakhand. Renowned for its comprehensive curriculum, expert faculty, and cutting-edge facilities,Guru Nanak College equips future pharmacy professionals with the skills and knowledge to excel in the healthcare industry.">
+    <meta name="description" content="D Pharma admission 2027 in Dehradun at Guru Nanak College. Check D.Pharm eligibility, duration, fees and the admission process, and apply online.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best D.Pharm College in Dehradun, Uttarakhand | GNC" />
-    <meta property="og:description" content="Guru Nanak College, the best college for a Diploma in Pharmacy in Dehradun,Uttarakhand. Renowned for its comprehensive curriculum, expert faculty, and cutting-edge facilities,Guru Nanak College equips future pharmacy professionals with the skills and knowledge to excel in the healthcare industry." />
+    <meta property="og:title" content="D Pharma Admission 2027 Dehradun | D.Pharm College | GNC" />
+    <meta property="og:description" content="D Pharma admission 2027 in Dehradun at Guru Nanak College. Check D.Pharm eligibility, duration, fees and the admission process, and apply online." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh"/>
     <meta property="og:image" content="https://gnc.edu.in/upload/about-us-head.webp"/>
@@ -1236,7 +1236,7 @@
                     <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Diploma in <br>Pharmacy (D.Pharm) <br> at Guru Nanak College</h1>
                     <div class="mt-4 d-flex" data-aos="fade-up" data-aos-duration="800">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc btn-gnc-primary">
-                            APPLY NOW 2026-27
+                            APPLY NOW 2027-28
                         </a>
                         <a href="upload/pdf/d-pharma.pdf" target="_blank" class="btn-gnc btn-gnc-primary">
                             Download Brochure
@@ -1259,7 +1259,7 @@
     <!-- MARQUEE -->
     <div class="marquee-section">
       <div class="marquee-track" id="marqueeTrack">
-        <span>D.Pharm 2026 Admissions Open</span><span class="dot">◆</span>
+        <span>D.Pharm 2027 Admissions Open</span><span class="dot">◆</span>
         <span>Guru Nanak College · Dehradun</span><span class="dot">◆</span>
         <span>School of Pharmaceutical Sciences</span><span class="dot">◆</span>
         <span>Scholarships Available</span><span class="dot">◆</span>
@@ -1268,7 +1268,7 @@
         <span>Modern Pharmacy Labs</span><span class="dot">◆</span>
         <span>2-Year Diploma Program</span><span class="dot">◆</span>
         <!-- duplicate for seamless loop -->
-        <span>D.Pharm 2026 Admissions Open</span><span class="dot">◆</span>
+        <span>D.Pharm 2027 Admissions Open</span><span class="dot">◆</span>
         <span>Guru Nanak College · Dehradun</span><span class="dot">◆</span>
         <span>School of Pharmaceutical Sciences</span><span class="dot">◆</span>
         <span>Scholarships Available</span><span class="dot">◆</span>
@@ -2141,7 +2141,7 @@
         <div class="gnc-orange-line"></div>
         
         <p class="gnc-sidebar-text">
-            Secure your seat for Diploma in Pharmacy (D.Pharm) Admission 2026 at Guru Nanak College, Dehradun. Apply now or book a campus visit to start your professional journey in pharmaceutical sciences.
+            Secure your seat for Diploma in Pharmacy (D.Pharm) Admission 2027 at Guru Nanak College, Dehradun. Apply now or book a campus visit to start your professional journey in pharmaceutical sciences.
         </p>
 
         <div class="gnc-contact-item">

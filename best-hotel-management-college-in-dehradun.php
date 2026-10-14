@@ -3,14 +3,14 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best Hotel Management College in Dehradun | GNC</title>
-    <meta name="description" content="Guru Nanak College offers Diploma in Hotel Management in Dehradun with industry training, modern kitchens & placement support. Admissions 2026 open." />
+    <title>Best Hotel Management Institute in Uttarakhand | GNC Dehradun</title>
+    <meta name="description" content="Guru Nanak College, Dehradun — a hotel management institute in Uttarakhand with industry training, modern kitchens and placement support. Admissions 2027 open." />
     <meta name="keywords" content="Best Hotel Management College in Dehradun, DHM 
 College in Uttarakhand" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best Hotel Management College in Dehradun | GNC" />
-    <meta property="og:description" content="Guru Nanak College offers Diploma in Hotel Management in Dehradun with industry training, modern kitchens & placement support. Admissions 2026 open." />
+    <meta property="og:title" content="Best Hotel Management Institute in Uttarakhand | GNC Dehradun" />
+    <meta property="og:description" content="Guru Nanak College, Dehradun — a hotel management institute in Uttarakhand with industry training, modern kitchens and placement support. Admissions 2027 open." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -380,7 +380,7 @@ College in Uttarakhand" />
                         <div class="col-lg-6 col-xl-7">
                             <div class="pageBanner-inner__content inner-content banner-section">
                                 <div class="upper-content animate__animated animate__fadeInDown text-left">
-                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">School of <br><span>Hotel Management</span> <br><big>Guru Nanak College</big></h1>
+                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">Best <span>Hotel Management</span> Institute in Dehradun, Uttarakhand <br><big>– Guru Nanak College</big></h1>
                                     <p class="animate__animated animate__fadeInDown animate__delay-2s text-dark">Guru Nanak College fosters an inclusive learning environment, integrating academic excellence, research initiatives, and extracurricular engagement. The School of Hotel Management emphasizes hospitality excellence, industry-focused training, and holistic development for future hospitality professionals.</p>
                                     <div class="mt-2 animate__animated animate__fadeInDown animate__delay-2s">
                                         <a href="https://application.gnc.edu.in/" class="btn btn-md btn-primary">Apply Today</a>
@@ -1022,7 +1022,7 @@ College in Uttarakhand" />
             <div class="p-5 rounded-4 text-white shadow-xl text-start" style="background: linear-gradient(135deg, #00b7ff 0%, #0084ff 100%); border: none;">
                 <div class="row align-items-center">
                     <div class="col-lg-8">
-                        <h3 class="fw-black text-white">Admission Process 2026</h3>
+                        <h3 class="fw-black text-white">Admission Process 2027</h3>
                         <p class="mb-4 fw-bold opacity-90">Admissions for the <strong>Diploma in Hotel Management</strong> are now open for the 2025 academic session.</p>
 
                         <ul class="fw-bold space-y-2 list-unstyled">
@@ -1049,7 +1049,7 @@ College in Uttarakhand" />
                     </div>
                     <div class="col-lg-4 mt-4 mt-lg-0 text-center">
                         <a href="https://application.gnc.edu.in/" class="btn btn-light btn-lg w-100 py-3 fw-black shadow-lg" style="color: #00b7ff; border-radius: 8px;">
-                            APPLY FOR 2026 SESSION
+                            APPLY FOR 2027 SESSION
                         </a>
                     </div>
                 </div>

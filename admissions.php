@@ -3,13 +3,13 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Online Registration Open For Admission | Guru Nanak College Dehradun</title>
+    <title>GNC Dehradun Admissions 2027 | Courses, Eligibility &amp; Apply</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Join Guru Nanak College, Dehradun, for a future in Pharma, Paramedical, Nursing, and more. Seamless admission process with global opportunities.">
+    <meta name="description" content="Admissions 2027 are open at Guru Nanak College (GNC), Dehradun for Pharmacy, Nursing, Paramedical, Agriculture, BBA and BCA. Check eligibility and apply online.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Online Registration Open For Admission | Guru Nanak College Dehradun"/>
-    <meta property="og:description" content="Join Guru Nanak College, Dehradun, for a future in Pharma, Paramedical, Nursing, and more. Seamless admission process with global opportunities." />
+    <meta property="og:title" content="GNC Dehradun Admissions 2027 | Courses, Eligibility &amp; Apply"/>
+    <meta property="og:description" content="Admissions 2027 are open at Guru Nanak College (GNC), Dehradun for Pharmacy, Nursing, Paramedical, Agriculture, BBA and BCA. Check eligibility and apply online." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -53,7 +53,7 @@
             <div class="row">
                 <div class="col-lg-7">
                     <div class="admission-heading mb-2">
-                        <h1>GNC College Admissions</h1>
+                        <h1>Admissions 2027 at Guru Nanak College, Dehradun</h1>
                         <h5>Apply for Admissions at Guru Nanak College College</h5>
                     </div>
                     <p>Welcome to Guru Nanak College College Dehradun, where academic distinction and career readiness converge. We proudly offer a spectrum of programs that promise not only educational profundity but also a direct pathway to professional success. In an unprecedented collaboration with the Career Buddy Club, we guarantee 100% job placement upon degree completion, a commitment that underscores our dedication to your future.</p>

@@ -3,23 +3,23 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best Nursing College in Dehradun, Uttarakhand | GNC</title>
+    <title>Best Nursing College in Dehradun, Uttarakhand 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College is a top nursing college in Dehradun offering INC & USNC-approved B.Sc Nursing, GNM & Post Basic B.Sc Nursing. 100% placement. Apply 2026." />
+    <meta name="description" content="Guru Nanak College is a leading nursing college in Dehradun, Uttarakhand offering B.Sc Nursing, GNM and Post Basic B.Sc Nursing. Placements and admission 2027." />
     <meta name="keywords" content="Best Nursing College in Dehradun, Nursing College in Uttarakhand" />
 
     <!-- Open Graph (WhatsApp, Facebook, LinkedIn previews) -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best Nursing College in Dehradun, Uttarakhand | GNC" />
-    <meta property="og:description" content="Guru Nanak College is a top nursing college in Dehradun offering INC & USNC-approved B.Sc Nursing, GNM & Post Basic B.Sc Nursing. 100% placement. Apply 2026." />
+    <meta property="og:title" content="Best Nursing College in Dehradun, Uttarakhand 2027 | GNC" />
+    <meta property="og:description" content="Guru Nanak College is a leading nursing college in Dehradun, Uttarakhand offering B.Sc Nursing, GNM and Post Basic B.Sc Nursing. Placements and admission 2027." />
     <meta property="og:image" content="https://gnc.edu.in/upload/Bachelor-of-Science-in-Nursing.webp" />
     <meta property="og:site_name" content="Guru Nanak College, Dehradun" />
     <meta property="og:locale" content="en_IN" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Best Nursing College in Dehradun, Uttarakhand | GNC" />
-    <meta name="twitter:description" content="INC approved B.Sc Nursing, GNM & Post Basic Nursing in Dehradun. NAAC accredited. 100% placement. Apply now for 2026." />
+    <meta name="twitter:title" content="Best Nursing College in Dehradun, Uttarakhand 2027 | GNC" />
+    <meta name="twitter:description" content="Guru Nanak College is a leading nursing college in Dehradun, Uttarakhand offering B.Sc Nursing, GNM and Post Basic B.Sc Nursing. Placements and admission 2027." />
     <meta name="twitter:image" content="https://gnc.edu.in/upload/Bachelor-of-Science-in-Nursing.webp" />
     <link rel="stylesheet" href="css/programs.css" />
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -594,7 +594,7 @@
                         <div class="col-lg-6 col-xl-7">
                             <div class="pageBanner-inner__content inner-content banner-section">
                                 <div class="upper-content animate__animated animate__fadeInDown text-left">
-                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">School of <span>Nursing</span> <br><big>Guru Nanak College</big></h1>
+                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">Best <span>Nursing</span> College in Dehradun, Uttarakhand <br><big>– School of Nursing, Guru Nanak College</big></h1>
                                     <p class="animate__animated animate__fadeInDown animate__delay-2s text-dark">Guru Nanak College fosters an inclusive learning environment, integrating academic excellence, research initiatives, and extracurricular engagement. The School of Nursing focuses on compassionate care, clinical expertise, and holistic development for future healthcare professionals.</p>
                                     <div class="mt-2 animate__animated animate__fadeInDown animate__delay-2s">
                                         <a href="https://application.gnc.edu.in/" class="btn btn-md btn-primary">Apply Today</a>
@@ -1083,7 +1083,7 @@
 
                 <!-- Q3 -->
                 <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-                    <h3 itemprop="name">What is the eligibility for B.Sc Nursing admission 2026?</h3>
+                    <h3 itemprop="name">What is the eligibility for B.Sc Nursing admission 2027?</h3>
                     <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
                         <p itemprop="text">Candidates need 10+2 with PCB and English, minimum 45% marks, and must be at least 17 years old as per INC norms.</p>
                     </div>
@@ -1152,8 +1152,8 @@
             <div class="p-5 rounded-4 text-white shadow-xl" style="background: linear-gradient(135deg, #00b7ff 0%, #0084ff 100%); border: none;">
                 <div class="row align-items-center">
                     <div class="col-lg-8 text-start">
-                        <h3 class="fw-black text-white">Nursing Admission Process 2026</h3>
-                        <p class="mb-4 fw-bold opacity-90">Admissions for B.Sc Nursing, GNM, and Post Basic Nursing are now officially open for the 2026 academic session.</p>
+                        <h3 class="fw-black text-white">Nursing Admission Process 2027</h3>
+                        <p class="mb-4 fw-bold opacity-90">Admissions for B.Sc Nursing, GNM, and Post Basic Nursing are now officially open for the 2027 academic session.</p>
                         <ol class="fw-bold space-y-2 list-unstyled">
                             <li class="mb-3"><i class="fas fa-arrow-right me-2 text-warning"></i> Apply online through our portal: <a href="https://application.gnc.edu.in/" class="text-white text-decoration-underline">application.gnc.edu.in</a></li>
                             <li class="mb-3"><i class="fas fa-arrow-right me-2 text-warning"></i> Upload required academic documents (10+2 Marksheets) and ID Proof</li>
@@ -1165,7 +1165,7 @@
                     </div>
                     <div class="col-lg-4 mt-4 mt-lg-0 text-center">
                         <a href="https://application.gnc.edu.in/" class="btn btn-light btn-lg w-100 py-3 fw-black shadow-lg" style="color: #00b7ff;">
-                            START APPLICATION 2026
+                            START APPLICATION 2027
                         </a>
                     </div>
                 </div>

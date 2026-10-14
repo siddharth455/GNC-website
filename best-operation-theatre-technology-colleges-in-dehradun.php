@@ -3,13 +3,13 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best Operation Theatre Technology College in Dehradun | GNC</title>
+    <title>Operation Theatre Technology College in Dehradun 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Enroll in the leading Bachelor of Operation Theatre Technology program at Guru Nanak College in Dehradun, Uttarakhand. With advanced training, expert faculty, and hands-on experience, GNC prepares students for rewarding careers in surgical and OT support.">
+    <meta name="description" content="Operation Theatre Technology admission 2027 in Dehradun at Guru Nanak College. Hands-on OT training with experienced faculty. Check eligibility, fees and apply.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best Operation Theatre Technology College in Dehradun | GNC" />
-    <meta property="og:description" content="Enroll in the leading Bachelor of Operation Theatre Technology program at Guru Nanak College in Dehradun, Uttarakhand. With advanced training, expert faculty, and hands-on experience, GNC prepares students for rewarding careers in surgical and OT support." />
+    <meta property="og:title" content="Operation Theatre Technology College in Dehradun 2027 | GNC" />
+    <meta property="og:description" content="Operation Theatre Technology admission 2027 in Dehradun at Guru Nanak College. Hands-on OT training with experienced faculty. Check eligibility, fees and apply." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -542,7 +542,7 @@
                 <div class="row align-items-center">
                     <div class="col-lg-7 animate__animated animate__fadeIn">
                         <span class="breadcrumb-custom text-uppercase">Department of Paramedical Sciences</span>
-                        <h1 class="display-6 fw-300 my-1">Guru Nanak College - Best BOTT College in Dehradun, <span style="color:var(--accent)">Uttarakhand</span></h1>
+                        <h1 class="display-6 fw-300 my-1">Best Operation Theatre Technology College in Dehradun, <span style="color:var(--accent)">Uttarakhand</span> – Guru Nanak College</h1>
                        <p class="lead text-muted">The Bachelor of Operation Theatre Technology (BOTT) is a specialized undergraduate program designed for those aspiring to be integral members of surgical teams in healthcare settings. This course offers in-depth knowledge and hands-on training in managing operation theatres, understanding surgical procedures, handling sophisticated equipment, and assisting in complex surgeries. Students learn crucial aspects of anesthesia technology, surgical instrumentation, patient monitoring, and operation theatre management, ensuring a sterile and safe environment during surgeries.</p>
                       <p class="lead text-muted">Many BOTT graduates find their niche in administrative roles, such as Hospital Operation Theatre Managers, overseeing the operation theatre department, managing staff, and ensuring compliance with healthcare regulations. Their in-depth knowledge of operation theatre technology also makes them valuable consultants for medical equipment manufacturers, contributing to the design and functionality of surgical tools.</p></p>
                     </div>
