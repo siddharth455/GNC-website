@@ -5,7 +5,7 @@
 <link rel="icon" type="image/webp" href="images/logog.webp">
     <title>Top B.Sc Optometry College in Dehradun | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore the premier Bachelor of Optometry program at Guru Nanak College in Dehradun, Uttarakhand Offering cutting-edge training, experienced faculty,...">
+    <meta name="description" content="Explore the premier Bachelor of Optometry program at Guru Nanak College in Dehradun, Uttarakhand Offering cutting-edge training, experienced faculty, and state-of-the-art facilities, GNC prepares students for successful careers in optometry.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Top B.Sc Optometry College in Dehradun | GNC" />
@@ -545,7 +545,7 @@
                 <div class="row align-items-center">
                     <div class="col-lg-7 animate__animated animate__fadeIn">
                         <span class="breadcrumb-custom text-uppercase">Department of Paramedical Sciences</span>
-                        <h1 class="display-6 fw-300 my-1">Guru Nanak College - Best BSc Optometry College in Dehradun, Uttarakhand <span style="color:var(--accent)">Uttarakhand</span></h1>
+                        <h1 class="display-6 fw-300 my-1">Guru Nanak College - Best BSc Optometry College in Dehradun, <span style="color:var(--accent)">Uttarakhand</span></h1>
                         <p class="lead text-muted"> Bachelor of Science in Optometry (BSc Optometry) is a four-year 
                             undergraduate program designed to train
                         students to become eye care professionals who provide services such as vision testing, prescribing

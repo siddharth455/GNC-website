@@ -736,7 +736,7 @@ Microbiology College Uttarakhand" />
                         <div class="col-lg-6 col-xl-7">
                             <div class="pageBanner-inner__content inner-content banner-section">
                                 <div class="upper-content animate__animated animate__fadeInDown text-left">
-                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">School of<br><span>Life &amp; Allied Sciences</span><br><big>Guru Nanak College</big></h1>
+                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">School of <br><span>Life &amp; Allied Sciences</span> <br><big>Guru Nanak College</big></h1>
                                     <p class="animate__animated animate__fadeInDown animate__delay-2s text-dark">Guru Nanak College promotes an inclusive environment, combining academic excellence, research opportunities, and extra-curricular activities. The School of Life & Allied Sciences offers a holistic approach to education and personal growth.</p>
                                     <div class="mt-2 animate__animated animate__fadeInDown animate__delay-2s">
                                         <a href="https://application.gnc.edu.in/" class="btn btn-md btn-primary">Apply Today</a>

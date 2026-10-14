@@ -5,17 +5,17 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 
-<title>B.Tech Computer Science in Dehradun 2026 — Fees, | GNC</title>
+<title>B.Tech Computer Science in Dehradun 2026 — Fees, Scope, Salary & Admission | GNC</title>
 
 <meta name="description"
-content="Complete guide to B.Tech Computer Science in Dehradun 2026. Fees, eligibility, syllabus, career scope, salary and why GNC Dehradun is the best BTech..." />
+content="Complete guide to B.Tech Computer Science in Dehradun 2026. Fees, eligibility, syllabus, career scope, salary and why GNC Dehradun is the best BTech CSE college in Uttarakhand." />
 
 <meta name="keywords"
 content="B.Tech Computer Science college Dehradun, BTech CSE Dehradun 2026, best BTech college Dehradun, BTech CSE fees Uttarakhand, BTech CSE admission 2026, BTech CSE scope salary India"/>
 
 
 <!-- Open Graph -->
-<meta property="og:title" content="B.Tech Computer Science in Dehradun 2026 — Fees, | GNC" />
+<meta property="og:title" content="B.Tech Computer Science in Dehradun 2026 — Fees, Scope, Salary & Admission | GNC" />
 <meta property="og:description" content="Complete guide to B.Tech Computer Science in Dehradun 2026. Fees, eligibility, syllabus, career scope, salary and why GNC Dehradun is the best BTech CSE college in Uttarakhand." />
 <meta property="og:image" content="https://gnc.edu.in/upload/blog/computer-lab.webp" />
 <meta property="og:image:width" content="1200" />
@@ -25,7 +25,7 @@ content="B.Tech Computer Science college Dehradun, BTech CSE Dehradun 2026, best
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="B.Tech Computer Science in Dehradun 2026 — Fees, | GNC" />
+<meta name="twitter:title" content="B.Tech Computer Science in Dehradun 2026 — Fees, Scope, Salary & Admission | GNC" />
 <meta name="twitter:description" content="Complete guide to B.Tech Computer Science in Dehradun 2026. Fees, eligibility, syllabus, career scope, salary and why GNC Dehradun is the best BTech CSE college in Uttarakhand." />
 <meta name="twitter:image" content="https://gnc.edu.in/upload/blog/computer-lab.webp" />
 

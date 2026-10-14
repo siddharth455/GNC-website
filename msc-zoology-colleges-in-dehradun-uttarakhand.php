@@ -3,12 +3,12 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College | Best M.Sc Zoology College in | GNC</title>
+    <title>Guru Nanak College | Best M.Sc Zoology College in Dehradun Uttarakhand</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Best M.Sc Zoology college in Dehradun, Uttarakhand at Guru Nanak College. Advanced research labs, expert faculty and comprehensive zoological sciences.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Guru Nanak College | Best M.Sc Zoology College in | GNC" />
+    <meta property="og:title" content="Guru Nanak College | Best M.Sc Zoology College in Dehradun Uttarakhand" />
     <meta property="og:description" content="Best M.Sc Zoology college in Dehradun, Uttarakhand at Guru Nanak College. Advanced research labs, expert faculty and comprehensive zoological sciences." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
@@ -1203,7 +1203,7 @@
                 <div class="col-lg-7">
                     <h2 class="fw-light" data-aos="fade-right" data-aos-duration="500">School of <br><b>Life and Allied Sciences</b></h2>
                     <p class="mt-4 mb-0 fw-bold" data-aos="fade-right" data-aos-duration="600">(M.Sc. Zoology)</p>
-                    <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Master of <br>Science in Zoology<br> at Guru Nanak College</h1>
+                    <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Master of <br>Science in Zoology <br> at Guru Nanak College</h1>
                     <div class="mt-4 d-flex" data-aos="fade-up" data-aos-duration="800">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc btn-gnc-primary">
                             APPLY NOW

@@ -16,18 +16,6 @@ $posts = [
     'featured' => false
   ],
   [
-    'id' => 2,
-    'title' => 'Top 5 BCA Colleges in Dehradun 2025 | Course and Fees Guide',
-    'url' => 'top-5-bca-colleges-in-dehradun-2025-course-and-fees-guide',
-    'date' => '2025-07-21',
-    'excerpt' => 'Dehradun, a renowned academic destination in North India, is home to several reputed institutions
-offering quality computer application education.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['BCA'],
-    'image' => 'upload/blog/2.webp',
-    'featured' => false
-  ],
-  [
     'id' => 3,
     'title' => 'Top 5 BPT Colleges in Dehradun | GNC Ultimate Guide',
     'url' => 'top-5-bpt-colleges-in-dehradun-gnc-ultimate-guide',
@@ -52,18 +40,6 @@ nursing education in North India.',
     'featured' => false
   ],
   [
-    'id' => 5,
-    'title' => 'Top 5 BBA Colleges in Dehradun 2025 | GNC Guide',
-    'url' => 'top-5-bba-colleges-in-dehradun-2025-gnc-guide',
-    'date' => '2025-06-21',
-    'excerpt' => 'Dehradun has evolved into a leading education hub in North India, offering excellent management
-programs for aspiring business leaders.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['BBA'],
-    'image' => 'upload/blog/5.webp',
-    'featured' => false
-  ],
-  [
     'id' => 6,
     'title' => 'Guru Nanak College Receives INC Approval for B.Sc. Nursing Program',
     'url' => 'guru-nanak-college-receives-inc-approval-for-b-sc-nursing-program',
@@ -75,17 +51,6 @@ programs for aspiring business leaders.',
     'featured' => false
   ],
   [
-    'id' => 7,
-    'title' => 'Guru Nanak College Gets IAP Approval for BPT and MPT Courses – Admissions Open for 2025',
-    'url' => 'guru-nanak-college-gets-iap-approval-for-bpt-and-mpt-courses-admissions-open-for-2025',
-    'date' => '2025-06-09',
-    'excerpt' => 'Guru Nanak College is proud to announce that it has received official approval from the Indian Association of Physiotherapists (IAP) for its Bachelor of Physiotherapy (BPT) and Master of Physiotherapy (MPT) programs.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['Paramedical', 'IAP'],
-    'image' => 'upload/blog/7.webp',
-    'featured' => false
-  ],
-  [
     'id' => 8,
     'title' => 'Best MPH College in Dehradun, Uttarakhand – Guru Nanak College',
     'url' => 'best-mph-college-in-dehradun-uttarakhand-guru-nanak-college',
@@ -94,39 +59,6 @@ programs for aspiring business leaders.',
     'author' => ['name' => 'GNC Dehradun'],
     'tags' => ['MPH'],
     'image' => 'upload/blog/8.webp',
-    'featured' => false
-  ],
-  [
-    'id' => 9,
-    'title' => 'BCA Admissions 2025 Open at Guru Nanak College, Dehradun – Build Your Future in IT and Software',
-    'url' => 'bca-admissions-2025-open-at-guru-nanak-college-dehradun-build-your-future-in-it-and-software',
-    'date' => '2025-04-25',
-    'excerpt' => 'Guru Nanak College has established itself as a premier institution in Uttarakhand, known for its commitment to quality education and industry-aligned programs.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['BCA'],
-    'image' => 'upload/blog/9.webp',
-    'featured' => false
-  ],
-  [
-    'id' => 10,
-    'title' => 'BBA Admissions 2025 Open at Guru Nanak College, Dehradun – Shape Your Future in Business Today',
-    'url' => 'bba-admissions-2025-open-at-guru-nanak-college-dehradun-shape-your-future-in-business-today',
-    'date' => '2025-05-02',
-    'excerpt' => 'Guru Nanak College has carved a niche in Uttarakhand’s academic landscape with its commitment to quality education, experienced faculty, and career-driven programs.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['BBA'],
-    'image' => 'upload/blog/10.webp',
-    'featured' => false
-  ],
-  [
-    'id' => 11,
-    'title' => 'Nursing College Admission 2025 at Gurunanak College, Dehradun',
-    'url' => 'nursing-college-admission-2025-at-gurunanak-college-dehradun',
-    'date' => '2025-04-10',
-    'excerpt' => 'The field of nursing is not just a profession—it’s a noble commitment to serving humanity with compassion, dedication, and clinical expertise.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['Nursing', 'INC'],
-    'image' => 'upload/blog/11.webp',
     'featured' => false
   ],
   [
@@ -390,7 +322,7 @@ if (basename(__FILE__) === basename($_SERVER['SCRIPT_FILENAME'])): ?>
           <p class="meta">By <?= htmlspecialchars($featured['author']['name']) ?> • <?= htmlspecialchars($featured['date']) ?>
           </p>
           <p class="excerpt"><?= htmlspecialchars($featured['excerpt']) ?></p>
-          <a class="btn" href="<?= urlencode($featured['url']) ?>.php">Read more about course</a>
+          <a class="btn" href="<?= urlencode($featured['url']) ?>">Read more about course</a>
         </div>
       </article>
     <?php else: ?>
@@ -428,12 +360,12 @@ if (basename(__FILE__) === basename($_SERVER['SCRIPT_FILENAME'])): ?>
             data-excerpt="<?= htmlspecialchars(strtolower($post['excerpt'])) ?>"
             data-tags="<?= htmlspecialchars(implode(',', $post['tags'])) ?>">
             <?php if (!empty($post['image'])): ?>
-              <a class="thumb" href="<?= urlencode($post['url']) ?>.php">
+              <a class="thumb" href="<?= urlencode($post['url']) ?>">
                 <img src="<?= htmlspecialchars($post['image']) ?>" alt="<?= htmlspecialchars($post['title']) ?>" />
               </a>
             <?php endif; ?>
             <div class="post-body">
-              <h3 class="post-title"><a href="<?= urlencode($post['url']) ?>.php"><?= htmlspecialchars($post['title']) ?></a>
+              <h3 class="post-title"><a href="<?= urlencode($post['url']) ?>"><?= htmlspecialchars($post['title']) ?></a>
               </h3>
               <p class="meta small"><?= htmlspecialchars($post['date']) ?></p>
               <p class="excerpt"><?= htmlspecialchars($post['excerpt']) ?></p>

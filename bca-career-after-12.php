@@ -5,11 +5,11 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 
-<title>Why BCA is One of the Best Career Options After 12th | GNC</title>
-    <meta property="og:title" content="Why BCA is One of the Best Career Options After 12th | GNC" />
+<title>Why BCA is One of the Best Career Options After 12th | Guru Nanak College</title>
+    <meta property="og:title" content="Why BCA is One of the Best Career Options After 12th | Guru Nanak College" />
 
 <meta name="description"
-content="Discover why Bachelor of Computer Applications (BCA) is a top career choice after 12th, including eligibility, skills, job roles, and future..." />
+content="Discover why Bachelor of Computer Applications (BCA) is a top career choice after 12th, including eligibility, skills, job roles, and future opportunities in the IT industry." />
 
 <meta name="keywords"
 content="BCA career options after 12th, why choose BCA, BCA job roles, BCA salary scope, Guru Nanak College Dehradun" />

@@ -3,12 +3,12 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College Dehradun, Uttarakhand | College | GNC</title>
+    <title>Guru Nanak College Dehradun, Uttarakhand | College and Department</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College in Dehradun, Uttarakhand, is a premier institution offering a diverse range of programs aimed at equipping students with practical...">
+    <meta name="description" content="Guru Nanak College in Dehradun, Uttarakhand, is a premier institution offering a diverse range of programs aimed at equipping students with practical skills and theoretical knowledge to excel in their chosen fields. The college is dedicated to providing an environment that fosters learning, innovation, and personal development.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Guru Nanak College Dehradun, Uttarakhand | College | GNC" />
+    <meta property="og:title" content="Guru Nanak College Dehradun, Uttarakhand | College and Department" />
     <meta property="og:description" content="Guru Nanak College in Dehradun, Uttarakhand, is a premier institution offering a diverse range of programs aimed at equipping students with practical skills and theoretical knowledge to excel in their chosen fields. The college is dedicated to providing an environment that fosters learning, innovation, and personal development." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />

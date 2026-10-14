@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Nursing College Admission 2025 at Gurunanak College, | GNC</title>
-    <meta property="og:title" content="Nursing College Admission 2025 at Gurunanak College, | GNC" />
+  <title>Nursing College Admission 2025 at Gurunanak College, Dehradun | GNC</title>
+    <meta property="og:title" content="Nursing College Admission 2025 at Gurunanak College, Dehradun | GNC" />
   <meta name="description" content="Nursing admissions 2025 at Gurunanak College Dehradun — B.Sc Nursing, GNM, ANM; eligibility, practical training, career opportunities and how to apply." />
   <link rel="icon" href="images/logog.webp">
 

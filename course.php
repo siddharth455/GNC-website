@@ -815,7 +815,7 @@ ul{list-style:none}
   <div class="hero-inner">
     <div>
       <div class="hero-badge"><i class="fas fa-award"></i> INC Approved · HNBGU Affiliated</div>
-      <h1>Post Basic <span>Bachelor of</span><br><span class="acc">Science in Nursing</span></h1>
+      <h1>Post Basic <span>Bachelor of</span> <br><span class="acc">Science in Nursing</span></h1>
       <p class="hero-desc">Join Guru Nanak College — Dehradun's most trusted name in healthcare education. A 2-year advanced program designed for registered GNM nurses to elevate their clinical knowledge, leadership skills, and career prospects.</p>
       <div class="hero-btns">
         <a href="https://application.gnc.edu.in/" target="_blank" class="g-btn g-btn-blue">Apply Now 2026 <i class="fas fa-arrow-right"></i></a>

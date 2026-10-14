@@ -9,8 +9,7 @@
   <link rel="icon" type="image/webp" href="images/logog.webp">
   <meta property="og:locale" content="en_US" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Best College in Dehradun, Uttarakhand | Guru Nanak College's best educational institute, dedicated to
-excellence in academics and holistic development." />
+  <meta property="og:title" content="Best College in Dehradun, Uttarakhand | Guru Nanak College" />
   <meta property="og:description" content="Guru Nanak College (GNC), Dehradun — NAAC-accredited college for Nursing, Pharmacy, Paramedical, Agriculture, BCA, BBA & B.Tech. Admissions 2026 open." />
   <meta property="og:site_name" content="GNC Dehradun" />
   <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
@@ -110,7 +109,7 @@ excellence in academics and holistic development." />
   <section id="about-gnc" class="about-section">
     <div class="container">
       <div class="about-content" data-aos="fade-up" data-aos-duration="1000">
-        <h2 class="about-title">Guru Nanak College, <span>Dehradun</span></h2>
+        <h1 class="about-title">Guru Nanak College, <span>Dehradun</span></h1>
         <h3 class="about-subtitle">Best College in Uttarakhand</h3>
         <p class="about-text">
           Guru Nanak College, situated in the serene and academically vibrant city of Dehradun, has established itself
@@ -1926,15 +1925,15 @@ excellence in academics and holistic development." />
     </div>
     <div class="text-center placement-button mt-5 btnsGroup">
       <a href="https://application.gnc.edu.in/" class="btn blue-gradient" target="_blank">Apply Today</a>
-      <a href="https://www.gnc.edu.in/placement-overview" class="btn blue-gradient" target="_blank">View Placements</a>
+      <a href="/placement-overview" class="btn blue-gradient" target="_blank">View Placements</a>
     </div>
   </section>
   <section class="common-spacing py-lg-5 border-css container d-block d-md-none" id="course_section" style="background: #f9f9f9; border-radius: 10px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);">
     <div class="container-fluid custom-fluid phone-program">
       <div class="row align-items-center">
-        <h1 class="fnt-w-300" style="color: #333; font-size: 36px; font-weight: bold; text-align: center; margin-bottom: 20px;">
+        <p class="fnt-w-300" style="color: #333; font-size: 36px; font-weight: bold; text-align: center; margin-bottom: 20px; line-height: 1.2;">
           <span>Find a Program</span>
-        </h1>
+        </p>
       </div>
       <div class="tab-content" id="pills-tabContent">
         <div class="tab-pane fade show active" id="pills-gnc" role="tabpanel" aria-labelledby="pills-gnc-tab">
@@ -1949,13 +1948,13 @@ excellence in academics and holistic development." />
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://gnc.edu.in/best-bmlt-college-in-dehradun" class="program-link">Bachelor of Medical Laboratory Technology</a></li>
-                      <li><a href="https://gnc.edu.in/best-bmrit-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun" class="program-link">Bachelor of Medical Radio Diagnosis And Imaging Technology</a></li>
-                      <li><a href="https://gnc.edu.in/best-operation-theatre-technology-colleges-in-dehradun" class="program-link">B.Sc. Operation theatre</a></li>
-                      <li><a href="https://gnc.edu.in/best-bpt-college-in-dehradun-uttarakhand" class="program-link">Bachelor of Physiotherapy</a></li>
-                      <li><a href="https://www.gnc.edu.in/best-bsc-optometry-college-in-dehradun" class="program-link">B.Sc. Optometry</a></li>
-                      <li><a href="https://gnc.edu.in/masters-in-lab-technician" class="program-link">Master of Medical Laboratory Technology</a></li>
-                      <li><a href="https://gnc.edu.in/best-mpt-master-of-physiotherapy-college" class="program-link">Master of Physiotherapy</a></li>
+                      <li><a href="/best-bmlt-college-in-dehradun" class="program-link">Bachelor of Medical Laboratory Technology</a></li>
+                      <li><a href="/best-bmrit-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun" class="program-link">Bachelor of Medical Radio Diagnosis And Imaging Technology</a></li>
+                      <li><a href="/best-operation-theatre-technology-colleges-in-dehradun" class="program-link">B.Sc. Operation theatre</a></li>
+                      <li><a href="/best-bpt-college-in-dehradun-uttarakhand" class="program-link">Bachelor of Physiotherapy</a></li>
+                      <li><a href="/best-bsc-optometry-college-in-dehradun" class="program-link">B.Sc. Optometry</a></li>
+                      <li><a href="/masters-in-lab-technician" class="program-link">Master of Medical Laboratory Technology</a></li>
+                      <li><a href="/best-mpt-master-of-physiotherapy-college" class="program-link">Master of Physiotherapy</a></li>
                     </ul>
                   </div>
                 </div>
@@ -1971,9 +1970,9 @@ excellence in academics and holistic development." />
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li class=""><a href="https://gnc.edu.in/best-college-for-b-pharmacy-in-dehradun-uttarakhand" class="program-link">Bachelor of Pharmacy</a></li>
-                      <li><a href="https://gnc.edu.in/b-pharm-lateral-entry-colleges-in-dehradun-uttarakhand" class="program-link">Lateral Entry in B. Pharma</a></li>
-                      <li><a href="https://gnc.edu.in/best-college-for-d-pharm-in-dehradun-uttarakhand" class="program-link">Diploma in Pharmacy</a></li>
+                      <li class=""><a href="/best-college-for-b-pharmacy-in-dehradun-uttarakhand" class="program-link">Bachelor of Pharmacy</a></li>
+                      <li><a href="/b-pharm-lateral-entry-colleges-in-dehradun-uttarakhand" class="program-link">Lateral Entry in B. Pharma</a></li>
+                      <li><a href="/best-college-for-d-pharm-in-dehradun-uttarakhand" class="program-link">Diploma in Pharmacy</a></li>
                     </ul>
                   </div>
                 </div>
@@ -1989,9 +1988,9 @@ excellence in academics and holistic development." />
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://gnc.edu.in/best-b-sc-nursing-colleges-in-dehradun" class="program-link">Bachelor of Science in Nursing</a></li>
-                      <li><a href="https://gnc.edu.in/best-gnm-college-in-dehradun" class="program-link">General Nursing and Midwifery (GNM)</a></li>
-                      <li><a href="https://gnc.edu.in/post-basic-nursing" class="program-link">Post Basic B.Sc. Nursing</a></li>
+                      <li><a href="/best-b-sc-nursing-colleges-in-dehradun" class="program-link">Bachelor of Science in Nursing</a></li>
+                      <li><a href="/best-gnm-college-in-dehradun" class="program-link">General Nursing and Midwifery (GNM)</a></li>
+                      <li><a href="/post-basic-nursing" class="program-link">Post Basic B.Sc. Nursing</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2007,8 +2006,8 @@ excellence in academics and holistic development." />
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://gnc.edu.in/master-of-public-health" class="program-link">Master of Public Health</a></li>
-                      <li><a href="https://gnc.edu.in/master-of-hospital-administration" class="program-link">Master of Hospital Administration</a></li>
+                      <li><a href="/master-of-public-health" class="program-link">Master of Public Health</a></li>
+                      <li><a href="/master-of-hospital-administration" class="program-link">Master of Hospital Administration</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2024,18 +2023,18 @@ excellence in academics and holistic development." />
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://gnc.edu.in/bsc-microbiology-colleges-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in Microbiology</a></li>
-                      <li><a href="https://gnc.edu.in/bsc-biotechnology" class="program-link">Bachelor of Science in Biotechnology</a></li>
-                      <li><a href="https://gnc.edu.in/bsc-food-technology" class="program-link">Bachelor of Science in Food Technology</a></li>
-                      <li><a href="https://gnc.edu.in/bsc-pcm-colleges-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in PCM</a></li>
-                      <li><a href="https://gnc.edu.in/bsc-cbz" class="program-link">Bachelor of Science in CBZ</a></li>
-                      <li><a href="https://gnc.edu.in/bsc-geology" class="program-link">Bachelor of Science in Geology</a></li>
-                      <li><a href="https://gnc.edu.in/msc-microbiology-colleges-in-dehradun" class="program-link">Master of Science in Microbiology</a></li>
-                      <li><a href="https://gnc.edu.in/msc-food-tech-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Food Technology</a></li>
-                      <li><a href="https://gnc.edu.in/msc-zoology-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Zoology</a></li>
-                      <li><a href="https://gnc.edu.in/msc-chemistry-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Chemistry</a></li>
-                      <li><a href="https://gnc.edu.in/msc-physics-college-in-dehradun-uttarakhand" class="program-link">Master of Science in Physics</a></li>
-                      <li><a href="https://gnc.edu.in/msc-botany" class="program-link">Master of Science in Botany</a></li>
+                      <li><a href="/bsc-microbiology-colleges-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in Microbiology</a></li>
+                      <li><a href="/bsc-biotechnology" class="program-link">Bachelor of Science in Biotechnology</a></li>
+                      <li><a href="/bsc-food-technology" class="program-link">Bachelor of Science in Food Technology</a></li>
+                      <li><a href="/bsc-pcm-colleges-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in PCM</a></li>
+                      <li><a href="/bsc-cbz" class="program-link">Bachelor of Science in CBZ</a></li>
+                      <li><a href="/bsc-geology-college-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in Geology</a></li>
+                      <li><a href="/msc-microbiology-colleges-in-dehradun" class="program-link">Master of Science in Microbiology</a></li>
+                      <li><a href="/msc-food-tech-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Food Technology</a></li>
+                      <li><a href="/msc-zoology-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Zoology</a></li>
+                      <li><a href="/msc-chemistry-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Chemistry</a></li>
+                      <li><a href="/msc-physics-college-in-dehradun-uttarakhand" class="program-link">Master of Science in Physics</a></li>
+                      <li><a href="/msc-botany-colleges-in-uttarakhand" class="program-link">Master of Science in Botany</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2051,10 +2050,10 @@ excellence in academics and holistic development." />
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://gnc.edu.in/agriculture-science" class="program-link">Bachelor of Science in Agriculture</a></li>
-                      <li><a href="https://gnc.edu.in/best-bsc-forestry-colleges-in-dehradun" class="program-link">Bachelor of Science in Forestry</a></li>
-                      <li><a href="https://gnc.edu.in/best-msc-agronomy-colleges-in-dehradun" class="program-link">Master of Science in Agronomy</a></li>
-                      <li><a href="https://gnc.edu.in/msc-horticulture" class="program-link">Master of Science in Horticulture</a></li>
+                      <li><a href="/agriculture-science" class="program-link">Bachelor of Science in Agriculture</a></li>
+                      <li><a href="/best-bsc-forestry-colleges-in-dehradun" class="program-link">Bachelor of Science in Forestry</a></li>
+                      <li><a href="/best-msc-agronomy-colleges-in-dehradun" class="program-link">Master of Science in Agronomy</a></li>
+                      <li><a href="/msc-horticulture" class="program-link">Master of Science in Horticulture</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2070,8 +2069,8 @@ excellence in academics and holistic development." />
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://gnc.edu.in/best-college-for-bca-in-dehradun-uttarakhand" class="program-link">Bachelor of Computer Applications (BCA)</a></li>
-                      <li><a href="https://gnc.edu.in/best-college-for-btech-computer-science-in-dehradun-uttarakhand" class="program-link">B.Tech Computer Science</a></li>
+                      <li><a href="/best-college-for-bca-in-dehradun-uttarakhand" class="program-link">Bachelor of Computer Applications (BCA)</a></li>
+                      <li><a href="/best-college-for-btech-computer-science-in-dehradun-uttarakhand" class="program-link">B.Tech Computer Science</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2087,7 +2086,7 @@ excellence in academics and holistic development." />
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://gnc.edu.in/best-bba-college-in-dehradun" class="program-link">Bachelor of Business Administration (BBA)</a></li>
+                      <li><a href="/best-bba-college-in-dehradun" class="program-link">Bachelor of Business Administration (BBA)</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2103,7 +2102,7 @@ excellence in academics and holistic development." />
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://www.gnc.edu.in/best-dhm-colleges-in-dehradun" class="program-link">Diploma in Hotel Management (DHM)</a></li>
+                      <li><a href="/best-dhm-colleges-in-dehradun" class="program-link">Diploma in Hotel Management (DHM)</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2195,13 +2194,13 @@ excellence in academics and holistic development." />
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://gnc.edu.in/best-bmlt-college-in-dehradun" class="program-link">Bachelor of Medical Laboratory Technology</a></li>
-                    <li><a href="https://gnc.edu.in/best-bmrit-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun" class="program-link">Bachelor of Medical Radio Diagnosis And Imaging Technology</a></li>
-                    <li><a href="https://gnc.edu.in/best-operation-theatre-technology-colleges-in-dehradun" class="program-link">B.Sc. Operation theatre</a></li>
-                    <li><a href="https://gnc.edu.in/best-bpt-college-in-dehradun-uttarakhand" class="program-link">Bachelor of Physiotherapy</a></li>
-                    <li><a href="https://www.gnc.edu.in/best-bsc-optometry-college-in-dehradun" class="program-link">B.Sc. Optometry</a></li>
-                    <li><a href="https://gnc.edu.in/masters-in-lab-technician" class="program-link">Master of Medical Laboratory Technology</a></li>
-                    <li><a href="https://gnc.edu.in/best-mpt-master-of-physiotherapy-college" class="program-link">Master of Physiotherapy</a></li>
+                    <li><a href="/best-bmlt-college-in-dehradun" class="program-link">Bachelor of Medical Laboratory Technology</a></li>
+                    <li><a href="/best-bmrit-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun" class="program-link">Bachelor of Medical Radio Diagnosis And Imaging Technology</a></li>
+                    <li><a href="/best-operation-theatre-technology-colleges-in-dehradun" class="program-link">B.Sc. Operation theatre</a></li>
+                    <li><a href="/best-bpt-college-in-dehradun-uttarakhand" class="program-link">Bachelor of Physiotherapy</a></li>
+                    <li><a href="/best-bsc-optometry-college-in-dehradun" class="program-link">B.Sc. Optometry</a></li>
+                    <li><a href="/masters-in-lab-technician" class="program-link">Master of Medical Laboratory Technology</a></li>
+                    <li><a href="/best-mpt-master-of-physiotherapy-college" class="program-link">Master of Physiotherapy</a></li>
                   </ul>
                 </div>
               </div>
@@ -2210,9 +2209,9 @@ excellence in academics and holistic development." />
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li class=""><a href="https://gnc.edu.in/best-college-for-b-pharmacy-in-dehradun-uttarakhand" class="program-link">Bachelor of Pharmacy</a></li>
-                    <li><a href="https://gnc.edu.in/b-pharm-lateral-entry-colleges-in-dehradun-uttarakhand" class="program-link">Lateral Entry in B. Pharma</a></li>
-                    <li><a href="https://gnc.edu.in/best-college-for-d-pharm-in-dehradun-uttarakhand" class="program-link">Diploma in Pharmacy</a></li>
+                    <li class=""><a href="/best-college-for-b-pharmacy-in-dehradun-uttarakhand" class="program-link">Bachelor of Pharmacy</a></li>
+                    <li><a href="/b-pharm-lateral-entry-colleges-in-dehradun-uttarakhand" class="program-link">Lateral Entry in B. Pharma</a></li>
+                    <li><a href="/best-college-for-d-pharm-in-dehradun-uttarakhand" class="program-link">Diploma in Pharmacy</a></li>
                   </ul>
                 </div>
               </div>
@@ -2221,9 +2220,9 @@ excellence in academics and holistic development." />
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://gnc.edu.in/best-b-sc-nursing-colleges-in-dehradun" class="program-link">Bachelor of Science in Nursing</a></li>
-                    <li><a href="https://gnc.edu.in/best-gnm-college-in-dehradun" class="program-link">General Nursing and Midwifery (GNM)</a></li>
-                    <li><a href="https://gnc.edu.in/post-basic-nursing" class="program-link">Post Basic Nursing</a></li>
+                    <li><a href="/best-b-sc-nursing-colleges-in-dehradun" class="program-link">Bachelor of Science in Nursing</a></li>
+                    <li><a href="/best-gnm-college-in-dehradun" class="program-link">General Nursing and Midwifery (GNM)</a></li>
+                    <li><a href="/post-basic-nursing" class="program-link">Post Basic Nursing</a></li>
                   </ul>
                 </div>
               </div>
@@ -2232,8 +2231,8 @@ excellence in academics and holistic development." />
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://gnc.edu.in/master-of-public-health" class="program-link">Master of Public Health</a></li>
-                    <li><a href="https://gnc.edu.in/master-of-hospital-administration" class="program-link">Master of Hospital Administration</a></li>
+                    <li><a href="/master-of-public-health" class="program-link">Master of Public Health</a></li>
+                    <li><a href="/master-of-hospital-administration" class="program-link">Master of Hospital Administration</a></li>
                   </ul>
                 </div>
               </div>
@@ -2242,18 +2241,18 @@ excellence in academics and holistic development." />
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://gnc.edu.in/bsc-microbiology-colleges-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in Microbiology</a></li>
-                    <li><a href="https://gnc.edu.in/bsc-biotechnology" class="program-link">Bachelor of Science in Biotechnology</a></li>
-                    <li><a href="https://gnc.edu.in/bsc-food-technology" class="program-link">Bachelor of Science in Food Technology</a></li>
-                    <li><a href="https://gnc.edu.in/bsc-pcm-colleges-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in PCM</a></li>
-                    <li><a href="https://gnc.edu.in/bsc-cbz" class="program-link">Bachelor of Science in CBZ</a></li>
-                    <li><a href="https://gnc.edu.in/bsc-geology" class="program-link">Bachelor of Science in Geology</a></li>
-                    <li><a href="https://gnc.edu.in/msc-microbiology-colleges-in-dehradun" class="program-link">Master of Science in Microbiology</a></li>
-                    <li><a href="https://gnc.edu.in/msc-food-tech-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Food Technology</a></li>
-                    <li><a href="https://gnc.edu.in/msc-zoology-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Zoology</a></li>
-                    <li><a href="https://gnc.edu.in/msc-chemistry-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Chemistry</a></li>
-                    <li><a href="https://gnc.edu.in/msc-physics-college-in-dehradun-uttarakhand" class="program-link">Master of Science in Physics</a></li>
-                    <li><a href="https://gnc.edu.in/msc-botany" class="program-link">Master of Science in Botany</a></li>
+                    <li><a href="/bsc-microbiology-colleges-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in Microbiology</a></li>
+                    <li><a href="/bsc-biotechnology" class="program-link">Bachelor of Science in Biotechnology</a></li>
+                    <li><a href="/bsc-food-technology" class="program-link">Bachelor of Science in Food Technology</a></li>
+                    <li><a href="/bsc-pcm-colleges-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in PCM</a></li>
+                    <li><a href="/bsc-cbz" class="program-link">Bachelor of Science in CBZ</a></li>
+                    <li><a href="/bsc-geology-college-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in Geology</a></li>
+                    <li><a href="/msc-microbiology-colleges-in-dehradun" class="program-link">Master of Science in Microbiology</a></li>
+                    <li><a href="/msc-food-tech-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Food Technology</a></li>
+                    <li><a href="/msc-zoology-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Zoology</a></li>
+                    <li><a href="/msc-chemistry-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Chemistry</a></li>
+                    <li><a href="/msc-physics-college-in-dehradun-uttarakhand" class="program-link">Master of Science in Physics</a></li>
+                    <li><a href="/msc-botany-colleges-in-uttarakhand" class="program-link">Master of Science in Botany</a></li>
                   </ul>
                 </div>
               </div>
@@ -2262,10 +2261,10 @@ excellence in academics and holistic development." />
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://gnc.edu.in/agriculture-science" class="program-link">Bachelor of Science in Agriculture</a></li>
-                    <li><a href="https://gnc.edu.in/best-bsc-forestry-colleges-in-dehradun" class="program-link">Bachelor of Science in Forestry</a></li>
-                    <li><a href="https://gnc.edu.in/best-msc-agronomy-colleges-in-dehradun" class="program-link">Master of Science in Agronomy</a></li>
-                    <li><a href="https://gnc.edu.in/msc-horticulture" class="program-link">Master of Science in Horticulture</a></li>
+                    <li><a href="/agriculture-science" class="program-link">Bachelor of Science in Agriculture</a></li>
+                    <li><a href="/best-bsc-forestry-colleges-in-dehradun" class="program-link">Bachelor of Science in Forestry</a></li>
+                    <li><a href="/best-msc-agronomy-colleges-in-dehradun" class="program-link">Master of Science in Agronomy</a></li>
+                    <li><a href="/msc-horticulture" class="program-link">Master of Science in Horticulture</a></li>
                   </ul>
                 </div>
               </div>
@@ -2274,8 +2273,8 @@ excellence in academics and holistic development." />
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://gnc.edu.in/best-college-for-bca-in-dehradun-uttarakhand" class="program-link">Bachelor of Computer Applications (BCA)</a></li>
-                     <li><a href="https://gnc.edu.in/best-college-for-btech-computer-science-in-dehradun-uttarakhand" class="program-link">B.Tech Computer Science </a></li>
+                    <li><a href="/best-college-for-bca-in-dehradun-uttarakhand" class="program-link">Bachelor of Computer Applications (BCA)</a></li>
+                     <li><a href="/best-college-for-btech-computer-science-in-dehradun-uttarakhand" class="program-link">B.Tech Computer Science </a></li>
                   </ul>
                 </div>
               </div>
@@ -2284,7 +2283,7 @@ excellence in academics and holistic development." />
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://gnc.edu.in/best-bba-college-in-dehradun" class="program-link">Bachelor of Business Administration (BBA)</a></li>
+                    <li><a href="/best-bba-college-in-dehradun" class="program-link">Bachelor of Business Administration (BBA)</a></li>
                   </ul>
                 </div>
               </div>
@@ -2293,7 +2292,7 @@ excellence in academics and holistic development." />
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://www.gnc.edu.in/best-dhm-colleges-in-dehradun" class="program-link">Diploma in Hotel Management (DHM)</a></li>
+                    <li><a href="/best-dhm-colleges-in-dehradun" class="program-link">Diploma in Hotel Management (DHM)</a></li>
                   </ul>
                 </div>
               </div>
@@ -2311,7 +2310,7 @@ excellence in academics and holistic development." />
             <img src="upload/icon-1.webp" alt="Guru Nanak College" loading="lazy" width="41" height="41" title="col-icon-1" decoding="async" />
             <h3>Higher Education Courses</h3>
             <p>Join GNC for diplomas and bachelor's in nursing, pharmacy, and paramedical, blending theory with practical expertise.</p>
-            <a href="https://www.gnc.edu.in/admissions">Explore Courses</a>
+            <a href="/admissions">Explore Courses</a>
           </div>
         </div>
         <div class="col-lg-3 col-md-3 col-sm-6 col-12">
@@ -2319,7 +2318,7 @@ excellence in academics and holistic development." />
             <img src="upload/icon-2.webp" alt="Guru Nanak College" loading="lazy" decoding="async" width="43" height="45" title="col-icon-2" />
             <h3>Global Opportunities</h3>
             <p>Find your path with GNC and Career Buddy Club, offering national and international placements in nursing, pharmacy, and paramedical fields.</p>
-            <a href="https://gnc.edu.in/admissions">Explore Opportunities</a>
+            <a href="/admissions">Explore Opportunities</a>
           </div>
         </div>
         <div class="col-lg-3 col-md-3 col-sm-6 col-12">
@@ -2327,7 +2326,7 @@ excellence in academics and holistic development." />
             <img src="upload/icon-3.webp" alt="Guru Nanak College" loading="lazy" decoding="async" width="40" height="43" title="col-icon-3" />
             <h3>Student Academic Services</h3>
             <p>Boost success in paramedical & pharmacy studies at GNC with tailored tutoring, lab support, drug research aids.</p>
-            <a href="https://www.gnc.edu.in/academic-overview">More about academics</a>
+            <a href="/academic-overview">More about academics</a>
           </div>
         </div>
         <div class="col-lg-3 col-md-3 col-sm-6 col-12">
@@ -2335,7 +2334,7 @@ excellence in academics and holistic development." />
             <img src="upload/icon-4.webp" alt="Guru Nanak College" loading="lazy" decoding="async" width="47" height="47" title="col-icon-4" />
             <h3>Campus Life</h3>
             <p>Discover GNC's campus life: modern labs, active student clubs, and a vibrant community tailored for paramedical & pharmacy studies!</p>
-            <a href="https://www.gnc.edu.in/campus-life">Explore Campus Life</a>
+            <a href="/campus-life">Explore Campus Life</a>
           </div>
         </div>
       </div>

@@ -594,7 +594,7 @@
                         <div class="col-lg-6 col-xl-7">
                             <div class="pageBanner-inner__content inner-content banner-section">
                                 <div class="upper-content animate__animated animate__fadeInDown text-left">
-                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">School of <span>Nursing</span><br><big>Guru Nanak College</big></h1>
+                                    <h1 class="animate__animated animate__fadeInUp animate__delay-1s">School of <span>Nursing</span> <br><big>Guru Nanak College</big></h1>
                                     <p class="animate__animated animate__fadeInDown animate__delay-2s text-dark">Guru Nanak College fosters an inclusive learning environment, integrating academic excellence, research initiatives, and extracurricular engagement. The School of Nursing focuses on compassionate care, clinical expertise, and holistic development for future healthcare professionals.</p>
                                     <div class="mt-2 animate__animated animate__fadeInDown animate__delay-2s">
                                         <a href="https://application.gnc.edu.in/" class="btn btn-md btn-primary">Apply Today</a>

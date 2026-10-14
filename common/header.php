@@ -130,7 +130,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
                 <!-- ✅ Added tagline -->
                 <div class="dropdown-tagline">
-                  <h3>GNC College</h3>
+                  <span class="tagline-title">GNC College</span>
                   <p>Best Educational Institution</p>
                 </div>
               </div>
@@ -227,7 +227,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <div><i class="fa-solid fa-dna"></i></div>
                   <div><i class="fa-solid fa-computer"></i></div>
                   <div class="dropdown-tagline">
-                    <h3>Explore GNC Programs</h3>
+                    <span class="tagline-title">Explore GNC Programs</span>
                     <p>Choose Your Path to Excellence</p>
                   </div>
                 </div>
@@ -268,7 +268,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
 
                 <div class="dropdown-tagline">
-                  <h3>Academic Brilliance</h3>
+                  <span class="tagline-title">Academic Brilliance</span>
                   <p>Building Bright Futures with Quality Education</p>
                 </div>
               </div>
@@ -312,7 +312,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <p>Admission Helpdesk</p>
                 </div>
                 <div class="dropdown-tagline">
-                  <h3>Join GNC Today</h3>
+                  <span class="tagline-title">Join GNC Today</span>
                   <p>Start Your Journey Toward Excellence</p>
                 </div>
               </div>
@@ -354,7 +354,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
 
                 <div class="dropdown-tagline">
-                  <h3>Vibrant Campus Life</h3>
+                  <span class="tagline-title">Vibrant Campus Life</span>
                   <p>Experience, Explore & Grow Beyond Classrooms</p>
                 </div>
               </div>
@@ -391,7 +391,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
 
                 <div class="dropdown-tagline">
-                  <h3>Empowering Careers</h3>
+                  <span class="tagline-title">Empowering Careers</span>
                   <p>Bridging Talent with Global Opportunities</p>
                 </div>
               </div>
@@ -426,7 +426,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <p>Ideas</p>
                 </div>
                 <div class="dropdown-tagline">
-                  <h3>Research & Innovation</h3>
+                  <span class="tagline-title">Research & Innovation</span>
                   <p>Advancing Knowledge Through Discovery & Creativity</p>
                 </div>
               </div>

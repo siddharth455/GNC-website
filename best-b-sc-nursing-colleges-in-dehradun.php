@@ -4,7 +4,7 @@
   <link rel="icon" type="image/webp" href="images/logog.webp">
     <title>Best B.Sc Nursing College in Dehradun, Uttarakhand | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College, the top B.Sc Nursing college in Dehradun, Uttarakhand. Known for its comprehensive curriculum, expert faculty, and state-of-the-art...">
+    <meta name="description" content="Guru Nanak College, the top B.Sc Nursing college in Dehradun, Uttarakhand. Known for its comprehensive curriculum, expert faculty, and state-of-the-art clinical training, Guru Nanak College prepares future nursing professionals to excel in the healthcare industry with compassion and excellence.">
     <meta property="og:locale" content="en_US"/>
     <meta property="og:type" content="website"/>
     <meta property="og:title" content="Best B.Sc Nursing College in Dehradun, Uttarakhand | GNC"/>
@@ -815,7 +815,7 @@ ul{list-style:none}
   <div class="hero-inner">
     <div>
       <div class="hero-badge"><i class="fas fa-award"></i> INC Approved · HNBGU Affiliated</div>
-      <h1>Bachelor of <span>Science in</span><br><span class="acc">Nursing</span></h1>
+      <h1>Bachelor of <span>Science in</span> <br><span class="acc">Nursing</span></h1>
       <p class="hero-desc">Join Guru Nanak College — Dehradun's most trusted name in healthcare education. A 4-year program built to transform you into a compassionate, clinically skilled nursing professional.</p>
       <div class="hero-btns">
         <a href="https://application.gnc.edu.in/" target="_blank" class="g-btn g-btn-blue">Apply Now 2026 <i class="fas fa-arrow-right"></i></a>

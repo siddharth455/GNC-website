@@ -5,7 +5,7 @@
      <link rel="icon" type="image/webp" href="images/logog.webp">
     <title>Best D.Pharm College in Dehradun, Uttarakhand | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College, the best college for a Diploma in Pharmacy in Dehradun,Uttarakhand. Renowned for its comprehensive curriculum, expert faculty, and...">
+    <meta name="description" content="Guru Nanak College, the best college for a Diploma in Pharmacy in Dehradun,Uttarakhand. Renowned for its comprehensive curriculum, expert faculty, and cutting-edge facilities,Guru Nanak College equips future pharmacy professionals with the skills and knowledge to excel in the healthcare industry.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Best D.Pharm College in Dehradun, Uttarakhand | GNC" />
@@ -1233,7 +1233,7 @@
                     <h2 class="fw-light" data-aos="fade-right" data-aos-duration="500">School of <br><b>Pharmaceutical
                             Sciences</b></h2>
                     <p class="mt-4 mb-0 fw-bold" data-aos="fade-right" data-aos-duration="600">(Diploma in Pharmacy)</p>
-                    <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Diploma in <br>Pharmacy (D.Pharm)<br> at Guru Nanak College</h1>
+                    <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Diploma in <br>Pharmacy (D.Pharm) <br> at Guru Nanak College</h1>
                     <div class="mt-4 d-flex" data-aos="fade-up" data-aos-duration="800">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc btn-gnc-primary">
                             APPLY NOW 2026-27

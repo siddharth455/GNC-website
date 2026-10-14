@@ -4,10 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Scholarships – Empowering Student Dreams | GNC</title>
-    <meta property="og:title" content="Scholarships – Empowering Student Dreams | GNC" />
+    <title>Scholarships – Empowering Student Dreams| Guru Nanak College (GNC) Dehradun Uttarakhand</title>
+    <meta property="og:title" content="Scholarships – Empowering Student Dreams| Guru Nanak College (GNC) Dehradun Uttarakhand" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="At Guru Nanak College (GNC) in Dehradun, we believe in empowering students by providing them with opportunities to achieve their academic dreams. Our...">
+    <meta name="description" content="At Guru Nanak College (GNC) in Dehradun, we believe in empowering students by providing them with opportunities to achieve their academic dreams. Our scholarships program is designed to support and recognize students who demonstrate exceptional academic performance and talent">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40eBKSF5+oHw/Nn3tI8EHM649+sKkIpfGv+zJ2tM6j1f+P/L8Q0H/q2/V/Lq/G1T0I9/uUq5zW" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <style>
         /* Define common variables */

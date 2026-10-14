@@ -3,12 +3,12 @@
 
 <head>
      <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College | Best B.Sc Microbiology College | GNC</title>
+    <title>Guru Nanak College | Best B.Sc Microbiology College in Dehradun Uttarakhand</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Best B.Sc Microbiology college in Dehradun, Uttarakhand. Guru Nanak College offers top faculty, cutting-edge labs and research-driven microbiology education.">
     <meta property="og:locale" content="en_US"/>
     <meta property="og:type" content="website"/>
-    <meta property="og:title" content="Guru Nanak College | Best B.Sc Microbiology College | GNC" />
+    <meta property="og:title" content="Guru Nanak College | Best B.Sc Microbiology College in Dehradun Uttarakhand" />
     <meta property="og:description" content="Best B.Sc Microbiology college in Dehradun, Uttarakhand. Guru Nanak College offers top faculty, cutting-edge labs and research-driven microbiology education." />
     <meta property="og:site_name" content="GNC Dehradun"/>
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
@@ -674,7 +674,7 @@
                 <div class="col-lg-7">
                     <h2 class="fw-light">School of <br><b>Life and Allied Sciences</b></h2>
                     <p class="mt-4 mb-0 fw-bold">(B.Sc. Microbiology)</p>
-                    <h1>Bachelor of <br>Science in Microbiology<br> at Guru Nanak College</h1>
+                    <h1>Bachelor of <br>Science in Microbiology <br> at Guru Nanak College</h1>
                     <div class="mt-4 d-flex gap-2 gnc-mb-cta">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn btn-primary">
                             APPLY NOW

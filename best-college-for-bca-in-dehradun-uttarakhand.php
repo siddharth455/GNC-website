@@ -1178,16 +1178,16 @@
                 <div class="col-md-4 col-lg-3">
                     <div class="tbi-left">
                         <div class="subHeading" data-aos="fade-right" data-aos-duration="500">
-                            <h3 class="position-relative">Career Pathways in Computer Applications (BCA)</h3>
+                            <h2 class="sh-h3 position-relative">Career Pathways in Computer Applications (BCA)</h2>
                             <p>BCA programs at Guru Nanak College prepare students for diverse IT and software
                                 careers through practical training, industry-aligned projects, and modern learning
                                 modules.
                             </p>
                         </div>
                         <div class="tbi-low">
-                            <h2 data-aos="fade-right" data-aos-duration="500">1000+</h2>
+                            <div class="tbi-count" data-aos="fade-right" data-aos-duration="500">1000+</div>
                             <div class="subHeading">
-                                <h3><small>Students Trained in IT & Software Skills</small></h3>
+                                <div class="sh-caption"><small>Students Trained in IT & Software Skills</small></div>
                             </div>
                             <a href="https://application.gnc.edu.in/" class="btn btn-primary btn-hoverEffect mt-5"
                                 target="_blank">
@@ -1204,37 +1204,37 @@
 
                         <!-- Career 1 -->
                         <div class="tbi-item">
-                            <h2>Software Developer</h2>
+                            <h3 class="tbi-title">Software Developer</h3>
                             <p>Focuses on the end-to-end process of designing, coding, testing, and deploying robust and scalable software applications aimed at solving complex problems across diverse platforms, while emphasizing efficiency, reliability, security, and continuous improvement.</p>
                         </div>
 
                         <!-- Career 2 -->
                         <div class="tbi-item">
-                            <h2>Data Analyst</h2>
+                            <h3 class="tbi-title">Data Analyst</h3>
                             <p>Focuses on interpreting, analyzing, and visualizing large-scale data sets to generate valuable and actionable business insights using advanced statistical techniques, data modeling, and modern analytical tools for informed decision-making.</p>
                         </div>
 
                         <!-- Career 3 -->
                         <div class="tbi-item">
-                            <h2>Web Developer</h2>
+                            <h3 class="tbi-title">Web Developer</h3>
                             <p>Focuses on the development and maintenance of highly functional, responsive, and dynamic websites using advanced front-end and back-end technologies, ensuring efficiency, scalability, security, and a seamless digital experience for users.</p>
                         </div>
 
                         <!-- Career 4 -->
                         <div class="tbi-item">
-                            <h2>Network Administrator</h2>
+                            <h3 class="tbi-title">Network Administrator</h3>
                             <p>Focuses on managing and securing critical IT infrastructure to ensure seamless connectivity and optimal performance of enterprise networks, utilizing advanced networking techniques, continuous monitoring, and strong cybersecurity practices.</p>
                         </div>
 
                         <!-- Career 5 -->
                         <div class="tbi-item">
-                            <h2>IT Support Specialist</h2>
+                            <h3 class="tbi-title">IT Support Specialist</h3>
                             <p>Focuses on delivering reliable technical assistance for hardware and software issues, ensuring seamless daily operations within an organization through efficient troubleshooting, system maintenance, and continuous user support.</p>
                         </div>
 
                         <!-- Career 6 -->
                         <div class="tbi-item">
-                            <h2>Systems Analyst</h2>
+                            <h3 class="tbi-title">Systems Analyst</h3>
                             <p>Focuses on analyzing business requirements to design and optimize innovative IT solutions that enhance organizational efficiency and productivity, ensuring alignment with strategic objectives, scalability, and long-term growth.</p>
                         </div>
                     </div>
@@ -1246,35 +1246,35 @@
 
     <section class="container">
     <div class="subHeading" data-aos="fade-right" data-aos-duration="500">
-                            <h3 class="position-relative">FAQs</h3>
+                            <h2 class="sh-h3 position-relative">FAQs</h2>
                         </div>
 <div class="accordion accordion-flush" id="accordionFlushExample">
   <div class="accordion-item">
-    <h2 class="accordion-header">
+    <h3 class="accordion-header">
       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
         Which is the best BCA college in Dehradun?
       </button>
-    </h2>
+    </h3>
     <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
       <div class="accordion-body">Guru Nanak College is one of the top BCA colleges in Dehradun offering industry-focused IT education and placement support.</div>
     </div>
   </div>
   <div class="accordion-item">
-    <h2 class="accordion-header">
+    <h3 class="accordion-header">
       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
         What is eligibility for BCA admission?
       </button>
-    </h2>
+    </h3>
     <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
       <div class="accordion-body">Students must have passed 10+2 from a recognized board with minimum required marks.</div>
     </div>
   </div>
   <div class="accordion-item">
-    <h2 class="accordion-header">
+    <h3 class="accordion-header">
       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
         What is the duration of BCA?
       </button>
-    </h2>
+    </h3>
     <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
       <div class="accordion-body">The BCA program duration is three years.</div>
     </div>

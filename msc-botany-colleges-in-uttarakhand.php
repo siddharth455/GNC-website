@@ -3,12 +3,12 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College | Best M.Sc Botany College in | GNC</title>
+    <title>Guru Nanak College | Best M.Sc Botany College in Dehradun Uttarakhand</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College, the top M.Sc. Botany institution in Dehradun, Uttarakhand. Renowned for its cuttingedge curriculum, distinguished faculty, and...">
+    <meta name="description" content="Guru Nanak College, the top M.Sc. Botany institution in Dehradun, Uttarakhand. Renowned for its cuttingedge curriculum, distinguished faculty, and advanced research opportunities, Guru Nanak College cultivates future leaders in botanical sciences.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Guru Nanak College | Best M.Sc Botany College in | GNC" />
+    <meta property="og:title" content="Guru Nanak College | Best M.Sc Botany College in Dehradun Uttarakhand" />
     <meta property="og:description" content="Guru Nanak College, the top M.Sc. Botany institution in Dehradun, Uttarakhand. Renowned for its cuttingedge curriculum, distinguished faculty, and advanced research opportunities, Guru Nanak College cultivates future leaders in botanical sciences." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
@@ -1203,7 +1203,7 @@
                 <div class="col-lg-7">
                     <h2 class="fw-light" data-aos="fade-right" data-aos-duration="500">School of <br><b>Life and Allied Sciences</b></h2>
                     <p class="mt-4 mb-0 fw-bold" data-aos="fade-right" data-aos-duration="600">(M.Sc. Botany)</p>
-                    <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Master of <br>Science in Botany<br> at Guru Nanak College</h1>
+                    <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Master of <br>Science in Botany <br> at Guru Nanak College</h1>
                     <div class="mt-4 d-flex" data-aos="fade-up" data-aos-duration="800">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc btn-gnc-primary">
                             APPLY NOW

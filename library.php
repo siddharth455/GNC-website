@@ -5,7 +5,7 @@
     <link rel="icon" type="image/webp" href="images/logog.webp">
     <title>Guru Nanak College Dehradun, Uttarakhand | library</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College in Dehradun boasts a well-equipped Library and Knowledge Hub. The library is a treasure trove of knowledge, offering an extensive...">
+    <meta name="description" content="Guru Nanak College in Dehradun boasts a well-equipped Library and Knowledge Hub. The library is a treasure trove of knowledge, offering an extensive collection of books, journals, and educational materials across various fields such as science, medicine, and humanities.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Guru Nanak College Dehradun, Uttarakhand | library" />

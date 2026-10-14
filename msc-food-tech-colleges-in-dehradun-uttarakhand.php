@@ -1203,7 +1203,7 @@
                 <div class="col-lg-7">
                     <h2 class="fw-light" data-aos="fade-right" data-aos-duration="500">School of <br><b>Life and Allied Sciences</b></h2>
                     <p class="mt-4 mb-0 fw-bold" data-aos="fade-right" data-aos-duration="600">(M.Sc. Food Technology)</p>
-                    <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Master of <br>Science in Food Technology<br> at Guru Nanak College</h1>
+                    <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Master of <br>Science in Food Technology <br> at Guru Nanak College</h1>
                     <div class="mt-4 d-flex" data-aos="fade-up" data-aos-duration="800">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc btn-gnc-primary">
                             APPLY NOW

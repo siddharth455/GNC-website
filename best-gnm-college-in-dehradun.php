@@ -919,7 +919,7 @@
     <div class="hero-text">
       <div class="hero-badge"><i class="fas fa-star"></i> Top Ranked Nursing College</div>
       <h1 class="hero-title">
-        General Nursing<br>& <span class="highlight">Midwifery</span><br>Programme
+        General Nursing <br>& <span class="highlight">Midwifery</span> <br>Programme
       </h1>
       <p class="hero-sub">Guru Nanak College, Dehradun — shaping compassionate healthcare professionals with world-class curriculum, clinical training, and expert faculty.</p>
       <div class="hero-actions">

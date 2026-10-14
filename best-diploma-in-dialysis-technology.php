@@ -4,17 +4,17 @@
 <head>
 <link rel="icon" type="image/webp" href="images/logog.webp">
 
-<title>Guru Nanak College | Best Diploma in Dialysis | GNC</title>
+<title>Guru Nanak College | Best Diploma in Dialysis Technology College in Dehradun, Uttarakhand</title>
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="Looking for the best Diploma in Dialysis Technology college in Dehradun, Uttarakhand? Guru Nanak College offers a 2-year diploma program with clinical...">
+<meta name="description" content="Looking for the best Diploma in Dialysis Technology college in Dehradun, Uttarakhand? Guru Nanak College offers a 2-year diploma program with clinical training, modern labs and Power Degree included for a successful healthcare career.">
 
 
 <meta property="og:locale" content="en_US" />
 <meta property="og:type" content="website" />
 
-<meta property="og:title" content="Guru Nanak College | Best Diploma in Dialysis | GNC" />
+<meta property="og:title" content="Guru Nanak College | Best Diploma in Dialysis Technology College in Dehradun, Uttarakhand" />
 
 <meta property="og:description" content="Guru Nanak College offers Diploma in Dialysis Technology in Dehradun with hands-on clinical training, hospital exposure and industry-ready curriculum." />
 

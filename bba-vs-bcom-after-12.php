@@ -5,8 +5,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 
-<title>BBA vs BCom: Which Course is Better After 12th? | GNC</title>
-    <meta property="og:title" content="BBA vs BCom: Which Course is Better After 12th? | GNC" />
+<title>BBA vs BCom: Which Course is Better After 12th? | Guru Nanak College</title>
+    <meta property="og:title" content="BBA vs BCom: Which Course is Better After 12th? | Guru Nanak College" />
 
 <meta name="description"
 content="Complete comparison between BBA and BCom covering eligibility, subjects, career opportunities, and which course is better after 12th for business careers." />

@@ -5,7 +5,7 @@
      <link rel="icon" type="image/webp" href="images/logog.webp">
     <title>Best B.Pharma Lateral Entry College in Dehradun | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Step into a world of pharmaceutical excellence at Guru Nanak College, the premier destination for B.Pharma (Lateral Entry) in Dehradun, Uttarakhand....">
+    <meta name="description" content="Step into a world of pharmaceutical excellence at Guru Nanak College, the premier destination for B.Pharma (Lateral Entry) in Dehradun, Uttarakhand. With an innovative curriculum,renowned faculty, and state-of-the-art facilities, Guru Nanak College propels students into successful careers in pharmacy.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Best B.Pharma Lateral Entry College in Dehradun | GNC" />
@@ -1197,7 +1197,7 @@
                     <h2 class="fw-light" data-aos="fade-right" data-aos-duration="500">School of <br><b>Pharmaceutical
                             Sciences</b></h2>
                     <p class="mt-4 mb-0 fw-bold" data-aos="fade-right" data-aos-duration="600">(B.Pharm Lateral Entry)</p>
-                    <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Bachelor of <br>Pharmacy<br> Lateral Entry at Guru Nanak College</h1>
+                    <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Bachelor of <br>Pharmacy <br> Lateral Entry at Guru Nanak College</h1>
                     <div class="mt-4 d-flex" data-aos="fade-up" data-aos-duration="800">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc btn-gnc-primary">
                             APPLY NOW 2026-27
@@ -1283,7 +1283,7 @@
       <div class="curriculum-header">
         <div>
           <div class="pharmacy-label">Curriculum</div>
-          <h2 class="pharmacy-title">Core<br><span class="accent">Subjects</span><br><span class="outline">Covered</span></h2>
+          <h2 class="pharmacy-title">Core <br><span class="accent">Subjects</span> <br><span class="outline">Covered</span></h2>
         </div>
         <div class="curriculum-summary">
           <p>The B.Pharm (Lateral Entry) curriculum at Guru Nanak College is strictly aligned with PCI standards, designed for D.Pharm holders to master advanced pharmaceutical sciences. The program integrates rigorous academic training with intensive practical exposure in advanced laboratories and industrial settings to bridge the gap between theory and professional application.</p>

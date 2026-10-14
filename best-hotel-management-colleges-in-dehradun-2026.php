@@ -4,10 +4,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Best Hotel Management Colleges in Dehradun 2026 | | GNC</title>
-    <meta property="og:title" content="Best Hotel Management Colleges in Dehradun 2026 | | GNC" />
+  <title>Best Hotel Management Colleges in Dehradun 2026 | Top HM Colleges | GNC</title>
+    <meta property="og:title" content="Best Hotel Management Colleges in Dehradun 2026 | Top HM Colleges | GNC" />
   <meta name="description"
-    content="Discover the best hotel management colleges in Dehradun in 2026. Compare fees, eligibility, placements, and courses at top HM colleges including Guru..." />
+    content="Discover the best hotel management colleges in Dehradun in 2026. Compare fees, eligibility, placements, and courses at top HM colleges including Guru Nanak College." />
   <meta name="keywords" content="best hm colleges in dehradun, top hotel management colleges in dehradun, hotel management course in dehradun, diploma in hotel management dehradun" />
   <link rel="icon" type="image/webp" href="images/logog.webp">
  

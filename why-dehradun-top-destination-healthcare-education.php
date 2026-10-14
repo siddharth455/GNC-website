@@ -15,7 +15,7 @@ content="healthcare education Dehradun, best healthcare colleges Uttarakhand, nu
 
 
 <!-- Open Graph -->
-<meta property="og:title" content="Why Dehradun is Becoming India&#039;s Top Destination for Healthcare Education | GNC's Top Destination for Healthcare Education" />
+<meta property="og:title" content="Why Dehradun is Becoming India's Top Destination for Healthcare Education | GNC" />
 <meta property="og:description" content="Discover why Dehradun is emerging as India's leading hub for nursing, paramedical, and pharmacy education, and how Guru Nanak College leads the way." />
 <meta property="og:image" content="https://gnc.edu.in/upload/blog/dehradun-healthcare-education.webp" />
 <meta property="og:image:width" content="1200" />
@@ -25,7 +25,7 @@ content="healthcare education Dehradun, best healthcare colleges Uttarakhand, nu
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Why Dehradun is Becoming India&#039;s Top Destination for Healthcare Education | GNC's Top Destination for Healthcare Education" />
+<meta name="twitter:title" content="Why Dehradun is Becoming India's Top Destination for Healthcare Education | GNC" />
 <meta name="twitter:description" content="Discover why Dehradun is emerging as India's leading hub for nursing, paramedical, and pharmacy education, and how Guru Nanak College leads the way." />
 <meta name="twitter:image" content="https://gnc.edu.in/upload/blog/dehradun-healthcare-education.webp" />
 

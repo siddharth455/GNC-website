@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Top 5 BCA Colleges in Dehradun in 2025 – Courses, | GNC</title>
-    <meta property="og:title" content="Top 5 BCA Colleges in Dehradun in 2025 – Courses, | GNC" />
-  <meta name="description" content="Top 5 BCA Colleges in Dehradun in 2025: Doon University, Guru Nanak College, Graphic Era University, DIT University, UPES — courses, fees, eligibility,..." />
+  <title>Top 5 BCA Colleges in Dehradun in 2025 – Courses, Fees, Eligibility & Placements | GNC</title>
+    <meta property="og:title" content="Top 5 BCA Colleges in Dehradun in 2025 – Courses, Fees, Eligibility & Placements | GNC" />
+  <meta name="description" content="Top 5 BCA Colleges in Dehradun in 2025: Doon University, Guru Nanak College, Graphic Era University, DIT University, UPES — courses, fees, eligibility, placements." />
   <link rel="icon" type="image/webp" href="images/logog.webp">
 
   <!-- JSON-LD for SEO -->

@@ -3,7 +3,7 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College | Best B.Sc CBZ College in | GNC</title>
+    <title>Guru Nanak College | Best B.Sc CBZ College in Dehradun Uttarakhand</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"content="Guru Nanak College, Dehradun's top college for B.Sc. CBZ. With an engaging curriculum, exceptional faculty, and vibrant academic community, Guru Nanak College ignites passion for chemistry, botany, and zoology, preparing students to excel in the dynamic scientific arena.">
     <meta property="og:locale" content="en_US"/>
@@ -1207,7 +1207,7 @@
                             Sciences</b></h2>
                     <p class="mt-4 mb-0 fw-bold" data-aos="fade-right" data-aos-duration="600">(B.Sc. CBZ)</p>
                     <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Bachelor of <br>Science in
-                        CBZ<br> at Guru Nanak College</h1>
+                        CBZ <br> at Guru Nanak College</h1>
                     <div class="mt-4 d-flex" data-aos="fade-up" data-aos-duration="800">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc btn-gnc-primary">
                             APPLY NOW

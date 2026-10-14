@@ -3,12 +3,12 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College Dehradun, Uttarakhand | Sports & | GNC</title>
+    <title>Guru Nanak College Dehradun, Uttarakhand | Sports & Adventure</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College in Dehradun offers a vibrant sports and adventure program designed to promote physical fitness, teamwork, and leadership among...">
+    <meta name="description" content="Guru Nanak College in Dehradun offers a vibrant sports and adventure program designed to promote physical fitness, teamwork, and leadership among students. The college believes in the holistic development of its students, emphasizing the importance of physical fitness and teamwork alongside academic excellence.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Guru Nanak College Dehradun, Uttarakhand | Sports &amp; | GNC" />
+    <meta property="og:title" content="Guru Nanak College Dehradun, Uttarakhand | Sports & Adventure" />
     <meta property="og:description" content="Guru Nanak College in Dehradun offers a vibrant sports and adventure program designed to promote physical fitness, teamwork, and leadership among students. The college believes in the holistic development of its students, emphasizing the importance of physical fitness and teamwork alongside academic excellence." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />

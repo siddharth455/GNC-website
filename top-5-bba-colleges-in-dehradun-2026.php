@@ -6,23 +6,23 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
 
   <!-- ===== PRIMARY SEO ===== -->
-  <title>top 5 BBA Colleges in Dehradun 2026 | Fees, | GNC</title>
+  <title>top 5 BBA Colleges in Dehradun 2026 | Fees, Placements & Admission Guide | GNC</title>
   <meta name="description"
-    content="Explore the top 5 BBA colleges in Dehradun in 2026. Compare fees, placements, eligibility, admission process, specializations, and career opportunities..." />
+    content="Explore the top 5 BBA colleges in Dehradun in 2026. Compare fees, placements, eligibility, admission process, specializations, and career opportunities before choosing the best BBA college." />
   <meta name="keywords"
     content="top 5 BBA Colleges in Dehradun 2026, Best BBA College in Dehradun, BBA Admission 2026, BBA Colleges in Dehradun, BBA Fees in Dehradun, BBA Placement in Dehradun, BBA Colleges in Uttarakhand, Best BBA College in Uttarakhand, BBA Course in Dehradun, BBA Colleges After 12th, Top Management Colleges in Dehradun, Business Administration Course, Career After BBA, Undergraduate Management Program" />
   <meta name="robots" content="index, follow" />
   <link rel="icon" type="image/webp" href="images/logog.webp">
 
   <!-- ===== OPEN GRAPH ===== -->
-  <meta property="og:title" content="top 5 BBA Colleges in Dehradun 2026 | Fees, | GNC">
+  <meta property="og:title" content="top 5 BBA Colleges in Dehradun 2026 | Fees, Placements & Admission Guide | GNC">
   <meta property="og:description" content="Compare fees, placements, eligibility, admission process, and career opportunities at the best BBA colleges in Dehradun for 2026 admissions.">
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://gnc.edu.in/wp-content/uploads/2026/06/top-5-bba-colleges-dehradun-2026.jpg">
 
   <!-- ===== TWITTER CARD ===== -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="top 5 BBA Colleges in Dehradun 2026 | Fees, | GNC">
+  <meta name="twitter:title" content="top 5 BBA Colleges in Dehradun 2026 | Fees, Placements & Admission Guide | GNC">
   <meta name="twitter:description" content="Find the best BBA colleges in Dehradun with updated fees, placements, eligibility, admission process, and career opportunities.">
   <meta name="twitter:image" content="https://gnc.edu.in/wp-content/uploads/2026/06/top-5-bba-colleges-dehradun-2026.jpg">
 

@@ -5,7 +5,7 @@
     <link rel="icon" type="image/webp" href="images/logog.webp">
     <title>Top B.Sc Biotechnology College in Dehradun | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College, the premier B.Sc. Biotechnology College in Dehradun, Uttarakhand. Celebrated for its rigorous academic programs, distinguished...">
+    <meta name="description" content="Guru Nanak College, the premier B.Sc. Biotechnology College in Dehradun, Uttarakhand. Celebrated for its rigorous academic programs, distinguished faculty, and state-of-theart research facilities, Guru Nanak College shapes the biotechnology leaders of tomorrow.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Top B.Sc Biotechnology College in Dehradun | GNC" />
@@ -929,7 +929,7 @@
                 <div class="col-lg-7">
                     <h2 class="fw-light">School of <br><b>Life and Allied Sciences</b></h2>
                     <p class="mt-4 mb-0 fw-bold">(B.Sc. Biotechnology)</p>
-                    <h1>Bachelor of <br>Science in Biotechnology<br> at Guru Nanak College</h1>
+                    <h1>Bachelor of <br>Science in Biotechnology <br> at Guru Nanak College</h1>
                     <div class="mt-4 d-flex gap-2 gnc-mb-cta">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn btn-primary">
                             APPLY NOW

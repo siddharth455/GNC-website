@@ -357,7 +357,7 @@
                 
                 <h2 class="fw-light">Department of <br><b>Management Studies</b></h2>
                 <p class="mt-4 mb-0 fw-bold">(BBA - Management)</p>
-                <h1>Bachelor of Business Administration<br> at Guru Nanak College</h1>
+                <h1>Bachelor of Business Administration <br> at Guru Nanak College</h1>
                 <div class="mt-4 d-flex gap-2">
                    <a href="https://application.gnc.edu.in/" target="_blank"> <button class="btn px-4 py-2 fw-bold text-white" style="background: var(--gnc-orange);">APPLY NOW</button></a>
                     <a href="upload/pdf/BBA.pdf" target="_blank" id="printButton1" target="_blank">

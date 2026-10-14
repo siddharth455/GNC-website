@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College | Best B.Sc Forestry College in | GNC</title>
+    <title>Guru Nanak College | Best B.Sc Forestry College in Dehradun, Uttarakhand</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College, the top college for B.Sc. Forestry in Dehradun, Uttarakhand. Renowned for its comprehensive curriculum, expert faculty, and...">
+    <meta name="description" content="Guru Nanak College, the top college for B.Sc. Forestry in Dehradun, Uttarakhand. Renowned for its comprehensive curriculum, expert faculty, and dedication to sustainable forestry practices, Guru Nanak College prepares students for leadership roles in environmental stewardship.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Guru Nanak College | Best B.Sc Forestry College in | GNC" />
+    <meta property="og:title" content="Guru Nanak College | Best B.Sc Forestry College in Dehradun, Uttarakhand" />
     <meta property="og:description" content="Guru Nanak College, the top college for B.Sc. Forestry in Dehradun, Uttarakhand. Renowned for its comprehensive curriculum, expert faculty, and dedication to sustainable forestry practices, Guru Nanak College prepares students for leadership roles in environmental stewardship." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh"/>
@@ -369,7 +369,7 @@
                 
                 <h2 class="fw-light">Department of <br><b>Agriculture Science</b></h2>
                 <p class="mt-4 mb-0 fw-bold">(B.Sc. Forestry)</p>
-                <h1>Bachelor of <br>Science in Forestry<br> at Guru Nanak College</h1>
+                <h1>Bachelor of <br>Science in Forestry <br> at Guru Nanak College</h1>
                 <div class="mt-4 d-flex gap-2">
                    <a href="https://application.gnc.edu.in/" target="_blank"> <button class="btn px-4 py-2 fw-bold text-white" style="background: var(--gnc-orange);">APPLY NOW</button></a>
                     <a href="upload/gnc-brochure.pdf" target="_blank" id="printButton1">

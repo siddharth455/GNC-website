@@ -3,12 +3,12 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best B Pharma College in Dehradun | B.Pharm | GNC</title>
+    <title>Best B Pharma College in Dehradun | B.Pharm Admission 2026 – Guru Nanak College</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Join Guru Nanak College, one of the best B Pharma colleges in Dehradun. PCI-approved B.Pharm program with modern labs, expert faculty and top placements.">
     <meta property="og:locale" content="en_US"/>
     <meta property="og:type" content="website"/>
-    <meta property="og:title" content="Best B Pharma College in Dehradun | B.Pharm | GNC"/>
+    <meta property="og:title" content="Best B Pharma College in Dehradun | B.Pharm Admission 2026 – Guru Nanak College"/>
     <meta property="og:description" content="Join Guru Nanak College, one of the best B Pharma colleges in Dehradun. PCI-approved B.Pharm program with modern labs, expert faculty and top placements." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
@@ -1193,7 +1193,7 @@
                     <h2 class="fw-light" data-aos="fade-right" data-aos-duration="500">School of <br><b>Pharmaceutical
                             Sciences</b></h2>
                      <p class="mt-4 mb-0 fw-bold" data-aos="fade-right" data-aos-duration="600">(B.Pharm)</p>
-                    <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Bachelor of <br>Pharmacy<br> at Guru Nanak College</h1>
+                    <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Bachelor of <br>Pharmacy <br> at Guru Nanak College</h1>
                     <div class="mt-4 d-flex" data-aos="fade-up" data-aos-duration="800">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc btn-gnc-primary">
                             APPLY NOW 2026-27
@@ -1277,7 +1277,7 @@
       <div class="curriculum-header">
         <div>
           <div class="pharmacy-label">Curriculum</div>
-          <h2 class="pharmacy-title">Core<br><span class="accent">Subjects</span><br><span class="outline">Covered</span></h2>
+          <h2 class="pharmacy-title">Core <br><span class="accent">Subjects</span> <br><span class="outline">Covered</span></h2>
         </div>
         <div class="curriculum-summary">
           <p>The B.Pharm curriculum at Guru Nanak College is strictly aligned with PCI standards, ensuring students gain a competitive edge in the pharmaceutical industry. The program focuses on advanced pharmaceutical sciences, covering critical subjects that bridge the gap between academic training and professional application.</p>

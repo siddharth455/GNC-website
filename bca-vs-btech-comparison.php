@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>BCA vs BTech: Which is Better After 12th? | GNC</title>
-    <meta property="og:title" content="BCA vs BTech: Which is Better After 12th? | GNC" />
+  <title>BCA vs BTech: Which is Better After 12th? | Guru Nanak College</title>
+    <meta property="og:title" content="BCA vs BTech: Which is Better After 12th? | Guru Nanak College" />
   <meta name="description"
     content="Complete comparison between BCA and BTech covering eligibility, fees, duration, and career scope for students planning IT careers." />
   <meta name="keywords"

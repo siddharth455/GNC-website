@@ -456,7 +456,7 @@
     <div class="page-banner__content">
         <div class="banner-text">
             <div class="banner-tag">Healthcare Education</div>
-            <h1 class="banner-title">General Nursing &<br><span>Midwifery (GNM)</span></h1>
+            <h1 class="banner-title">General Nursing & <br><span>Midwifery (GNM)</span></h1>
             <p class="banner-subtitle">A comprehensive diploma program shaping compassionate, skilled nursing professionals ready to transform healthcare in India and globally.</p>
             <div class="banner-btns">
                 <a href="https://application.gnc.edu.in/" target="_blank" class="btn-primary-gnc">Apply Now <i class="fas fa-arrow-right"></i></a>

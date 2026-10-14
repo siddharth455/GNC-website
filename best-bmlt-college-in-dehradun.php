@@ -4,7 +4,7 @@
     <link rel="icon" type="image/webp" href="images/logog.webp">
     <title>Best BMLT College in Dehradun | Lab Technology at GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Enroll in the leading Bachelor of Medical Laboratory Technology (BMLT) program at Guru Nanak College in Dehradun, Uttarakhand. Offering comprehensive...">
+    <meta name="description" content="Enroll in the leading Bachelor of Medical Laboratory Technology (BMLT) program at Guru Nanak College in Dehradun, Uttarakhand. Offering comprehensive training, state-of-the-art labs, and experienced faculty, GNC prepares students for rewarding careers in medical laboratory technology.">
     <meta property="og:locale" content="en_US"/>
     <meta property="og:type" content="website"/>
     <meta property="og:title" content="Best BMLT College in Dehradun | Lab Technology at GNC"/>
@@ -576,7 +576,7 @@
                 <div class="row align-items-center">
                     <div class="col-lg-7 animate__animated animate__fadeIn">
                         <span class="breadcrumb-custom text-uppercase">Department of Paramedical Sciences</span>
-                        <h1 class="display-6 fw-300 my-1">Guru Nanak College - Best BMLT College in Dehradun, Uttarakhand <span style="color:var(--accent)">Uttarakhand</span></h1>
+                        <h1 class="display-6 fw-300 my-1">Guru Nanak College - Best BMLT College in Dehradun, <span style="color:var(--accent)">Uttarakhand</span></h1>
                         <p class="lead text-muted">The Bachelor of Medical Laboratory Technology (BMLT) is a comprehensive three-year undergraduate program designed to provide students with the essential skills and knowledge for a successful career in laboratory medicine. This program covers core subjects like human anatomy, physiology, biochemistry, microbiology, pathology, and hematology, all of which are crucial for
                         understanding human health and diseases.</p>
                        <p class="lead text-muted">If you are aspiring to pursue this program, enrolling in the best BMLT college in Dehradun or the best

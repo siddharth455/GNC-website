@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Top Paramedical Courses After 12th 2026 | GNC</title>
-    <meta property="og:title" content="Top Paramedical Courses After 12th 2026 | GNC" />
+  <title>Top Paramedical Courses After 12th 2026 | Guru Nanak College Dehradun</title>
+    <meta property="og:title" content="Top Paramedical Courses After 12th 2026 | Guru Nanak College Dehradun" />
   <meta name="description" content="Best Paramedical courses after 12th in Dehradun at GNC. Explore BPT, BMLT, Radiology admissions 2026 with high salary scope & 100% placement support.">
   <meta name="keywords"
     content="Paramedical Courses After 12th in Dehradun 2026" />

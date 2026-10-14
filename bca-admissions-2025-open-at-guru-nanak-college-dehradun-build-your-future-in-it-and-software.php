@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>BCA Admissions 2025 Open at Guru Nanak College, | GNC</title>
-    <meta property="og:title" content="BCA Admissions 2025 Open at Guru Nanak College, | GNC" />
+  <title>BCA Admissions 2025 Open at Guru Nanak College, Dehradun – Build Your Future in IT and Software</title>
+    <meta property="og:title" content="BCA Admissions 2025 Open at Guru Nanak College, Dehradun – Build Your Future in IT and Software" />
   <meta name="description" content="BCA Admissions 2025 open at Guru Nanak College Dehradun — program details, why choose BCA, benefits and admission process." />
   <link rel="icon" href="images/logog.webp">
 

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Best MPH College in Dehradun, Uttarakhand | GNC</title>
-    <meta property="og:title" content="Best MPH College in Dehradun, Uttarakhand | GNC" />
+  <title>Best MPH College in Dehradun, Uttarakhand – Guru Nanak College</title>
+    <meta property="og:title" content="Best MPH College in Dehradun, Uttarakhand – Guru Nanak College" />
   <meta name="description" content="Master of Public Health (MPH) at Guru Nanak College, Dehradun — curriculum, practical exposure, faculty, infrastructure and admissions." />
   <link rel="icon" href="images/logog.webp">
 

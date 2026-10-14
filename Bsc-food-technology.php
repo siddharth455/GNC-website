@@ -5,7 +5,7 @@
     <link rel="icon" type="image/webp" href="images/logog.webp">
     <title>Best B.Sc Food Technology College in Dehradun | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Discover Guru Nanak College, the leading B.Sc. Food Technology institution in Dehradun, Uttarakhand. Renowned for its comprehensive curriculum, expert...">
+    <meta name="description" content="Discover Guru Nanak College, the leading B.Sc. Food Technology institution in Dehradun, Uttarakhand. Renowned for its comprehensive curriculum, expert faculty, and state-of-theart facilities, Guru Nanak College prepares students to excel in the dynamic field of food technology.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Best B.Sc Food Technology College in Dehradun | GNC"/>
@@ -399,7 +399,7 @@
                 <div class="col-lg-7">
                     <h2 class="fw-light">School of <br><b>Life and Allied Sciences</b></h2>
                     <p class="mt-4 mb-0 fw-bold">(B.Sc. Food Technology)</p>
-                    <h1>Bachelor of <br>Science in Food Technology<br> at Guru Nanak College</h1>
+                    <h1>Bachelor of <br>Science in Food Technology <br> at Guru Nanak College</h1>
                     <div class="mt-4 d-flex gap-2 gnc-mb-cta">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn btn-primary">
                             APPLY NOW

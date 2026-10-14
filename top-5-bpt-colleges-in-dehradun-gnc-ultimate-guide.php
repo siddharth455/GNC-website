@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Top 5 BPT Colleges in Dehradun – Your Ultimate Guide | GNC</title>
-    <meta property="og:title" content="Top 5 BPT Colleges in Dehradun – Your Ultimate Guide | GNC" />
+  <title>Top 5 BPT Colleges in Dehradun – Your Ultimate Guide by GNC College Dehradun</title>
+    <meta property="og:title" content="Top 5 BPT Colleges in Dehradun – Your Ultimate Guide by GNC College Dehradun" />
   <meta name="description" content="Top 5 BPT Colleges in Dehradun — guide, college details, subjects, career scope and admission help from GNC College Dehradun." />
   <link rel="icon" type="image/webp" href="images/logog.webp">
 

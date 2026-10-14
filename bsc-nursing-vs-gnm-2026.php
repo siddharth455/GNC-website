@@ -5,17 +5,17 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 
-<title>B.Sc Nursing vs GNM 2026 — Fees, Salary, Scope & | GNC</title>
+<title>B.Sc Nursing vs GNM 2026 — Fees, Salary, Scope & Which is Better | GNC Dehradun</title>
 
 <meta name="description"
-content="B.Sc Nursing vs GNM — complete 2026 comparison of fees, duration, salary, government jobs, international scope and career growth. INC approved nursing..." />
+content="B.Sc Nursing vs GNM — complete 2026 comparison of fees, duration, salary, government jobs, international scope and career growth. INC approved nursing at GNC Dehradun. Admissions open." />
 
 <meta name="keywords"
 content="bsc nursing vs gnm, gnm vs bsc nursing salary, bsc nursing fees dehradun, gnm nursing college dehradun, nursing courses after 12th 2026, inc approved nursing college dehradun"/>
 
 
 <!-- Open Graph -->
-<meta property="og:title" content="B.Sc Nursing vs GNM 2026 — Fees, Salary, Scope &amp; | GNC" />
+<meta property="og:title" content="B.Sc Nursing vs GNM 2026 — Fees, Salary, Scope & Which is Better | GNC Dehradun" />
 <meta property="og:description" content="B.Sc Nursing vs GNM — complete 2026 comparison of fees, duration, salary, government jobs, international scope and career growth. INC approved nursing at GNC Dehradun. Admissions open." />
 <meta property="og:image" content="https://gnc.edu.in/upload/blog/bscnursing-vs-gnm.webp" />
 <meta property="og:image:width" content="1200" />
@@ -25,7 +25,7 @@ content="bsc nursing vs gnm, gnm vs bsc nursing salary, bsc nursing fees dehradu
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="B.Sc Nursing vs GNM 2026 — Fees, Salary, Scope &amp; | GNC" />
+<meta name="twitter:title" content="B.Sc Nursing vs GNM 2026 — Fees, Salary, Scope & Which is Better | GNC Dehradun" />
 <meta name="twitter:description" content="B.Sc Nursing vs GNM — complete 2026 comparison of fees, duration, salary, government jobs, international scope and career growth. INC approved nursing at GNC Dehradun. Admissions open." />
 <meta name="twitter:image" content="https://gnc.edu.in/upload/blog/bsc-nursing-vs-gnm-2026.png" />
 

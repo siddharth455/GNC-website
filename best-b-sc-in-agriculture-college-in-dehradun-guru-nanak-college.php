@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Best B.Sc. in Agriculture College in Dehradun: Guru | GNC</title>
-    <meta property="og:title" content="Best B.Sc. in Agriculture College in Dehradun: Guru | GNC" />
+  <title>Best B.Sc. in Agriculture College in Dehradun: Guru Nanak College</title>
+    <meta property="og:title" content="Best B.Sc. in Agriculture College in Dehradun: Guru Nanak College" />
   <meta name="description" content="Discover the B.Sc. Agriculture program at Guru Nanak College, Dehradun — curriculum, faculty, infrastructure, research, placements and campus life." />
   <link rel="icon" href="images/logog.webp">
 

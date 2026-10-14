@@ -4,9 +4,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Top Paramedical Courses After 12th in India – Career | GNC</title>
-    <meta property="og:title" content="Top Paramedical Courses After 12th in India – Career | GNC" />
-  <meta name="description" content="Explore top paramedical courses after 12th at Guru Nanak College Dehradun — eligibility, career opportunities, course duration and scope. BMLT, BMRIT,..." />
+  <title>Top Paramedical Courses After 12th in India – Career Opportunities & Scope at Guru Nanak College Dehradun</title>
+    <meta property="og:title" content="Top Paramedical Courses After 12th in India – Career Opportunities & Scope at Guru Nanak College Dehradun" />
+  <meta name="description" content="Explore top paramedical courses after 12th at Guru Nanak College Dehradun — eligibility, career opportunities, course duration and scope. BMLT, BMRIT, BPT, OTT, Optometry and more." />
   <link rel="icon" type="image/webp" href="images/logog.webp">
 
   <!-- JSON-LD for SEO -->

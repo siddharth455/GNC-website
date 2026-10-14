@@ -542,7 +542,7 @@
                 <div class="row align-items-center">
                     <div class="col-lg-7 animate__animated animate__fadeIn">
                         <span class="breadcrumb-custom text-uppercase">Department of Paramedical Sciences</span>
-                        <h1 class="display-6 fw-300 my-1">Guru Nanak College - Best BPT College in Dehradun, Uttarakhand <span style="color:var(--accent)">Uttarakhand</span></h1>
+                        <h1 class="display-6 fw-300 my-1">Guru Nanak College - Best BPT College in Dehradun, <span style="color:var(--accent)">Uttarakhand</span></h1>
                         <p class="lead text-muted">
                 Guru Nanak College (GNC)</b> stands out as a top choice for aspiring physiotherapists. Known for its
                 strong academic foundation, hands-on clinical training, and placement-focused approach, GNC

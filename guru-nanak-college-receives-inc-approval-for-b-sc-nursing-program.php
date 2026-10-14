@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Guru Nanak College Receives INC Approval for B.Sc. | GNC</title>
-    <meta property="og:title" content="Guru Nanak College Receives INC Approval for B.Sc. | GNC" />
+  <title>Guru Nanak College Receives INC Approval for B.Sc. Nursing Program</title>
+    <meta property="og:title" content="Guru Nanak College Receives INC Approval for B.Sc. Nursing Program" />
   <meta name="description" content="Announcement: Guru Nanak College receives INC approval for B.Sc. Nursing — program details, eligibility and admissions." />
   <link rel="icon" href="images/logog.webp">
 

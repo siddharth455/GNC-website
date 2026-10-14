@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>BBA Admissions 2025 Open at Guru Nanak College, | GNC</title>
-    <meta property="og:title" content="BBA Admissions 2025 Open at Guru Nanak College, | GNC" />
+  <title>BBA Admissions 2025 Open at Guru Nanak College, Dehradun – Shape Your Future in Business Today</title>
+    <meta property="og:title" content="BBA Admissions 2025 Open at Guru Nanak College, Dehradun – Shape Your Future in Business Today" />
   <meta name="description" content="BBA Admissions 2025 at Guru Nanak College Dehradun — program highlights, benefits, admission process and campus life." />
   <link rel="icon" href="images/logog.webp">
 

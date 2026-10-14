@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Best B.Sc. Forestry College in Dehradun: Guru Nanak | GNC</title>
-    <meta property="og:title" content="Best B.Sc. Forestry College in Dehradun: Guru Nanak | GNC" />
+  <title>Best B.Sc. Forestry College in Dehradun: Guru Nanak College (GNC)</title>
+    <meta property="og:title" content="Best B.Sc. Forestry College in Dehradun: Guru Nanak College (GNC)" />
   <meta name="description" content="Discover the B.Sc. Forestry program at Guru Nanak College, Dehradun — curriculum, faculty, infrastructure, research, placements and campus life." />
   <link rel="icon" href="images/logog.webp">
 

@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Top 5 BBA Colleges in Dehradun in 2025 – Courses, | GNC</title>
-    <meta property="og:title" content="Top 5 BBA Colleges in Dehradun in 2025 – Courses, | GNC" />
+  <title>Top 5 BBA Colleges in Dehradun in 2025 – Courses, Fees, Eligibility & Placements | GNC</title>
+    <meta property="og:title" content="Top 5 BBA Colleges in Dehradun in 2025 – Courses, Fees, Eligibility & Placements | GNC" />
   <meta name="description" content="Top 5 BBA Colleges in Dehradun in 2025 — Doon University, Guru Nanak College, Graphic Era, DIT, UPES; fees, eligibility, placements." />
   <link rel="icon" href="images/logog.webp">
 

@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>B.Sc. Agriculture at Guru Nanak College Dehradun | GNC</title>
+    <title>B.Sc. Agriculture at Guru Nanak College Dehradun - Agronomy Expertise</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Cultivate a deep understanding of agriculture with the B.Sc. Agriculture program at Guru Nanak College, Dehradun, for a thriving career in agronomy.">
     <meta property="og:locale" content="en_US"/>
     <meta property="og:type" content="website"/>
-    <meta property="og:title" content="B.Sc. Agriculture at Guru Nanak College Dehradun | GNC"/>
+    <meta property="og:title" content="B.Sc. Agriculture at Guru Nanak College Dehradun - Agronomy Expertise"/>
     <meta property="og:description" content="Cultivate a deep understanding of agriculture with the B.Sc. Agriculture program at Guru Nanak College, Dehradun, for a thriving career in agronomy." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
@@ -368,7 +368,7 @@
                 
                 <h2 class="fw-light">Department of <br><b>Agriculture Science</b></h2>
                 <p class="mt-4 mb-0 fw-bold">(B.Sc. Agriculture)</p>
-                <h1>Bachelor of <br>Science in Agriculture<br> at Guru Nanak College</h1>
+                <h1>Bachelor of <br>Science in Agriculture <br> at Guru Nanak College</h1>
                 <div class="mt-4 d-flex gap-2">
                    <a href="https://application.gnc.edu.in/" target="_blank"> <button class="btn px-4 py-2 fw-bold text-white" style="background: var(--gnc-orange);">APPLY NOW</button></a>
                     

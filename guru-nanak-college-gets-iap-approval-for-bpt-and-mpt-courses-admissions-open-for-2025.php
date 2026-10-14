@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Guru Nanak College Gets IAP Approval for BPT and MPT | GNC</title>
-    <meta property="og:title" content="Guru Nanak College Gets IAP Approval for BPT and MPT | GNC" />
+  <title>Guru Nanak College Gets IAP Approval for BPT and MPT Courses – Admissions Open for 2025</title>
+    <meta property="og:title" content="Guru Nanak College Gets IAP Approval for BPT and MPT Courses – Admissions Open for 2025" />
   <meta name="description" content="Guru Nanak College receives IAP approval for BPT & MPT courses. Admissions open for 2025 — course details, eligibility, specializations and how to apply." />
   <link rel="icon" href="images/logog.webp">
 

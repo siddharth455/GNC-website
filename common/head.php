@@ -722,7 +722,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       padding-top: 12px;
     }
 
-    .dropdown-tagline h3 {
+    .dropdown-tagline .tagline-title {
+      display: block;
+      line-height: 1.2;
       font-size: 18px;
       color: #fff;
       margin: 0;

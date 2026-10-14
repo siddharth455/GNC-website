@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Top 5 Nursing Colleges in Dehradun — Guide by GNC</title>
     <meta property="og:title" content="Top 5 Nursing Colleges in Dehradun — Guide by GNC" />
-  <meta name="description" content="Top 5 Nursing Colleges in Dehradun — Guru Nanak College, Himalayan College (SRHU), Uttaranchal College of Nursing, Dev Bhoomi Uttarakhand University,..." />
+  <meta name="description" content="Top 5 Nursing Colleges in Dehradun — Guru Nanak College, Himalayan College (SRHU), Uttaranchal College of Nursing, Dev Bhoomi Uttarakhand University, Graphic Era University." />
   <link rel="icon" href="images/logog.webp">
 
   <!-- JSON-LD -->

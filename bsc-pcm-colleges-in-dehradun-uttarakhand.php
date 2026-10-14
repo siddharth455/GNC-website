@@ -3,12 +3,12 @@
 
 <head>
      <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College | Best B.Sc PCM College in | GNC</title>
+    <title>Guru Nanak College | Best B.Sc PCM College in Dehradun Uttarakhand</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Best B.Sc PCM college in Dehradun, Uttarakhand at Guru Nanak College. Top faculty and modern labs in Physics, Chemistry, and Mathematics.">
     <meta property="og:locale" content="en_US"/>
     <meta property="og:type" content="website"/>
-    <meta property="og:title" content="Guru Nanak College | Best B.Sc PCM College in | GNC" />
+    <meta property="og:title" content="Guru Nanak College | Best B.Sc PCM College in Dehradun Uttarakhand" />
     <meta property="og:description" content="Best B.Sc PCM college in Dehradun, Uttarakhand at Guru Nanak College. Top faculty and modern labs in Physics, Chemistry, and Mathematics." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh"/>
@@ -1203,7 +1203,7 @@
                 <div class="col-lg-7">
                     <h2 class="fw-light" data-aos="fade-right" data-aos-duration="500">School of <br><b>Life and Allied Sciences</b></h2>
                     <p class="mt-4 mb-0 fw-bold" data-aos="fade-right" data-aos-duration="600">(B.Sc. PCM)</p>
-                    <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Bachelor of <br>Science in PCM<br> at Guru Nanak College</h1>
+                    <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Bachelor of <br>Science in PCM <br> at Guru Nanak College</h1>
                     <div class="mt-4 d-flex" data-aos="fade-up" data-aos-duration="800">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc btn-gnc-primary">
                             APPLY NOW
