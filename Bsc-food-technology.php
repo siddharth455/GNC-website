@@ -372,11 +372,7 @@
   "@type": "Course",
   "name": "Bachelor of Science in Food Technology (B.Sc Food Technology)",
   "description": "3-year degree program covering food processing, preservation, quality control, food microbiology, and nutritional biochemistry at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P3Y",
@@ -419,6 +415,7 @@
             </div>
         </div>
     </section>
+    <?php gnc_breadcrumb(); ?>
     <section class="gnc-mb-recruiters">
         <div class="container">
             <div class="row">

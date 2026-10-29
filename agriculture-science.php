@@ -342,11 +342,7 @@
   "@type": "Course",
   "name": "Bachelor of Science in Agriculture (B.Sc Agriculture)",
   "description": "4-year professional agricultural degree program covering agronomy, horticulture, plant pathology, soil science, and agricultural genetics at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P4Y",
@@ -385,6 +381,7 @@
         </div>
     </div>
 </section>
+<?php gnc_breadcrumb(); ?>
 
     <section class="gnc-agri-about-sec">
         <div class="container gnc-agri-px-188">

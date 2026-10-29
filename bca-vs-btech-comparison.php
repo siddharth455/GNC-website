@@ -45,7 +45,7 @@
   <!-- FAQ SCHEMA -->
 
   <style>
-    /* ---------- Responsive Single Post Styles (copied from best-hotel-management-colleges-in-dehradun-2026) ---------- */
+    /* ---------- Responsive Single Post Styles (copied from top-hotel-management-colleges-in-dehradun) ---------- */
     :root {
       --primary: #0066cc;
       --muted: #6b6b80;
@@ -501,7 +501,7 @@
       <aside>
         <div class="suggested">
           <h3>You May Also Like</h3>
-          <a class="suggest-card" href="best-hotel-management-colleges-in-dehradun-2026">
+          <a class="suggest-card" href="top-hotel-management-colleges-in-dehradun">
             <img class="sc-image" src="upload/blog/hm-banner.webp" alt="HM Colleges" width="auto" height="auto">
             <div class="sc-title">Best Hotel Management Colleges in Dehradun 2026</div>
             <div class="sc-meta">GNC Dehradun • 2026-02-16</div>
@@ -511,7 +511,7 @@
             <div class="sc-title">Top 5 BCA Colleges in Dehradun 2025 Guide</div>
             <div class="sc-meta">GNC Dehradun • 2025-07-21</div>
           </a>
-          <a class="suggest-card" href="top-5-bba-colleges-in-dehradun-2026">
+          <a class="suggest-card" href="top-5-bba-colleges-in-dehradun">
             <img class="sc-image" src="upload/blog/5.webp" alt="Top 5 BBA Colleges" width="auto" height="auto">
             <div class="sc-title">Top 5 BBA Colleges in Dehradun 2025</div>
             <div class="sc-meta">GNC Dehradun • 2025-06-21</div>

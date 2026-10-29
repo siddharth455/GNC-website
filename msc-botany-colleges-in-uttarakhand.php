@@ -1174,11 +1174,7 @@
   "@type": "Course",
   "name": "Master of Science in Botany (M.Sc Botany)",
   "description": "2-year postgraduate degree program in plant biotechnology, ecology, medicinal botany, plant taxonomy, and physiology at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P2Y",
@@ -1225,6 +1221,7 @@
             </div>
         </div>
     </section>
+    <?php gnc_breadcrumb(); ?>
 
     <!-- 2. Recruiters Section -->
     <section class="gnc-mb-recruiters">

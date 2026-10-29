@@ -24,32 +24,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="new-assets/css/all-styles.css">
 
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://gnc.edu.in"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Programs",
-          "item": "https://gnc.edu.in/programs"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "BBA",
-          "item": "https://gnc.edu.in/best-bba-college-in-dehradun"
-        }
-      ]
-    }
-    </script>
     
     <style>
         :root {
@@ -331,11 +305,7 @@
   "@type": "Course",
   "name": "Bachelor of Business Administration (BBA)",
   "description": "3-year undergraduate management program covering marketing, finance, human resources, and business analytics at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P3Y",
@@ -380,6 +350,7 @@
         </div>
     </div>
 </section>
+<?php gnc_breadcrumb(); ?>
 
 <!-- GNC BBA ABOUT & CONTENT SECTION -->
 <section class="gnc-bba-abt">

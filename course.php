@@ -29,11 +29,7 @@
       "@type": "Course",
       "name": "Post Basic B.Sc Nursing",
       "description": "2-year undergraduate nursing degree approved by Indian Nursing Council (INC), affiliated with HNBGU. Designed for registered GNM nurses to advance their knowledge and skills.",
-      "provider": {
-        "@type": "EducationalOrganization",
-        "name": "Guru Nanak College, Dehradun",
-        "url": "https://gnc.edu.in"
-      },
+      "provider": { "@id": "https://gnc.edu.in/#organization" },
       "url": "https://gnc.edu.in/post-basic-nursing",
       "courseCode": "PB-BSC-NURS",
       "educationalCredentialAwarded": "Post Basic Bachelor of Science in Nursing (P.B.B.Sc. Nursing)",

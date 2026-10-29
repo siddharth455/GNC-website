@@ -21,6 +21,8 @@
 if (!defined('GNC_HEAD_INCLUDED')) {
     define('GNC_HEAD_INCLUDED', true);
 
+    require_once __DIR__ . '/breadcrumb.php';
+
     if (!defined('GNC_SITE_URL')) {
         define('GNC_SITE_URL', 'https://gnc.edu.in');
     }
@@ -881,7 +883,7 @@ window.addEventListener("scroll", function () {
     "@type": "CollegeOrUniversity",
     "@id": "https://gnc.edu.in/#organization",
     "name": "Guru Nanak College",
-    "alternateName": "GNC Dehradun, Guru Nanak College of Pharmaceutical & Paramedical Sciences",
+    "alternateName": ["GNC", "GNC Dehradun", "Guru Nanak College Dehradun", "Guru Nanak College of Pharmaceutical & Paramedical Sciences"],
     "url": "https://gnc.edu.in/",
     "logo": "https://gnc.edu.in/images/logo.webp",
     "telephone": "+91-7300900900",

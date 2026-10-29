@@ -31,11 +31,7 @@
   "serviceType": "Diploma in Pharmacy (D.Pharm)",
   "name": "D.Pharm – Diploma in Pharmacy Course in Dehradun",
   "url": "https://gnc.edu.in/best-college-for-d-pharm-in-dehradun-uttarakhand",
-  "provider": {
-    "@type": "CollegeOrUniversity",
-    "name": "Guru Nanak College, Dehradun",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "description": "Diploma in Pharmacy (D.Pharm) at Guru Nanak College, Dehradun provides foundational training in pharmaceutical science, dispensing techniques, pharmacology, and pharmacy practice, preparing students for roles as licensed pharmacy professionals with practical clinical exposure.",
   "areaServed": {
     "@type": "State",
@@ -63,11 +59,7 @@
       "@type": "Course",
       "name": "Diploma in Pharmacy (D.Pharm)",
       "description": "A 2-year foundational diploma program in pharmacy, strictly aligned with PCI standards, focusing on pharmaceutical science, drug formulation, and licensing.",
-      "provider": {
-        "@type": "EducationalOrganization",
-        "name": "Guru Nanak College",
-        "url": "https://gnc.edu.in/"
-      },
+      "provider": { "@id": "https://gnc.edu.in/#organization" },
       "courseCode": "DPHARM",
       "hasCourseInstance": {
         "@type": "CourseInstance",
@@ -1255,6 +1247,7 @@
             </div>
         </div>
     </section>
+    <?php gnc_breadcrumb(); ?>
 
     <!-- MARQUEE -->
     <div class="marquee-section">

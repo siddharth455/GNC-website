@@ -567,11 +567,7 @@
   "@type": "Course",
   "name": "B.Tech in Computer Science and Engineering",
   "description": "4-year professional engineering degree program covering software engineering, artificial intelligence, machine learning, data structures, and computer networks at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P4Y",
@@ -618,6 +614,7 @@
             </div>
         </div>
     </section>
+    <?php gnc_breadcrumb(); ?>
 
     <!-- GNC BBA ABOUT & CONTENT SECTION -->
     <section class="gnc-bba-abt">

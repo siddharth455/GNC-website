@@ -902,11 +902,7 @@
   "@type": "Course",
   "name": "Bachelor of Science in Biotechnology (B.Sc Biotechnology)",
   "description": "3-year undergraduate program focusing on recombinant DNA technology, cell biology, genetic engineering, and bioprocess technology at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P3Y",
@@ -949,6 +945,7 @@
             </div>
         </div>
     </section>
+    <?php gnc_breadcrumb(); ?>
     <section class="gnc-mb-recruiters">
         <div class="container">
             <div class="row">

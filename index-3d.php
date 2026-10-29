@@ -29,11 +29,6 @@
     "name": "Guru Nanak College – Best College in Dehradun, Uttarakhand",
     "description": "Official website of Guru Nanak College, Dehradun. Apply for Pharmacy, Nursing, Paramedical, BCA, BBA, Agriculture, and more programs.",
     "publisher": { "@id": "https://gnc.edu.in/#organization" },
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": { "@type": "EntryPoint", "urlTemplate": "https://gnc.edu.in/search?q={search_term_string}" },
-      "query-input": "required name=search_term_string"
-    },
     "inLanguage": "en-IN"
   }
   </script>

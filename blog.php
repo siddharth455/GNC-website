@@ -5,17 +5,6 @@ $posts = [
  
  
   [
-    'id' => 1,
-    'title' => 'Top Paramedical Courses After 12th in India | GNC Dehradun',
-    'url' => 'top-paramedical-courses-after-12th-in-india-career-opportunities-and-scope-at-guru-nanak-college-dehradun',
-    'date' => '2025-08-20',
-    'excerpt' => 'The healthcare industry in India is growing rapidly, and with it, the demand for skilled paramedical professionals is at an all-time high.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['Paramedical'],
-    'image' => 'upload/blog/1.webp',
-    'featured' => false
-  ],
-  [
     'id' => 3,
     'title' => 'Top 5 BPT Colleges in Dehradun | GNC Ultimate Guide',
     'url' => 'top-5-bpt-colleges-in-dehradun-gnc-ultimate-guide',
@@ -108,7 +97,7 @@ nursing education in North India.',
   [
     'id' => 16,
     'title' => 'Best Hotel Management Colleges in Dehradun in 2026: Guru Nanak College',
-    'url' => 'best-hotel-management-colleges-in-dehradun-2026',
+    'url' => 'top-hotel-management-colleges-in-dehradun',
     'date' => '2026-02-16',
     'excerpt' => 'Dehradun has emerged as one of North India’s leading education hubs for hospitality and tourism studies',
     'author' => ['name' => 'GNC Dehradun'],
@@ -153,7 +142,7 @@ nursing education in North India.',
   [
     'id' => 21,
     'title' => 'Top Paramedical Courses After 12th in India (2026): Career Scope, Salary & Admission at GNC Dehradun',
-    'url' => 'top-paramedical-courses-after-12th-dehradun-2026',
+    'url' => 'top-paramedical-courses-after-12th-dehradun',
     'date' => '2026-03-30',
     'excerpt' => 'Explore the best paramedical courses after 12th in Dehradun for 2026. Get details on career scope, salary, and admission at Guru Nanak College.',
     'author' => ['name' => 'GNC Dehradun'],
@@ -163,20 +152,9 @@ nursing education in North India.',
   ],
 
    [
-    'id' => 22,
-    'title' => 'B.Sc Nursing vs GNM 2026 — Fees, Salary, Career Scope and Which is Better?',
-    'url' => 'bsc-nursing-vs-gnm-2026',
-    'date' => '2026-04-28',
-    'excerpt' => 'B.Sc Nursing vs GNM — complete 2026 comparison of fees, duration, salary, government jobs, international scope and career growth. INC approved nursing at GNC Dehradun. Admissions open.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['Nursing'],
-    'image' => 'upload/blog/bscnursing-vs-gnm.webp',
-    'featured' => false
-  ],
-   [
     'id' => 23,
     'title' => 'B.Tech Computer Science in Dehradun 2026 — Fees, Scope, Salary & Admission | GNC',
-    'url' => 'btech-cse-college-dehradun-2026',
+    'url' => 'btech-cse-college-dehradun',
     'date' => '2026-05-08',
     'excerpt' => 'Complete guide to B.Tech Computer Science in Dehradun 2026. Fees, eligibility, syllabus, career scope, salary and why GNC Dehradun is the best BTech CSE college.',
     'author' => ['name' => 'GNC Dehradun Academic Team'],
@@ -187,7 +165,7 @@ nursing education in North India.',
 [
     'id' => 24,
     'title' => 'Top 5 BBA Colleges in Dehradun 2026: Fees, Placements, Eligibility & Admission Guide',
-    'url' => 'top-5-bba-colleges-in-dehradun-2026',
+    'url' => 'top-5-bba-colleges-in-dehradun',
     'date' => '2026-05-08',
     'excerpt' => 'The top BBA colleges in Dehradun in 2026 include Guru Nanak College, Doon University, Graphic Era University, DIT University, and UPES Dehradun.',
     'author' => ['name' => 'GNC Dehradun Academic Team'],

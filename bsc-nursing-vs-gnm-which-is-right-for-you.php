@@ -621,13 +621,13 @@ loading="lazy" width="auto" height="auto">
 <div class="sc-meta">2026-05-15</div>
 </a>
 
-<a href="top-paramedical-courses-after-12th-dehradun-2026" class="suggest-card">
+<a href="top-paramedical-courses-after-12th-dehradun" class="suggest-card">
 <img src="upload/blog/para-blog-26.webp" alt="Paramedical Courses" class="sc-image" width="auto" height="auto">
 <div class="sc-title">Top Paramedical Courses After 12th in India (2026)</div>
 <div class="sc-meta">2026-03-30</div>
 </a>
 
-<a href="btech-cse-college-dehradun-2026" class="suggest-card">
+<a href="btech-cse-college-dehradun" class="suggest-card">
 <img src="upload/blog/btech-cse.webp" alt="B.Tech CSE Dehradun" class="sc-image" width="auto" height="auto">
 <div class="sc-title">B.Tech Computer Science in Dehradun 2026 — Fees, Salary &amp; Career Scope</div>
 <div class="sc-meta">2026-05-08</div>

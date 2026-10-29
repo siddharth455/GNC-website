@@ -42,19 +42,7 @@
                     "name": "B.Sc. Nursing",
                     "url": "https://www.gnc.edu.in/best-b-sc-nursing-colleges-in-dehradun",
                     "description": "B.Sc. Nursing offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Bachelor",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",
@@ -73,19 +61,7 @@
                     "name": "General Nursing & Midwifery (GNM)",
                     "url": "https://www.gnc.edu.in/best-gnm-college-in-dehradun.php",
                     "description": "General Nursing & Midwifery (GNM) offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Diploma",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",
@@ -104,19 +80,7 @@
                     "name": "Post Basic B.Sc. Nursing",
                     "url": "https://www.gnc.edu.in/post-basic-nursing.php",
                     "description": "Post Basic B.Sc. Nursing offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Bachelor",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",
@@ -563,11 +527,7 @@
             "@type": "Service",
             "serviceType": "B.Sc Nursing Program",
             "url": "https://gnc.edu.in/nursing-college-in-dehradun-uttarakhand",
-            "provider": {
-                "@type": "CollegeOrUniversity",
-                "name": "Guru Nanak College, Dehradun",
-                "url": "https://gnc.edu.in/"
-            },
+            "provider": { "@id": "https://gnc.edu.in/#organization" },
             "description": "Four-year B.Sc Nursing degree with clinical training, modern labs, and hospital placements.",
             "aggregateRating": {
                 "@type": "AggregateRating",

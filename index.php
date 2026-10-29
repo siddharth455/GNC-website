@@ -29,14 +29,6 @@
  "publisher": {
  "@id": "https://gnc.edu.in/#organization"
  },
- "potentialAction": {
- "@type": "SearchAction",
- "target": {
- "@type": "EntryPoint",
- "urlTemplate": "https://gnc.edu.in/search?q={search_term_string}"
- },
- "query-input": "required name=search_term_string"
- },
  "inLanguage": "en-IN"
 }
 </script>

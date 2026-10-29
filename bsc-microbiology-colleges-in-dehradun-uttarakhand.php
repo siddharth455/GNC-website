@@ -647,11 +647,7 @@
   "@type": "Course",
   "name": "Bachelor of Science in Microbiology (B.Sc Microbiology)",
   "description": "3-year undergraduate program in microbial genetics, immunology, industrial microbiology, virology, and pathogenic bacteriology at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P3Y",
@@ -694,6 +690,7 @@
             </div>
         </div>
     </section>
+    <?php gnc_breadcrumb(); ?>
     <section class="gnc-mb-recruiters">
         <div class="container">
             <div class="row">

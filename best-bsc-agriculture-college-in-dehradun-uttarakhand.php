@@ -38,19 +38,7 @@
                     "name": "B.Sc. Agriculture",
                     "url": "https://www.gnc.edu.in/agriculture-science.php",
                     "description": "B.Sc. Agriculture offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Bachelor",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",
@@ -69,19 +57,7 @@
                     "name": "B.Sc. Forestry",
                     "url": "https://www.gnc.edu.in/best-bsc-forestry-colleges-in-dehradun",
                     "description": "B.Sc. Forestry offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Bachelor",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",
@@ -100,19 +76,7 @@
                     "name": "M.Sc. Agronomy",
                     "url": "https://www.gnc.edu.in/best-msc-agronomy-colleges-in-dehradun",
                     "description": "M.Sc. Agronomy offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Master",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",
@@ -131,19 +95,7 @@
                     "name": "M.Sc. Horticulture",
                     "url": "https://www.gnc.edu.in/msc-horticulture.php",
                     "description": "M.Sc. Horticulture offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Master",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",

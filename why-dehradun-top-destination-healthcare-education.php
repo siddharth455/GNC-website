@@ -617,7 +617,7 @@ loading="lazy" width="auto" height="auto">
 <div class="sc-meta">2026-05-15</div>
 </a>
 
-<a href="btech-cse-college-dehradun-2026" class="suggest-card">
+<a href="btech-cse-college-dehradun" class="suggest-card">
 <img src="upload/blog/btech-cse.webp" alt="B.Tech CSE Dehradun" class="sc-image" width="auto" height="auto">
 <div class="sc-title">B.Tech Computer Science in Dehradun 2026 — Fees, Salary &amp; Career Scope</div>
 <div class="sc-meta">2026-05-08</div>

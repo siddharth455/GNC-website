@@ -481,11 +481,7 @@
   "@type": "Course",
   "name": "Bachelor of Operation Theatre Technology (BOTT)",
   "description": "3.5-year undergraduate paramedical program with hands-on clinical training in surgical instrumentation, anaesthesia support, and OT management at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P3Y6M",
@@ -584,6 +580,7 @@
                 </div>
             </div>
         </div>
+        <?php gnc_breadcrumb(); ?>
 
         <section class="content-zone">
             <div class="container">

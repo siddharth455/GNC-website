@@ -1175,11 +1175,7 @@
   "@type": "Course",
   "name": "Bachelor of Science in Geology (B.Sc Geology)",
   "description": "3-year undergraduate earth sciences program covering mineralogy, petrology, palaeontology, stratigraphy, and geological field mapping at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P3Y",
@@ -1228,6 +1224,7 @@
             </div>
         </div>
     </section>
+    <?php gnc_breadcrumb(); ?>
 
     <!-- 2. Recruiters Section -->
     <section class="gnc-mb-recruiters">

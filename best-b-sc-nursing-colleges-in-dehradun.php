@@ -29,11 +29,7 @@
       "@type": "Course",
       "name": "B.Sc Nursing",
       "description": "4-year undergraduate nursing degree approved by Indian Nursing Council (INC), affiliated with HNBGU. Covers clinical nursing, community health, obstetrics, paediatrics, and medical-surgical nursing with hospital rotations.",
-      "provider": {
-        "@type": "EducationalOrganization",
-        "name": "Guru Nanak College, Dehradun",
-        "url": "https://www.gnc.edu.in"
-      },
+      "provider": { "@id": "https://gnc.edu.in/#organization" },
       "url": "https://www.gnc.edu.in/best-b-sc-nursing-colleges-in-dehradun",
       "courseCode": "BSC-NURS",
       "educationalCredentialAwarded": "Bachelor of Science in Nursing (B.Sc Nursing)",
@@ -836,6 +832,7 @@ ul{list-style:none}
 </div>
   </div>
 </section>
+<?php gnc_breadcrumb(); ?>
 
 <!-- ══════════════ TICKER ══════════════ -->
 <div class="g-ticker">

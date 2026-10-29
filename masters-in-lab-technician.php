@@ -480,11 +480,7 @@
   "serviceType": "Masters in Medical Laboratory Technology (MMLT)",
   "name": "Masters in Lab Technician / Medical Laboratory Technology",
   "url": "https://gnc.edu.in/masters-in-lab-technician.php",
-  "provider": {
-    "@type": "CollegeOrUniversity",
-    "name": "Guru Nanak College, Dehradun",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "description": "The Masters in Medical Laboratory Technology (MMLT) program at Guru Nanak College, Dehradun offers advanced training in clinical diagnostics, hematology, microbiology, pathology testing, and laboratory management with hands-on experience and modern instrumentation.",
   "areaServed": {
     "@type": "State",
@@ -513,11 +509,7 @@
   "@type": "Course",
   "name": "Master of Medical Laboratory Technology (MMLT)",
   "description": "2-year postgraduate program providing advanced clinical laboratory expertise in molecular diagnostics, clinical immunology, and clinical microbiology at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P2Y",
@@ -618,6 +610,7 @@
                 </div>
             </div>
         </div>
+        <?php gnc_breadcrumb(); ?>
 
         <section class="content-zone">
             <div class="container">

@@ -37,19 +37,7 @@ Uttarakhand" />
                     "name": "Bachelor of Business Administration (BBA)",
                     "url": "https://www.gnc.edu.in/best-bba-college-in-dehradun.php",
                     "description": "Bachelor of Business Administration (BBA) offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Bachelor",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",

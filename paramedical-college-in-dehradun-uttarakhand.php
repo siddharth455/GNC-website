@@ -41,19 +41,7 @@
                     "name": "Bachelor of Medical Radio Diagnosis & Imaging Technology (BMRIT)",
                     "url": "https://www.gnc.edu.in/Best-BMRIT-bachelor-in-medical-radioimagingtechnology-college-in-dehradun.php",
                     "description": "Bachelor of Medical Radio Diagnosis & Imaging Technology (BMRIT) offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Bachelor",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",
@@ -72,19 +60,7 @@
                     "name": "Bachelor of Medical Laboratory Technology (BMLT)",
                     "url": "https://www.gnc.edu.in/best-bmlt-college-in-dehradun",
                     "description": "Bachelor of Medical Laboratory Technology (BMLT) offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Bachelor",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",
@@ -103,19 +79,7 @@
                     "name": "Bachelor of Physiotherapy (BPT)",
                     "url": "https://www.gnc.edu.in/best-bpt-college-in-dehradun-uttarakhand",
                     "description": "Bachelor of Physiotherapy (BPT) offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Bachelor",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",
@@ -134,19 +98,7 @@
                     "name": "Bachelor of Optometry",
                     "url": "https://www.gnc.edu.in/best-bsc-optometry-college-in-dehradun",
                     "description": "Bachelor of Optometry offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Bachelor",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",
@@ -165,19 +117,7 @@
                     "name": "Bachelor of Operation Theatre Technology (BOTT)",
                     "url": "https://www.gnc.edu.in/Best-operation-theatre-technology-colleges-indehradun.php",
                     "description": "Bachelor of Operation Theatre Technology (BOTT) offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Bachelor",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",
@@ -196,19 +136,7 @@
                     "name": "Master of Medical Laboratory Technology (MMLT)",
                     "url": "https://www.gnc.edu.in/masters-in-lab-technician.php",
                     "description": "Master of Medical Laboratory Technology (MMLT) offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Master",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",
@@ -227,19 +155,7 @@
                     "name": "Master of Physiotherapy (MPT)",
                     "url": "https://www.gnc.edu.in/best-mpt-master-of-physiotherapy-college",
                     "description": "Master of Physiotherapy (MPT) offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Master",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",

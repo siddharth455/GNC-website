@@ -343,11 +343,7 @@
   "@type": "Course",
   "name": "Bachelor of Science in Forestry (B.Sc Forestry)",
   "description": "4-year degree program in silviculture, forest management, wildlife conservation, ecology, and natural resource management at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P4Y",
@@ -388,6 +384,7 @@
         </div>
     </div>
 </section>
+<?php gnc_breadcrumb(); ?>
 
     <section class="gnc-agri-about-sec">
         <div class="container gnc-agri-px-188">

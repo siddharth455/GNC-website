@@ -478,11 +478,7 @@
   "serviceType": "Bachelor of Medical Laboratory Technology (BMLT)",
   "name": "BMLT Course in Dehradun",
   "url": "https://gnc.edu.in/best-bmlt-college-in-dehradun",
-  "provider": {
-    "@type": "CollegeOrUniversity",
-    "name": "Guru Nanak College, Dehradun",
-    "url": "https://www.gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "description": "Bachelor of Medical Laboratory Technology (BMLT) at Guru Nanak College, Dehradun equips students with core skills in clinical diagnostics, microbiology, hematology, and pathology through structured coursework and hands-on laboratory training.",
   "areaServed": {
     "@type": "State",
@@ -514,11 +510,7 @@
   "@type": "Course",
   "name": "Bachelor of Medical Laboratory Technology (BMLT)",
   "description": "3.5-year undergraduate paramedical degree program with clinical training in pathology, microbiology, clinical biochemistry, and haematology at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P3Y6M",
@@ -625,6 +617,7 @@
                 </div>
             </div>
         </div>
+        <?php gnc_breadcrumb(); ?>
 
         <section class="content-zone">
             <div class="container">

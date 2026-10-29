@@ -888,11 +888,7 @@
   "@type": "Course",
   "name": "General Nursing and Midwifery (GNM)",
   "description": "3-year diploma program in clinical nursing, patient care, community health, and midwifery approved by Indian Nursing Council (INC) at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P3Y",
@@ -939,6 +935,7 @@
     </div>
   </div>
 </section>
+<?php gnc_breadcrumb(); ?>
 
 <!-- TICKER -->
 <div class="ticker-wrap">

@@ -20,28 +20,6 @@
     <link href="new-assets/css/all-styles.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
     <meta name="theme-color" content="#ffffff">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [{
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://gnc.edu.in"
-      },{
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Programs",
-        "item": "https://gnc.edu.in/programs"
-      },{
-        "@type": "ListItem",
-        "position": 3,
-        "name": "BCA",
-        "item": "https://gnc.edu.in/best-college-for-bca-in-dehradun-uttarakhand"
-      }]
-    }
-    </script>
 
   
 
@@ -52,11 +30,7 @@
   "@type": "Course",
   "name": "Bachelor of Computer Applications (BCA)",
   "description": "3-year undergraduate degree program focusing on computer science, software development, cloud computing, and IT applications at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P3Y",
@@ -121,6 +95,7 @@
             </div>
         </div>
     </section>
+    <?php gnc_breadcrumb(); ?>
 
     <!-- Placed Alumni Section: Showcases successful alumni placements with companies and packages -->
     <!-- <section class="placed-sec">

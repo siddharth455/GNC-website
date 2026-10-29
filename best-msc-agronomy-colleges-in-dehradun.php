@@ -343,11 +343,7 @@
   "@type": "Course",
   "name": "Master of Science in Agronomy (M.Sc Agronomy)",
   "description": "2-year postgraduate program in crop production, weed management, soil fertility, seed technology, and sustainable farming systems at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P2Y",
@@ -388,6 +384,7 @@
         </div>
     </div>
 </section>
+<?php gnc_breadcrumb(); ?>
 
 
     <section class="gnc-agri-about-sec">

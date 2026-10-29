@@ -41,19 +41,7 @@
                     "name": "B.Tech Computer Science Engineering (CSE)",
                     "url": "https://www.gnc.edu.in/Best-College-for-BTech-Computer-Science-in-DehradunUttarakhand.php",
                     "description": "B.Tech Computer Science Engineering (CSE) offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Bachelor",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",
@@ -72,19 +60,7 @@
                     "name": "Bachelor of Computer Applications (BCA)",
                     "url": "https://www.gnc.edu.in/best-college-for-bca-in-dehradun-uttarakhand",
                     "description": "Bachelor of Computer Applications (BCA) offered by Guru Nanak College, Dehradun, Uttarakhand — affiliated with Hemwati Nandan Bahuguna Garhwal University (HNBGU) / Uttarakhand Technical University (UTU).",
-                    "provider": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Guru Nanak College",
-                        "url": "https://www.gnc.edu.in/",
-                        "address": {
-                            "@type": "PostalAddress",
-                            "streetAddress": "Jhajra, Dehradun",
-                            "addressLocality": "Dehradun",
-                            "addressRegion": "Uttarakhand",
-                            "postalCode": "248001",
-                            "addressCountry": "IN"
-                        }
-                    },
+                    "provider": { "@id": "https://gnc.edu.in/#organization" },
                     "educationalLevel": "Bachelor",
                     "hasCourseInstance": {
                         "@type": "CourseInstance",

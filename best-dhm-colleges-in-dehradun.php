@@ -30,11 +30,7 @@
   "@type": "Course",
   "name": "Diploma in Hotel Management (DHM)",
   "description": "1-year industry-oriented diploma program covering front office operations, food and beverage service, culinary arts, and housekeeping at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P1Y",
@@ -106,6 +102,7 @@
         
     </div>
 </section>
+<?php gnc_breadcrumb(); ?>
 
 
     <section class="gnc-bmrit-section py-5" style="background-color: #ffffff; color: var(--text-dark);">

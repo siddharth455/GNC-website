@@ -1109,6 +1109,7 @@
             </div>
         </div>
     </section>
+    <?php gnc_breadcrumb(); ?>
 
     <!-- ================= PARTNERSHIP ================= -->
     <section class="gl-section-padding gl-partner-section">

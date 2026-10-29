@@ -55,7 +55,7 @@ content="B.Tech Computer Science college Dehradun, BTech CSE Dehradun 2026, best
  "dateModified": "2026-05-08",
  "mainEntityOfPage": {
    "@type": "WebPage",
-   "@id": "https://gnc.edu.in/btech-cse-college-dehradun-2026/"
+   "@id": "https://gnc.edu.in/btech-cse-college-dehradun"
  }
 }
 </script>
@@ -82,7 +82,7 @@ content="B.Tech Computer Science college Dehradun, BTech CSE Dehradun 2026, best
      "@type": "ListItem",
      "position": 3,
      "name": "B.Tech Computer Science in Dehradun 2026",
-     "item": "https://gnc.edu.in/btech-cse-college-dehradun-2026/"
+     "item": "https://gnc.edu.in/btech-cse-college-dehradun"
    }
  ]
 }
@@ -926,7 +926,7 @@ loading="lazy" width="auto" height="auto">
 </article>
 
 <div class="post-nav">
-<a href="bsc-nursing-vs-gnm-2026" class="btn-ghost">Previous Post: B.Sc Nursing vs GNM</a>
+<a href="bsc-nursing-vs-gnm-which-is-right-for-you" class="btn-ghost">Previous Post: B.Sc Nursing vs GNM</a>
 <a href="blog" class="btn-ghost">Back to Blog</a>
 </div>
 
@@ -936,13 +936,13 @@ loading="lazy" width="auto" height="auto">
 <div class="suggested">
 <h3>Related Blogs</h3>
 
-<a href="bsc-nursing-vs-gnm-2026" class="suggest-card">
+<a href="bsc-nursing-vs-gnm-which-is-right-for-you" class="suggest-card">
 <img src="upload/blog/bscnursing-vs-gnm.webp" alt="B.Sc Nursing vs GNM" class="sc-image" width="auto" height="auto">
 <div class="sc-title">B.Sc Nursing vs GNM 2026 — Fees, Salary, Career Scope</div>
 <div class="sc-meta">2026-04-28</div>
 </a>
 
-<a href="top-paramedical-courses-after-12th-dehradun-2026" class="suggest-card">
+<a href="top-paramedical-courses-after-12th-dehradun" class="suggest-card">
 <img src="upload/blog/para-blog-26.webp" alt="Paramedical Courses" class="sc-image" width="auto" height="auto">
 <div class="sc-title">Top Paramedical Courses After 12th in India (2026)</div>
 <div class="sc-meta">2026-03-30</div>

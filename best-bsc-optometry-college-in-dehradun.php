@@ -485,11 +485,7 @@
   "@type": "Course",
   "name": "Bachelor of Optometry (B.Optom)",
   "description": "4-year professional degree program in vision care, ocular disease diagnosis, clinical optometry, and contact lens practice at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P4Y",
@@ -592,6 +588,7 @@
                 </div>
             </div>
         </div>
+        <?php gnc_breadcrumb(); ?>
 
         <section class="content-zone">
             <div class="container">

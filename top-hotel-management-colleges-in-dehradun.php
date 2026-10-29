@@ -4,30 +4,15 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Top Paramedical Courses After 12th in India – Career Opportunities & Scope at Guru Nanak College Dehradun</title>
-    <meta property="og:title" content="Top Paramedical Courses After 12th in India – Career Opportunities & Scope at Guru Nanak College Dehradun" />
-  <meta name="description" content="Explore top paramedical courses after 12th at Guru Nanak College Dehradun — eligibility, career opportunities, course duration and scope. BMLT, BMRIT, BPT, OTT, Optometry and more." />
+  <title>Best Hotel Management Colleges in Dehradun 2026 | Top HM Colleges | GNC</title>
+    <meta property="og:title" content="Best Hotel Management Colleges in Dehradun 2026 | Top HM Colleges | GNC" />
+  <meta name="description"
+    content="Discover the best hotel management colleges in Dehradun in 2026. Compare fees, eligibility, placements, and courses at top HM colleges including Guru Nanak College." />
+  <meta name="keywords" content="best hm colleges in dehradun, top hotel management colleges in dehradun, hotel management course in dehradun, diploma in hotel management dehradun" />
   <link rel="icon" type="image/webp" href="images/logog.webp">
+ 
 
-  <!-- JSON-LD for SEO -->
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": "Top Paramedical Courses After 12th in India – Career Opportunities & Scope at Guru Nanak College Dehradun",
-      "description": "Explore top paramedical courses after 12th at Guru Nanak College Dehradun — eligibility, career opportunities, course duration and scope.",
-      "author": {
-        "@type": "Organization",
-        "name": "GNC Dehradun"
-      },
-      "datePublished": "2025-08-20",
-      "image": "https://gnc.edu.in/upload/blog/1.webp",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://gnc.edu.in/top-paramedical-courses-after-12th-in-india-career-opportunities-and-scope-at-guru-nanak-college-dehradun"
-      }
-    }
-  </script>
+  
 
   <style>
     /* ---------- Responsive Single Post Styles (your original rules preserved) ---------- */
@@ -340,6 +325,31 @@
         top: 110px;
       }
     }
+
+    /* Custom Table Styling to match theme */
+    .post-body table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 0.95rem;
+    }
+
+    .post-body th,
+    .post-body td {
+      border: 1px solid #eee;
+      padding: 12px;
+      text-align: left;
+    }
+
+    .post-body th {
+      background-color: #f8fbff;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .post-body tr:nth-child(even) {
+      background-color: #fafbfc;
+    }
   </style>
     <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
@@ -349,14 +359,15 @@
   require "common/header.php";
   ?>
   <section class="pageBanner-inner" style="height: 650px !important;">
-    <div style="background-image: url('images/post.webp'); background-repeat: no-repeat; background-size: cover;height:600px">
+    <div
+      style="background-image: url('images/post.webp'); background-repeat: no-repeat; background-size: cover;height:600px">
       <div class="pageBanner-inner_in">
         <div class="container">
           <div class="align-items-center">
             <div class="pageBanner-inner__content inner-content head-sm text-md-start">
               <div class="upper-banner-content">
-                <h1 class="mb-1 mt-3 text-center">Top Paramedical Courses After 12th in India – Career Opportunities & Scope at Guru Nanak College Dehradun</h1>
-
+                <h1 class="mb-1 mt-3 text-center">Best Hotel Management Colleges in Dehradun in 2026 – Fees,
+                  Eligibility, Placements & Courses</h1>
               </div>
             </div>
           </div>
@@ -370,17 +381,19 @@
 
       <!-- Post column -->
       <main class="post-card" role="main" aria-labelledby="post-title">
-        <h2 id="post-title" style="margin:0 0 10px">Top Paramedical Courses After 12th in India – Career Opportunities & Scope at Guru Nanak College Dehradun</h2>
+        <h2 id="post-title" style="margin:0 0 10px">Best Hotel Management Colleges in Dehradun in 2026 – Fees,
+          Eligibility, Placements & Courses</h2>
 
         <div class="post-meta" aria-hidden="false">
-          <div><strong>GNC Dehradun</strong></div>
+          <div><strong>Guru Nanak College Dehradun</strong></div>
           <div>•</div>
-          <div>2025-08-20</div>
+          <div>2026-02-16</div>
           <div>•</div>
         </div>
 
         <!-- featured image -->
-        <img src="upload/blog/1.webp" alt="Paramedical Courses at GNC Dehradun" class="post-hero-img" loading="lazy" width="auto" height="auto">
+        <img src="upload/blog/hm-banner.webp" alt="best hotel management college in dehradun guru nanak college campus"
+          title="Guru Nanak College Dehradun Campus" class="post-hero-img" loading="lazy" width="auto" height="auto">
 
         <!-- Optional TOC (auto generated by JS if there are headings inside content) -->
         <div id="toc" class="toc" style="display:none"></div>
@@ -388,147 +401,321 @@
         <!-- Article content -->
         <article class="post-body" id="post-content">
 
-          <p>The healthcare industry in India is growing rapidly, and with it, the demand for skilled paramedical professionals is at an all-time high. If you are a student who has just completed Class 12th (Science – PCB/PCM) and wish to pursue a career in healthcare without going for MBBS or BDS, then paramedical courses are the perfect option.</p>
+          <p>Dehradun has emerged as one of North India’s leading education hubs for hospitality and tourism studies.
+            With rapid growth in hotels, airlines, cruise lines, and tourism companies, the demand for trained
+            professionals in the hospitality sector continues to rise.</p>
 
-          <h2>About Guru Nanak College (GNC)</h2>
-          <p>Guru Nanak College (GNC), one of the best paramedical colleges in Dehradun, offers a wide range of undergraduate, diploma, and postgraduate programs in paramedical sciences. With modern labs, hospital tie-ups, and expert faculty, the college ensures students get practical exposure and excellent placement opportunities in India and abroad.</p>
+          <p>Choosing the best hotel management college in Dehradun is essential for students seeking practical
+            training, strong placements, and industry exposure. This guide highlights the top hotel management colleges
+            in Dehradun in 2026, comparing fees, eligibility, placements, and career advantages.</p>
 
-          <h2>What is a Paramedical Course?</h2>
-          <p>Paramedical courses are career-oriented healthcare training programs that equip students with the skills required to assist doctors, surgeons, and nurses. Unlike traditional medical degrees, these courses are shorter in duration, more skill-focused, and lead directly to job-ready careers in hospitals, diagnostic centers, rehabilitation clinics, and emergency care.</p>
+          <p>If you are planning to build a career in hospitality, selecting the right institute can make a significant
+            difference in skill development and job opportunities.</p>
 
-          <h4>Key Roles of Paramedical Professionals</h4>
+          <hr>
+
+          <h2>Top Hotel Management Colleges in Dehradun – Quick List</h2>
+          <ol>
+            <li>Guru Nanak College, Dehradun</li>
+            <li>BFIT Group of Institutions</li>
+            <li>Dev Bhoomi Uttarakhand University</li>
+            <li>IHM Dehradun (Government Institute)</li>
+            <li>Uttaranchal University</li>
+          </ol>
+
+          <hr>
+
+          <h2>1. Guru Nanak College – Best Hotel Management College in Dehradun</h2>
+          <p><strong>Location:</strong> Race Course Road, Dehradun<br>
+            <strong>Affiliation:</strong> Sri Dev Suman Uttarakhand University
+          </p>
+
+          <h4>Courses Offered</h4>
           <ul>
-            <li>Conducting diagnostic tests (blood, X-ray, MRI, CT scan, ultrasound, etc.)</li>
-            <li>Assisting doctors during surgeries and medical procedures</li>
-            <li>Providing physiotherapy and rehabilitation to patients</li>
-            <li>Operating high-tech medical equipment</li>
-            <li>Offering emergency medical care in trauma cases</li>
+            <li>Diploma in Hotel Management (DHM)</li>
           </ul>
 
-          <h2>Why Choose Guru Nanak College (GNC), Dehradun for Paramedical Studies?</h2>
-          <p>Guru Nanak College is recognized as a leading paramedical college in Uttarakhand. The institute is known for:</p>
+          <h4>Eligibility</h4>
           <ul>
-            <li>Wide range of UG, Diploma &amp; PG programs in paramedical sciences</li>
-            <li>State-of-the-art laboratories &amp; hospital tie-ups for hands-on training</li>
-            <li>Experienced faculty from reputed healthcare backgrounds</li>
-            <li>Placement assistance in top hospitals, clinics, and diagnostic centers</li>
-            <li>Affordable fee structure with scholarships for meritorious students</li>
+            <li>10+2 pass from recognized board</li>
           </ul>
 
-          <h2>Eligibility Criteria for Paramedical Courses at GNC</h2>
-          <p>To pursue paramedical courses after 12th at Guru Nanak College, students must meet the following requirements:</p>
+          <h4>Annual Fees</h4>
           <ul>
-            <li><strong>Educational Qualification:</strong> Passed 10+2 with Physics, Chemistry, Biology (PCB) as main subjects. (Some diploma courses may accept PCM or non-science students.)</li>
-            <li><strong>Minimum Marks:</strong> At least 45–50% in 12th (varies by course).</li>
-            <li><strong>Age Limit:</strong> 17–25 years (for UG programs).</li>
+            <li>Approx. ₹70,000 per year</li>
           </ul>
 
-          <h2>Types of Paramedical Courses at GNC</h2>
-          <p>GNC Dehradun offers paramedical courses at different academic levels:</p>
+          <h4>Placement Highlights</h4>
           <ul>
-            <li>Certificate Courses – 6 months to 1 year (skill-focused)</li>
-            <li>Diploma Courses – 1 to 2 years (quick job entry)</li>
-            <li>Undergraduate (Bachelor’s Degrees) – 3 to 4 years (in-depth learning + career growth)</li>
-            <li>Postgraduate (Master’s Degrees) – 2 years (specialization and higher roles)</li>
+            <li>Strong placement assistance</li>
+            <li>Recruiters include hotels, airlines, restaurants, and hospitality companies</li>
           </ul>
 
-          <h2>Top Paramedical Courses After 12th at Guru Nanak College Dehradun</h2>
+          <hr>
 
-          <h3>1. Bachelor of Medical Laboratory Technology (BMLT)</h3>
-          <p><strong>Duration:</strong> 3 years<br>
-            <strong>Eligibility:</strong> 12th with PCB, minimum 45%<br>
-            <strong>Career Opportunities:</strong> Medical Lab Technician, Pathologist Assistant, Research Lab Technologist
-          </p>
-          <p><em>Scope:</em> With the rising demand for diagnostic tests and lab services, BMLT graduates enjoy strong career prospects in hospitals, labs, and research institutions.</p>
+          <h2>Why Guru Nanak College is Among the Top HM Colleges in Dehradun</h2>
+          <p>Guru Nanak College is widely recognized as one of the best HM colleges in Dehradun due to its practical
+            learning approach and affordable fee structure.</p>
 
-          <h3>2. Bachelor of Radiology and Imaging Technology (BMRIT)</h3>
-          <p><strong>Duration:</strong> 3 years<br>
-            <strong>Eligibility:</strong> 12th PCB with at least 50%<br>
-            <strong>Career Opportunities:</strong> Radiographer, CT Scan/MRI Specialist, X-Ray Technician
-          </p>
-          <p><em>Scope:</em> Radiology professionals are crucial for diagnosing diseases. GNC provides modern X-ray and imaging labs for practical training.</p>
-
-          <h3>3. Bachelor of Operation Theatre Technology (OTT / BOTT)</h3>
-          <p><strong>Duration:</strong> 3 years<br>
-            <strong>Eligibility:</strong> 12th PCB<br>
-            <strong>Career Opportunities:</strong> OT Technician, Surgical Assistant, Anesthesia Support Staff
-          </p>
-          <p><em>Scope:</em> Every hospital requires OT professionals for surgeries, making this a recession-proof career.</p>
-
-          <h3>4. Bachelor of Physiotherapy (BPT)</h3>
-          <p><strong>Duration:</strong> 4.5 years (including internship)<br>
-            <strong>Eligibility:</strong> 12th PCB with 50%<br>
-            <strong>Career Opportunities:</strong> Physiotherapist in hospitals, rehabilitation centers, sports teams, or private practice
-          </p>
-          <p><em>Scope:</em> With increasing cases of orthopedic issues, lifestyle diseases, and sports injuries, physiotherapy is among the fastest-growing healthcare professions.</p>
-
-          <h3>5. Bachelor of Optometry (B.Optom)</h3>
-          <p><strong>Duration:</strong> 4 years<br>
-            <strong>Career Opportunities:</strong> Optometrist in eye hospitals, optical clinics, or private practice
-          </p>
-          <p><em>Scope:</em> Growing screen time and vision issues are creating a huge demand for optometry professionals.</p>
-
-          <h3>6. Diploma in Dialysis Technology</h3>
-          <p><strong>Duration:</strong> 2 years<br>
-            <strong>Career Opportunities:</strong> Dialysis Technician in hospitals and kidney care units
-          </p>
-          <p><em>Scope:</em> With kidney-related diseases increasing, dialysis experts are highly sought-after in India and abroad.</p>
-
-          <h3>7. B.Sc. in Anesthesia Technology</h3>
-          <p><strong>Duration:</strong> 3 years<br>
-            <strong>Career Opportunities:</strong> Anesthesia Technician, Surgical Support Staff
-          </p>
-          <p><em>Scope:</em> No surgery can be performed without anesthesia support, making this a high-demand career option.</p>
-
-          <h3>8. Postgraduate Courses at GNC</h3>
-          <p><strong>Master of Physiotherapy (MPT)</strong> – 2 years specialization for advanced physiotherapy practice<br>
-            <strong>Master of Medical Laboratory Technology (MMLT)</strong> – 2 years specialization for advanced diagnostics
-          </p>
-
-          <h2>Career Opportunities in Paramedical Sciences</h2>
-          <p><strong>Job Sectors:</strong> Government & Private Hospitals, Diagnostic Labs and Imaging Centers, Rehabilitation Clinics, NGOs and Emergency Medical Services, Research Laboratories</p>
-          <p><strong>Popular Job Roles:</strong> Lab Technician, Radiology Technologist, OT Technician, Physiotherapist, Optometrist, Dialysis Technician</p>
-
-          <h4>Salary Range</h4>
-          <p><strong>Freshers:</strong> ₹2.5 – ₹5 LPA<br>
-            <strong>Experienced Professionals:</strong> ₹8 – ₹12 LPA<br>
-            <strong>International Opportunities:</strong> Significantly higher (₹20+ LPA in USA, UK, Canada, Australia, Germany)
-          </p>
-
-          <h2>Future Scope of Paramedical Careers</h2>
+          <p>Key advantages include:</p>
           <ul>
-            <li>AI and Robotics in diagnostics</li>
-            <li>Telemedicine and Remote Patient Care</li>
-            <li>Specialization Demand – Physiotherapy, Optometry, Dialysis Technology</li>
-            <li>Global Shortage of Healthcare Workers – huge international career prospects</li>
+            <li>Modern hospitality labs and training kitchens</li>
+            <li>Hands-on food production training</li>
+            <li>Internship opportunities in hotels</li>
+            <li>Personality and communication skill development</li>
+            <li>Industry-oriented curriculum</li>
           </ul>
 
-          <h2>Conclusion</h2>
-          <p>Choosing a paramedical course after 12th at Guru Nanak College, Dehradun is one of the best decisions for students passionate about healthcare. With its modern infrastructure, practical training, and placement assistance, GNC stands out as one of the best paramedical colleges in Dehradun, Uttarakhand.</p>
-          <p>If you want a career that is recession-proof, globally in demand, and personally rewarding, paramedical sciences are the right path for you.</p>
+          <p>Students receive training in hotel operations, front office management, housekeeping, and food & beverage
+            service, preparing them for real-world hospitality careers.</p>
+
+          <p>👉 Explore course details:<br>
+            <a href="https://gnc.edu.in/best-dhm-colleges-in-dehradun"
+              style="color: #0066cc;">https://gnc.edu.in/best-dhm-colleges-in-dehradun</a>
+          </p>
+
+          <p>👉 Learn why it is the top choice:<br>
+            <a href="https://gnc.edu.in/best-hotel-management-college-in-dehradun"
+              style="color: #0066cc;">https://gnc.edu.in/best-hotel-management-college-in-dehradun</a>
+          </p>
+
+          <hr>
+
+          <h2>2. BFIT Group of Institutions – Popular HM College in Dehradun</h2>
+          <p><strong>Location:</strong> Sudhowala, Dehradun</p>
+
+          <h4>Courses Offered</h4>
+          <ul>
+            <li>Bachelor of Hotel Management</li>
+            <li>Diploma Programs</li>
+          </ul>
+
+          <h4>Eligibility</h4>
+          <ul>
+            <li>10+2 pass</li>
+          </ul>
+
+          <h4>Annual Fees</h4>
+          <ul>
+            <li>₹70,000 – ₹90,000</li>
+          </ul>
+
+          <h4>Placement Highlights</h4>
+          <ul>
+            <li>Average package around ₹3 LPA</li>
+          </ul>
+
+          <p>BFIT is known for its large campus infrastructure and hospitality training facilities.</p>
+
+          <hr>
+
+          <h2>3. Dev Bhoomi Uttarakhand University – Leading Hospitality University</h2>
+          <p><strong>Location:</strong> Manduwala, Dehradun</p>
+
+          <h4>Courses Offered</h4>
+          <ul>
+            <li>Bachelor of Hotel Management</li>
+            <li>Hospitality Diploma</li>
+          </ul>
+
+          <h4>Eligibility</h4>
+          <ul>
+            <li>10+2 pass</li>
+          </ul>
+
+          <h4>Annual Fees</h4>
+          <ul>
+            <li>₹1 – ₹1.2 Lakhs</li>
+          </ul>
+
+          <h4>Placement Highlights</h4>
+          <ul>
+            <li>Average package ₹3.5 LPA</li>
+          </ul>
+
+          <p>The university offers modern infrastructure, industry exposure, and corporate partnerships.</p>
+
+          <hr>
+
+          <h2>4. IHM Dehradun – Government Hotel Management Institute</h2>
+          <p><strong>Location:</strong> Rajpur Road, Dehradun<br>
+            <strong>Affiliation:</strong> NCHMCT
+          </p>
+
+          <h4>Courses Offered</h4>
+          <ul>
+            <li>B.Sc. in Hospitality & Hotel Administration</li>
+          </ul>
+
+          <h4>Eligibility</h4>
+          <ul>
+            <li>10+2 with English subject</li>
+          </ul>
+
+          <h4>Entrance Exam</h4>
+          <ul>
+            <li>NCHM JEE</li>
+          </ul>
+
+          <h4>Annual Fees</h4>
+          <ul>
+            <li>₹1 – ₹1.3 Lakhs</li>
+          </ul>
+
+          <h4>Placement Highlights</h4>
+          <ul>
+            <li>Average package ₹4–5 LPA</li>
+            <li>Recruiters include Taj, ITC, Oberoi, and Marriott</li>
+          </ul>
+
+          <p>IHM Dehradun is one of the most prestigious government hotel management colleges in Dehradun, known for its
+            national reputation and strong placement record.</p>
+
+          <hr>
+
+          <h2>5. Uttaranchal University – Top Private HM University</h2>
+          <p><strong>Location:</strong> Premnagar, Dehradun</p>
+
+          <h4>Courses Offered</h4>
+          <ul>
+            <li>Bachelor of Hotel Management</li>
+            <li>Hospitality Certifications</li>
+          </ul>
+
+          <h4>Eligibility</h4>
+          <ul>
+            <li>10+2 pass</li>
+          </ul>
+
+          <h4>Annual Fees</h4>
+          <ul>
+            <li>₹1.2 – ₹1.5 Lakhs</li>
+          </ul>
+
+          <h4>Placement Highlights</h4>
+          <ul>
+            <li>Average package ₹4 LPA</li>
+          </ul>
+
+          <p>The university provides strong corporate exposure and modern training infrastructure.</p>
+
+          <hr>
+
+          <h2>Best Hotel Management Colleges in Dehradun – Comparison Table</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>College</th>
+                <th>Annual Fees</th>
+                <th>Eligibility</th>
+                <th>Avg Placement</th>
+                <th>Key Advantage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Guru Nanak College</td>
+                <td>₹70,000</td>
+                <td>10+2</td>
+                <td>₹3 LPA</td>
+                <td>Affordable & Practical Training</td>
+              </tr>
+              <tr>
+                <td>BFIT</td>
+                <td>₹80,000</td>
+                <td>10+2</td>
+                <td>₹3 LPA</td>
+                <td>Large Campus</td>
+              </tr>
+              <tr>
+                <td>Dev Bhoomi University</td>
+                <td>₹1.1 Lakhs</td>
+                <td>10+2</td>
+                <td>₹3.5 LPA</td>
+                <td>Modern Infrastructure</td>
+              </tr>
+              <tr>
+                <td>IHM Dehradun</td>
+                <td>₹1.2 Lakhs</td>
+                <td>Entrance Required</td>
+                <td>₹4.5 LPA</td>
+                <td>Government Institute</td>
+              </tr>
+              <tr>
+                <td>Uttaranchal University</td>
+                <td>₹1.4 Lakhs</td>
+                <td>10+2</td>
+                <td>₹4 LPA</td>
+                <td>Corporate Exposure</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <hr>
+
+          <h2>How to Choose the Best HM College in Dehradun</h2>
+          <p>When selecting among the top HM colleges in Dehradun, students should consider:</p>
+          <ul>
+            <li>Practical training facilities</li>
+            <li>Internship opportunities</li>
+            <li>Placement support</li>
+            <li>Course fees and ROI</li>
+            <li>Industry exposure</li>
+          </ul>
+
+          <hr>
+
+          <h2>Career Opportunities After Hotel Management</h2>
+          <p>Students graduating from hotel management colleges can pursue careers in:</p>
+          <ul>
+            <li>Hotels and Resorts</li>
+            <li>Airlines and Aviation Hospitality</li>
+            <li>Cruise Lines</li>
+            <li>Event Management Companies</li>
+            <li>Tourism Industry</li>
+            <li>Restaurant Businesses</li>
+          </ul>
+
+          <p>Common job roles include Hotel Manager, Chef, Front Office Executive, F&B Manager, and Hospitality
+            Supervisor.</p>
+
+          <hr>
 
           <h2>FAQs</h2>
 
-          <h4>Q1. Which is the best paramedical course at GNC Dehradun?</h4>
-          <p>The most popular are BMLT, BPT, and BMRIT due to strong placement opportunities.</p>
+          <h4>Q1. Which is the best hotel management college in Dehradun?</h4>
+          <p>Guru Nanak College is considered one of the best hotel management colleges due to its affordable fees,
+            practical training, and placement support.</p>
 
-          <h4>Q2. Can I pursue a paramedical course without Biology?</h4>
-          <p>Some diploma courses allow non-biology students, but for degree programs at GNC, PCB is mandatory.</p>
+          <h4>Q2. What is the eligibility for hotel management courses in Dehradun?</h4>
+          <p>Most colleges require 10+2 qualification, while IHM Dehradun requires clearing the NCHM JEE entrance exam.
+          </p>
 
-          <h4>Q3. What are the placement opportunities?</h4>
-          <p>GNC provides placement assistance in reputed hospitals, diagnostic labs, rehabilitation centers, and international healthcare institutions.</p>
+          <h4>Q3. What is the average fee for HM colleges in Dehradun?</h4>
+          <p>Fees typically range between ₹60,000 to ₹1.5 lakhs per year depending on the institute.</p>
 
-          <h4>Q4. Which paramedical course has the highest salary?</h4>
-          <p>BPT, BMLT, and BMRIT are among the highest-paying programs.</p>
+          <h4>Q4. What are career options after hotel management?</h4>
+          <p>Students can work in hotels, airlines, cruise lines, tourism companies, and event management firms.</p>
 
-          <h4>Q5. Is GNC Dehradun good for paramedical education?</h4>
-          <p>Yes, GNC is ranked among the best paramedical colleges in Dehradun with a strong focus on practical training, affordability, and placements.</p>
+          <hr>
+
+          <h2>Conclusion</h2>
+          <p>Dehradun offers excellent hospitality education options ranging from government institutes to private
+            colleges.</p>
+
+          <p>Among all choices, Guru Nanak College stands out as one of the best hotel management colleges in Dehradun
+            due to its affordable fees, strong practical training, and industry-ready curriculum.</p>
+
+          <p>Students seeking skill-based hospitality education with strong placement opportunities should consider Guru
+            Nanak College as a top choice.</p>
 
         </article>
 
+        <hr>
+
         <div class="post-nav" aria-label="Post navigation">
-          <a href="/post/previous-post-slug/" class="btn-ghost" aria-label="Previous post">← Previous</a>
-          <a href="/post/next-post-slug/" class="btn-ghost" aria-label="Next post">Next →</a>
+          <a href="#" class="btn-ghost" aria-label="Previous post">← Previous</a>
+          <a href="#" class="btn-ghost" aria-label="Next post">Next →</a>
         </div>
 
         <div style="text-align:center;margin-top:18px">
@@ -541,24 +728,23 @@
         <div class="suggested" aria-labelledby="you-may-like">
           <h3 id="you-may-like">You May Also Like</h3>
 
-          <!-- Each suggested post is an individual card: image first, then title, then author/date -->
           <a class="suggest-card" href="best-college-for-bca-in-dehradun-uttarakhand">
-            <img class="sc-image" src="upload/blog/2.webp" alt="Designing Modern Static Blog Pages" width="auto" height="auto">
+            <img class="sc-image" src="upload/blog/2.webp" alt="Top 5 BCA Colleges" width="auto" height="auto">
             <div class="sc-title">Top 5 BCA Colleges in Dehradun 2025 | Course and Fees Guide</div>
             <div class="sc-meta">GNC Dehradun • 2025-07-21</div>
           </a>
           <a class="suggest-card" href="top-5-bpt-colleges-in-dehradun-gnc-ultimate-guide">
-            <img class="sc-image" src="upload/blog/3.webp" alt="BMLT at GNC" width="auto" height="auto">
+            <img class="sc-image" src="upload/blog/3.webp" alt="Top 5 BPT Colleges" width="auto" height="auto">
             <div class="sc-title">Top 5 BPT Colleges in Dehradun 2025 | Course and Fees Guide</div>
             <div class="sc-meta">GNC Dehradun• 2025-06-30</div>
           </a>
           <a class="suggest-card" href="top-5-nursing-colleges-in-dehradun">
-            <img class="sc-image" src="upload/blog/4.webp" alt="BMLT at GNC" width="auto" height="auto">
+            <img class="sc-image" src="upload/blog/4.webp" alt="Top 5 Nursing Colleges" width="auto" height="auto">
             <div class="sc-title">Top 5 Nursing Colleges in Dehradun 2025 | Course and Fees Guide</div>
             <div class="sc-meta">GNC Dehradun• 2025-06-27</div>
-          </a>  
-          <a class="suggest-card" href="top-5-bba-colleges-in-dehradun-2026">
-            <img class="sc-image" src="upload/blog/5.webp" alt="BMLT at GNC" width="auto" height="auto">
+          </a>
+          <a class="suggest-card" href="top-5-bba-colleges-in-dehradun">
+            <img class="sc-image" src="upload/blog/5.webp" alt="Top 5 BBA Colleges" width="auto" height="auto">
             <div class="sc-title">Top 5 BBA Colleges in Dehradun 2025 | Course and Fees Guide</div>
             <div class="sc-meta">GNC Dehradun• 2025-06-21</div>
           </a>
@@ -569,7 +755,7 @@
 
   <!-- TOC generation + header-aware scrolling -->
   <script>
-    (function() {
+    (function () {
       const content = document.getElementById('post-content');
       const toc = document.getElementById('toc');
       if (!content || !toc) return;
@@ -619,7 +805,7 @@
         link.href = '#' + h.id;
         link.className = 'toc-link';
         link.textContent = h.textContent;
-        link.addEventListener('click', function(e) {
+        link.addEventListener('click', function (e) {
           e.preventDefault();
           const headerH = getHeaderHeight();
           const target = document.getElementById(h.id);
@@ -669,7 +855,7 @@
 
       function throttle(fn, wait) {
         let last = 0;
-        return function() {
+        return function () {
           const now = Date.now();
           if (now - last >= wait) {
             last = now;

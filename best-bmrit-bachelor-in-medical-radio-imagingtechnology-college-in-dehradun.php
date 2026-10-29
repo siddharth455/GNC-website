@@ -31,11 +31,7 @@
             "serviceType": "Bachelor of Medical Radio Imaging Technology (BMRIT)",
             "name": "BMRIT Course in Dehradun",
             "url": "https://gnc.edu.in/best-bmrit-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun",
-            "provider": {
-                "@type": "CollegeOrUniversity",
-                "name": "Guru Nanak College, Dehradun",
-                "url": "https://gnc.edu.in/"
-            },
+            "provider": { "@id": "https://gnc.edu.in/#organization" },
             "description": "Bachelor of Medical Radio Imaging Technology (BMRIT) program at Guru Nanak College, Dehradun focuses on diagnostic imaging, radiography, CT, MRI fundamentals, and hands-on clinical training through modern labs and hospital exposure.",
             "areaServed": {
                 "@type": "State",
@@ -66,11 +62,7 @@
   "@type": "Course",
   "name": "B.Sc Medical Radio Diagnosis and Imaging Technology (BMRIT)",
   "description": "3.5-year paramedical degree program with comprehensive training in X-ray, MRI, CT scan, ultrasound, and nuclear medicine at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P3Y6M",
@@ -399,6 +391,7 @@
                 </div>
             </div>
         </div>
+        <?php gnc_breadcrumb(); ?>
 
         <section class="content-zone">
             <div class="container">

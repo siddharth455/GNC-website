@@ -1187,11 +1187,7 @@
   "@type": "Course",
   "name": "Master of Science in Microbiology (M.Sc Microbiology)",
   "description": "2-year postgraduate program in advanced molecular biology, microbial biotechnology, medical microbiology, and immunology at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P2Y",
@@ -1238,6 +1234,7 @@
             </div>
         </div>
     </section>
+    <?php gnc_breadcrumb(); ?>
 
     <!-- 2. Recruiters Section -->
     <section class="gnc-mb-recruiters">

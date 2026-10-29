@@ -1174,11 +1174,7 @@
   "@type": "Course",
   "name": "Bachelor of Science in PCM (Physics, Chemistry, Mathematics)",
   "description": "3-year undergraduate science degree covering classical physics, organic/inorganic chemistry, and advanced mathematics at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P3Y",
@@ -1225,6 +1221,7 @@
             </div>
         </div>
     </section>
+    <?php gnc_breadcrumb(); ?>
 
     <!-- 2. Recruiters Section -->
     <section class="gnc-mb-recruiters">

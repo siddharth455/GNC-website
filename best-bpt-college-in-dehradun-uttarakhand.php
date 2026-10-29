@@ -479,11 +479,7 @@
  "@type": "Course",
  "name": "Bachelor of Physiotherapy (BPT)",
  "description": "The Bachelor of Physiotherapy (BPT) program at Guru Nanak College, Dehradun, is a 4-year degree with clinical training. Recognized as one of the best BPT colleges in Uttarakhand.",
- "provider": {
- "@type": "CollegeOrUniversity",
- "name": "Guru Nanak College, Dehradun",
- "url": "https://gnc.edu.in"
- }
+ "provider": { "@id": "https://gnc.edu.in/#organization" }
 }
 </script>
     <link rel="stylesheet" href="css/programs.css"/>
@@ -594,6 +590,7 @@
                 </div>
             </div>
         </div>
+        <?php gnc_breadcrumb(); ?>
 
         <section class="content-zone">
             <div class="container">

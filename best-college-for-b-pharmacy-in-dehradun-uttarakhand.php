@@ -22,11 +22,7 @@
       "@type": "Course",
       "name": "Bachelor of Pharmacy (B.Pharm)",
       "description": "A 4-year undergraduate degree in pharmaceutical sciences, focusing on drug development and healthcare.",
-      "provider": {
-        "@type": "EducationalOrganization",
-        "name": "Guru Nanak College",
-        "url": "https://gnc.edu.in/"
-      },
+      "provider": { "@id": "https://gnc.edu.in/#organization" },
       "hasCourseInstance": {
         "@type": "CourseInstance",
         "duration": "P4Y",
@@ -1215,6 +1211,7 @@
             </div>
         </div>
     </section>
+    <?php gnc_breadcrumb(); ?>
 
     <!-- MARQUEE -->
     <div class="marquee-section">

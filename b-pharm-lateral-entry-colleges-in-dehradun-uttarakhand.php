@@ -1171,11 +1171,7 @@
   "@type": "Course",
   "name": "Bachelor of Pharmacy (B.Pharm Lateral Entry)",
   "description": "3-year direct second-year entry pharmacy program for D.Pharm holders, approved by Pharmacy Council of India (PCI) at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P3Y",
@@ -1219,6 +1215,7 @@
             </div>
         </div>
     </section>
+    <?php gnc_breadcrumb(); ?>
 
     <!-- MARQUEE -->
     <div class="marquee-section">

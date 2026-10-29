@@ -52,7 +52,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="middle-right">
         <ul class="top-links">
           <li><a href="https://student.gncdehradun.com/" target="_blank" rel="noopener noreferrer">Student ERP Login</a></li>
-          <li><a href="https://staff.gncdehradun.com/" target="_blank" rel="noopener noreferrer">Staff ERP Login</a></li>
+          <li><a href="https://staff.gncdehradun.com/AccSoft_GNC" target="_blank" rel="noopener noreferrer">Staff ERP Login</a></li>
           <li><a href="library">Library</a></li>
           <li><a href="careers">Careers</a></li>
           <li><a href="alumni">Alumni</a></li>
@@ -117,7 +117,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <p>Human Dignity</p>
                 </div>
                 <div>
-                  <i class="fa-solid fa-heart"></i>
+                  <i class="fa-solid fa-heart"></i>  
                   <p>Empathy</p>
                 </div>
                 <div>

@@ -1176,11 +1176,7 @@
   "@type": "Course",
   "name": "Bachelor of Science in CBZ (Chemistry, Botany, Zoology)",
   "description": "3-year undergraduate biological science program covering plant physiology, animal taxonomy, cell biology, and environmental chemistry at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P3Y",
@@ -1229,6 +1225,7 @@
             </div>
         </div>
     </section>
+    <?php gnc_breadcrumb(); ?>
 
     <!-- 2. Recruiters Section -->
     <section class="gnc-mb-recruiters">

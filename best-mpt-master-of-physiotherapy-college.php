@@ -481,11 +481,7 @@
   "@type": "Course",
   "name": "Master of Physiotherapy (MPT)",
   "description": "2-year master degree program in advanced physical therapy, orthopaedics, neurology, and musculoskeletal rehabilitation at Guru Nanak College, Dehradun.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "name": "Guru Nanak College",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "duration": "P2Y",
@@ -613,6 +609,7 @@ well-being</p>
                 </div>
             </div>
         </div>
+        <?php gnc_breadcrumb(); ?>
 
         <section class="content-zone">
             <div class="container">

@@ -43,7 +43,7 @@
   },
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://gnc.edu.in/top-5-bba-colleges-in-dehradun-2026"
+    "@id": "https://gnc.edu.in/top-5-bba-colleges-in-dehradun"
   }
 }
 </script>
