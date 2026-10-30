@@ -166,7 +166,7 @@
         <p>For prospective students aiming for a career in agriculture, GNC offers a curriculum, infrastructure and support network designed to build skilled, confident agricultural professionals.</p>
 
         <p><strong>📞 For admissions or inquiries:</strong> <a href="tel:7300900900">7300900900</a></p>
-        <p><strong>🌐 Visit:</strong> <a href="https://www.gnc.edu.in" target="_blank" rel="noopener">https://www.gnc.edu.in</a></p>
+        <p><strong>🌐 Visit:</strong> <a href="/">https://gnc.edu.in</a></p>
       </article>
 
       <div class="post-nav" aria-label="Post navigation">
@@ -183,26 +183,7 @@
     <aside>
       <div class="suggested" aria-labelledby="you-may-like">
         <h3 id="you-may-like">You May Also Like</h3>
-          <a class="suggest-card" href="best-college-for-bca-in-dehradun-uttarakhand">
-            <img class="sc-image" src="upload/blog/2.webp" alt="Designing Modern Static Blog Pages" width="auto" height="auto">
-            <div class="sc-title">Top 5 BCA Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun • 2025-07-21</div>
-          </a>
-          <a class="suggest-card" href="top-5-bpt-colleges-in-dehradun-gnc-ultimate-guide">
-            <img class="sc-image" src="upload/blog/3.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top 5 BPT Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun• 2025-06-30</div>
-          </a>
-          <a class="suggest-card" href="top-5-nursing-colleges-in-dehradun">
-            <img class="sc-image" src="upload/blog/4.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top 5 Nursing Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun• 2025-06-27</div>
-          </a>
-          <a class="suggest-card" href="top-5-bba-colleges-in-dehradun">
-            <img class="sc-image" src="upload/blog/5.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top 5 BBA Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun• 2025-06-21</div>
-          </a>
+          <?php require_once __DIR__ . '/common/related-posts.php'; gnc_related_posts(); ?>
       </div>
     </aside>
   </div>

@@ -6,14 +6,14 @@
     <title>B.Tech CSE Admission 2027 in Dehradun | Guru Nanak College</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Apply for B.Tech Computer Science Engineering Admission 2026 at Guru Nanak College Dehradun. AI, Data Science, placements and career support">
+        content="Apply for B.Tech Computer Science Engineering Admission 2027 at Guru Nanak College Dehradun. AI, Data Science, placements and career support">
     <meta property="og:locale" content="en_US" />
     <meta name="keywords"
-        content="B.Tech CSE Admission 2026, B.Tech Computer Science Engineering Dehradun, Best BTech College in Dehradun, B.Tech CSE Guru Nanak College, engineering placements Dehradun" />
+        content="B.Tech CSE Admission 2027, B.Tech Computer Science Engineering Dehradun, Best BTech College in Dehradun, B.Tech CSE Guru Nanak College, engineering placements Dehradun" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="B.Tech CSE Admission 2027 in Dehradun | Guru Nanak College" />
     <meta property="og:description"
-        content="Apply for B.Tech Computer Science Engineering Admission 2026 at Guru Nanak College Dehradun. AI, Data Science, placements and career support" />
+        content="Apply for B.Tech Computer Science Engineering Admission 2027 at Guru Nanak College Dehradun. AI, Data Science, placements and career support" />
     <meta property="og:site_name" content="Guru Nanak College,Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -590,7 +590,7 @@
 
                     <h2 class="fw-light">Guru Nanak College</h2>
                     <p class="mt-4 mb-0 fw-bold">(School of Engineering & Technology)</p>
-                    <h1>B.Tech Computer Science Engineering (CSE) – Admission 2026</h1>
+                    <h1>B.Tech Computer Science Engineering (CSE) – Admission 2027</h1>
                     <div class="mt-4 d-flex gap-2">
                         <a href="https://application.gnc.edu.in/" target="_blank"> <button
                                 class="btn px-4 py-2 fw-bold text-white" style="background: var(--gnc-orange);">APPLY
@@ -614,7 +614,7 @@
             </div>
         </div>
     </section>
-    <?php gnc_breadcrumb(); ?>
+    <?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
 
     <!-- GNC BBA ABOUT & CONTENT SECTION -->
     <section class="gnc-bba-abt">

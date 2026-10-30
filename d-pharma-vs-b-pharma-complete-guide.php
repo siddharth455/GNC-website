@@ -602,36 +602,7 @@ loading="lazy" width="auto" height="auto">
 <aside>
 <div class="suggested">
 <h3>Related Blogs</h3>
-
-<a href="bmlt-vs-bmrit-which-paramedical-course-is-better" class="suggest-card">
-<img src="upload/blog/bmlt-vs-bmrit.jpg" alt="BMLT vs BMRIT" class="sc-image" width="auto" height="auto">
-<div class="sc-title">BMLT vs BMRIT — Which Paramedical Course is Better in 2026?</div>
-<div class="sc-meta">2026-05-15</div>
-</a>
-
-<a href="bsc-nursing-vs-gnm-which-is-right-for-you" class="suggest-card">
-<img src="upload/blog/bscnursing-vs-gnm.webp" alt="B.Sc Nursing vs GNM" class="sc-image" width="auto" height="auto">
-<div class="sc-title">B.Sc Nursing vs GNM 2026 — Fees, Salary, Career Scope</div>
-<div class="sc-meta">2026-04-28</div>
-</a>
-
-<a href="top-paramedical-courses-after-12th-dehradun" class="suggest-card">
-<img src="upload/blog/para-blog-26.webp" alt="Paramedical Courses" class="sc-image" width="auto" height="auto">
-<div class="sc-title">Top Paramedical Courses After 12th in India (2026)</div>
-<div class="sc-meta">2026-03-30</div>
-</a>
-
-<a href="btech-cse-college-dehradun" class="suggest-card">
-<img src="upload/blog/btech-cse.webp" alt="B.Tech CSE Dehradun" class="sc-image" width="auto" height="auto">
-<div class="sc-title">B.Tech Computer Science in Dehradun 2026 — Fees, Salary &amp; Career Scope</div>
-<div class="sc-meta">2026-05-08</div>
-</a>
-
-<a href="bca-career-after-12" class="suggest-card">
-<img src="upload/blog/why-bca.webp" alt="BCA Career" class="sc-image" width="auto" height="auto">
-<div class="sc-title">Why BCA is One of the Best Career Options After 12th</div>
-<div class="sc-meta">2026-03-16</div>
-</a>
+          <?php require_once __DIR__ . '/common/related-posts.php'; gnc_related_posts(); ?>
 
 </div>
 </aside>

@@ -476,10 +476,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!--<a href="https://application.gnc.edu.in/"-->
 <!--   id="admission-popup"-->
 <!--   class="admission-popup"-->
-<!--   aria-label="Admissions Open 2026">-->
+<!--   aria-label="Admissions Open 2027">-->
 
 <!--  <div class="popup-content">-->
-<!--    <strong>Admissions Open 2026</strong>-->
+<!--    <strong>Admissions Open 2027</strong>-->
 <!--    <p>Click to Apply Now</p>-->
 <!--  </div>-->
 

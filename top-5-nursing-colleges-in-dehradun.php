@@ -160,7 +160,7 @@
           <li>Located in a pollution-free, green campus</li>
           <li>Emphasis on holistic personality development</li>
         </ul>
-        <p>For detailed information and admissions, visit: <a href="https://www.gnc.edu.in/NursingCollege-in-Dehradun-Uttarakhand" target="_blank" rel="noopener">GNC Nursing Page</a></p>
+        <p>For detailed information and admissions, visit: <a href="/nursing-college-in-dehradun-uttarakhand">GNC Nursing Page</a></p>
 
         <h2 id="himalayan">2. Himalayan College of Nursing (SRHU)</h2>
         <p>Part of Swami Rama Himalayan University, this college is attached to one of the largest multi-specialty hospitals in Uttarakhand. It emphasizes hands-on clinical exposure and evidence-based nursing education.</p>
@@ -207,7 +207,7 @@
 
         <h2 id="final-thoughts">Final Thoughts</h2>
         <p>Choosing the right nursing college is a crucial step in shaping a successful healthcare career. Institutions like Guru Nanak College (GNC) not only offer academic excellence but also focus on personal and professional development. With strong placement assistance, scholarships, and a research-oriented environment, GNC stands out as one of the best nursing colleges in Dehradun.</p>
-        <p>Don’t forget to explore GNC’s nursing courses and apply today: <a href="https://www.gnc.edu.in/NursingCollege-in-Dehradun-Uttarakhand" target="_blank" rel="noopener">https://www.gnc.edu.in/NursingCollege-in-Dehradun-Uttarakhand</a></p>
+        <p>Don’t forget to explore GNC’s nursing courses and apply today: <a href="/nursing-college-in-dehradun-uttarakhand">https://gnc.edu.in/nursing-college-in-dehradun-uttarakhand</a></p>
       </article>
 
       <div class="post-nav" aria-label="Post navigation">
@@ -224,26 +224,7 @@
     <aside>
       <div class="suggested" aria-labelledby="you-may-like">
         <h3 id="you-may-like">You May Also Like</h3>
-           <a class="suggest-card" href="top-5-bba-colleges-in-dehradun">
-            <img class="sc-image" src="upload/blog/5.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top 5 BBA Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun• 2025-06-21</div>
-          </a>
-           <a class="suggest-card" href="top-paramedical-courses-after-12th-dehradun">
-            <img class="sc-image" src="upload/blog/1.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top Paramedical Courses After 12th in India</div>
-            <div class="sc-meta">GNC Dehradun• 2025-08-20</div>
-          </a>
-         <a class="suggest-card" href="best-college-for-bca-in-dehradun-uttarakhand">
-            <img class="sc-image" src="upload/blog/2.webp" alt="Designing Modern Static Blog Pages" width="auto" height="auto">
-            <div class="sc-title">Top 5 BCA Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun • 2025-07-21</div>
-          </a>
-          <a class="suggest-card" href="top-paramedical-courses-after-12th-dehradun">
-            <img class="sc-image" src="upload/blog/1.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top Paramedical Courses After 12th in India</div>
-            <div class="sc-meta">GNC Dehradun• 2025-08-20</div>
-          </a>
+          <?php require_once __DIR__ . '/common/related-posts.php'; gnc_related_posts(); ?>
       </div>
     </aside>
   </div>

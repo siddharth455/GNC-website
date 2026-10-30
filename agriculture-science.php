@@ -367,7 +367,11 @@
                 <h1>Bachelor of <br>Science in Agriculture <br> at Guru Nanak College</h1>
                 <div class="mt-4 d-flex gap-2">
                    <a href="https://application.gnc.edu.in/" target="_blank"> <button class="btn px-4 py-2 fw-bold text-white" style="background: var(--gnc-orange);">APPLY NOW</button></a>
-                    
+                    <?php if (is_file(__DIR__ . '/upload/pdf/BSc-Agriculture.pdf')) { /* shown once the brochure is uploaded */ ?>
+                    <a href="upload/pdf/BSc-Agriculture.pdf" target="_blank">
+                        <button class="btn px-4 py-2 fw-bold text-white" style="background: var(--gnc-blue);">Download Brochure</button>
+                    </a>
+                    <?php } ?>
                 </div>
                 
             </div>
@@ -381,7 +385,7 @@
         </div>
     </div>
 </section>
-<?php gnc_breadcrumb(); ?>
+<?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
 
     <section class="gnc-agri-about-sec">
         <div class="container gnc-agri-px-188">

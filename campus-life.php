@@ -242,7 +242,7 @@
                     <p class="text-white-50">Guru Nanak College, Dehradun, is a vibrant hub of cultural diversity and creativity, offering students a dynamic platform to celebrate unity and showcase their talents. The college emphasizes the importance of extracurricular activities alongside academics, and one of its standout features is the grand cultural festivals it organizes annually. </p>
                     <p class="text-white-50">These festivals bring together students from various backgrounds, religions, and regions, fostering an inclusive environment where diversity is celebrated and respected. The events, which include music, dance, drama, and art competitions, provide students with opportunities to express their creative abilities, whether through a classical dance performance, a musical competition, or a theatrical play. More than just entertainment, these cultural fests promote teamwork, unity, and mutual respect among students, helping to create a sense of belonging and camaraderie within the campus. The college encourages all students, regardless of their background, to participate, ensuring that everyone has a chance to showcase their skills and engage with others. </p>
                     <p class="text-white-50">These celebrations not only offer an escape from routine academic life but also contribute to the development of a vibrant, inclusive campus community where students form lasting memories and friendships, all while embracing the rich diversity that defines the college.</p>
-                    <a href="https://www.gnc.edu.in/cultural" class="btn-gnc mt-3">Know More</a>
+                    <a href="/cultural" class="btn-gnc mt-3">Know More</a>
                 </div>
                 <div class="col-lg-5 order-1 order-lg-2">
                     <div id="culturalSlider" class="carousel slide shadow-lg" data-bs-ride="carousel">
@@ -275,7 +275,7 @@
                     <h2 class="gnc-section-title">Rise Above and Play <span class="gnc-highlight">with Pride</span></h2>
                     <p>Guru Nanak College places a strong emphasis on the holistic development of its students, recognizing that academic success is only part of the equation for preparing individuals for the future. As part of this approach, the college provides exceptional sports facilities that cater to a wide range of activities, including badminton, football, volleyball, basketball, cricket, and table tennis, all situated on well-maintained grounds and courts. </p>
                     <p>These facilities encourage students to stay active, engage in physical fitness, and experience the numerous benefits that come with sports participation. Beyond improving physical health, sports at Guru Nanak College promote valuable life skills such as teamwork, where students work together towards shared goals, and discipline, as they learn the importance of regular practice, focus, and commitment. Leadership skills are also cultivated as students take on responsibilities within their teams, motivating and guiding their peers, while time management is enhanced as they balance academic work with athletic commitments. Overall, the college’s sports facilities serve as a comprehensive platform for students to develop both physically and personally, ensuring they graduate not only academically accomplished but also as well-rounded individuals equipped with the character and skills needed to succeed in various aspects of life.</p>
-                    <a href="https://www.gnc.edu.in/sport" class="btn-gnc mt-3">Know More</a>
+                    <a href="/sport" class="btn-gnc mt-3">Know More</a>
                 </div>
             </div>
         </div>
@@ -371,7 +371,7 @@
                         <img src="upload/cultural-1.webp" class="img-fluid w-100 h-100" style="object-fit:cover" alt="Cultural" width="auto" height="auto">
                         <div class="position-absolute bottom-0 start-0 w-100 h-20-percent d-flex align-items-center justify-content-center overlay">
               <div class="text-white text-center mt-3">
-                <h4>Cultural Events<br><a href="https://www.gnc.edu.in/cultural" class="btn-sm">Explore More</a></h4>
+                <h4>Cultural Events<br><a href="/cultural" class="btn-sm">Explore More</a></h4>
               </div>
             </div>
                     </div>
@@ -381,7 +381,7 @@
                         <img src="upload/sports-1.webp" class="img-fluid w-100 h-100" style="object-fit:cover" alt="Sports" width="auto" height="auto">
                          <div class="position-absolute bottom-0 start-0 w-100 h-20-percent d-flex align-items-center justify-content-center overlay">
               <div class="text-white text-bottom text-center mt-3">
-                <h4 class="text-white">Sports<br><a href="https://www.gnc.edu.in/sport" class=" btn-sm">Explore More</a></h4>
+                <h4 class="text-white">Sports<br><a href="/sport" class=" btn-sm">Explore More</a></h4>
               </div>
             </div>
                     </div>

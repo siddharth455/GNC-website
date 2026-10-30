@@ -333,9 +333,9 @@
                 ["name"=>"B.Sc Nursing", "level"=>"UG", "stream"=>"Nursing", "url"=>"https://gnc.edu.in/best-b-sc-nursing-colleges-in-dehradun"],
                 ["name"=>"B.Sc Microbiology", "level"=>"UG", "stream"=>"Science", "url"=>"https://gnc.edu.in/bsc-microbiology-colleges-in-dehradun-uttarakhand"],
                 ["name"=>"B.Sc Biotechnology", "level"=>"UG", "stream"=>"Science", "url"=>"https://gnc.edu.in/bsc-biotechnology"],
-                ["name"=>"B.Sc Food Technology", "level"=>"UG", "stream"=>"Science", "url"=>"https://gnc.edu.in/Bsc-food-technology"],
+                ["name"=>"B.Sc Food Technology", "level"=>"UG", "stream"=>"Science", "url"=>"https://gnc.edu.in/bsc-food-technology"],
                 ["name"=>"B.Sc PCM", "level"=>"UG", "stream"=>"Science", "url"=>"https://gnc.edu.in/bsc-pcm-colleges-in-dehradun-uttarakhand"],
-                ["name"=>"B.Sc CBZ", "level"=>"UG", "stream"=>"Science", "url"=>"https://gnc.edu.in/Bsc-cbz"],
+                ["name"=>"B.Sc CBZ", "level"=>"UG", "stream"=>"Science", "url"=>"https://gnc.edu.in/bsc-cbz"],
                 ["name"=>"B.Sc Geology", "level"=>"UG", "stream"=>"Science", "url"=>"https://gnc.edu.in/bsc-geology-college-in-dehradun-uttarakhand"],
                 ["name"=>"B.Sc Agriculture", "level"=>"UG", "stream"=>"Agriculture", "url"=>"https://gnc.edu.in/agriculture-science"],
                 ["name"=>"B.Sc Forestry", "level"=>"UG", "stream"=>"Agriculture", "url"=>"https://gnc.edu.in/best-bsc-forestry-colleges-in-dehradun"],
@@ -446,7 +446,7 @@
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="https://www.gnc.edu.in/best-bsc-optometry-college-in-dehradun" class="hover-effect">
+                                        <a href="/best-bsc-optometry-college-in-dehradun" class="hover-effect">
                                             Bachelor of Optometry - 3 Year's
                                         </a>
                                     </li>
@@ -503,8 +503,8 @@
                             <div class="card shadow programList-links p-4 br-20 mb-4">
                                 <h4>Vocational</h4>
                                 <ul class="list-unstyled ps-4 list-icon-4 mb-3">
-                                    <li><a href="https://www.gnc.edu.in/event-management" class="hover-effect">Diploma in Event Management - 1 Year</a></li>
-                                    <li><a href="https://www.gnc.edu.in/d-hospital-administration" class="hover-effect">Diploma in Hospital Administration - 1 Year</a></li>
+                                    <li><a href="https://gnc.edu.in/event-management" class="hover-effect">Diploma in Event Management - 1 Year</a></li>
+                                    <li><a href="https://gnc.edu.in/d-hospital-administration" class="hover-effect">Diploma in Hospital Administration - 1 Year</a></li>
                                     <li><a href="https://gnc.edu.in/d-nursung-assisteant" class="hover-effect">Diploma in Nursing Assistant - 1 Year</a></li>
                                     <li><a href="https://gnc.edu.in/d-fashion-designing" class="hover-effect">Diploma in Fashion Designing - 1 Year</a></li>
                                     <li><a href="https://gnc.edu.in/d-hospital-administration" class="hover-effect">Diploma in Hospital Administration - 1 Year</a></li>
@@ -567,9 +567,9 @@
                                 <ul class="llistStyle-2 p-0 mt-4 text-start course-list ps-5">
                                     <li><a href="https://gnc.edu.in/bsc-microbiology-colleges-in-dehradun-uttarakhand" class="hover-effect">Bachelor of Science in Microbiology - 3 Year's</a></li>
                                     <li><a href="https://gnc.edu.in/bsc-biotechnology" class="hover-effect">Bachelor of Science in Biotechnology - 3 Year's</a></li>
-                                    <li><a href="https://gnc.edu.in/Bsc-food-technology" class="hover-effect">Bachelor of Science in Food Technology - 3 Year's</a></li>
+                                    <li><a href="https://gnc.edu.in/bsc-food-technology" class="hover-effect">Bachelor of Science in Food Technology - 3 Year's</a></li>
                                     <li><a href="https://gnc.edu.in/bsc-pcm-colleges-in-dehradun-uttarakhand" class="hover-effect">Bachelor of Science in PCM - 3 Year's</a></li>
-                                    <li><a href="https://gnc.edu.in/Bsc-cbz" class="hover-effect">Bachelor of Science in CBZ - 3 Year's</a></li>
+                                    <li><a href="https://gnc.edu.in/bsc-cbz" class="hover-effect">Bachelor of Science in CBZ - 3 Year's</a></li>
                                     <li><a href="https://gnc.edu.in/bsc-geology-college-in-dehradun-uttarakhand" class="hover-effect">Bachelor of Science in Geology - 3 Year's</a></li>
                                     <li><a href="https://gnc.edu.in/bsc-home-science-College-in-Dehradun-Uttarakhand" class="hover-effect">Bachelor of Science in Home Science - 3 Year's</a></li>
                                 </ul>

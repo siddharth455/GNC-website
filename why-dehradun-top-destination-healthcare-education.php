@@ -592,36 +592,7 @@ loading="lazy" width="auto" height="auto">
 <aside>
 <div class="suggested">
 <h3>Related Blogs</h3>
-
-<a href="career-options-after-bsc-agriculture" class="suggest-card">
-<img src="upload/blog/career-after-bsc-agriculture.webp" alt="Career Options After B.Sc Agriculture" class="sc-image" width="auto" height="auto">
-<div class="sc-title">Top Career Options After B.Sc Agriculture — Salary, Scope &amp; Opportunities 2026</div>
-<div class="sc-meta">2026-06-05</div>
-</a>
-
-<a href="bsc-nursing-vs-gnm-which-is-right-for-you" class="suggest-card">
-<img src="upload/blog/gnm-vs-nursing.webp" alt="B.Sc Nursing vs GNM" class="sc-image" width="auto" height="auto">
-<div class="sc-title">B.Sc Nursing vs GNM — Which Nursing Course is Right for You?</div>
-<div class="sc-meta">2026-05-29</div>
-</a>
-
-<a href="d-pharma-vs-b-pharma-complete-guide" class="suggest-card">
-<img src="upload/blog/b-pharm-vs-d-pharm.jpg" alt="D.Pharma vs B.Pharma" class="sc-image" width="auto" height="auto">
-<div class="sc-title">D.Pharma vs B.Pharma — Complete Guide for 2026 Admissions</div>
-<div class="sc-meta">2026-05-22</div>
-</a>
-
-<a href="bmlt-vs-bmrit-which-paramedical-course-is-better" class="suggest-card">
-<img src="upload/blog/bmlt-vs-bmrit.jpg" alt="BMLT vs BMRIT" class="sc-image" width="auto" height="auto">
-<div class="sc-title">BMLT vs BMRIT — Which Paramedical Course is Better in 2026?</div>
-<div class="sc-meta">2026-05-15</div>
-</a>
-
-<a href="btech-cse-college-dehradun" class="suggest-card">
-<img src="upload/blog/btech-cse.webp" alt="B.Tech CSE Dehradun" class="sc-image" width="auto" height="auto">
-<div class="sc-title">B.Tech Computer Science in Dehradun 2026 — Fees, Salary &amp; Career Scope</div>
-<div class="sc-meta">2026-05-08</div>
-</a>
+          <?php require_once __DIR__ . '/common/related-posts.php'; gnc_related_posts(); ?>
 
 </div>
 </aside>

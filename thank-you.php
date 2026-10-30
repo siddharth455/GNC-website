@@ -139,7 +139,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="card-box pt-3">
                     <img src="images/logo.webp" alt="Logo" width="auto" height="auto">
                     <div class="card-img">
-                        <a href="https://www.gnc.edu.in/"><img src="upload/home-icon.webp" alt="Home icon" width="auto" height="auto">
+                        <a href="/"><img src="upload/home-icon.webp" alt="Home icon" width="auto" height="auto">
                             Back to Home Page of GNC</a>
                     </div>
                 </div>

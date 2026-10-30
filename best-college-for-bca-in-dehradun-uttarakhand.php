@@ -7,7 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="BCA admission in Dehradun 2027 at Guru Nanak College (GNC). Industry-aligned curriculum, modern computer labs and placements. Check eligibility and apply online.">
     <meta property="og:locale" content="en_US" />
-    <meta name="keywords" content="bca college in dehradun 2026 · BCA Admission in Dehradun 2026 · BCA college Admission in Dehradun 2026 · top 5 bca colleges in dehradun" />
+    <meta name="keywords" content="bca college in dehradun 2027 · BCA Admission in Dehradun 2027 · BCA college Admission in Dehradun 2027 · top 5 bca colleges in dehradun" />
     <meta property="og:type" content="website"/>
     <meta property="og:title" content="BCA Admission in Dehradun 2027 | Best BCA College | GNC" />
     <meta property="og:description" content="BCA admission in Dehradun 2027 at Guru Nanak College (GNC). Industry-aligned curriculum, modern computer labs and placements. Check eligibility and apply online." />
@@ -95,7 +95,7 @@
             </div>
         </div>
     </section>
-    <?php gnc_breadcrumb(); ?>
+    <?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
 
     <!-- Placed Alumni Section: Showcases successful alumni placements with companies and packages -->
     <!-- <section class="placed-sec">
@@ -193,7 +193,7 @@
         <div class="container">
             <div class="row flex-cr align-items-end">
                 <div class="subHeading text-center">    
-                    <h3 data-aos="fade-up" data-aos-duration="500" class="position-relative">Best BCA College in Dehradun — Admission 2027</h3>
+                    <h2 data-aos="fade-up" data-aos-duration="500" class="sh-h3 position-relative">Best BCA College in Dehradun — Admission 2027</h2>
                 </div>
                 <div class="col-lg-6">
                     <div class="dept-cover position-relative">
@@ -236,12 +236,12 @@
    <section class="paramedical-edge-sec" style="background-image:url('images/bca-adv.JPG');">
         <div class="container px-188 px-1399">
             <div class="subHeading text-center" data-aos="fade-right" data-aos-duration="500">
-                <h3 class="text-white position-relative">Advantages of BCA at GNC</h3>
+                <h2 class="sh-h3 text-white position-relative">Advantages of BCA at GNC</h2>
             </div>
             <div class="paramedical-edge-grid">
 
                 <div class="paramedical-edge-item">
-                    <h4>Industry-Oriented & Practical Curriculum</h4>
+                    <h3>Industry-Oriented & Practical Curriculum</h3>
                     <p>The BCA curriculum is designed in alignment with current IT industry standards, covering
                         programming, full-stack development, databases, and modern technologies to make students
                         job-ready.</p>
@@ -249,49 +249,49 @@
                 </div>
 
                 <div class="paramedical-edge-item">
-                    <h4>Advanced Computer Labs & Infrastructure</h4>
+                    <h3>Advanced Computer Labs & Infrastructure</h3>
                     <p>Students gain hands-on experience in high-tech computer labs equipped with the latest software,
                         development tools, and high-speed systems for coding and project development.</p>
                     <span>02</span>
                 </div>
 
                 <div class="paramedical-edge-item">
-                    <h4>Live Projects & Practical Exposure</h4>
+                    <h3>Live Projects & Practical Exposure</h3>
                     <p>Students work on real-world projects, case studies, and coding assignments that simulate actual
                         industry challenges and enhance problem-solving skills.</p>
                     <span>03</span>
                 </div>
 
                 <div class="paramedical-edge-item">
-                    <h4>Skill-Based Learning & Coding Practice</h4>
+                    <h3>Skill-Based Learning & Coding Practice</h3>
                     <p>Focus on developing strong coding skills in languages like C, C++, Java, Python, and JavaScript
                         along with logical thinking and algorithm design.</p>
                     <span>04</span>
                 </div>
 
                 <div class="paramedical-edge-item">
-                    <h4>Workshops & Tech Training Programs</h4>
+                    <h3>Workshops & Tech Training Programs</h3>
                     <p>Regular workshops, hackathons, and seminars on emerging technologies like AI, Machine Learning,
                         Cyber Security, and Cloud Computing.</p>
                     <span>05</span>
                 </div>
 
                 <div class="paramedical-edge-item">
-                    <h4>Internships & Industry Exposure</h4>
+                    <h3>Internships & Industry Exposure</h3>
                     <p>Students get internship opportunities with IT companies, startups, and tech firms to gain
                         real-world experience and build professional portfolios.</p>
                     <span>06</span>
                 </div>
 
                 <div class="paramedical-edge-item">
-                    <h4>Career-Focused Learning Approach</h4>
+                    <h3>Career-Focused Learning Approach</h3>
                     <p>The program emphasizes practical learning, project building, and industry readiness to prepare
                         students for careers in software development, IT services, and tech domains.</p>
                     <span>07</span>
                 </div>
 
                 <div class="paramedical-edge-item">
-                    <h4>Placement Support & Career Guidance</h4>
+                    <h3>Placement Support & Career Guidance</h3>
                     <p>Dedicated placement cell provides training, mock interviews, resume building, and connects
                         students with top recruiters, startups, and MNCs.</p>
                     <span>08</span>
@@ -940,7 +940,7 @@
     <section class="global-sec position-relative pb-0">
         <div class="container">
             <div class="subHeading text-center position-relative" data-aos="fade-up" data-aos-duration="500">
-                <h3>A Degree with Global Learning Experience</h3>
+                <h2 class="sh-h3">A Degree with Global Learning Experience</h2>
             </div>
             <div role="list" class="key-figures-wrapper mt-5">
                 <div role="listitem" class="key-figure-wrapper vertwrap">
@@ -1050,7 +1050,7 @@
     <section class="int-sec" style="background-image:url('images/world-map-bg.png');">
         <div class="container">
             <div class="subHeading text-center" data-aos="fade-right" data-aos-duration="500">
-                <h3><small>Our Global Partner Network</small></h3>
+                <h2 class="sh-h3"><small>Our Global Partner Network</small></h2>
             </div>
             <div class="collab-slider mt-5">
                 <div class="ip-item">
@@ -1092,7 +1092,7 @@
     <section class="research-sec position-relative pt-5 pb-115">
         <div class="container">
             <div class="subHeading text-center" data-aos="fade-right" data-aos-duration="500">
-                <h3>Campus Facilities & Infrastructure</h3>
+                <h2 class="sh-h3">Campus Facilities & Infrastructure</h2>
             </div>
         </div>
         <div class="ps-188 position-relative">

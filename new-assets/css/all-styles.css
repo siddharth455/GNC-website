@@ -8133,6 +8133,7 @@ section {
 
 .subHeading h1 small,
 .subHeading h3 small,
+.subHeading h2.sh-h3 small,
 .subHeading .sh-caption small {
     font-size: 24px;
     line-height: 24px;
@@ -8199,7 +8200,8 @@ section {
     background: rgba(13, 49, 106, .9);
 }
 
-.paramedical-edge-sec h3::after {
+.paramedical-edge-sec h3::after,
+.paramedical-edge-sec h2::after {
     display: none;
 }
 
@@ -8264,7 +8266,8 @@ section {
     background: var(--bs-white);
 }
 
-.paramedical-edge-item h4 {
+.paramedical-edge-item h4,
+.paramedical-edge-item h3 {
     color: var(--bs-black);
     font-family: var(--alt-font) !important;
     font-size: 20px;
@@ -9338,7 +9341,8 @@ section {
     background: #FB7B1C;
 }
 
-.career-sec .paramedical-edge-item h4 {
+.career-sec .paramedical-edge-item h4,
+.career-sec .paramedical-edge-item h3 {
     font-size: 24px;
     font-weight: 800;
     transition: all .3s;
@@ -9995,6 +9999,7 @@ section {
 
     .subHeading h1 small,
     .subHeading h3 small,
+    .subHeading h2.sh-h3 small,
     .subHeading .sh-caption small {
         font-size: 20px;
         line-height: 20px;
@@ -10059,7 +10064,8 @@ section {
         line-height: 30px;
     }
 
-    .career-sec .paramedical-edge-item h4 {
+    .career-sec .paramedical-edge-item h4,
+    .career-sec .paramedical-edge-item h3 {
         font-size: 22px;
     }
 
@@ -10363,6 +10369,7 @@ section {
 
     .subHeading h1 small,
     .subHeading h3 small,
+    .subHeading h2.sh-h3 small,
     .subHeading .sh-caption small {
         font-size: 16px;
         line-height: 16px;
@@ -10403,6 +10410,7 @@ section {
 
     .subHeading h1 small,
     .subHeading h3 small,
+    .subHeading h2.sh-h3 small,
     .subHeading .sh-caption small {
         font-size: 14px;
         line-height: 14px;
@@ -10519,7 +10527,8 @@ section {
         display: none;
     }
 
-    .paramedical-edge-item h4 {
+    .paramedical-edge-item h4,
+    .paramedical-edge-item h3 {
         font-size: 18px;
         line-height: 22px;
         margin-bottom: 22px;
@@ -10862,7 +10871,8 @@ section {
         height: 250px;
     }
 
-    .paramedical-edge-item h4 {
+    .paramedical-edge-item h4,
+    .paramedical-edge-item h3 {
         font-size: 16px;
         line-height: 20px;
         margin-bottom: 18px;
@@ -11016,6 +11026,7 @@ section {
 
     .subHeading h1 small,
     .subHeading h3 small,
+    .subHeading h2.sh-h3 small,
     .subHeading .sh-caption small {
         font-size: 16px;
         line-height: 16px;

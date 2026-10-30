@@ -123,6 +123,12 @@ RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/msc-physics-College-in-Dehradun-Utt
 RewriteRule ^msc-physics-College-in-Dehradun-Uttarakhand(\.php)?$ %1/msc-physics-college-in-dehradun-uttarakhand [R=301,L]
 RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/msc-zoology-Colleges-in-Dehradun-Uttarakhand(\.php)?[?\s]
 RewriteRule ^msc-zoology-Colleges-in-Dehradun-Uttarakhand(\.php)?$ %1/msc-zoology-colleges-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Bsc-biotechnology(\.php)?[?\s]
+RewriteRule ^Bsc-biotechnology(\.php)?$ %1/bsc-biotechnology [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Bsc-cbz(\.php)?[?\s]
+RewriteRule ^Bsc-cbz(\.php)?$ %1/bsc-cbz [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Bsc-food-technology(\.php)?[?\s]
+RewriteRule ^Bsc-food-technology(\.php)?$ %1/bsc-food-technology [R=301,L]
 RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Top-Paramedical-Courses-After-12th-in-India-Career-Opportunities-and-Scope-at-Guru-Nanak-College-Dehradun(\.php)?[?\s]
 RewriteRule ^Top-Paramedical-Courses-After-12th-in-India-Career-Opportunities-and-Scope-at-Guru-Nanak-College-Dehradun(\.php)?$ %1/top-paramedical-courses-after-12th-dehradun [R=301,L]
 

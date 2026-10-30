@@ -927,7 +927,7 @@ Uttarakhand" />
                             </h2>
                             <div id="q5" class="accordion-collapse collapse" data-bs-parent="#gncFaqs">
                                 <div class="accordion-body">
-                                    You can apply online through <a href="https://www.gnc.edu.in">www.gnc.edu.in</a> and complete the admission process as per college guidelines
+                                    You can apply online through <a href="/">gnc.edu.in</a> and complete the admission process as per college guidelines
                                 </div>
                             </div>
                         </div>

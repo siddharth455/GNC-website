@@ -1049,7 +1049,7 @@
         <div class="container position-relative">
             <div class="row align-items-center">
                 <div class="col-lg-6">
-                    <span class="gl-badge"><i class="fa-solid fa-earth-asia"></i> Admissions Open — 2026 Batch</span>
+                    <span class="gl-badge"><i class="fa-solid fa-earth-asia"></i> Admissions Open — 2027 Batch</span>
                     <h1>Go Global With Your <span>Physiotherapy Career</span></h1>
                     <p class="lead">Since 2009, Guru Nanak College has been building IAP-recognized physiotherapists in Dehradun. The Bachelor of Physiotherapy (BPT) Global Track — delivered with our industry partner Career Buddy College — adds structured international hospital exposure across Dubai, China and Singapore, plus a dedicated Japan/Germany career pathway, on top of your regular GNC BPT degree.</p>
                     <div class="gl-hero-ctas">
@@ -1109,7 +1109,7 @@
             </div>
         </div>
     </section>
-    <?php gnc_breadcrumb(); ?>
+    <?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
 
     <!-- ================= PARTNERSHIP ================= -->
     <section class="gl-section-padding gl-partner-section">
@@ -1803,7 +1803,7 @@ Unlike a study tour, this is long-term career development pathway that prepares 
                     <img src="upload/cbc-gnc-partnership.webp" alt="Career Buddy College x Guru Nanak College Dehradun" loading="lazy" width="200" height="40">
                 </div>
                 <h3>Ready to Build a Global Physiotherapy Career?</h3>
-                <p>Limited seats available for the 2026 batch under the BPT Global Track, in partnership with Career Buddy College. Call our Admission Helpline at 7300900900 or apply online.</p>
+                <p>Limited seats available for the 2027 batch under the BPT Global Track, in partnership with Career Buddy College. Call our Admission Helpline at 7300900900 or apply online.</p>
                 <a href="#gl-apply-form" class="gl-btn-gold">Apply Now <i class="fa-solid fa-arrow-right"></i></a>
             </div>
         </div>

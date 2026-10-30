@@ -978,7 +978,7 @@
                             </h2>
                             <div id="q5" class="accordion-collapse collapse" data-bs-parent="#gncFaqs">
                                 <div class="accordion-body">
-                                    Students can apply online through <a href="https://www.gnc.edu.in">www.gnc.edu.in</a> and upload all necessary academic documents for admission consideration.
+                                    Students can apply online through <a href="/">gnc.edu.in</a> and upload all necessary academic documents for admission consideration.
                                 </div>
                             </div>
                         </div>

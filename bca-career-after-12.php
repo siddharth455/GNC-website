@@ -577,26 +577,7 @@ loading="lazy" width="auto" height="auto">
       <aside>
         <div class="suggested">
           <h3>You May Also Like</h3>
-          <a class="suggest-card" href="bba-vs-bcom-after-12">
-            <img class="sc-image" src="upload/blog/bba-vs-bcom.webp" alt="BBA vs BCom" width="auto" height="auto">
-            <div class="sc-title">BBA vs BCom: Which Course is Better After 12th?</div>
-            <div class="sc-meta">GNC Dehradun • 2026-03-09</div>
-          </a>
-          <a class="suggest-card" href="top-hotel-management-colleges-in-dehradun">
-            <img class="sc-image" src="upload/blog/hm-banner.webp" alt="HM Colleges" width="auto" height="auto">
-            <div class="sc-title">Best Hotel Management Colleges in Dehradun 2026</div>
-            <div class="sc-meta">GNC Dehradun • 2026-02-16</div>
-          </a>
-          <a class="suggest-card" href="best-college-for-bca-in-dehradun-uttarakhand">
-            <img class="sc-image" src="upload/blog/2.webp" alt="Top 5 BCA Colleges" width="auto" height="auto">
-            <div class="sc-title">Top 5 BCA Colleges in Dehradun 2025 Guide</div>
-            <div class="sc-meta">GNC Dehradun • 2025-07-21</div>
-          </a>
-          <a class="suggest-card" href="top-5-bba-colleges-in-dehradun">
-            <img class="sc-image" src="upload/blog/5.webp" alt="Top 5 BBA Colleges" width="auto" height="auto">
-            <div class="sc-title">Top 5 BBA Colleges in Dehradun 2025</div>
-            <div class="sc-meta">GNC Dehradun • 2025-06-21</div>
-          </a>
+          <?php require_once __DIR__ . '/common/related-posts.php'; gnc_related_posts(); ?>
         </div>
       </aside>
 </div>

@@ -1225,7 +1225,7 @@
             </div>
         </div>
     </section>
-    <?php gnc_breadcrumb(); ?>
+    <?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
 
     <!-- 2. Recruiters Section -->
     <section class="gnc-mb-recruiters">

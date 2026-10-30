@@ -87,6 +87,16 @@ if (!function_exists('gnc_breadcrumb')) {
 
     function gnc_breadcrumb()
     {
+        // Never let the breadcrumb take the rest of the page down with it.
+        try {
+            gnc_breadcrumb_render();
+        } catch (Throwable $e) {
+            error_log("gnc_breadcrumb: " . $e->getMessage() . " in " . $e->getFile() . ":" . $e->getLine());
+        }
+    }
+
+    function gnc_breadcrumb_render()
+    {
         $site = defined('GNC_SITE_URL') ? GNC_SITE_URL : 'https://gnc.edu.in';
         $path = function_exists('gnc_canonical_path') ? gnc_canonical_path() : '/';
         $map  = gnc_breadcrumb_map();
@@ -94,8 +104,12 @@ if (!function_exists('gnc_breadcrumb')) {
         if (!isset($map[$key])) {
             return;
         }
-        [$schoolKey, $course] = $map[$key];
-        [$schoolName, $schoolPath] = gnc_breadcrumb_schools()[$schoolKey];
+        list($schoolKey, $course) = $map[$key];
+        $schools = gnc_breadcrumb_schools();
+        if (!isset($schools[$schoolKey])) {
+            return;
+        }
+        list($schoolName, $schoolPath) = $schools[$schoolKey];
 
         $trail = [
             ['Home', $site . '/'],
@@ -104,7 +118,8 @@ if (!function_exists('gnc_breadcrumb')) {
         ];
 
         $items = [];
-        foreach ($trail as $i => [$name, $url]) {
+        foreach ($trail as $i => $crumb) {
+            list($name, $url) = $crumb;
             $items[] = [
                 '@type'    => 'ListItem',
                 'position' => $i + 1,

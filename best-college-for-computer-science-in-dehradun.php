@@ -5,12 +5,12 @@
     <link rel="icon" type="image/webp" href="images/logog.webp">
     <title>Best Computer Science College in Dehradun | B.Tech & BCA</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College offers B.Tech CSE & BCA in Dehradun with modern labs, coding-focused curriculum & placement support. Admissions 2026 now open. Apply." />
+    <meta name="description" content="School of Computer Science at Guru Nanak College, Dehradun — B.Tech CSE and BCA with modern labs, industry projects and placements. Admissions 2027 open." />
     <meta name="keywords" content="Best Computer Science College in Dehradun, BCA College in Dehradun" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Best Computer Science College in Dehradun | B.Tech &amp; BCA" />
-    <meta property="og:description" content="Guru Nanak College offers B.Tech CSE & BCA in Dehradun with modern labs, coding-focused curriculum & placement support. Admissions 2026 now open. Apply." />
+    <meta property="og:description" content="School of Computer Science at Guru Nanak College, Dehradun — B.Tech CSE and BCA with modern labs, industry projects and placements. Admissions 2027 open." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -1445,41 +1445,21 @@
                     </article>
                 </div>
 
-                <!-- Blog 2: Top 5 BCA Colleges -->
+                <!-- Blog 2: BCA Career After 12th -->
                 <div class="col-md-6 col-lg-4">
                     <article class="blog-card">
                         <div class="blog-thumb">
-                            <img src="upload/blog/2.webp" alt="Top 5 BCA Colleges" width="auto" height="auto">
+                            <img src="upload/blog/why-bca.webp" alt="Why BCA is one of the best career options after 12th" width="auto" height="auto">
                         </div>
                         <div class="blog-content">
                             <div class="blog-meta">
-                                <span><i class="fas fa-calendar-alt"></i> 2025-07-21</span>
+                                <span><i class="fas fa-calendar-alt"></i> 2026-03-16</span>
                                 <span><i class="fas fa-user"></i> GNC Dehradun</span>
                             </div>
-                            <h3 class="blog-title"><a href="best-college-for-bca-in-dehradun-uttarakhand">Top 5 BCA Colleges in Dehradun 2025 | Course and Fees Guide</a></h3>
-                            <p class="blog-excerpt">Dehradun, a renowned academic destination in North India, is home to several reputed institutions offering quality computer application education.</p>
+                            <h3 class="blog-title"><a href="bca-career-after-12">Why BCA is One of the Best Career Options After 12th</a></h3>
+                            <p class="blog-excerpt">Discover why BCA is a top career choice after 12th, including eligibility, skills, job roles, and future opportunities in the IT industry.</p>
                             <div class="blog-footer">
-                                <a href="best-college-for-bca-in-dehradun-uttarakhand" class="btn-read">Read More <i class="fas fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-
-                <!-- Blog 3: BCA Admissions 2025 -->
-                <div class="col-md-6 col-lg-4">
-                    <article class="blog-card">
-                        <div class="blog-thumb" style="background: #f8f9fa;">
-                            <img src="upload/blog/9.webp" alt="BCA Admissions 2025" style="object-fit: contain;" width="auto" height="auto">
-                        </div>
-                        <div class="blog-content">
-                            <div class="blog-meta">
-                                <span><i class="fas fa-calendar-alt"></i> 2025-04-25</span>
-                                <span><i class="fas fa-user"></i> GNC Dehradun</span>
-                            </div>
-                            <h3 class="blog-title"><a href="best-college-for-bca-in-dehradun-uttarakhand">BCA Admissions 2025 Open at Guru Nanak College, Dehradun</a></h3>
-                            <p class="blog-excerpt">Guru Nanak College has established itself as a premier institution in Uttarakhand, known for its commitment to quality education and industry-aligned programs.</p>
-                            <div class="blog-footer">
-                                <a href="best-college-for-bca-in-dehradun-uttarakhand" class="btn-read">Read More <i class="fas fa-arrow-right"></i></a>
+                                <a href="bca-career-after-12" class="btn-read">Read More <i class="fas fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </article>

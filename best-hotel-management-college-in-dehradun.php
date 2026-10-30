@@ -1011,12 +1011,12 @@ College in Uttarakhand" />
                 <div class="row align-items-center">
                     <div class="col-lg-8">
                         <h3 class="fw-black text-white">Admission Process 2027</h3>
-                        <p class="mb-4 fw-bold opacity-90">Admissions for the <strong>Diploma in Hotel Management</strong> are now open for the 2025 academic session.</p>
+                        <p class="mb-4 fw-bold opacity-90">Admissions for the <strong>Diploma in Hotel Management</strong> are now open for the 2027 academic session.</p>
 
                         <ul class="fw-bold space-y-2 list-unstyled">
                             <li class="mb-3">
 
-                                Apply online at <a href="https://www.gnc.edu.in">www.gnc.edu.in</a>
+                                Apply online at <a href="/">gnc.edu.in</a>
                             </li>
                             <li class="mb-3">
 

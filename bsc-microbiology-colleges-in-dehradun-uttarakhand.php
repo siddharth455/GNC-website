@@ -690,7 +690,7 @@
             </div>
         </div>
     </section>
-    <?php gnc_breadcrumb(); ?>
+    <?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
     <section class="gnc-mb-recruiters">
         <div class="container">
             <div class="row">
@@ -1311,7 +1311,7 @@
             <div class="gnc-orange-line"></div>
             
             <p class="gnc-sidebar-text">
-                Secure your seat for B.Sc. Microbiology Admission 2026 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your journey in microbiological sciences.
+                Secure your seat for B.Sc. Microbiology Admission 2027 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your journey in microbiological sciences.
             </p>
 
             <div class="gnc-contact-item">

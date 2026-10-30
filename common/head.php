@@ -21,7 +21,10 @@
 if (!defined('GNC_HEAD_INCLUDED')) {
     define('GNC_HEAD_INCLUDED', true);
 
-    require_once __DIR__ . '/breadcrumb.php';
+    // Guarded so a missing file can never take every page down.
+    if (is_file(__DIR__ . '/breadcrumb.php')) {
+        require_once __DIR__ . '/breadcrumb.php';
+    }
 
     if (!defined('GNC_SITE_URL')) {
         define('GNC_SITE_URL', 'https://gnc.edu.in');

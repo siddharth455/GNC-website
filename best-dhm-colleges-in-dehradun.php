@@ -102,7 +102,7 @@
         
     </div>
 </section>
-<?php gnc_breadcrumb(); ?>
+<?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
 
 
     <section class="gnc-bmrit-section py-5" style="background-color: #ffffff; color: var(--text-dark);">

@@ -249,9 +249,10 @@ if (basename(__FILE__) === basename($_SERVER['SCRIPT_FILENAME'])): ?>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Blogs & Activities</title>
-    <meta property="og:title" content="Blogs &amp; Activities" />
-  <meta name="description" content="A static blog index built with HTML, CSS, PHP and vanilla JS.">
+  <title>GNC Dehradun Blog | Admission Guides, Courses &amp; Careers</title>
+  <meta name="description" content="Admission guides, course comparisons and career advice from Guru Nanak College, Dehradun — nursing, pharmacy, paramedical, BBA, BCA and agriculture.">
+  <meta property="og:title" content="GNC Dehradun Blog | Admission Guides, Courses &amp; Careers" />
+  <meta property="og:description" content="Admission guides, course comparisons and career advice from Guru Nanak College, Dehradun — nursing, pharmacy, paramedical, BBA, BCA and agriculture.">
   <link rel="icon" type="image/webp" href="images/logog.webp">
     <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>

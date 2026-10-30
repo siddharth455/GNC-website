@@ -60,7 +60,7 @@
                                 </div>
                             </div>
                             <div class="card-footer bg-transparent border-0 p-4">
-                                <a href="https://www.gnc.edu.in/paramedical-college-in-dehradun-uttarakhand" class="stretched-link text-link">Explore School of Paramedical</a>
+                                <a href="/paramedical-college-in-dehradun-uttarakhand" class="stretched-link text-link">Explore School of Paramedical</a>
                             </div>
                         </div>
                     </div>
@@ -76,7 +76,7 @@
                                 </div>
                             </div>
                             <div class="card-footer bg-transparent border-0 p-4">
-                                <a href="https://www.gnc.edu.in/pharmacy-college-in-dehradun-uttarakhand" class="stretched-link text-link">Explore School of Pharmacy</a>
+                                <a href="/pharmacy-college-in-dehradun-uttarakhand" class="stretched-link text-link">Explore School of Pharmacy</a>
                             </div>
                         </div>
                     </div>
@@ -92,7 +92,7 @@
                                 </div>
                             </div>
                             <div class="card-footer bg-transparent border-0 p-4">
-                                <a href="https://www.gnc.edu.in/nursing-college-in-dehradun-uttarakhand" class="stretched-link text-link">Explore School of Nursing</a>
+                                <a href="/nursing-college-in-dehradun-uttarakhand" class="stretched-link text-link">Explore School of Nursing</a>
                             </div>
                         </div>
                     </div>

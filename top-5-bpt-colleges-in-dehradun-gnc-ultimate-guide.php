@@ -272,26 +272,7 @@
     <aside>
       <div class="suggested" aria-labelledby="you-may-like">
         <h3 id="you-may-like">You May Also Like</h3>
-           <a class="suggest-card" href="top-5-bba-colleges-in-dehradun">
-            <img class="sc-image" src="upload/blog/5.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top 5 BBA Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun• 2025-06-21</div>
-          </a>
-           <a class="suggest-card" href="top-paramedical-courses-after-12th-dehradun">
-            <img class="sc-image" src="upload/blog/1.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top Paramedical Courses After 12th in India</div>
-            <div class="sc-meta">GNC Dehradun• 2025-08-20</div>
-          </a>
-          <a class="suggest-card" href="top-5-nursing-colleges-in-dehradun">
-            <img class="sc-image" src="upload/blog/4.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top 5 Nursing Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun• 2025-06-27</div>
-          </a>
-          <a class="suggest-card" href="top-paramedical-courses-after-12th-dehradun">
-            <img class="sc-image" src="upload/blog/1.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top Paramedical Courses After 12th in India</div>
-            <div class="sc-meta">GNC Dehradun• 2025-08-20</div>
-          </a>
+          <?php require_once __DIR__ . '/common/related-posts.php'; gnc_related_posts(); ?>
       </div>
     </aside>
   </div>
