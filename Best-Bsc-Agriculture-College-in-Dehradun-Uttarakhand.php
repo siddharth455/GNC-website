@@ -473,7 +473,7 @@
                             <div class="pageBanner-inner__content inner-content banner-section">
                                 <div class="upper-content animate__animated animate__fadeInDown text-left">
                                     <h2 class="animate__animated animate__fadeInUp animate__delay-1s">School of<br><span>Agriculture</span>Sciences<br><big>Guru Nanak College</big></h2>
-                                    <p class="animate__animated animate__fadeInDown animate__delay-2s text-dark">Guru Nanak College fosters an inclusive learning environment, integrating academic excellence, research initiatives, and extracurricular engagement. The School of Management emphasizes leadership skills, strategic thinking, and holistic development for future business professionals.</p>
+                                    <p class="animate__animated animate__fadeInDown animate__delay-2s text-dark">Guru Nanak College fosters an inclusive learning environment, integrating academic excellence, research initiatives, and extracurricular engagement. The School of Agriculture Science combines classroom learning with farm, lab and field training for future agriculture professionals.</p>
                                     <div class="mt-2 animate__animated animate__fadeInDown animate__delay-2s">
                                         <a href="https://application.gnc.edu.in/" class="btn btn-md btn-primary">Apply Today</a>
                                     </div>

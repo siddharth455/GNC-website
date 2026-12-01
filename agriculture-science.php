@@ -1117,7 +1117,7 @@
                 <p class="kc-description">
                     <strong>Eligibility:</strong> Students who perform the best in a calendar year (top 10% or 20% based
                     on internal marks) and maintain 75% attendance each year will be awarded scholarships to those
-                    meritorious students. Explore our various BCA scholarships to learn more.
+                    meritorious students. Explore our various B.Sc Agriculture scholarships to learn more.
                 </p>
 
                 <div class="kc-btn-group">
@@ -1126,7 +1126,7 @@
                         APPLY NOW
                         <img src="images/long-arrow-right.png" alt="arrow" width="auto" height="auto">
                     </a>
-                    <a href="upload/pdf/BBA.pdf" class="btn-kc-outline">
+                    <a href="upload/pdf/B.Sc_Agriculture.pdf" class="btn-kc-outline">
                         DOWNLOAD BROCHURE <span class="arrow">→</span>
                     </a>
                 </div>
