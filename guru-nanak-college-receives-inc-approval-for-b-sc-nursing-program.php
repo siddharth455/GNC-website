@@ -379,7 +379,7 @@
           </ul>
 
           <h2 id="admissions">Admissions Open – Apply Now!</h2>
-          <p>We are now accepting applications for the <strong>2025 academic session</strong>. If you’re passionate about healthcare and want to pursue a fulfilling career in nursing, now is the time to take the first step.</p>
+          <p>We are now accepting applications for the <strong>2027 academic session</strong>. If you’re passionate about healthcare and want to pursue a fulfilling career in nursing, now is the time to take the first step.</p>
           <ul>
             <li><strong>Eligibility:</strong> 10+2 (PCB) with a minimum of 45% marks (as per INC guidelines)</li>
             <li><strong>Course Duration:</strong> 4 Years (including internship)</li>

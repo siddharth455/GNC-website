@@ -418,7 +418,7 @@
                         <h4>Related Links</h4>
                         <ul>
                             <li><a href="about-us">Why Join GNC?</a></li>
-                            <li><a href="admissions">Admissions 2026</a></li>
+                            <li><a href="admissions">Admissions 2027</a></li>
                             <li><a href="cultural">Cultural Activities</a></li>
                             <li><a href="placement-overview">Placements</a></li>
                             <li><a href="sport">Sports & Adventure</a></li>

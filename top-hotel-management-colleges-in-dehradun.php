@@ -4,10 +4,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Best Hotel Management Colleges in Dehradun 2026 | Top HM Colleges | GNC</title>
-    <meta property="og:title" content="Best Hotel Management Colleges in Dehradun 2026 | Top HM Colleges | GNC" />
+  <title>Best Hotel Management Colleges in Dehradun 2027 | Top HM Colleges | GNC</title>
+    <meta property="og:title" content="Best Hotel Management Colleges in Dehradun 2027 | Top HM Colleges | GNC" />
   <meta name="description"
-    content="Discover the best hotel management colleges in Dehradun in 2026. Compare fees, eligibility, placements, and courses at top HM colleges including Guru Nanak College." />
+    content="Discover the best hotel management colleges in Dehradun in 2027. Compare fees, eligibility, placements, and courses at top HM colleges including Guru Nanak College." />
   <meta name="keywords" content="best hm colleges in dehradun, top hotel management colleges in dehradun, hotel management course in dehradun, diploma in hotel management dehradun" />
   <link rel="icon" type="image/webp" href="images/logog.webp">
  
@@ -366,7 +366,7 @@
           <div class="align-items-center">
             <div class="pageBanner-inner__content inner-content head-sm text-md-start">
               <div class="upper-banner-content">
-                <h1 class="mb-1 mt-3 text-center">Best Hotel Management Colleges in Dehradun in 2026 – Fees,
+                <h1 class="mb-1 mt-3 text-center">Best Hotel Management Colleges in Dehradun in 2027 – Fees,
                   Eligibility, Placements & Courses</h1>
               </div>
             </div>
@@ -381,7 +381,7 @@
 
       <!-- Post column -->
       <main class="post-card" role="main" aria-labelledby="post-title">
-        <h2 id="post-title" style="margin:0 0 10px">Best Hotel Management Colleges in Dehradun in 2026 – Fees,
+        <h2 id="post-title" style="margin:0 0 10px">Best Hotel Management Colleges in Dehradun in 2027 – Fees,
           Eligibility, Placements & Courses</h2>
 
         <div class="post-meta" aria-hidden="false">
@@ -407,7 +407,7 @@
 
           <p>Choosing the best hotel management college in Dehradun is essential for students seeking practical
             training, strong placements, and industry exposure. This guide highlights the top hotel management colleges
-            in Dehradun in 2026, comparing fees, eligibility, placements, and career advantages.</p>
+            in Dehradun in 2027, comparing fees, eligibility, placements, and career advantages.</p>
 
           <p>If you are planning to build a career in hospitality, selecting the right institute can make a significant
             difference in skill development and job opportunities.</p>

@@ -1029,7 +1029,7 @@
                 <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
                     <h3 itemprop="name">What is the fee for B.Sc Nursing at GNC Dehradun?</h3>
                     <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                        <p itemprop="text">Annual tuition for B.Sc Nursing at Guru Nanak College is ₹ 2,00,000 for the 2026–27 session. The 4-year total cost including hostel is approximately ₹ 65,000. Contact 7300900900 for the full fee breakdown.</p>
+                        <p itemprop="text">Annual tuition for B.Sc Nursing at Guru Nanak College is ₹ 2,00,000 for the 2027–28 session. The 4-year total cost including hostel is approximately ₹ 65,000. Contact 7300900900 for the full fee breakdown.</p>
                     </div>
                 </div>
 

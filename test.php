@@ -15,7 +15,7 @@
 
   <p id="x">Hello, World!</p>
 
-  <script>alert("Hi");</script>
+  
 
   <script>
     // var example
@@ -49,7 +49,48 @@ console.log(a); // Works (var is function/global scoped)
 // console.log(b); //  Error (let is block scoped)
 // console.log(c); //  Error (const is block scoped)
   </script>
-
   
 </body>
 </html>
+<script>
+// Function without parameters 
+function greet() {
+  alert("Good Morning, BCA Class!");
+}
+greet(); // call
+</script>
+<!-- Function with parameters  -->
+<script>
+  function welcome(name) {
+  document.write("Welcome, " + name + "<br>");
+}
+
+welcome("Aman");
+welcome("Simran");
+</script>
+
+<!-- Function with return value  -->
+<script>
+  function add(a, b) {
+  return a + b;
+}
+
+let sum = add(10, 20);
+document.write("Sum = " + sum); // Sum = 30
+
+</script>
+
+<br>
+<!-- Check even or odd  -->
+<script>
+  function checkEvenOdd(num) {
+  if (num % 2 === 0) {
+    return num + " is Even";
+  } else {
+    return num + " is Odd";
+  }
+}
+
+document.write(checkEvenOdd(7)); // 7 is Odd
+
+</script>

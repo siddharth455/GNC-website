@@ -1422,6 +1422,7 @@
     <div class="section-label" style="justify-content:center;">Limited Seats</div>
     <h2 class="section-title reveal">Ready to Begin Your<br>Nursing Journey?</h2>
     <p class="reveal delay-1">Join hundreds of students who chose Guru Nanak College to build a rewarding career in healthcare. Applications open for 2027–28.</p>
+    <p class="reveal delay-1">Read our full guide: <a href="/gnm-nursing-admission-2027-dehradun" style="color:inherit;text-decoration:underline;">GNM Nursing Admission 2027 in Dehradun – Eligibility, Fees and Admission Process</a></p>
     <div class="cta-btns reveal delay-2">
       <a href="https://application.gnc.edu.in/" target="_blank" class="btn-primary"><i class="fas fa-graduation-cap"></i> Apply Now</a>
       <a href="upload/pdf/GNM.pdf" target="_blank" class="btn-outline"><i class="fas fa-download"></i> Download Brochure</a>

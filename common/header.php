@@ -167,7 +167,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <li><a href="master-of-public-health">Master of Public Health</a></li>
                   <li><a href="master-of-hospital-administration">Master of Hospital Administration</a></li>
                 </ul>
-                <h4><a href="nursing-college-in-dehradun-uttarakhand" style="color: #0f9af1 !important;">Nursing Program</a></h4>
+                <h4><a href="nursing-college-in-dehradun-uttarakhand" style="color: #0f9af1 !important;">Hotel Management </a></h4>
                 <ul>
                   <li><a href="best-dhm-colleges-in-dehradun">Diploma in Hotel Management</a></li>
                 </ul>
@@ -211,7 +211,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </ul>
               </div>
               <div class="dropdown-column">
-                <h4><a href="best-hotel-management-college-in-dehradun" style="color: #0f9af1 !important;">Hotel Management</a></h4>
+                <h4><a href="best-hotel-management-college-in-dehradun" style="color: #0f9af1 !important;">Nursing Program</a></h4>
                 <ul>
                   <li><a href="best-b-sc-nursing-colleges-in-dehradun">B.Sc. Nursing</a></li>
                   <li><a href="nursing-global">B.Sc. Nursing (Global Track)</a></li>

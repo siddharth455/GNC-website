@@ -1721,7 +1721,7 @@
             <div class="p-5 rounded-4 text-white shadow-xl text-start" style="background: linear-gradient(135deg, #00b7ff 0%, #0084ff 100%); border: none;">
                 <div class="row align-items-center">
                     <div class="col-lg-8">
-                        <h3 class="fw-black text-white">Computer Science Admission 2026</h3>
+                        <h3 class="fw-black text-white">Computer Science Admission 2027</h3>
                         <p class="mb-4 fw-bold opacity-90">Start your tech career with one of Uttarakhand’s leading Computer Science institutions. Admissions for future software professionals are now open.</p>
 
                         <ul class="fw-bold space-y-2 list-unstyled">
@@ -1748,7 +1748,7 @@
                     </div>
                     <div class="col-lg-4 mt-4 mt-lg-0 text-center">
                         <a href="https://application.gnc.edu.in/" class="btn btn-light btn-lg w-100 py-3 fw-black shadow-lg" style="color: #00b7ff; border-radius: 8px;">
-                            APPLY FOR 2026 SESSION
+                            APPLY FOR 2027 SESSION
                         </a>
                     </div>
                 </div>
