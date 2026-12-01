@@ -5,13 +5,11 @@
     <link rel="icon" type="image/webp" href="images/logog.webp">
     <title>Top B.Sc Biotechnology College in Dehradun | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College, the premier B.Sc. Biotechnology College in Dehradun, Uttarakhand. Celebrated for its rigorous academic programs, distinguished...">
-    <link rel="canonical" href="https://www.gnc.edu.in/bsc-biotechnology">
+    <meta name="description" content="Guru Nanak College, the premier B.Sc. Biotechnology College in Dehradun, Uttarakhand. Celebrated for its rigorous academic programs, distinguished faculty, and state-of-theart research facilities, Guru Nanak College shapes the biotechnology leaders of tomorrow.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best Paramedical, Nursing, Pharmacy, Vocational, Health Science, Life & Allied Sciences, Agriculture Science, Management & Technology College in Dehradun, Uttarakhand, India - GNC Dehradun" />
+    <meta property="og:title" content="Top B.Sc Biotechnology College in Dehradun | GNC" />
     <meta property="og:description" content="Guru Nanak College, the premier B.Sc. Biotechnology College in Dehradun, Uttarakhand. Celebrated for its rigorous academic programs, distinguished faculty, and state-of-theart research facilities, Guru Nanak College shapes the biotechnology leaders of tomorrow." />
-    <meta property="og:url" content="https://gnc.edu.in/bsc-biotechnology" />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://www.gnc.edu.in/upload/about-us-head.webp" />
@@ -897,6 +895,23 @@
             height: auto;
         }
     </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Bachelor of Science in Biotechnology (B.Sc Biotechnology)",
+  "description": "3-year undergraduate program focusing on recombinant DNA technology, cell biology, genetic engineering, and bioprocess technology at Guru Nanak College, Dehradun.",
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "duration": "P3Y",
+    "courseMode": "Full-time",
+    "location": "Dehradun, Uttarakhand"
+  }
+}
+</script>
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 
 <body>
@@ -910,7 +925,7 @@
                 <div class="col-lg-7">
                     <h2 class="fw-light">School of <br><b>Life and Allied Sciences</b></h2>
                     <p class="mt-4 mb-0 fw-bold">(B.Sc. Biotechnology)</p>
-                    <h1>Bachelor of <br>Science in Biotechnology<br> at Guru Nanak College</h1>
+                    <h1>Bachelor of <br>Science in Biotechnology <br> at Guru Nanak College</h1>
                     <div class="mt-4 d-flex gap-2 gnc-mb-cta">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn btn-primary">
                             APPLY NOW
@@ -930,6 +945,7 @@
             </div>
         </div>
     </section>
+    <?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
     <section class="gnc-mb-recruiters">
         <div class="container">
             <div class="row">
@@ -1371,7 +1387,7 @@
             <div class="hero-content-wrapper">
                 <div class="hero-left-text">
                     <h2>Inspiring Stories of Our Biotechnology Students’ Journeys</h2>
-                    <a href="https://gnc.edu.in/placement-overview.php" class="view-all-btn">VIEW ALL →</a>
+                    <a href="https://gnc.edu.in/placement-overview" class="view-all-btn">VIEW ALL →</a>
                 </div>
 
                 <div class="testimonial-glass-slider">
@@ -1422,7 +1438,7 @@
                                     <li>Diverse Cultural Events</li>
                                     <li>Advanced Sports Facilities</li>
                                 </ul>
-                                <a href="https://gnc.edu.in/campus-life.php" class="feature-cta-btn">EXPLORE MORE →</a>
+                                <a href="https://gnc.edu.in/campus-life" class="feature-cta-btn">EXPLORE MORE →</a>
                             </div>
                             <div class="feature-card-image">
                                 <img src="images/campus-life.webp" alt="Campus Life" width="auto" height="auto">
@@ -1435,7 +1451,7 @@
                             <div class="feature-card-top">
                                 <h3>Scholarships & Financial Aid</h3>
                                 <p>Empowering meritorious students with generous scholarship programs based on academic excellence and merit.</p>
-                                <a href="https://gnc.edu.in/scholarships.php" class="feature-cta-btn">VIEW MORE →</a>
+                                <a href="https://gnc.edu.in/scholarships" class="feature-cta-btn">VIEW MORE →</a>
                             </div>
                             <div class="feature-card-image">
                         <img src="upload/infra/placement.webp" alt="Placements" width="auto" height="auto">
@@ -1452,7 +1468,7 @@
                                     <li>1788+ Placement Drives</li>
                                     <li>Highest Package 1.01 CR</li>
                                 </ul>
-                                <a href="https://gnc.edu.in/placement-overview.php" class="feature-cta-btn">EXPLORE MORE →</a>
+                                <a href="https://gnc.edu.in/placement-overview" class="feature-cta-btn">EXPLORE MORE →</a>
                             </div>
                             <div class="feature-card-image">
                             <img src="images/stude-84.jpeg" alt="Scholarships" width="auto" height="auto">
@@ -1465,7 +1481,7 @@
                             <div class="feature-card-top">
                                 <h3>Academic Overview</h3>
                                 <p>Our curriculum is meticulously designed to foster analytical prowess and research acumen, ensuring students are future-ready.</p>
-                                <a href="https://gnc.edu.in/academic-overview.php" class="feature-cta-btn">VIEW MORE →</a>
+                                <a href="https://gnc.edu.in/academic-overview" class="feature-cta-btn">VIEW MORE →</a>
                             </div>
                             <div class="feature-card-image">
                                 <img src="upload/infra/gnc.webp" alt="Academic Overview" width="auto" height="auto">
@@ -1481,9 +1497,6 @@
     </section>
 
     <!-- Scripts -->
-    <script src="new-assets/js/jquery-3.7.1.min.js"></script>
-    <script src="latest-assets/js/bootstrap.bundle.min.js" defer></script>
-    <script src="latest-assets/js/plugins.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
     <script>

@@ -2,16 +2,14 @@
 <html lang="en">
 <head>
      <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Top BBA College in Dehradun – BBA Admission 2026 | GNC</title>
+    <title>Best BBA College in Dehradun 2027 | GNC BBA College</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Study at the top BBA college in Dehradun. Guru Nanak College offers industry-focused BBA program, affordable fees, scholarships, and 100% placement...">
-    <link rel="canonical" href="https://www.gnc.edu.in/best-bba-college-in-dehradun">
+    <meta name="description" content="GNC BBA College, Dehradun — an industry-focused BBA with experienced faculty and placement support. See BBA fees, eligibility and placements. Admission 2027 open.">
     <meta property="og:locale" content="en_US"/>
     <meta name="keywords" content="BBA college in Dehradun, best BBA college in Dehradun, BBA admission Dehradun, BBA course Dehradun, BBA fees Dehradun"/>
     <meta property="og:type" content="website"/>
-    <meta property="og:title" content="Best BBA College in Dehradun 2025 | Guru Nanak College (GNC), Uttarakhand" />
-    <meta property="og:description" content="Study at the top BBA college in Dehradun. Guru Nanak College offers industry-focused BBA program, affordable fees, scholarships, and 100% placement training. Admissions open 2026." />
-    <meta property="og:url" content="https://gnc.edu.in/best-bba-college-in-dehradun" />
+    <meta property="og:title" content="Best BBA College in Dehradun 2027 | GNC BBA College" />
+    <meta property="og:description" content="GNC BBA College, Dehradun — an industry-focused BBA with experienced faculty and placement support. See BBA fees, eligibility and placements. Admission 2027 open." />
     <meta property="og:site_name" content="Guru Nanak College,Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -25,104 +23,7 @@
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="new-assets/css/all-styles.css">
-     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Course",
-      "name": "Bachelor of Business Administration (BBA)",
-      "description": "Industry-focused BBA program at Guru Nanak College Dehradun offering practical learning, internships, and placement training.",
-      "provider": {
-        "@type": "CollegeOrUniversity",
-        "name": "Guru Nanak College",
-        "sameAs": "https://gnc.edu.in"
-      },
-      "educationalCredentialAwarded": "Bachelor Degree",
-      "timeRequired": "P3Y"
-    }
-    </script>
 
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "CollegeOrUniversity",
-      "name": "Guru Nanak College",
-      "url": "https://gnc.edu.in",
-      "logo": "https://gnc.edu.in/images/logo.webp",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Jhajhra, Chakrata Rd",
-        "addressLocality": "Dehradun",
-        "addressRegion": "Uttarakhand",
-        "postalCode": "248007",
-        "addressCountry": "IN"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-7300900900",
-        "contactType": "Admissions"
-      }
-    }
-    </script>
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Which is the best BBA college in Dehradun?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Guru Nanak College is one of the top BBA colleges in Dehradun offering industry-focused education and placement support."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is eligibility for BBA admission?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Students must have passed 10+2 from any stream with minimum required marks."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the duration of BBA?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The BBA program duration is three years."
-          }
-        }
-      ]
-    }
-    </script>
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://gnc.edu.in"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Programs",
-          "item": "https://gnc.edu.in/programs"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "BBA",
-          "item": "https://gnc.edu.in/best-bba-college-in-dehradun"
-        }
-      ]
-    }
-    </script>
     
     <style>
         :root {
@@ -397,6 +298,23 @@
             .researchLabs-item { width: 300px; height: 400px; }
         }
     </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Bachelor of Business Administration (BBA)",
+  "description": "3-year undergraduate management program covering marketing, finance, human resources, and business analytics at Guru Nanak College, Dehradun.",
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "duration": "P3Y",
+    "courseMode": "Full-time",
+    "location": "Dehradun, Uttarakhand"
+  }
+}
+</script>
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 <body>
 <?php require("common/header.php"); ?>
@@ -409,7 +327,7 @@
                 
                 <h2 class="fw-light">Department of <br><b>Management Studies</b></h2>
                 <p class="mt-4 mb-0 fw-bold">(BBA - Management)</p>
-                <h1>Bachelor of Business Administration<br> at Guru Nanak College</h1>
+                <h1>Best BBA College in Dehradun 2027 <br> – BBA at Guru Nanak College (GNC)</h1>
                 <div class="mt-4 d-flex gap-2">
                    <a href="https://application.gnc.edu.in/" target="_blank"> <button class="btn px-4 py-2 fw-bold text-white" style="background: var(--gnc-orange);">APPLY NOW</button></a>
                     <a href="upload/pdf/BBA.pdf" target="_blank" id="printButton1" target="_blank">
@@ -432,6 +350,7 @@
         </div>
     </div>
 </section>
+<?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
 
 <!-- GNC BBA ABOUT & CONTENT SECTION -->
 <section class="gnc-bba-abt">
@@ -453,7 +372,7 @@
                         <div class="row g-0 gnc-bba-stat-row">
                             <div class="col-6 text-center">
                                 <div class="gnc-bba-stat-box gnc-bba-stat-flex">
-                                    <a href="admissions.php">
+                                    <a href="admissions">
                                         <img src="https://cdn-icons-png.flaticon.com/128/2941/2941658.png" alt="Study Abroad" width="auto" height="auto">
                                         <span>Admissions</span>
                                     </a>
@@ -461,7 +380,7 @@
                             </div>
                             <div class="col-6 text-center">
                                 <div class="gnc-bba-stat-box gnc-bba-stat-flex">
-                                    <a href="campus-life.php">
+                                    <a href="campus-life">
                                         <img src="https://cdn-icons-png.flaticon.com/128/942/942799.png" alt="Program" width="auto" height="auto">
                                         <span>Campus Life</span>
                                     </a>
@@ -469,7 +388,7 @@
                             </div>
                             <div class="col-6 text-center">
                                 <div class="gnc-bba-stat-box gnc-bba-stat-flex">
-                                    <a href="scholarships.php">
+                                    <a href="scholarships">
                                         <img src="https://cdn-icons-png.flaticon.com/128/3135/3135706.png" alt="Loan" width="auto" height="auto">
                                         <span>Scholarships</span>
                                     </a>
@@ -477,7 +396,7 @@
                             </div>
                             <div class="col-6 text-center">
                                 <div class="gnc-bba-stat-box gnc-bba-stat-flex">
-                                    <a href="placement-overview.php">
+                                    <a href="placement-overview">
                                         <img src="https://cdn-icons-png.flaticon.com/128/2490/2490332.png" alt="Scholarship" width="auto" height="auto">
                                         <span>Placements</span>
                                     </a>
@@ -491,9 +410,9 @@
             <!-- GNC BBA RIGHT SIDE CONTENT -->
             <div class="col-lg-6">
                 <div class="gnc-bba-content-right">
-                    <h2 class="fw-bold mb-4">Best BBA College in Dehradun, Uttarakhand</h2>
+                    <h2 class="fw-bold mb-4">Best BBA College in Dehradun, Uttarakhand – Guru Nanak College</h2>
                     <p class="text-muted">Choosing the right college is one of the most important decisions for students planning a career in business and management. If you are searching for a reliable and career-oriented BBA college in Dehradun, Guru Nanak College stands out as one of the most preferred institutions for management education in Uttarakhand.</p>
-                <p class="text-muted">Recognized for its academic excellence, practical learning approach, and strong placement support, Guru Nanak College offers a comprehensive Bachelor of Business Administration (BBA) program designed to prepare students for the real business world. With more than 16 years of educational experience, modern infrastructure, and industry-aligned curriculum, the college has established itself as a leading destination for students seeking <a href="https://gnc.edu.in/admissions.php">BBA admission Dehradun</a></p>
+                <p class="text-muted">Recognized for its academic excellence, practical learning approach, and strong placement support, Guru Nanak College offers a comprehensive Bachelor of Business Administration (BBA) program designed to prepare students for the real business world. With more than 16 years of educational experience, modern infrastructure, and industry-aligned curriculum, the college has established itself as a leading destination for students seeking <a href="https://gnc.edu.in/admissions">BBA admission Dehradun</a></p>
                     
                     <div class="gnc-bba-scope-wrap clearfix my-5">
                         <h3 class="gnc-bba-title-line">Scope</h3>
@@ -1107,7 +1026,7 @@
                     <img src="upload/infra/bba-3.webp" alt="Industry Oriented Curriculum" width="auto" height="auto">
                     <h4>Hands-on Industrial Visits Bridging Academic Knowledge with Practical Experience</h4>
                     
-                </div>
+                </div> 
                 <div class="glance-item">
                     <img src="upload/infra/seminar_bba_1.webp" alt="Choice Based Credit System" width="auto" height="auto">
                     <h4>Interactive Seminars and Workshops Led by Industry Experts and Professionals</h4>
@@ -1127,19 +1046,19 @@
             </div>
             <!-- <div class="topHighlights__numbers d-flex justify-content-between" id="counter-section1">
                 <div class="tpNumbersCard">
-                    <span class="count plusIcon" data-count="21000">0</span>
+                    <span class="count plusIcon" data-count="21000">21000</span>
                     <p>Publications in National &<br> International Journals</p>
                 </div>
                 <div class="tpNumbersCard">
-                    <span class="count plusIcon" data-count="5300">0</span>
+                    <span class="count plusIcon" data-count="5300">5300</span>
                     <p>Patents filed by Guru Nanak<br> College Successfully</p>
                 </div>
                 <div class="tpNumbersCard">
-                    <span class="count plusIcon" data-count="200">0</span>
+                    <span class="count plusIcon" data-count="200">200</span>
                     <p>Departmental Research<br> Groups</p>
                 </div>
                 <div class="tpNumbersCard">
-                    <span class="count plusIcon" data-count="15">0</span>
+                    <span class="count plusIcon" data-count="15">15</span>
                     <p>Industry-Collaborated<br> Centres of Excellence</p>
                 </div>
             </div>             -->
@@ -1485,7 +1404,7 @@
                 <div class="text-center text-lg-start">
                     <h2 class="section-title">Our latest <span>blogs</span></h2>
                     <p class="section-desc">Welcome to our blog section, where knowledge meets inspiration. Explore insightful articles, expert tips, and the latest trends in our field.</p>
-                    <a href="blog.php" class="view-all-btn">View All</a>
+                    <a href="blog" class="view-all-btn">View All</a>
                 </div>
                 <div class="slider-controls justify-content-center justify-content-lg-start">
                     <div class="bba-blog-prev">
@@ -1509,7 +1428,7 @@
                             return in_array('BBA', $post['tags']);
                         });
                         foreach ($bba_blogs as $post):
-                            $link = $post['url'] . ".php";
+                            $link = $post['url'];
                         ?>
                         <div class="swiper-slide">
                             <div class="blog-card">

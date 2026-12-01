@@ -6,12 +6,10 @@
     <title>Masters of Medical Laboratory Technician</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Join Guru Nanak College, Dehradun, for a future in Pharma, Paramedical, Nursing, and more. Seamless admission process with global opportunities.">
-    <link rel="canonical" href="https://www.gnc.edu.in/masters-in-lab-technician">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Masters of Medical Laboratory Technician | Guru Nanak College Dehradun" />
+    <meta property="og:title" content="Masters of Medical Laboratory Technician" />
     <meta property="og:description" content="Join Guru Nanak College, Dehradun, for a future in Pharma, Paramedical, Nursing, and more. Seamless admission process with global opportunities." />
-    <meta property="og:url" content="https://gnc.edu.in/masters-in-lab-technician" />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -482,11 +480,7 @@
   "serviceType": "Masters in Medical Laboratory Technology (MMLT)",
   "name": "Masters in Lab Technician / Medical Laboratory Technology",
   "url": "https://gnc.edu.in/masters-in-lab-technician.php",
-  "provider": {
-    "@type": "CollegeOrUniversity",
-    "name": "Guru Nanak College, Dehradun",
-    "url": "https://gnc.edu.in/"
-  },
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
   "description": "The Masters in Medical Laboratory Technology (MMLT) program at Guru Nanak College, Dehradun offers advanced training in clinical diagnostics, hematology, microbiology, pathology testing, and laboratory management with hands-on experience and modern instrumentation.",
   "areaServed": {
     "@type": "State",
@@ -508,6 +502,23 @@
   }
 }
 </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Master of Medical Laboratory Technology (MMLT)",
+  "description": "2-year postgraduate program providing advanced clinical laboratory expertise in molecular diagnostics, clinical immunology, and clinical microbiology at Guru Nanak College, Dehradun.",
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "duration": "P2Y",
+    "courseMode": "Full-time",
+    "location": "Dehradun, Uttarakhand"
+  }
+}
+</script>
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 
 <body>
@@ -599,6 +610,7 @@
                 </div>
             </div>
         </div>
+        <?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
 
         <section class="content-zone">
             <div class="container">
@@ -611,7 +623,7 @@
                             <div class="list-item"><i class="fa-solid fa-circle"></i> Industry-focused programs</div>
                             <div class="list-item"><i class="fa-solid fa-circle"></i> Modern labs and infrastructure.</div>
                             <div class="list-item" style="border:none"><i class="fa-solid fa-circle"></i> Practical and skill-based learning</div>
-                            <button class="action-btn" onclick="window.location.href='academic-overview.php'">
+                            <button class="action-btn" onclick="window.location.href='academic-overview'">
                                 Explore More <i class="fa-solid fa-arrow-right ms-2"></i>
                             </button>
                         </div>
@@ -624,7 +636,7 @@
                             <div class="list-item"><i class="fa-solid fa-check-double"></i> Uttarakhand Domicile</div>
                             <div class="list-item"><i class="fa-solid fa-check-double"></i> Sports Category</div>
                             <div class="list-item" style="border:none"><i class="fa-solid fa-check-double"></i> Social Service (NCC/NSS)</div>
-                            <button class="action-btn" onclick="window.location.href='scholarships.php'">
+                            <button class="action-btn" onclick="window.location.href='scholarships'">
                                 View Schemes <i class="fa-solid fa-arrow-right ms-2"></i>
                             </button>
                         </div>

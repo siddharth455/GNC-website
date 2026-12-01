@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <link rel="icon" type="image/webp" href="images/logog.webp">
     <title>Guru Nanak College Dehradun | Affiliations & Approvals</title>
+    <meta property="og:title" content="Guru Nanak College Dehradun | Affiliations &amp; Approvals" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Guru Nanak College Dehradun, Recognized by UGC & Approved by AICTE, affiliated to HNBGU UTU">
     
@@ -124,6 +125,7 @@
             font-weight: 700;
             color: var(--primary-blue);
             margin-bottom: 20px;
+            text-align: center;
             min-height: 54px; /* Ensures alignment */
             display: flex;
             align-items: center;
@@ -175,7 +177,7 @@
             }
         }
     </style>
-  <link rel="canonical" href="https://www.gnc.edu.in/approvals-accreditation-memberships">
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 
 <body>
@@ -242,10 +244,20 @@
                 <div class="col-lg-4 col-md-6">
                     <div class="modern-card">
                         <div class="card-icon-wrapper">
+                            <img src="upload/infra/HNBG-new-logo.png" alt="HNBGU" width="auto" height="auto">
+                        </div>
+                        <h3>HNB Garhwal Central Govt. University</h3>
+                        <p>Hemvati Nandan Bahuguna Garhwal University (HNBGU) is a public university located in Uttarakhand, India. Established in 1973, it offers undergraduate, postgraduate, and doctoral programs across various disciplines. Known for its scenic campus in the Garhwal region, the university focuses on research, higher education, and community development, contributing to the socio-economic growth of the region.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="modern-card">
+                        <div class="card-icon-wrapper">
                             <img src="images/HNBGMU.webp" alt="HNBGU" width="auto" height="auto">
                         </div>
-                        <h3>HNB Garhwal University</h3>
-                        <p>Hemvati Nandan Bahuguna Garhwal University (HNBGU) is a public university located in Uttarakhand, India. Established in 1973, it offers undergraduate, postgraduate, and doctoral programs across various disciplines. Known for its scenic campus in the Garhwal region, the university focuses on research, higher education, and community development, contributing to the socio-economic growth of the region.</p>
+                        <h3>HNB Garhwal Medical Education University</h3>
+                        <p>Hemvati Nandan Bahuguna Uttarakhand Medical Education University (HNBUMU) is a state medical university located in Dehradun, Uttarakhand. Established in 2014, the university is dedicated to regulating and promoting quality medical, nursing, paramedical, dental, and allied health sciences education across the state. HNBUMU affiliates numerous government and private medical institutions, conducts entrance examinations, and oversees academic standards, examinations, and degree programs to ensure excellence in healthcare education and research.</p>
                     </div>
                 </div>
 

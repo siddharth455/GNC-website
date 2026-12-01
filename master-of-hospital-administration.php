@@ -3,21 +3,19 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best Master of Hospital Administration College in | GNC</title>
+    <title>Best MHA College in Dehradun, Uttarakhand | Admission 2027</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College, Dehradun's leading institution for Master of Hospital Administration. With an innovative curriculum, esteemed faculty, and handson learning opportunities, Guru Nanak College prepares future leaders in hospital administration to excel in the healthcare industry.">
-    <link rel="canonical" href="https://www.gnc.edu.in/master-of-hospital-administration">
+    <meta name="description" content="Hospital administration admission 2027 in Dehradun. MHA at Guru Nanak College, a top MHA college in Uttarakhand, with hands-on hospital training. Apply online.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best Master of Hospital Administration College in Dehradun | GNC" />
-    <meta property="og:description" content="Guru Nanak College, Dehradun's leading institution for Master of Hospital Administration. With an innovative curriculum, esteemed faculty, and handson learning opportunities, Guru Nanak College prepares future leaders in hospital administration to excel in the healthcare industry." />
-    <meta property="og:url" content="https://gnc.edu.in/master-of-hospital-administration" />
+    <meta property="og:title" content="Best MHA College in Dehradun, Uttarakhand | Admission 2027" />
+    <meta property="og:description" content="Hospital administration admission 2027 in Dehradun. MHA at Guru Nanak College, a top MHA college in Uttarakhand, with hands-on hospital training. Apply online." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:type" content="image/webp" /> 
     <link rel="stylesheet" href="new-assets/css/all-styles.css">
 
     <!-- External Libraries -->
@@ -779,6 +777,23 @@
             }
         }
     </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Master of Hospital Administration (MHA)",
+  "description": "2-year postgraduate professional program in healthcare operations, hospital planning, quality assurance, and health systems management at Guru Nanak College, Dehradun.",
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "duration": "P2Y",
+    "courseMode": "Full-time",
+    "location": "Dehradun, Uttarakhand"
+  }
+}
+</script>
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 
 <body>
@@ -812,6 +827,7 @@
             </div>
         </div>
     </section>
+    <?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
 
     <!-- RANKING & LOGOS -->
     <?php require "companylogo1.php"; ?>
@@ -839,7 +855,7 @@
                     </p>
 
                     <a href="https://application.gnc.edu.in/" target="_blank" class="mha-btn-apply">
-                        Begin Application 2026-27 <i class="fas fa-chevron-right"></i>
+                        Begin Application 2027-28 <i class="fas fa-chevron-right"></i>
                     </a>
                 </div>
 
@@ -924,11 +940,11 @@
         </div>
     </section>
 
-    <!-- CAREER PROSPECTIVES SLIDER -->
+    <!-- CAREER PERSPECTIVES SLIDER -->
     <section class="career-section">
         <div class="container">
             <div class="text-center mb-5" data-aos="fade-up">
-                <h2 class="display-5 fw-bold">Career <span class="text-primary">Prospectives</span></h2>
+                <h2 class="display-5 fw-bold">Career <span class="text-primary">Perspectives</span></h2>
                 <p class="max-width-700 mx-auto text-muted">A Master of Hospital Administration (M.H.A) degree opens up
                     a wide range of career opportunities in the healthcare industry. Potential roles include:</p>
             </div>
@@ -939,7 +955,7 @@
                     <div class="swiper-slide">
                         <div class="career-card">
                             <img src="images/gnc-mha-4.webp"
-                                class="career-img" alt="Hospital Admin" width="auto" height="auto">
+                                class="career-img" alt="Master of Hospital Administration graduate leading hospital operations" width="auto" height="auto">
                             <div class="career-body">
                                 <div class="career-label">Leadership</div>
                                 <h4 class="fw-bold">Hospital Administrator</h4>
@@ -955,7 +971,7 @@
                     <div class="swiper-slide">
                         <div class="career-card">
                             <img src="images/gnc-mha-1.webp"
-                                class="career-img" alt="Consultant" width="auto" height="auto">
+                                class="career-img" alt="Healthcare consultant analyzing hospital management strategies" width="auto" height="auto">
                             <div class="career-body">
                                 <div class="career-label">Strategy</div>
                                 <h4 class="fw-bold">Healthcare Consultant</h4>
@@ -971,7 +987,7 @@
                     <div class="swiper-slide">
                         <div class="career-card">
                             <img src="images/gnc-mha-3.webp"
-                                class="career-img" alt="Policy" width="auto" height="auto">
+                                class="career-img" alt="Healthcare policy analyst researching medical governance at GNC Dehradun" width="auto" height="auto">
                             <div class="career-body">
                                 <div class="career-label">Governance</div>
                                 <h4 class="fw-bold">Healthcare Policy Analyst</h4>
@@ -987,7 +1003,7 @@
                     <div class="swiper-slide">
                         <div class="career-card">
                             <img src="images/gnc-mha-2.webp"
-                                class="career-img" alt="Informatics" width="auto" height="auto">
+                                class="career-img" alt="Healthcare informatics manager managing clinical data systems" width="auto" height="auto">
                             <div class="career-body">
                                 <div class="career-label">Technology</div>
                                 <h4 class="fw-bold">Healthcare Informatics Manager</h4>
@@ -2032,8 +2048,8 @@ function showSem(semId, btn) {
             <div class="why-choose-us-layout">
                 <div class="why-choose-us-images">
                     <div class="image-stack">
-                        <img src="images/gnc-s-27.jpeg" alt="GNC Student 1" class="stack-img img-1" width="auto" height="auto">
-                        <img src="images/gnc-s-29.jpeg" alt="GNC Student 2" class="stack-img img-2" width="auto" height="auto">
+                        <img src="images/gnc-s-27.jpeg" alt="Master of Hospital Administration students during academic seminar at Guru Nanak College" class="stack-img img-1" width="auto" height="auto">
+                        <img src="images/gnc-s-29.jpeg" alt="MHA healthcare management students at Guru Nanak College Dehradun campus" class="stack-img img-2" width="auto" height="auto">
                     </div>
                 </div>
                 <div class="why-choose-us-content">
@@ -2457,7 +2473,7 @@ function showSem(semId, btn) {
         <div class="gnc-orange-line"></div>
         
         <p class="gnc-sidebar-text">
-            Secure your seat for Master of Hospital Administration (MHA) Admission 2026 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your professional journey in healthcare management.
+            Secure your seat for Master of Hospital Administration (MHA) Admission 2027 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your professional journey in healthcare management.
         </p>
 
         <div class="gnc-contact-item">
@@ -2486,9 +2502,9 @@ function showSem(semId, btn) {
         <div class="gnc-faq-list">
             <!-- Q1 -->
             <details class="gnc-faq-item">
-                <summary>Is admission open for MHA 2026?</summary>
+                <summary>Is admission open for MHA 2027?</summary>
                 <div class="gnc-faq-answer">
-                    Yes, Master of Hospital Administration (MHA) admission for the 2026 academic session is currently open. Candidates are encouraged to apply early to secure their preference in this specialized healthcare leadership program.
+                    Yes, Master of Hospital Administration (MHA) admission for the 2027 academic session is currently open. Candidates are encouraged to apply early to secure their preference in this specialized healthcare leadership program.
                 </div>
             </details>
 

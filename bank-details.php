@@ -1,13 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <link rel="icon" type="image/webp" href="images/logog.webp">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bank Details | Guru Nanak College - Connecting Past and Present Achievements</title>
-    <link rel="canonical" href="https://gnc.edu.in/bank-details">
+    <meta property="og:title" content="Bank Details | Guru Nanak College - Connecting Past and Present Achievements" />
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
-<?php
-    require "common/header.php";
-?>
+
+<body>
+<?php require "common/header.php"; ?>
 
   <div class="container-payment mb-3 ">
     <h1>Bank Account Details</h1>
@@ -38,6 +42,13 @@
                 <td data-label="Account No.">695401701775</td>
                 <td data-label="IFSC">ICIC0006954</td>
               </tr>
+              <tr>
+                <td data-label="Programme">All Programmes</td>
+                <td data-label="Account Holder Name">Guru Nanak College Dehradun</td>
+                <td data-label="Bank Name">Punjab & Sindh Bank</td>
+                <td data-label="Account No.">00231000028158</td>
+                <td data-label="IFSC">PSIB0000023</td>
+              </tr>
               <!-- Add more rows here if needed -->
             </tbody>
           </table>
@@ -46,7 +57,7 @@
     </section>
 
     <p>
-      <a href="https://smartpay.easebuzz.in/124916/AdmissionFee" class="btn">Online Payment</a>
+      <a href="https://payformservices.nttdatapay.com/forms/guru-nanak-admission-fee" class="btn">Online Payment</a>
     </p>
   </div><!-- .container-payment -->
 
@@ -137,3 +148,8 @@ thead {
   }
 }
 </style>
+
+<?php require "common/footer.php"; ?>
+</body>
+
+</html>

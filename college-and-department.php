@@ -3,21 +3,20 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College Dehradun, Uttarakhand | College | GNC</title>
+    <title>Guru Nanak College Dehradun, Uttarakhand | College and Department</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College in Dehradun, Uttarakhand, is a premier institution offering a diverse range of programs aimed at equipping students with practical...">
-    <link rel="canonical" href="https://www.gnc.edu.in/college-and-department">
+    <meta name="description" content="Guru Nanak College in Dehradun, Uttarakhand, is a premier institution offering a diverse range of programs aimed at equipping students with practical skills and theoretical knowledge to excel in their chosen fields. The college is dedicated to providing an environment that fosters learning, innovation, and personal development.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="College and Departments - Guru Nanak College Dehradun, Uttarakhand" />
+    <meta property="og:title" content="Guru Nanak College Dehradun, Uttarakhand | College and Department" />
     <meta property="og:description" content="Guru Nanak College in Dehradun, Uttarakhand, is a premier institution offering a diverse range of programs aimed at equipping students with practical skills and theoretical knowledge to excel in their chosen fields. The college is dedicated to providing an environment that fosters learning, innovation, and personal development." />
-    <meta property="og:url" content="https://gnc.edu.in/college-and-department" />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/upload/about-us-head.webp" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:type" content="image/webp" />
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 
 <body>
@@ -61,7 +60,7 @@
                                 </div>
                             </div>
                             <div class="card-footer bg-transparent border-0 p-4">
-                                <a href="https://www.gnc.edu.in/Paramedical-College-in-Dehradun-Uttarakhand" class="stretched-link text-link">Explore School of Paramedical</a>
+                                <a href="/paramedical-college-in-dehradun-uttarakhand" class="stretched-link text-link">Explore School of Paramedical</a>
                             </div>
                         </div>
                     </div>
@@ -77,7 +76,7 @@
                                 </div>
                             </div>
                             <div class="card-footer bg-transparent border-0 p-4">
-                                <a href="https://www.gnc.edu.in/Pharmacy-College-in-Dehradun-Uttarakhand" class="stretched-link text-link">Explore School of Pharmacy</a>
+                                <a href="/pharmacy-college-in-dehradun-uttarakhand" class="stretched-link text-link">Explore School of Pharmacy</a>
                             </div>
                         </div>
                     </div>
@@ -93,7 +92,7 @@
                                 </div>
                             </div>
                             <div class="card-footer bg-transparent border-0 p-4">
-                                <a href="https://www.gnc.edu.in/Nursing-College-in-Dehradun-Uttarakhand" class="stretched-link text-link">Explore School of Nursing</a>
+                                <a href="/nursing-college-in-dehradun-uttarakhand" class="stretched-link text-link">Explore School of Nursing</a>
                             </div>
                         </div>
                     </div>
@@ -110,7 +109,7 @@
                                 </div>
                             </div>
                             <div class="card-footer bg-transparent border-0 p-4">
-                                <a href="https://gnc.edu.in/Top-Health-Science-College-in-Dehradun-Uttarakhand" class="stretched-link text-link">Explore School of Health Science</a>
+                                <a href="https://gnc.edu.in/top-health-science-college-in-dehradun-uttarakhand" class="stretched-link text-link">Explore School of Health Science</a>
                             </div>
                         </div>
                     </div>
@@ -126,7 +125,7 @@
                                 </div>
                             </div>
                             <div class="card-footer bg-transparent border-0 p-4">
-                                <a href="https://gnc.edu.in/Top-College-for-Life-and-Allied-Sciences-in-Dehradun-Uttarakhand" class="stretched-link text-link">Explore School of Life &amp; Allied Sciences</a>
+                                <a href="https://gnc.edu.in/top-college-for-life-and-allied-sciences-in-dehradun-uttarakhand" class="stretched-link text-link">Explore School of Life &amp; Allied Sciences</a>
                             </div>
                         </div>
                     </div>
@@ -142,7 +141,7 @@
                                 </div>
                             </div>
                             <div class="card-footer bg-transparent border-0 p-4">
-                                <a href="https://gnc.edu.in/Best-Bsc-Agriculture-College-in-Dehradun-Uttarakhand" class="stretched-link text-link">Explore School of Agriculture Science</a>
+                                <a href="https://gnc.edu.in/best-bsc-agriculture-college-in-dehradun-uttarakhand" class="stretched-link text-link">Explore School of Agriculture Science</a>
                             </div>
                         </div>
                     </div>
@@ -158,7 +157,7 @@
                                 </div>
                             </div>
                             <div class="card-footer bg-transparent border-0 p-4">
-                                <a href="https://gnc.edu.in/Best-College-For-Computer-Science-in-Dehradun" class="stretched-link text-link">Explore School of Computer Science</a>
+                                <a href="https://gnc.edu.in/best-college-for-computer-science-in-dehradun" class="stretched-link text-link">Explore School of Computer Science</a>
                             </div>
                         </div>
                     </div>
@@ -174,7 +173,7 @@
                                 </div>
                             </div>
                             <div class="card-footer bg-transparent border-0 p-4">
-                                <a href="https://gnc.edu.in/Best-Management-College-in-Dehradun" class="stretched-link text-link">Explore School of Business</a>
+                                <a href="https://gnc.edu.in/best-management-college-in-dehradun" class="stretched-link text-link">Explore School of Business</a>
                             </div>
                         </div>
                     </div>
@@ -190,7 +189,7 @@
                                 </div>
                             </div>
                             <div class="card-footer bg-transparent border-0 p-4">
-                                <a href="https://gnc.edu.in/Best-Hotel-Management-College-in-Dehradun" class="stretched-link text-link">Explore School Hotel Management</a>
+                                <a href="https://gnc.edu.in/best-hotel-management-college-in-dehradun" class="stretched-link text-link">Explore School Hotel Management</a>
                             </div>
                         </div>
                     </div>

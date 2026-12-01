@@ -1,3 +1,6 @@
+# Custom error document
+ErrorDocument 404 /404.php
+
 <IfModule mod_headers.c>
     Header always set X-Content-Type-Options "nosniff"
     Header always set X-Frame-Options "SAMEORIGIN"
@@ -5,63 +8,217 @@
     Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
 </IfModule>
 
+
+<IfModule mod_headers.c>
+    # Include-only fragments and utility pages: reachable, but never indexable.
+    <FilesMatch "^(default|details|facilities|placement|why\-choose|sample|unmatched|vertical|map|rankingbanner|company\-logo|companylogo1|research\-sample|testimoni|testimoni\-2|code|code\-sample|admission\-process|application\-process|thank\-you|404)\.php$">
+        Header always set X-Robots-Tag "noindex, follow"
+    </FilesMatch>
+</IfModule>
+
+# Never expose the PHP configuration or the local log/visit files.
+<FilesMatch "^(phpinfo\.php|logs\.txt|visits\.json)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
 <IfModule mod_rewrite.c>
 RewriteEngine On
 
-# ── Uppercase URL → lowercase 301 redirects ──────────────────
-RewriteRule ^AICTE-documents$ /aicte-documents [R=301,L]
-RewriteRule ^B-Pharm-Lateral-Entry-Colleges-in-Dehradun-Uttarakhand$ /b-pharm-lateral-entry-colleges-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^Best-B-Sc-Nursing-Colleges-in-dehradun$ /best-b-sc-nursing-colleges-in-dehradun [R=301,L]
-RewriteRule ^Best-BMRIT-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun$ /best-bmrit-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun [R=301,L]
-RewriteRule ^Best-BPT-college-in-Dehradun-Uttarakhand$ /best-bpt-college-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^Best-Bsc-Agriculture-College-in-Dehradun-Uttarakhand$ /best-bsc-agriculture-college-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^Best-Bsc-Forestry-colleges-in-Dehradun$ /best-bsc-forestry-colleges-in-dehradun [R=301,L]
-RewriteRule ^Best-College-For-Computer-Science-in-Dehradun$ /best-college-for-computer-science-in-dehradun [R=301,L]
-RewriteRule ^Best-College-for-BCA-in-Dehradun-Uttarakhand$ /best-college-for-bca-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^Best-College-for-BTech-Computer-Science-in-Dehradun-Uttarakhand$ /best-college-for-btech-computer-science-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^Best-College-for-D-Pharm-in-Dehradun-Uttarakhand$ /best-college-for-d-pharm-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^Best-DHM-Colleges-in-Dehradun$ /best-dhm-colleges-in-dehradun [R=301,L]
-RewriteRule ^Best-Diploma-in-Dialysis-Technology$ /best-diploma-in-dialysis-technology [R=301,L]
-RewriteRule ^Best-Hotel-Management-College-in-Dehradun$ /best-hotel-management-college-in-dehradun [R=301,L]
-RewriteRule ^Best-Hotel-Management-Colleges-in-Dehradun-2026$ /best-hotel-management-colleges-in-dehradun-2026 [R=301,L]
-RewriteRule ^Best-MPT-Master-of-Physiotherapy-College$ /best-mpt-master-of-physiotherapy-college [R=301,L]
-RewriteRule ^Best-Management-College-in-Dehradun$ /best-management-college-in-dehradun [R=301,L]
-RewriteRule ^Best-Msc-Agronomy-Colleges-in-Dehradun$ /best-msc-agronomy-colleges-in-dehradun [R=301,L]
-RewriteRule ^Best-bmlt-college-in-dehradun$ /best-bmlt-college-in-dehradun [R=301,L]
-RewriteRule ^Best-bsc-optometry-College-in-dehradun$ /best-bsc-optometry-college-in-dehradun [R=301,L]
-RewriteRule ^Best-operation-theatre-technology-colleges-in-dehradun$ /best-operation-theatre-technology-colleges-in-dehradun [R=301,L]
-RewriteRule ^Bsc-geology-College-in-Dehradun-Uttarakhand$ /bsc-geology-college-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^Bsc-microbiology-Colleges-in-Dehradun-Uttarakhand$ /bsc-microbiology-colleges-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^Bsc-pcm-Colleges-in-Dehradun-Uttarakhand$ /bsc-pcm-colleges-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^ManagementStudies$ /managementstudies [R=301,L]
-RewriteRule ^Nursing-College-in-Dehradun-Uttarakhand$ /nursing-college-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^Paramedical-College-in-Dehradun-Uttarakhand$ /paramedical-college-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^Pharmacy-College-in-Dehradun-Uttarakhand$ /pharmacy-college-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^Top-College-for-Life-and-Allied-Sciences-in-Dehradun-Uttarakhand$ /top-college-for-life-and-allied-sciences-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^Top-Health-Science-College-in-Dehradun-Uttarakhand$ /top-health-science-college-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^best-College-for-B-Pharmacy-in-Dehradun-Uttarakhand$ /best-college-for-b-pharmacy-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^msc-botany-Colleges-in-Uttarakhand$ /msc-botany-colleges-in-uttarakhand [R=301,L]
-RewriteRule ^msc-chemistry-Colleges-in-Dehradun-Uttarakhand$ /msc-chemistry-colleges-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^msc-food-tech-Colleges-in-Dehradun-Uttarakhand$ /msc-food-tech-colleges-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^msc-microbiology-Colleges-in-Dehradun$ /msc-microbiology-colleges-in-dehradun [R=301,L]
-RewriteRule ^msc-physics-College-in-Dehradun-Uttarakhand$ /msc-physics-college-in-dehradun-uttarakhand [R=301,L]
-RewriteRule ^msc-zoology-Colleges-in-Dehradun-Uttarakhand$ /msc-zoology-colleges-in-dehradun-uttarakhand [R=301,L]
+# ── Canonical Host & HTTPS: www -> non-www & http -> https (Task 3) ──
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
 
-# ── Remove .php extension (External Redirect) ────────────────
-RewriteCond %{THE_REQUEST} /events\.php\sHTTP [NC]
-RewriteRule ^events\.php$ events [R=301,L]
+# %{HTTPS} is "off" behind a TLS-terminating proxy (Cloudflare, a load
+# balancer), so the forwarded-protocol headers are checked too - without them
+# this rule loops forever on such a setup.
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteCond %{HTTP:X-Forwarded-SSL} !=on
+RewriteCond %{HTTP_HOST} ^gnc\.edu\.in$ [NC]
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
-RewriteCond %{THE_REQUEST} /event-details\.php\?slug=([^&\s]+)\sHTTP [NC]
-RewriteRule ^event-details\.php$ event/%1? [R=301,L]
+# ── Trailing slash: /page/ -> /page (301, one hop) ────────────
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} !^/$
+RewriteRule ^(.+?)/+$ /$1 [R=301,L]
 
-RewriteCond %{THE_REQUEST} /([^.]+)\.php\sHTTP [NC]
-RewriteRule ^([^.]+)\.php$ $1 [R=301,L]
+# ── 301 Redirects: Case Conversion (Case-Sensitive on THE_REQUEST to avoid loops) ──
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/AICTE-documents(\.php)?[?\s]
+RewriteRule ^AICTE-documents(\.php)?$ %1/aicte-documents [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/B-Pharm-Lateral-Entry-Colleges-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^B-Pharm-Lateral-Entry-Colleges-in-Dehradun-Uttarakhand(\.php)?$ %1/b-pharm-lateral-entry-colleges-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-B-Sc-Nursing-Colleges-in-dehradun(\.php)?[?\s]
+RewriteRule ^Best-B-Sc-Nursing-Colleges-in-dehradun(\.php)?$ %1/best-b-sc-nursing-colleges-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-BMRIT-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun(\.php)?[?\s]
+RewriteRule ^Best-BMRIT-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun(\.php)?$ %1/best-bmrit-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-BPT-college-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^Best-BPT-college-in-Dehradun-Uttarakhand(\.php)?$ %1/best-bpt-college-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-Bsc-Agriculture-College-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^Best-Bsc-Agriculture-College-in-Dehradun-Uttarakhand(\.php)?$ %1/best-bsc-agriculture-college-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-Bsc-Forestry-colleges-in-Dehradun(\.php)?[?\s]
+RewriteRule ^Best-Bsc-Forestry-colleges-in-Dehradun(\.php)?$ %1/best-bsc-forestry-colleges-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-College-For-Computer-Science-in-Dehradun(\.php)?[?\s]
+RewriteRule ^Best-College-For-Computer-Science-in-Dehradun(\.php)?$ %1/best-college-for-computer-science-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-College-for-BCA-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^Best-College-for-BCA-in-Dehradun-Uttarakhand(\.php)?$ %1/best-college-for-bca-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-College-for-BTech-Computer-Science-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^Best-College-for-BTech-Computer-Science-in-Dehradun-Uttarakhand(\.php)?$ %1/best-college-for-btech-computer-science-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-College-for-D-Pharm-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^Best-College-for-D-Pharm-in-Dehradun-Uttarakhand(\.php)?$ %1/best-college-for-d-pharm-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-DHM-Colleges-in-Dehradun(\.php)?[?\s]
+RewriteRule ^Best-DHM-Colleges-in-Dehradun(\.php)?$ %1/best-dhm-colleges-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-Diploma-in-Dialysis-Technology(\.php)?[?\s]
+RewriteRule ^Best-Diploma-in-Dialysis-Technology(\.php)?$ %1/best-diploma-in-dialysis-technology [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-Hotel-Management-College-in-Dehradun(\.php)?[?\s]
+RewriteRule ^Best-Hotel-Management-College-in-Dehradun(\.php)?$ %1/best-hotel-management-college-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-Hotel-Management-Colleges-in-Dehradun-2026(\.php)?[?\s]
+RewriteRule ^Best-Hotel-Management-Colleges-in-Dehradun-2026(\.php)?$ %1/top-hotel-management-colleges-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-MPT-Master-of-Physiotherapy-College(\.php)?[?\s]
+RewriteRule ^Best-MPT-Master-of-Physiotherapy-College(\.php)?$ %1/best-mpt-master-of-physiotherapy-college [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-Management-College-in-Dehradun(\.php)?[?\s]
+RewriteRule ^Best-Management-College-in-Dehradun(\.php)?$ %1/best-management-college-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-Msc-Agronomy-Colleges-in-Dehradun(\.php)?[?\s]
+RewriteRule ^Best-Msc-Agronomy-Colleges-in-Dehradun(\.php)?$ %1/best-msc-agronomy-colleges-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-bmlt-college-in-dehradun(\.php)?[?\s]
+RewriteRule ^Best-bmlt-college-in-dehradun(\.php)?$ %1/best-bmlt-college-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-bsc-optometry-College-in-dehradun(\.php)?[?\s]
+RewriteRule ^Best-bsc-optometry-College-in-dehradun(\.php)?$ %1/best-bsc-optometry-college-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-operation-theatre-technology-colleges-in-dehradun(\.php)?[?\s]
+RewriteRule ^Best-operation-theatre-technology-colleges-in-dehradun(\.php)?$ %1/best-operation-theatre-technology-colleges-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Bsc-geology-College-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^Bsc-geology-College-in-Dehradun-Uttarakhand(\.php)?$ %1/bsc-geology-college-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Bsc-microbiology-Colleges-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^Bsc-microbiology-Colleges-in-Dehradun-Uttarakhand(\.php)?$ %1/bsc-microbiology-colleges-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Bsc-pcm-Colleges-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^Bsc-pcm-Colleges-in-Dehradun-Uttarakhand(\.php)?$ %1/bsc-pcm-colleges-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/ManagementStudies(\.php)?[?\s]
+RewriteRule ^ManagementStudies(\.php)?$ %1/best-management-college-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Nursing-College-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^Nursing-College-in-Dehradun-Uttarakhand(\.php)?$ %1/nursing-college-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Paramedical-College-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^Paramedical-College-in-Dehradun-Uttarakhand(\.php)?$ %1/paramedical-college-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Pharmacy-College-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^Pharmacy-College-in-Dehradun-Uttarakhand(\.php)?$ %1/pharmacy-college-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Top-College-for-Life-and-Allied-Sciences-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^Top-College-for-Life-and-Allied-Sciences-in-Dehradun-Uttarakhand(\.php)?$ %1/top-college-for-life-and-allied-sciences-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Top-Health-Science-College-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^Top-Health-Science-College-in-Dehradun-Uttarakhand(\.php)?$ %1/top-health-science-college-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/best-College-for-B-Pharmacy-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^best-College-for-B-Pharmacy-in-Dehradun-Uttarakhand(\.php)?$ %1/best-college-for-b-pharmacy-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/msc-botany-Colleges-in-Uttarakhand(\.php)?[?\s]
+RewriteRule ^msc-botany-Colleges-in-Uttarakhand(\.php)?$ %1/msc-botany-colleges-in-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/msc-chemistry-Colleges-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^msc-chemistry-Colleges-in-Dehradun-Uttarakhand(\.php)?$ %1/msc-chemistry-colleges-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/msc-food-tech-Colleges-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^msc-food-tech-Colleges-in-Dehradun-Uttarakhand(\.php)?$ %1/msc-food-tech-colleges-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/msc-microbiology-Colleges-in-Dehradun(\.php)?[?\s]
+RewriteRule ^msc-microbiology-Colleges-in-Dehradun(\.php)?$ %1/msc-microbiology-colleges-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/msc-physics-College-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^msc-physics-College-in-Dehradun-Uttarakhand(\.php)?$ %1/msc-physics-college-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/msc-zoology-Colleges-in-Dehradun-Uttarakhand(\.php)?[?\s]
+RewriteRule ^msc-zoology-Colleges-in-Dehradun-Uttarakhand(\.php)?$ %1/msc-zoology-colleges-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Bsc-biotechnology(\.php)?[?\s]
+RewriteRule ^Bsc-biotechnology(\.php)?$ %1/bsc-biotechnology [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Bsc-cbz(\.php)?[?\s]
+RewriteRule ^Bsc-cbz(\.php)?$ %1/bsc-cbz [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Bsc-food-technology(\.php)?[?\s]
+RewriteRule ^Bsc-food-technology(\.php)?$ %1/bsc-food-technology [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Top-Paramedical-Courses-After-12th-in-India-Career-Opportunities-and-Scope-at-Guru-Nanak-College-Dehradun(\.php)?[?\s]
+RewriteRule ^Top-Paramedical-Courses-After-12th-in-India-Career-Opportunities-and-Scope-at-Guru-Nanak-College-Dehradun(\.php)?$ %1/top-paramedical-courses-after-12th-dehradun [R=301,L]
+
+# ── 301 Redirects: Typo, 2025 Admissions (Task 9), Near-Duplicates (Task 10) ──
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Best-Hotel-Hotel-Management-College-in-Dehradun(\.php)?[?\s] [NC]
+RewriteRule ^Best-Hotel-Hotel-Management-College-in-Dehradun(\.php)?$ %1/best-hotel-management-college-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/best-hotel-hotel-management-college-in-dehradun(\.php)?[?\s] [NC]
+RewriteRule ^best-hotel-hotel-management-college-in-dehradun(\.php)?$ %1/best-hotel-management-college-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Top-Paramedical-Courses-After-12th-in-India-Career-Opportunities-\&-Scope-at-Guru-Nanak-College-Dehradun(\.php)?[?\s] [NC]
+RewriteRule ^Top-Paramedical-Courses-After-12th-in-India-Career-Opportunities-\&-Scope-at-Guru-Nanak-College-Dehradun(\.php)?$ %1/top-paramedical-courses-after-12th-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/Top-Paramedical-Courses-After-12th-in-India-Career-Opportunities-%26-Scope-at-Guru-Nanak-College-Dehradun(\.php)?[?\s] [NC]
+RewriteRule ^Top-Paramedical-Courses-After-12th-in-India-Career-Opportunities-%26-Scope-at-Guru-Nanak-College-Dehradun(\.php)?$ %1/top-paramedical-courses-after-12th-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/bca-admissions-2025-open-at-guru-nanak-college-dehradun-build-your-future-in-it-and-software(\.php)?[?\s] [NC]
+RewriteRule ^bca-admissions-2025-open-at-guru-nanak-college-dehradun-build-your-future-in-it-and-software(\.php)?$ %1/best-college-for-bca-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/bba-admissions-2025-open-at-guru-nanak-college-dehradun-shape-your-future-in-business-today(\.php)?[?\s] [NC]
+RewriteRule ^bba-admissions-2025-open-at-guru-nanak-college-dehradun-shape-your-future-in-business-today(\.php)?$ %1/best-bba-college-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/nursing-college-admission-2025-at-gurunanak-college-dehradun(\.php)?[?\s] [NC]
+RewriteRule ^nursing-college-admission-2025-at-gurunanak-college-dehradun(\.php)?$ %1/best-b-sc-nursing-colleges-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/guru-nanak-college-gets-iap-approval-for-bpt-and-mpt-courses-admissions-open-for-2025(\.php)?[?\s] [NC]
+RewriteRule ^guru-nanak-college-gets-iap-approval-for-bpt-and-mpt-courses-admissions-open-for-2025(\.php)?$ %1/best-bpt-college-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/top-5-bba-colleges-in-dehradun-2025-gnc-guide(\.php)?[?\s] [NC]
+RewriteRule ^top-5-bba-colleges-in-dehradun-2025-gnc-guide(\.php)?$ %1/top-5-bba-colleges-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/top-5-bca-colleges-in-dehradun-2025-course-and-fees-guide(\.php)?[?\s] [NC]
+RewriteRule ^top-5-bca-colleges-in-dehradun-2025-course-and-fees-guide(\.php)?$ %1/best-college-for-bca-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/course(\.php)?[?\s] [NC]
+RewriteRule ^course(\.php)?$ %1/post-basic-nursing [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/course-2(\.php)?[?\s] [NC]
+RewriteRule ^course-2(\.php)?$ %1/best-gnm-college-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/agriculture(\.php)?[?\s] [NC]
+RewriteRule ^agriculture(\.php)?$ %1/agriculture-science [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/life\&alliedscience(\.php)?[?\s] [NC]
+RewriteRule ^life\&alliedscience(\.php)?$ %1/top-college-for-life-and-allied-sciences-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/life%26alliedscience(\.php)?[?\s] [NC]
+RewriteRule ^life%26alliedscience(\.php)?$ %1/top-college-for-life-and-allied-sciences-in-dehradun-uttarakhand [R=301,L]
+
+
+# ── Guide URLs: dated / duplicate guides -> permanent URLs (Batch 3) ──
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/top-5-bba-colleges-in-dehradun-2026(\.php)?[?\s] [NC]
+RewriteRule ^top-5-bba-colleges-in-dehradun-2026(\.php)?$ %1/top-5-bba-colleges-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/best-hotel-management-colleges-in-dehradun-2026(\.php)?[?\s] [NC]
+RewriteRule ^best-hotel-management-colleges-in-dehradun-2026(\.php)?$ %1/top-hotel-management-colleges-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/btech-cse-college-dehradun-2026(\.php)?[?\s] [NC]
+RewriteRule ^btech-cse-college-dehradun-2026(\.php)?$ %1/btech-cse-college-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/bsc-nursing-vs-gnm-2026(\.php)?[?\s] [NC]
+RewriteRule ^bsc-nursing-vs-gnm-2026(\.php)?$ %1/bsc-nursing-vs-gnm-which-is-right-for-you [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/top-paramedical-courses-after-12th-dehradun-2026(\.php)?[?\s] [NC]
+RewriteRule ^top-paramedical-courses-after-12th-dehradun-2026(\.php)?$ %1/top-paramedical-courses-after-12th-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/top-paramedical-courses-after-12th-in-india-career-opportunities-and-scope-at-guru-nanak-college-dehradun(\.php)?[?\s] [NC]
+RewriteRule ^top-paramedical-courses-after-12th-in-india-career-opportunities-and-scope-at-guru-nanak-college-dehradun(\.php)?$ %1/top-paramedical-courses-after-12th-dehradun [R=301,L]
+
+# ── Legacy department pages -> current department pages (301) ─
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/business(\.php)?[?\s] [NC]
+RewriteRule ^business(\.php)?$ %1/best-management-college-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/managementstudies(\.php)?[?\s] [NC]
+RewriteRule ^managementstudies(\.php)?$ %1/best-management-college-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/computerscience(\.php)?[?\s] [NC]
+RewriteRule ^computerscience(\.php)?$ %1/best-college-for-computer-science-in-dehradun [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/healthscience(\.php)?[?\s] [NC]
+RewriteRule ^healthscience(\.php)?$ %1/top-health-science-college-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/nursing-college(\.php)?[?\s] [NC]
+RewriteRule ^nursing-college(\.php)?$ %1/nursing-college-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/paramedical-college(\.php)?[?\s] [NC]
+RewriteRule ^paramedical-college(\.php)?$ %1/paramedical-college-in-dehradun-uttarakhand [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/pharmacy-college(\.php)?[?\s] [NC]
+RewriteRule ^pharmacy-college(\.php)?$ %1/pharmacy-college-in-dehradun-uttarakhand [R=301,L]
+
+# ── Placeholder pages that should never be a landing page (301) ──
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/default(\.php)?[?\s] [NC]
+RewriteRule ^default(\.php)?$ %1/ [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/details(\.php)?[?\s] [NC]
+RewriteRule ^details(\.php)?$ %1/ [R=301,L]
+
+# ── Remove .php extension & index.php (Task 4) ────────────────
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/index\.php[?\s] [NC]
+RewriteRule ^index\.php$ %1/ [R=301,L]
+
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/events\.php[?\s] [NC]
+RewriteRule ^events\.php$ %1/events [R=301,L]
+
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(.*?)/event-details\.php\?slug=([^&\s]+) [NC]
+RewriteRule ^event-details\.php$ %1/event/%2? [R=301,L]
+
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s([^.]+)\.php[?\s] [NC]
+RewriteRule ^ %1 [R=301,L]
 
 # ── Internal Rewrites ─────────────────────────────────────────
 RewriteRule ^event/([^/]+)$ event-details.php?slug=$1 [QSA,L]
 
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}\.php -f
-RewriteRule ^([^\.]+)$ $1.php [NC,L]
+RewriteRule ^(.+)$ $1.php [QSA,NC,L]
 
 </IfModule>

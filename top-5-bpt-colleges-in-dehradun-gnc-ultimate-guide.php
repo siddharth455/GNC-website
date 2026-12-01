@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Top 5 BPT Colleges in Dehradun – Your Ultimate Guide | GNC</title>
+  <title>Top 5 BPT Colleges in Dehradun – Your Ultimate Guide by GNC College Dehradun</title>
+    <meta property="og:title" content="Top 5 BPT Colleges in Dehradun – Your Ultimate Guide by GNC College Dehradun" />
   <meta name="description" content="Top 5 BPT Colleges in Dehradun — guide, college details, subjects, career scope and admission help from GNC College Dehradun." />
   <link rel="icon" type="image/webp" href="images/logog.webp">
 
@@ -109,7 +110,7 @@
     aside .suggested { position: sticky; top: 110px; }
   }
   </style>
-  <link rel="canonical" href="https://www.gnc.edu.in/top-5-bpt-colleges-in-dehradun-gnc-ultimate-guide">
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 <body>
 <?php
@@ -226,7 +227,7 @@
           <li>Affordable fee structure</li>
           <li>Modern infrastructure</li>
         </ul>
-        <p>Website: <a href="https://gnc.edu.in/Best-BPT-college-in-Dehradun-Uttarakhand" target="_blank" rel="noopener">https://gnc.edu.in/Best-BPT-college-in-Dehradun-Uttarakhand</a></p>
+        <p>Website: <a href="https://gnc.edu.in/best-bpt-college-in-dehradun-uttarakhand" target="_blank" rel="noopener">https://gnc.edu.in/best-bpt-college-in-dehradun-uttarakhand</a></p>
 
         <h3 id="bfit">2. BFIT Group of Institutions, Dehradun</h3>
         <p>BFIT is a reputed name in higher education with a strong focus on health sciences. Its BPT program is designed to provide strong theoretical knowledge along with intensive clinical exposure.</p>
@@ -250,7 +251,7 @@
         <h2 id="admission-help">Need Admission Help?</h2>
         <p>Looking for personalized guidance to join the best BPT college in Dehradun? GNC College Dehradun is here to assist you with free counseling, course information, and admission support.</p>
         <p><strong>Call Now:</strong> +91-7300900900<br>
-           <strong>Visit:</strong> <a href="https://gnc.edu.in/Best-BPT-college-in-Dehradun-Uttarakhand" target="_blank" rel="noopener">https://gnc.edu.in/Best-BPT-college-in-Dehradun-Uttarakhand</a></p>
+           <strong>Visit:</strong> <a href="https://gnc.edu.in/best-bpt-college-in-dehradun-uttarakhand" target="_blank" rel="noopener">https://gnc.edu.in/best-bpt-college-in-dehradun-uttarakhand</a></p>
 
         <h2 id="conclusion">Conclusion</h2>
         <p>Choosing the right college for your BPT degree is a crucial step towards a successful career in physiotherapy. Dehradun, with its serene environment and reputable institutions, provides an ideal setting for academic growth and professional development. The colleges mentioned above offer robust programs that blend theoretical knowledge with practical experience, ensuring you graduate as a competent and confident physiotherapist. With dedication and the right education, you can make a significant impact in the healthcare field, helping individuals lead healthier and more active lives.</p>
@@ -263,7 +264,7 @@
       </div>
 
       <div style="text-align:center;margin-top:18px">
-        <a href="blog.php" class="btn-ghost">← Back to All Posts</a>
+        <a href="blog" class="btn-ghost">← Back to All Posts</a>
       </div>
     </main>
 
@@ -271,26 +272,7 @@
     <aside>
       <div class="suggested" aria-labelledby="you-may-like">
         <h3 id="you-may-like">You May Also Like</h3>
-           <a class="suggest-card" href="top-5-bba-colleges-in-dehradun-2025-gnc-guide.php">
-            <img class="sc-image" src="upload/blog/5.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top 5 BBA Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun• 2025-06-21</div>
-          </a>
-           <a class="suggest-card" href="Top-Paramedical-Courses-After-12th-in-India-Career-Opportunities-&-Scope-at-Guru-Nanak-College-Dehradun.php">
-            <img class="sc-image" src="upload/blog/1.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top Paramedical Courses After 12th in India</div>
-            <div class="sc-meta">GNC Dehradun• 2025-08-20</div>
-          </a>
-          <a class="suggest-card" href="top-5-nursing-colleges-in-dehradun.php">
-            <img class="sc-image" src="upload/blog/4.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top 5 Nursing Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun• 2025-06-27</div>
-          </a>
-          <a class="suggest-card" href="Top-Paramedical-Courses-After-12th-in-India-Career-Opportunities-&-Scope-at-Guru-Nanak-College-Dehradun.php">
-            <img class="sc-image" src="upload/blog/1.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top Paramedical Courses After 12th in India</div>
-            <div class="sc-meta">GNC Dehradun• 2025-08-20</div>
-          </a>
+          <?php require_once __DIR__ . '/common/related-posts.php'; gnc_related_posts(); ?>
       </div>
     </aside>
   </div>

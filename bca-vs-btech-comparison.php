@@ -4,7 +4,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>BCA vs BTech: Which is Better After 12th? | GNC</title>
+  <title>BCA vs BTech: Which is Better After 12th? | Guru Nanak College</title>
+    <meta property="og:title" content="BCA vs BTech: Which is Better After 12th? | Guru Nanak College" />
   <meta name="description"
     content="Complete comparison between BCA and BTech covering eligibility, fees, duration, and career scope for students planning IT careers." />
   <meta name="keywords"
@@ -42,12 +43,9 @@
   </script>
 
   <!-- FAQ SCHEMA -->
-  <script type="application/ld+json">
-   
-  </script>
 
   <style>
-    /* ---------- Responsive Single Post Styles (copied from Best-Hotel-Management-Colleges-in-Dehradun-2026.php) ---------- */
+    /* ---------- Responsive Single Post Styles (copied from top-hotel-management-colleges-in-dehradun) ---------- */
     :root {
       --primary: #0066cc;
       --muted: #6b6b80;
@@ -359,7 +357,7 @@
       padding-top: 20px;
     }
   </style>
-  <link rel="canonical" href="https://www.gnc.edu.in/bca-vs-btech-comparison">
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 
 <body>
@@ -495,7 +493,7 @@
         </div>
 
         <div style="text-align:center;margin-top:18px">
-          <a href="blog.php" class="btn-ghost">← Back to All Posts</a>
+          <a href="blog" class="btn-ghost">← Back to All Posts</a>
         </div>
       </main>
 
@@ -503,37 +501,24 @@
       <aside>
         <div class="suggested">
           <h3>You May Also Like</h3>
-          <a class="suggest-card" href="Best-Hotel-Management-Colleges-in-Dehradun-2026.php">
-            <img class="sc-image" src="upload/blog/hm-banner.webp" alt="HM Colleges" width="auto" height="auto">
-            <div class="sc-title">Best Hotel Management Colleges in Dehradun 2026</div>
-            <div class="sc-meta">GNC Dehradun • 2026-02-16</div>
-          </a>
-          <a class="suggest-card" href="top-5-bca-colleges-in-dehradun-2025-course-and-fees-guide.php">
-            <img class="sc-image" src="upload/blog/2.webp" alt="Top 5 BCA Colleges" width="auto" height="auto">
-            <div class="sc-title">Top 5 BCA Colleges in Dehradun 2025 Guide</div>
-            <div class="sc-meta">GNC Dehradun • 2025-07-21</div>
-          </a>
-          <a class="suggest-card" href="top-5-bba-colleges-in-dehradun-2025-gnc-guide.php">
-            <img class="sc-image" src="upload/blog/5.webp" alt="Top 5 BBA Colleges" width="auto" height="auto">
-            <div class="sc-title">Top 5 BBA Colleges in Dehradun 2025</div>
-            <div class="sc-meta">GNC Dehradun • 2025-06-21</div>
-          </a>
-          <a class="suggest-card" href="top-5-nursing-colleges-in-dehradun.php">
-            <img class="sc-image" src="upload/blog/4.webp" alt="Top 5 Nursing Colleges" width="auto" height="auto">
-            <div class="sc-title">Top 5 Nursing Colleges in Dehradun</div>
-            <div class="sc-meta">GNC Dehradun • 2025-06-27</div>
-          </a>
-          <a class="suggest-card" href="top-5-bpt-colleges-in-dehradun-gnc-ultimate-guide.php">
-            <img class="sc-image" src="upload/blog/3.webp" alt="Top 5 BPT Colleges" width="auto" height="auto">
-            <div class="sc-title">Top 5 BPT Colleges in Dehradun Ultimate Guide</div>
-            <div class="sc-meta">GNC Dehradun • 2025-06-30</div>
-          </a>
+          <?php require_once __DIR__ . '/common/related-posts.php'; gnc_related_posts(); ?>
         </div>
       </aside>
     </div>
   </div>
 
+  <section class="gnc-faq-section">
+  <h2 id="faqs">Frequently Asked Questions</h2>
+  <h3>Is BCA good for software development?</h3>
+  <p>Yes, BCA is excellent for software development as it focuses heavily on programming languages and practical application development.</p>
+  <h3>What salary can I expect after BCA?</h3>
+  <p>Starting salaries typically range from 3-6 LPA, but can grow significantly with experience and specializations.</p>
+  <h3>Is BCA tough?</h3>
+  <p>BCA is considered moderate. It requires logical thinking and regular practice of coding, but is very rewarding for tech enthusiasts.</p>
+</section>
+
   <?php
+
   require "common/footer.php";
   ?>
 </body>

@@ -5,13 +5,11 @@
     <link rel="icon" type="image/webp" href="images/logog.webp">
     <title>Best B.Sc Food Technology College in Dehradun | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Discover Guru Nanak College, the leading B.Sc. Food Technology institution in Dehradun, Uttarakhand. Renowned for its comprehensive curriculum, expert...">
-    <link rel="canonical" href="https://www.gnc.edu.in/bsc-food-technology">
+    <meta name="description" content="Discover Guru Nanak College, the leading B.Sc. Food Technology institution in Dehradun, Uttarakhand. Renowned for its comprehensive curriculum, expert faculty, and state-of-theart facilities, Guru Nanak College prepares students to excel in the dynamic field of food technology.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best Paramedical, Nursing, Pharmacy, Vocational, Health Science, Life & Allied Sciences, Agriculture Science, Management & Technology College in Dehradun, Uttarakhand, India - GNC Dehradun"/>
+    <meta property="og:title" content="Best B.Sc Food Technology College in Dehradun | GNC"/>
     <meta property="og:description" content="Discover Guru Nanak College, the leading B.Sc. Food Technology institution in Dehradun, Uttarakhand. Renowned for its comprehensive curriculum, expert faculty, and state-of-theart facilities, Guru Nanak College prepares students to excel in the dynamic field of food technology."/>
-    <meta property="og:url" content="https://gnc.edu.in/bsc-food-technology"/>
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://www.gnc.edu.in/upload/about-us-head.webp" />
@@ -367,6 +365,23 @@
             }
         }
     </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Bachelor of Science in Food Technology (B.Sc Food Technology)",
+  "description": "3-year degree program covering food processing, preservation, quality control, food microbiology, and nutritional biochemistry at Guru Nanak College, Dehradun.",
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "duration": "P3Y",
+    "courseMode": "Full-time",
+    "location": "Dehradun, Uttarakhand"
+  }
+}
+</script>
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 
 <body>
@@ -380,7 +395,7 @@
                 <div class="col-lg-7">
                     <h2 class="fw-light">School of <br><b>Life and Allied Sciences</b></h2>
                     <p class="mt-4 mb-0 fw-bold">(B.Sc. Food Technology)</p>
-                    <h1>Bachelor of <br>Science in Food Technology<br> at Guru Nanak College</h1>
+                    <h1>Bachelor of <br>Science in Food Technology <br> at Guru Nanak College</h1>
                     <div class="mt-4 d-flex gap-2 gnc-mb-cta">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn btn-primary">
                             APPLY NOW
@@ -400,6 +415,7 @@
             </div>
         </div>
     </section>
+    <?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
     <section class="gnc-mb-recruiters">
         <div class="container">
             <div class="row">
@@ -994,9 +1010,7 @@
    
 
 
-   <script src="new-assets/js/jquery-3.7.1.min.js"></script>
-    <script src="latest-assets/js/bootstrap.bundle.min.js" defer></script>
-    <script src="latest-assets/js/plugins.js"></script>
+   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
     <script>

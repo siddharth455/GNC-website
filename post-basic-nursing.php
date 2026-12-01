@@ -2,15 +2,13 @@
 <html lang="en">
 <head>
  <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best Post Basic Nursing College in Dehradun, | GNC</title>
+    <title>Best Post Basic B.Sc Nursing College in Dehradun | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College, the top Post Basic Nursing college in Dehradun, Uttarakhand. Known for its comprehensive curriculum, expert faculty, and...">
-    <link rel="canonical" href="https://www.gnc.edu.in/post-basic-nursing">
+    <meta name="description" content="Guru Nanak College, the top Post Basic Nursing college in Dehradun, Uttarakhand. Known for its comprehensive curriculum, expert faculty, and state-of-the-art clinical training, Guru Nanak College prepares future nursing professionals to excel in the healthcare industry with compassion and excellence.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best Post Basic Nursing College in Dehradun, Uttarakhand, India - GNC Dehradun" />
+    <meta property="og:title" content="Best Post Basic B.Sc Nursing College in Dehradun | GNC" />
     <meta property="og:description" content="Guru Nanak College, the top Post Basic Nursing college in Dehradun, Uttarakhand. Known for its comprehensive curriculum, expert faculty, and state-of-the-art clinical training, Guru Nanak College prepares future nursing professionals to excel in the healthcare industry with compassion and excellence." />
-    <meta property="og:url" content="https://gnc.edu.in/post-basic-nursing" />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -31,11 +29,7 @@
       "@type": "Course",
       "name": "Post Basic B.Sc Nursing",
       "description": "2-year undergraduate nursing degree approved by Indian Nursing Council (INC), affiliated with HNBGU. Designed for registered GNM nurses to advance their knowledge and skills.",
-      "provider": {
-        "@type": "EducationalOrganization",
-        "name": "Guru Nanak College, Dehradun",
-        "url": "https://gnc.edu.in"
-      },
+      "provider": { "@id": "https://gnc.edu.in/#organization" },
       "url": "https://gnc.edu.in/post-basic-nursing",
       "courseCode": "PB-BSC-NURS",
       "educationalCredentialAwarded": "Post Basic Bachelor of Science in Nursing (P.B.B.Sc. Nursing)",
@@ -800,6 +794,8 @@ ul{list-style:none}
 }
 .curr-gallery-item:hover .curr-gallery-cap{opacity:1;transform:translateY(0)}
 </style>
+
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 <body>
 
@@ -815,10 +811,10 @@ ul{list-style:none}
   <div class="hero-inner">
     <div>
       <div class="hero-badge"><i class="fas fa-award"></i> INC Approved · HNBGU Affiliated</div>
-      <h1>Post Basic <span>Bachelor of</span><br><span class="acc">Science in Nursing</span></h1>
+      <h1>Post Basic <span>Bachelor of</span> <br><span class="acc">Science in Nursing</span></h1>
       <p class="hero-desc">Join Guru Nanak College — Dehradun's most trusted name in healthcare education. A 2-year advanced program designed for registered GNM nurses to elevate their clinical knowledge, leadership skills, and career prospects.</p>
       <div class="hero-btns">
-        <a href="https://application.gnc.edu.in/" target="_blank" class="g-btn g-btn-blue">Apply Now 2026 <i class="fas fa-arrow-right"></i></a>
+        <a href="https://application.gnc.edu.in/" target="_blank" class="g-btn g-btn-blue">Apply Now 2027 <i class="fas fa-arrow-right"></i></a>
         <a href="upload/pdf/Post-Basic-Nursing.pdf" target="_blank" class="g-btn g-btn-white"><i class="fas fa-download"></i> Download Brochure</a>
       </div>
       <div class="hero-pills">
@@ -836,6 +832,7 @@ ul{list-style:none}
     </div>
   </div>
 </section>
+<?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
 
 <!-- ══════════════ TICKER ══════════════ -->
 <div class="g-ticker">
@@ -866,7 +863,7 @@ ul{list-style:none}
   <div class="g-wrap">
     <div class="stats-grid">
       <div class="stat-card" data-ani="up" data-delay="1">
-        <div class="stat-num" data-count="2000">0+</div>
+        <div class="stat-num" data-count="2000">2000+</div>
         <div class="stat-label">Alumni Worldwide</div>
         <div class="stat-sub">Placed across India &amp; abroad</div>
       </div>
@@ -1031,7 +1028,7 @@ ul{list-style:none}
 <section class="g-sec fee-sec">
   <div class="g-wrap">
     <div data-ani="up" style="margin-bottom:40px">
-      <p class="g-tag">Admissions 2026–27</p>
+      <p class="g-tag">Admissions 2027–28</p>
       <h2 class="g-heading">Eligibility &amp; <em>Fee Details</em></h2>
     </div>
     <div class="fee-grid">
@@ -1281,9 +1278,9 @@ ul{list-style:none}
 <section class="cta-sec" data-ani="scale">
   <div class="g-wrap">
     <h2>Advance Your Nursing Career Today 🩺</h2>
-    <p>Join Guru Nanak College — where compassion meets clinical excellence. Admissions open for 2026.</p>
+    <p>Join Guru Nanak College — where compassion meets clinical excellence. Admissions open for 2027.</p>
     <div class="cta-btns">
-      <a href="https://application.gnc.edu.in/" target="_blank" class="cta-btn-white">Apply Now for 2026 →</a>
+      <a href="https://application.gnc.edu.in/" target="_blank" class="cta-btn-white">Apply Now for 2027 →</a>
       <a href="upload/pdf/fee-structure-2026-27.pdf" target="_blank" class="cta-btn-dark"><i class="fas fa-download"></i> Fee Structure PDF</a>
     </div>
   </div>

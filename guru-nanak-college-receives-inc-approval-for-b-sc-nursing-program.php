@@ -4,7 +4,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Guru Nanak College Receives INC Approval for B.Sc. | GNC</title>
+  <title>Guru Nanak College Receives INC Approval for B.Sc. Nursing Program</title>
+    <meta property="og:title" content="Guru Nanak College Receives INC Approval for B.Sc. Nursing Program" />
   <meta name="description" content="Announcement: Guru Nanak College receives INC approval for B.Sc. Nursing — program details, eligibility and admissions." />
   <link rel="icon" href="images/logog.webp">
 
@@ -308,7 +309,7 @@
       }
     }
   </style>
-  <link rel="canonical" href="https://www.gnc.edu.in/guru-nanak-college-receives-inc-approval-for-b-sc-nursing-program">
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 
 <body>
@@ -378,7 +379,7 @@
           </ul>
 
           <h2 id="admissions">Admissions Open – Apply Now!</h2>
-          <p>We are now accepting applications for the <strong>2025 academic session</strong>. If you’re passionate about healthcare and want to pursue a fulfilling career in nursing, now is the time to take the first step.</p>
+          <p>We are now accepting applications for the <strong>2027 academic session</strong>. If you’re passionate about healthcare and want to pursue a fulfilling career in nursing, now is the time to take the first step.</p>
           <ul>
             <li><strong>Eligibility:</strong> 10+2 (PCB) with a minimum of 45% marks (as per INC guidelines)</li>
             <li><strong>Course Duration:</strong> 4 Years (including internship)</li>
@@ -393,7 +394,7 @@
         </div>
 
         <div style="text-align:center;margin-top:18px">
-          <a href="blog.php" class="btn-ghost">← Back to All Posts</a>
+          <a href="blog" class="btn-ghost">← Back to All Posts</a>
         </div>
       </main>
 
@@ -401,26 +402,7 @@
       <aside>
         <div class="suggested" aria-labelledby="you-may-like">
           <h3 id="you-may-like">You May Also Like</h3>
-          <a class="suggest-card" href="top-5-bca-colleges-in-dehradun-2025-course-and-fees-guide.php">
-            <img class="sc-image" src="upload/blog/2.webp" alt="Designing Modern Static Blog Pages" width="auto" height="auto">
-            <div class="sc-title">Top 5 BCA Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun • 2025-07-21</div>
-          </a>
-          <a class="suggest-card" href="top-5-bpt-colleges-in-dehradun-gnc-ultimate-guide.php">
-            <img class="sc-image" src="upload/blog/3.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top 5 BPT Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun• 2025-06-30</div>
-          </a>
-          <a class="suggest-card" href="top-5-nursing-colleges-in-dehradun.php">
-            <img class="sc-image" src="upload/blog/4.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top 5 Nursing Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun• 2025-06-27</div>
-          </a>
-          <a class="suggest-card" href="top-5-bba-colleges-in-dehradun-2025-gnc-guide.php">
-            <img class="sc-image" src="upload/blog/5.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top 5 BBA Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun• 2025-06-21</div>
-          </a>
+          <?php require_once __DIR__ . '/common/related-posts.php'; gnc_related_posts(); ?>
         </div>
       </aside>
     </div>

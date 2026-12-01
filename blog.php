@@ -5,29 +5,6 @@ $posts = [
  
  
   [
-    'id' => 1,
-    'title' => 'Top Paramedical Courses After 12th in India | GNC Dehradun',
-    'url' => 'Top-Paramedical-Courses-After-12th-in-India-Career-Opportunities-&-Scope-at-Guru-Nanak-College-Dehradun',
-    'date' => '2025-08-20',
-    'excerpt' => 'The healthcare industry in India is growing rapidly, and with it, the demand for skilled paramedical professionals is at an all-time high.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['Paramedical'],
-    'image' => 'upload/blog/1.webp',
-    'featured' => false
-  ],
-  [
-    'id' => 2,
-    'title' => 'Top 5 BCA Colleges in Dehradun 2025 | Course and Fees Guide',
-    'url' => 'top-5-bca-colleges-in-dehradun-2025-course-and-fees-guide',
-    'date' => '2025-07-21',
-    'excerpt' => 'Dehradun, a renowned academic destination in North India, is home to several reputed institutions
-offering quality computer application education.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['BCA'],
-    'image' => 'upload/blog/2.webp',
-    'featured' => false
-  ],
-  [
     'id' => 3,
     'title' => 'Top 5 BPT Colleges in Dehradun | GNC Ultimate Guide',
     'url' => 'top-5-bpt-colleges-in-dehradun-gnc-ultimate-guide',
@@ -52,18 +29,6 @@ nursing education in North India.',
     'featured' => false
   ],
   [
-    'id' => 5,
-    'title' => 'Top 5 BBA Colleges in Dehradun 2025 | GNC Guide',
-    'url' => 'top-5-bba-colleges-in-dehradun-2025-gnc-guide',
-    'date' => '2025-06-21',
-    'excerpt' => 'Dehradun has evolved into a leading education hub in North India, offering excellent management
-programs for aspiring business leaders.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['BBA'],
-    'image' => 'upload/blog/5.webp',
-    'featured' => false
-  ],
-  [
     'id' => 6,
     'title' => 'Guru Nanak College Receives INC Approval for B.Sc. Nursing Program',
     'url' => 'guru-nanak-college-receives-inc-approval-for-b-sc-nursing-program',
@@ -75,17 +40,6 @@ programs for aspiring business leaders.',
     'featured' => false
   ],
   [
-    'id' => 7,
-    'title' => 'Guru Nanak College Gets IAP Approval for BPT and MPT Courses – Admissions Open for 2025',
-    'url' => 'guru-nanak-college-gets-iap-approval-for-bpt-and-mpt-courses-admissions-open-for-2025',
-    'date' => '2025-06-09',
-    'excerpt' => 'Guru Nanak College is proud to announce that it has received official approval from the Indian Association of Physiotherapists (IAP) for its Bachelor of Physiotherapy (BPT) and Master of Physiotherapy (MPT) programs.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['Paramedical', 'IAP'],
-    'image' => 'upload/blog/7.webp',
-    'featured' => false
-  ],
-  [
     'id' => 8,
     'title' => 'Best MPH College in Dehradun, Uttarakhand – Guru Nanak College',
     'url' => 'best-mph-college-in-dehradun-uttarakhand-guru-nanak-college',
@@ -94,39 +48,6 @@ programs for aspiring business leaders.',
     'author' => ['name' => 'GNC Dehradun'],
     'tags' => ['MPH'],
     'image' => 'upload/blog/8.webp',
-    'featured' => false
-  ],
-  [
-    'id' => 9,
-    'title' => 'BCA Admissions 2025 Open at Guru Nanak College, Dehradun – Build Your Future in IT and Software',
-    'url' => 'bca-admissions-2025-open-at-guru-nanak-college-dehradun-build-your-future-in-it-and-software',
-    'date' => '2025-04-25',
-    'excerpt' => 'Guru Nanak College has established itself as a premier institution in Uttarakhand, known for its commitment to quality education and industry-aligned programs.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['BCA'],
-    'image' => 'upload/blog/9.webp',
-    'featured' => false
-  ],
-  [
-    'id' => 10,
-    'title' => 'BBA Admissions 2025 Open at Guru Nanak College, Dehradun – Shape Your Future in Business Today',
-    'url' => 'bba-admissions-2025-open-at-guru-nanak-college-dehradun-shape-your-future-in-business-today',
-    'date' => '2025-05-02',
-    'excerpt' => 'Guru Nanak College has carved a niche in Uttarakhand’s academic landscape with its commitment to quality education, experienced faculty, and career-driven programs.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['BBA'],
-    'image' => 'upload/blog/10.webp',
-    'featured' => false
-  ],
-  [
-    'id' => 11,
-    'title' => 'Nursing College Admission 2025 at Gurunanak College, Dehradun',
-    'url' => 'nursing-college-admission-2025-at-gurunanak-college-dehradun',
-    'date' => '2025-04-10',
-    'excerpt' => 'The field of nursing is not just a profession—it’s a noble commitment to serving humanity with compassion, dedication, and clinical expertise.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['Nursing', 'INC'],
-    'image' => 'upload/blog/11.webp',
     'featured' => false
   ],
   [
@@ -175,8 +96,8 @@ programs for aspiring business leaders.',
   ],
   [
     'id' => 16,
-    'title' => 'Best Hotel Management Colleges in Dehradun in 2026: Guru Nanak College',
-    'url' => 'Best-Hotel-Management-Colleges-in-Dehradun-2026',
+    'title' => 'Best Hotel Management Colleges in Dehradun 2027 | Top HM Colleges | GNC',
+    'url' => 'top-hotel-management-colleges-in-dehradun',
     'date' => '2026-02-16',
     'excerpt' => 'Dehradun has emerged as one of North India’s leading education hubs for hospitality and tourism studies',
     'author' => ['name' => 'GNC Dehradun'],
@@ -221,7 +142,7 @@ programs for aspiring business leaders.',
   [
     'id' => 21,
     'title' => 'Top Paramedical Courses After 12th in India (2026): Career Scope, Salary & Admission at GNC Dehradun',
-    'url' => 'top-paramedical-courses-after-12th-dehradun-2026',
+    'url' => 'top-paramedical-courses-after-12th-dehradun',
     'date' => '2026-03-30',
     'excerpt' => 'Explore the best paramedical courses after 12th in Dehradun for 2026. Get details on career scope, salary, and admission at Guru Nanak College.',
     'author' => ['name' => 'GNC Dehradun'],
@@ -231,22 +152,11 @@ programs for aspiring business leaders.',
   ],
 
    [
-    'id' => 22,
-    'title' => 'B.Sc Nursing vs GNM 2026 — Fees, Salary, Career Scope and Which is Better?',
-    'url' => 'bsc-nursing-vs-gnm-2026',
-    'date' => '2026-04-28',
-    'excerpt' => 'B.Sc Nursing vs GNM — complete 2026 comparison of fees, duration, salary, government jobs, international scope and career growth. INC approved nursing at GNC Dehradun. Admissions open.',
-    'author' => ['name' => 'GNC Dehradun'],
-    'tags' => ['Nursing'],
-    'image' => 'upload/blog/bscnursing-vs-gnm.webp',
-    'featured' => false
-  ],
-   [
     'id' => 23,
-    'title' => 'B.Tech Computer Science in Dehradun 2026 — Fees, Scope, Salary & Admission | GNC',
-    'url' => 'btech-cse-college-dehradun-2026',
+    'title' => 'B.Tech Computer Science in Dehradun 2027 — Fees, Scope, Salary & Admission | GNC',
+    'url' => 'btech-cse-college-dehradun',
     'date' => '2026-05-08',
-    'excerpt' => 'Complete guide to B.Tech Computer Science in Dehradun 2026. Fees, eligibility, syllabus, career scope, salary and why GNC Dehradun is the best BTech CSE college.',
+    'excerpt' => 'Complete guide to B.Tech Computer Science in Dehradun 2027. Fees, eligibility, syllabus, career scope, salary and why GNC Dehradun is the best BTech CSE college.',
     'author' => ['name' => 'GNC Dehradun Academic Team'],
     'tags' => ['BTech', 'CSE'],
     'image' => 'upload/blog/btech-cse.webp',
@@ -254,14 +164,80 @@ programs for aspiring business leaders.',
   ],
 [
     'id' => 24,
-    'title' => 'Top 5 BBA Colleges in Dehradun 2026: Fees, Placements, Eligibility & Admission Guide',
-    'url' => 'top-5-bba-colleges-in-dehradun-2026',
+    'title' => 'Top 5 BBA Colleges in Dehradun 2027 | Fees, Placements & Admission | GNC',
+    'url' => 'top-5-bba-colleges-in-dehradun',
     'date' => '2026-05-08',
-    'excerpt' => 'The top BBA colleges in Dehradun in 2026 include Guru Nanak College, Doon University, Graphic Era University, DIT University, and UPES Dehradun.',
+    'excerpt' => 'The top BBA colleges in Dehradun in 2027 include Guru Nanak College, Doon University, Graphic Era University, DIT University, and UPES Dehradun.',
     'author' => ['name' => 'GNC Dehradun Academic Team'],
     'tags' => ['BBA'],
     'image' => 'upload/blog/top-bba.png',
+    'featured' => false
+  ],
+  [
+    'id' => 25,
+    'title' => 'BMLT vs BMRIT — Which Paramedical Course is Better in 2026?',
+    'url' => 'bmlt-vs-bmrit-which-paramedical-course-is-better',
+    'date' => '2026-06-07',
+    'excerpt' => 'Choosing between BMLT (Bachelor of Medical Laboratory Technology) and BMRIT (Bachelor of Medical Radio Diagnosis & Imaging Technology) is one of the most common dilemmas for students exploring paramedical careers after Class 12.',
+    'author' => ['name' => 'GNC Dehradun'],
+    'tags' => ['Paramedical'],
+    'image' => 'upload/blog/bmlt-vs-bmrit.jpg',
+    'featured' => false
+  ],
+  [
+    'id' => 26,
+    'title' => 'D.Pharma vs B.Pharma — Complete Guide for 2026 Admissions',
+    'url' => 'd-pharma-vs-b-pharma-complete-guide',
+    'date' => '2026-07-07',
+    'excerpt' => 'Pharmacy is one of the most stable and respected healthcare career paths in India. At Guru Nanak College, Dehradun, students often ask whether to pursue D.Pharma (Diploma in Pharmacy) or go directly for B.Pharma (Bachelor of Pharmacy). ',
+    'author' => ['name' => 'GNC Dehradun'],
+    'tags' => ['Pharmacy'],
+    'image' => 'upload/blog/b-pharm-vs-d-pharm.jpg',
+    'featured' => false
+  ],
+  [
+    'id' => 27,
+    'title' => 'B.Sc Nursing vs GNM — Which Nursing Course is Right for You?',
+    'url' => 'bsc-nursing-vs-gnm-which-is-right-for-you',
+    'date' => '2026-07-08',
+    'excerpt' => 'Nursing is one of the fastest-growing healthcare careers in India, with strong domestic and international demand.',
+    'author' => ['name' => 'GNC Dehradun'],
+    'tags' => ['Nursing'],
+    'image' => 'upload/blog/gnm-vs-nursing.webp',
+    'featured' => false
+  ],
+  [
+    'id' => 28,
+    'title' => 'Top Career Options After B.Sc Agriculture — Salary, Scope & Opportunities 2026',
+    'url' => 'career-options-after-bsc-agriculture',
+    'date' => '2026-07-08',
+    'excerpt' => 'B.Sc Agriculture is no longer just about farming — its a gateway to careers in agribusiness, government services, research, and agri-tech startups.',
+    'author' => ['name' => 'GNC Dehradun'],
+    'tags' => ['Agriculture'],
+    'image' => 'upload/blog/career-after-bsc-agriculture.webp',
+    'featured' => false
+  ],
+  [
+    'id' => 29,
+    'title' => 'Why Dehradun is Becoming India Top Destination for Healthcare Education ',
+    'url' => 'why-dehradun-top-destination-healthcare-education',
+    'date' => '2026-07-08',
+    'excerpt' => 'Over the last decade, Dehradun has quietly become one of India most sought-after destinations for healthcare education — particularly in nursing, paramedical sciences, and pharmacy.',
+    'author' => ['name' => 'GNC Dehradun'],
+    'tags' => ['General'],
+    'image' => 'upload/blog/dehradun-healthcare-education.webp',
     'featured' => true
+  ],
+  [
+    'id' => 30,
+    'title' => 'GNM Nursing Admission 2027 in Dehradun – Eligibility, Fees and Admission Process',
+    'url' => 'gnm-nursing-admission-2027-dehradun',
+    'date' => '2026-11-16',
+    'excerpt' => 'GNM Nursing admission 2027 in Dehradun: eligibility, fees, scholarships, syllabus, admission process and careers at INC-approved Guru Nanak College.',
+    'author' => ['name' => 'GNC Admissions Team'],
+    'tags' => ['Nursing'],
+    'image' => 'images/gnc-og-banner.jpg',
+    'featured' => false
   ],
 ];
 
@@ -284,9 +260,12 @@ if (basename(__FILE__) === basename($_SERVER['SCRIPT_FILENAME'])): ?>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Blogs & Activities</title>
-  <meta name="description" content="A static blog index built with HTML, CSS, PHP and vanilla JS.">
-  <link rel="canonical" href="https://www.gnc.edu.in/blog">
+  <title>GNC Dehradun Blog | Admission Guides, Courses &amp; Careers</title>
+  <meta name="description" content="Admission guides, course comparisons and career advice from Guru Nanak College, Dehradun — nursing, pharmacy, paramedical, BBA, BCA and agriculture.">
+  <meta property="og:title" content="GNC Dehradun Blog | Admission Guides, Courses &amp; Careers" />
+  <meta property="og:description" content="Admission guides, course comparisons and career advice from Guru Nanak College, Dehradun — nursing, pharmacy, paramedical, BBA, BCA and agriculture.">
+  <link rel="icon" type="image/webp" href="images/logog.webp">
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 
 <body>
@@ -325,7 +304,7 @@ if (basename(__FILE__) === basename($_SERVER['SCRIPT_FILENAME'])): ?>
       ?>
       <article class="hero-card" aria-labelledby="hero-title">
         <?php if (!empty($featured['image'])): ?>
-          <img src="<?= htmlspecialchars($featured['image']) ?>" alt="" class="hero-image" />
+          <img src="<?= htmlspecialchars($featured['image']) ?>" alt="<?= htmlspecialchars($featured['title']) ?>" class="hero-image" />
         <?php endif; ?>
         <div class="hero-body">
           <p class="kicker">Featured</p>
@@ -333,7 +312,7 @@ if (basename(__FILE__) === basename($_SERVER['SCRIPT_FILENAME'])): ?>
           <p class="meta">By <?= htmlspecialchars($featured['author']['name']) ?> • <?= htmlspecialchars($featured['date']) ?>
           </p>
           <p class="excerpt"><?= htmlspecialchars($featured['excerpt']) ?></p>
-          <a class="btn" href="<?= urlencode($featured['url']) ?>.php">Read more about course</a>
+          <a class="btn" href="<?= urlencode($featured['url']) ?>">Read more about course</a>
         </div>
       </article>
     <?php else: ?>
@@ -371,12 +350,12 @@ if (basename(__FILE__) === basename($_SERVER['SCRIPT_FILENAME'])): ?>
             data-excerpt="<?= htmlspecialchars(strtolower($post['excerpt'])) ?>"
             data-tags="<?= htmlspecialchars(implode(',', $post['tags'])) ?>">
             <?php if (!empty($post['image'])): ?>
-              <a class="thumb" href="<?= urlencode($post['url']) ?>.php">
-                <img src="<?= htmlspecialchars($post['image']) ?>" alt="" />
+              <a class="thumb" href="<?= urlencode($post['url']) ?>">
+                <img src="<?= htmlspecialchars($post['image']) ?>" alt="<?= htmlspecialchars($post['title']) ?>" />
               </a>
             <?php endif; ?>
             <div class="post-body">
-              <h3 class="post-title"><a href="<?= urlencode($post['url']) ?>.php"><?= htmlspecialchars($post['title']) ?></a>
+              <h3 class="post-title"><a href="<?= urlencode($post['url']) ?>"><?= htmlspecialchars($post['title']) ?></a>
               </h3>
               <p class="meta small"><?= htmlspecialchars($post['date']) ?></p>
               <p class="excerpt"><?= htmlspecialchars($post['excerpt']) ?></p>
@@ -408,7 +387,6 @@ if (basename(__FILE__) === basename($_SERVER['SCRIPT_FILENAME'])): ?>
   require "common/footer.php";
   ?>
 
-  <script src="scripts.js" defer></script>
 </body>
 
 </html>

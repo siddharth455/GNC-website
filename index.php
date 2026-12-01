@@ -2,19 +2,15 @@
 <html>
 
 <head>
- <title>Guru Nanak College - Best College in Dehradun, Uttarakhand</title>
-  <meta name="description" content="Guru Nanak College is the best college in Dehradun, Uttarakhand, offers Nursing, Pharmacy, Paramedical, Agriculture, BCA, BBA, B.Tech, Life Sciences,..." />
+ <title>Best College in Dehradun, Uttarakhand | Guru Nanak College (GNC)</title>
+  <meta name="description" content="Guru Nanak College (GNC), Dehradun — NAAC-accredited college for Nursing, Pharmacy, Paramedical, Agriculture, BCA, BBA &amp; B.Tech. Admissions 2027 open." />
   <meta name="keywords" content="Best College in Dehradun, Guru Nanak College Dehradun" />
-  <link rel="canonical" href="https://www.gnc.edu.in/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/webp" href="images/logog.webp">
   <meta property="og:locale" content="en_US" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Guru Nanak College (GNC), Dehradun's best educational institute, dedicated to
-excellence in academics and holistic development." />
-  <meta property="og:description" content="Guru Nanak College (GNC), Dehradun's best educational institute, dedicated to
-excellence in academics and holistic development." />
-  <meta property="og:url" content="https://gnc.edu.in/" />
+  <meta property="og:title" content="Best College in Dehradun, Uttarakhand | Guru Nanak College (GNC)" />
+  <meta property="og:description" content="Guru Nanak College (GNC), Dehradun — NAAC-accredited college for Nursing, Pharmacy, Paramedical, Agriculture, BCA, BBA &amp; B.Tech. Admissions 2027 open." />
   <meta property="og:site_name" content="GNC Dehradun" />
   <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
   <meta property="og:image" content="https://www.gnc.edu.in/upload/about-us-head.webp" />
@@ -25,131 +21,13 @@ excellence in academics and holistic development." />
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@graph": [
- {
- "@type": "CollegeOrUniversity",
- "@id": "https://gnc.edu.in/#organization",
- "name": "Guru Nanak College",
- "alternateName": ["GNC Dehradun", "GNC", "Guru Nanak College Dehradun"],
- "legalName": "Guru Nanak College, Jhajra, Dehradun",
- "url": "https://gnc.edu.in/",
- "logo": {
- "@type": "ImageObject",
- "url": "https://gnc.edu.in/images/logo.webp",
- "width": 200,
- "height": 80
- },
- "image": "https://www.gnc.edu.in/upload/about-us-head.webp",
- "description": "Guru Nanak College (GNC) is a premier educational institution in Dehradun,
-Uttarakhand, established in 2009. Specialising in Pharmacy, Paramedical, Nursing, Life Sciences,
-Agriculture, Computer Science, Business Administration, and Hotel Management programs. Approved by
-AICTE, UGC, PCI, INC, and affiliated with HNBGU, UTU, and SDSUU.",
- "foundingDate": "2009",
- "telephone": "+917300900900",
- "email": "info@gnc.edu.in",
- "address": {
- "@type": "PostalAddress",
- "streetAddress": "Jhajhra, Chakrata Road",
- "addressLocality": "Dehradun",
- "addressRegion": "Uttarakhand",
- "postalCode": "248007",
- "addressCountry": "IN"
- },
- "geo": {
- "@type": "GeoCoordinates",
- "latitude": "30.3753",
- "longitude": "77.9250"
- },
- "hasMap": "https://maps.app.goo.gl/WWNhKqccPRahyEya9",
- "openingHours": "Mo-Sa 09:00-17:00",
- "sameAs": [
- "https://www.facebook.com/gncmh",
- "https://www.instagram.com/gncdehradun/",
- "https://www.linkedin.com/company/gncdehradun/",
- "https://www.youtube.com/@gncdehradun"
- ],
- "numberOfStudents": {
- "@type": "QuantitativeValue",
- "value": 2000
- },
- "accreditedBy": [
- {
- "@type": "Organization",
- "name": "All India Council for Technical Education",
- "alternateName": "AICTE",
- "url": "https://www.aicte-india.org/"
- },
- {
- "@type": "Organization",
- "name": "University Grants Commission",
- "alternateName": "UGC",
- "url": "https://www.ugc.gov.in/"
- },
- {
- "@type": "Organization",
- "name": "Pharmacy Council of India",
- "alternateName": "PCI"
- },
- {
- "@type": "Organization",
- "name": "Indian Nursing Council",
- "alternateName": "INC"
- }
- ],
- "memberOf": [
- {
- "@type": "Organization",
- "name": "Hemvati Nandan Bahuguna Garhwal University",
- "alternateName": "HNBGU"
- },
- {
- "@type": "Organization",
- "name": "Uttarakhand Technical University",
- "alternateName": "UTU"
- },
- {
- "@type": "Organization",
- "name": "Sri Dev Suman Uttarakhand University",
- "alternateName": "SDSUU"
- }
- ],
- "contactPoint": [
- {
- "@type": "ContactPoint",
- "telephone": "+917300900900",
- "contactType": "Admissions",
- "availableLanguage": ["English", "Hindi"]
- },
- {
- "@type": "ContactPoint",
- "telephone": "+917300900900",
- "contactType": "student support",
- "availableLanguage": ["English", "Hindi"]
- }
- ]
- }
- ]
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
  "@type": "WebSite",
  "@id": "https://gnc.edu.in/#website",
  "url": "https://gnc.edu.in/",
  "name": "Guru Nanak College – Best College in Dehradun, Uttarakhand",
- "description": "Official website of Guru Nanak College, Dehradun. Apply for Pharmacy, Nursing,
-Paramedical, BCA, BBA, Agriculture, and more programs.",
+ "description": "Official website of Guru Nanak College, Dehradun. Apply for Pharmacy, Nursing, Paramedical, BCA, BBA, Agriculture, and more programs.",
  "publisher": {
  "@id": "https://gnc.edu.in/#organization"
- },
- "potentialAction": {
- "@type": "SearchAction",
- "target": {
- "@type": "EntryPoint",
- "urlTemplate": "https://gnc.edu.in/search?q={search_term_string}"
- },
- "query-input": "required name=search_term_string"
  },
  "inLanguage": "en-IN"
 }
@@ -158,6 +36,7 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
 
 
  
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 
 <body>
@@ -222,8 +101,8 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
   <section id="about-gnc" class="about-section">
     <div class="container">
       <div class="about-content" data-aos="fade-up" data-aos-duration="1000">
-        <h2 class="about-title">About <span>Guru Nanak College</span></h2>
-        <h3 class="about-subtitle">Best College in Uttarakhand, India</h3>
+        <h1 class="about-title">Guru Nanak College (GNC), <span>Dehradun</span></h1>
+        <h3 class="about-subtitle">Best College in Uttarakhand</h3>
         <p class="about-text">
           Guru Nanak College, situated in the serene and academically vibrant city of Dehradun, has established itself
           as a prestigious center of higher education since its inception under the aegis of NIMS, Dehradun in 2009.
@@ -423,6 +302,7 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
             <img src="images/Aicte-logo.webp" class="circle-logo" alt="Aicte logo" width="auto" height="auto" />
             <img src="upload/infra/iap-logo.jpeg" class="circle-logo" alt="Iap logo" width="auto" height="auto" />
             <img src="upload/infra/inc-logo.png" class="circle-logo" alt="Inc logo" width="auto" height="auto" />
+            <img src="upload/infra/HNBG-new-logo.png" class="circle-logo" alt="HNBG logo" width="auto" height="auto" />
           </div>
         </div>
         <div class="col-md-6">
@@ -441,6 +321,7 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
             <li>The Indian Association of Physiotherapists (IAP)</li>
             <li>The Indian Nursing Council (INC)</li>
             <li>Sri Dev Suman Uttarakhand University (SDSUU)</li>
+            <li>HNB Garhwal Central Govt. University</li> 
           </ol>
         </div>
       </div>
@@ -469,7 +350,6 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
       /* ensures it fits inside */
       z-index: 2;
     }
-
     /* Accreditation logos initially on top of center logo */
     .circle-logo {
       position: absolute;
@@ -1355,31 +1235,31 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
       </h2>
       <div class="my-stats-grid">
         <div class="my-stat-item left-slide">
-          <h3 class="my-stat-number" data-target="40">0</h3>
+          <h3 class="my-stat-number" data-target="40">40</h3>
           <h4 class="my-stat-label">PROGRAMS</h4>
           <span class="my-stat-line"></span>
           <p class="my-stat-desc">Industry-Oriented Academic Programs</p>
         </div>
         <div class="my-stat-item left-slide">
-          <h3 class="my-stat-number" data-target="100">0</h3>
+          <h3 class="my-stat-number" data-target="100">100</h3>
           <h4 class="my-stat-label">STALWARTS</h4>
           <span class="my-stat-line"></span>
           <p class="my-stat-desc">Industry Stalwarts for Top-Tier Mentorship</p>
         </div>
         <div class="my-stat-item top-slide">
-          <h3 class="my-stat-number" data-target="55">0</h3>
+          <h3 class="my-stat-number" data-target="55">55</h3>
           <h4 class="my-stat-label">FACULTY</h4>
           <span class="my-stat-line"></span>
           <p class="my-stat-desc">Doctoral Faculty</p>
         </div>
         <div class="my-stat-item right-slide">
-          <h3 class="my-stat-number" data-target="10">0</h3>
+          <h3 class="my-stat-number" data-target="10">10</h3>
           <h4 class="my-stat-label">FACULTY</h4>
           <span class="my-stat-line"></span>
           <p class="my-stat-desc">International Faculty</p>
         </div>
         <div class="my-stat-item right-slide">
-          <h3 class="my-stat-number" data-target="900">0</h3>
+          <h3 class="my-stat-number" data-target="900">900</h3>
           <h4 class="my-stat-label">ALUMNI</h4>
           <span class="my-stat-line"></span>
           <p class="my-stat-desc">Accomplished Alumni Across the Globe</p>
@@ -1570,7 +1450,7 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
           <h2 class="placement-title">The World's <strong>Leading Companies Hire Our Talent</strong></h2>
           <div class="placement-buttons">
             <a href="https://application.gnc.edu.in/" class="btn-apply">APPLY NOW →</a>
-            <a href="placement-overview.php" class="btn-view">VIEW PLACEMENTS →</a>
+            <a href="placement-overview" class="btn-view">VIEW PLACEMENTS →</a>
           </div>
           <div class="placement-stats">
             <div class="placement-stat">
@@ -1979,15 +1859,57 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
     <h3>Driving innovation through strategic industry collaboration and partnerships.</h3>
     <div class="topCompanies-block">
       <?php
+      $companyNames = [
+        1 => 'Apollo Hospitals',
+        2 => 'Fortis Healthcare',
+        3 => 'Max Healthcare',
+        4 => 'Medanta',
+        5 => 'Cipla',
+        6 => 'Sun Pharma',
+        7 => 'Ranbaxy',
+        8 => 'Mankind Pharma',
+        9 => 'Dr. Reddy\'s Laboratories',
+        10 => 'Lupin Pharmaceuticals',
+        11 => 'Cadila Healthcare',
+        12 => 'Torrent Pharmaceuticals',
+        13 => 'Glenmark Pharmaceuticals',
+        14 => 'Biocon',
+        15 => 'AstraZeneca',
+        16 => 'GlaxoSmithKline',
+        17 => 'Pfizer',
+        18 => 'Novartis',
+        19 => 'Tata Consultancy Services',
+        20 => 'Infosys',
+        21 => 'Wipro',
+        22 => 'HCL Technologies',
+        23 => 'Tech Mahindra',
+        24 => 'Accenture',
+        25 => 'Cognizant',
+        26 => 'Capgemini',
+        27 => 'IBM',
+        28 => 'Deloitte',
+        29 => 'KPMG',
+        30 => 'L&T Infotech',
+        31 => 'Taj Hotels',
+        32 => 'Oberoi Hotels & Resorts',
+        33 => 'JW Marriott',
+        34 => 'Radisson Blu',
+        35 => 'Hyatt Regency',
+        36 => 'ITC Hotels',
+        37 => 'The Leela Palaces',
+        38 => 'Patanjali',
+        39 => 'Nestle'
+      ];
       // Loop through 39 images
       for ($i = 1; $i <= 39; $i++) {
-        // Construct the image source dynamically
         $imageSrc = "./upload/company/c ($i).webp";
+        $companyName = isset($companyNames[$i]) ? $companyNames[$i] : 'Partner Recruiter';
+        $altText = $companyName . ' logo';
 
         // Echo the image HTML structure
         echo '<div class="topCompaniesLogo-slider">
                 <div class="logo-img-company" aria-hidden="true" tabindex="-1">
-                <img class="lazy-img" src="' . $imageSrc . '" alt="gnc top Recruiter patner" width="auto" height="auto">
+                <img class="lazy-img" src="' . $imageSrc . '" alt="' . htmlspecialchars($altText) . '" width="auto" height="auto">
                 </div>
                 </div>';
       }
@@ -1995,15 +1917,15 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
     </div>
     <div class="text-center placement-button mt-5 btnsGroup">
       <a href="https://application.gnc.edu.in/" class="btn blue-gradient" target="_blank">Apply Today</a>
-      <a href="https://www.gnc.edu.in/placement-overview" class="btn blue-gradient" target="_blank">View Placements</a>
+      <a href="/placement-overview" class="btn blue-gradient" target="_blank">View Placements</a>
     </div>
   </section>
   <section class="common-spacing py-lg-5 border-css container d-block d-md-none" id="course_section" style="background: #f9f9f9; border-radius: 10px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);">
     <div class="container-fluid custom-fluid phone-program">
       <div class="row align-items-center">
-        <h1 class="fnt-w-300" style="color: #333; font-size: 36px; font-weight: bold; text-align: center; margin-bottom: 20px;">
+        <p class="fnt-w-300" style="color: #333; font-size: 36px; font-weight: bold; text-align: center; margin-bottom: 20px; line-height: 1.2;">
           <span>Find a Program</span>
-        </h1>
+        </p>
       </div>
       <div class="tab-content" id="pills-tabContent">
         <div class="tab-pane fade show active" id="pills-gnc" role="tabpanel" aria-labelledby="pills-gnc-tab">
@@ -2018,13 +1940,13 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://gnc.edu.in/Best-bmlt-college-in-dehradun" class="program-link">Bachelor of Medical Laboratory Technology</a></li>
-                      <li><a href="https://gnc.edu.in/Best-BMRIT-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun" class="program-link">Bachelor of Medical Radio Diagnosis And Imaging Technology</a></li>
-                      <li><a href="https://gnc.edu.in/Best-operation-theatre-technology-colleges-in-dehradun" class="program-link">B.Sc. Operation theatre</a></li>
-                      <li><a href="https://gnc.edu.in/Best-BPT-college-in-Dehradun-Uttarakhand" class="program-link">Bachelor of Physiotherapy</a></li>
-                      <li><a href="https://www.gnc.edu.in/Best-bsc-optometry-College-in-dehradun" class="program-link">B.Sc. Optometry</a></li>
-                      <li><a href="https://gnc.edu.in/masters-in-lab-technician" class="program-link">Master of Medical Laboratory Technology</a></li>
-                      <li><a href="https://gnc.edu.in/Best-MPT-Master-of-Physiotherapy-College.php" class="program-link">Master of Physiotherapy</a></li>
+                      <li><a href="/best-bmlt-college-in-dehradun" class="program-link">Bachelor of Medical Laboratory Technology</a></li>
+                      <li><a href="/best-bmrit-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun" class="program-link">Bachelor of Medical Radio Diagnosis And Imaging Technology</a></li>
+                      <li><a href="/best-operation-theatre-technology-colleges-in-dehradun" class="program-link">B.Sc. Operation theatre</a></li>
+                      <li><a href="/best-bpt-college-in-dehradun-uttarakhand" class="program-link">Bachelor of Physiotherapy</a></li>
+                      <li><a href="/best-bsc-optometry-college-in-dehradun" class="program-link">B.Sc. Optometry</a></li>
+                      <li><a href="/masters-in-lab-technician" class="program-link">Master of Medical Laboratory Technology</a></li>
+                      <li><a href="/best-mpt-master-of-physiotherapy-college" class="program-link">Master of Physiotherapy</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2040,9 +1962,9 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li class=""><a href="https://gnc.edu.in/best-College-for-B-Pharmacy-in-Dehradun-Uttarakhand" class="program-link">Bachelor of Pharmacy</a></li>
-                      <li><a href="https://gnc.edu.in/B-Pharm-Lateral-Entry-Colleges-in-Dehradun-Uttarakhand" class="program-link">Lateral Entry in B. Pharma</a></li>
-                      <li><a href="https://gnc.edu.in/Best-College-for-D-Pharm-in-Dehradun-Uttarakhand" class="program-link">Diploma in Pharmacy</a></li>
+                      <li class=""><a href="/best-college-for-b-pharmacy-in-dehradun-uttarakhand" class="program-link">Bachelor of Pharmacy</a></li>
+                      <li><a href="/b-pharm-lateral-entry-colleges-in-dehradun-uttarakhand" class="program-link">Lateral Entry in B. Pharma</a></li>
+                      <li><a href="/best-college-for-d-pharm-in-dehradun-uttarakhand" class="program-link">Diploma in Pharmacy</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2058,9 +1980,9 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://gnc.edu.in/Best-B-Sc-Nursing-Colleges-in-dehradun" class="program-link">Bachelor of Science in Nursing</a></li>
-                      <li><a href="https://gnc.edu.in/best-gnm-college-in-dehradun" class="program-link">General Nursing and Midwifery (GNM)</a></li>
-                      <li><a href="https://gnc.edu.in/post-basic-nursing" class="program-link">Post Basic B.Sc. Nursing</a></li>
+                      <li><a href="/best-b-sc-nursing-colleges-in-dehradun" class="program-link">Bachelor of Science in Nursing</a></li>
+                      <li><a href="/best-gnm-college-in-dehradun" class="program-link">General Nursing and Midwifery (GNM)</a></li>
+                      <li><a href="/post-basic-nursing" class="program-link">Post Basic B.Sc. Nursing</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2076,8 +1998,8 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://gnc.edu.in/master-of-public-health" class="program-link">Master of Public Health</a></li>
-                      <li><a href="https://gnc.edu.in/master-of-hospital-administration" class="program-link">Master of Hospital Administration</a></li>
+                      <li><a href="/master-of-public-health" class="program-link">Master of Public Health</a></li>
+                      <li><a href="/master-of-hospital-administration" class="program-link">Master of Hospital Administration</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2093,18 +2015,18 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://gnc.edu.in/Bsc-microbiology-Colleges-in-Dehradun-Uttarakhand" class="program-link">Bachelor of Science in Microbiology</a></li>
-                      <li><a href="https://gnc.edu.in/bsc-biotechnology" class="program-link">Bachelor of Science in Biotechnology</a></li>
-                      <li><a href="https://gnc.edu.in/bsc-food-technology" class="program-link">Bachelor of Science in Food Technology</a></li>
-                      <li><a href="https://gnc.edu.in/Bsc-pcm-Colleges-in-Dehradun-Uttarakhand" class="program-link">Bachelor of Science in PCM</a></li>
-                      <li><a href="https://gnc.edu.in/bsc-cbz" class="program-link">Bachelor of Science in CBZ</a></li>
-                      <li><a href="https://gnc.edu.in/bsc-geology" class="program-link">Bachelor of Science in Geology</a></li>
-                      <li><a href="https://gnc.edu.in/msc-microbiology-Colleges-in-Dehradun" class="program-link">Master of Science in Microbiology</a></li>
-                      <li><a href="https://gnc.edu.in/msc-food-tech-Colleges-in-Dehradun-Uttarakhand" class="program-link">Master of Science in Food Technology</a></li>
-                      <li><a href="https://gnc.edu.in/msc-zoology-Colleges-in-Dehradun-Uttarakhand" class="program-link">Master of Science in Zoology</a></li>
-                      <li><a href="https://gnc.edu.in/msc-chemistry-Colleges-in-Dehradun-Uttarakhand" class="program-link">Master of Science in Chemistry</a></li>
-                      <li><a href="https://gnc.edu.in/msc-physics-College-in-Dehradun-Uttarakhand" class="program-link">Master of Science in Physics</a></li>
-                      <li><a href="https://gnc.edu.in/msc-botany" class="program-link">Master of Science in Botany</a></li>
+                      <li><a href="/bsc-microbiology-colleges-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in Microbiology</a></li>
+                      <li><a href="/bsc-biotechnology" class="program-link">Bachelor of Science in Biotechnology</a></li>
+                      <li><a href="/bsc-food-technology" class="program-link">Bachelor of Science in Food Technology</a></li>
+                      <li><a href="/bsc-pcm-colleges-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in PCM</a></li>
+                      <li><a href="/bsc-cbz" class="program-link">Bachelor of Science in CBZ</a></li>
+                      <li><a href="/bsc-geology-college-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in Geology</a></li>
+                      <li><a href="/msc-microbiology-colleges-in-dehradun" class="program-link">Master of Science in Microbiology</a></li>
+                      <li><a href="/msc-food-tech-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Food Technology</a></li>
+                      <li><a href="/msc-zoology-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Zoology</a></li>
+                      <li><a href="/msc-chemistry-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Chemistry</a></li>
+                      <li><a href="/msc-physics-college-in-dehradun-uttarakhand" class="program-link">Master of Science in Physics</a></li>
+                      <li><a href="/msc-botany-colleges-in-uttarakhand" class="program-link">Master of Science in Botany</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2120,10 +2042,10 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://gnc.edu.in/agriculture-science" class="program-link">Bachelor of Science in Agriculture</a></li>
-                      <li><a href="https://gnc.edu.in/Best-Bsc-Forestry-colleges-in-Dehradun" class="program-link">Bachelor of Science in Forestry</a></li>
-                      <li><a href="https://gnc.edu.in/Best-Msc-Agronomy-Colleges-in-Dehradun" class="program-link">Master of Science in Agronomy</a></li>
-                      <li><a href="https://gnc.edu.in/msc-horticulture" class="program-link">Master of Science in Horticulture</a></li>
+                      <li><a href="/agriculture-science" class="program-link">Bachelor of Science in Agriculture</a></li>
+                      <li><a href="/best-bsc-forestry-colleges-in-dehradun" class="program-link">Bachelor of Science in Forestry</a></li>
+                      <li><a href="/best-msc-agronomy-colleges-in-dehradun" class="program-link">Master of Science in Agronomy</a></li>
+                      <li><a href="/msc-horticulture" class="program-link">Master of Science in Horticulture</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2139,8 +2061,8 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://gnc.edu.in/Best-College-for-BCA-in-Dehradun-Uttarakhand" class="program-link">Bachelor of Computer Applications (BCA)</a></li>
-                      <li><a href="https://gnc.edu.in/Best-College-for-BTech-Computer-Science-in-Dehradun-Uttarakhand" class="program-link">B.Tech Computer Science</a></li>
+                      <li><a href="/best-college-for-bca-in-dehradun-uttarakhand" class="program-link">Bachelor of Computer Applications (BCA)</a></li>
+                      <li><a href="/best-college-for-btech-computer-science-in-dehradun-uttarakhand" class="program-link">B.Tech Computer Science</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2156,7 +2078,7 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://gnc.edu.in/best-bba-college-in-dehradun" class="program-link">Bachelor of Business Administration (BBA)</a></li>
+                      <li><a href="/best-bba-college-in-dehradun" class="program-link">Bachelor of Business Administration (BBA)</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2172,7 +2094,7 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
                 <div class="accordion-body" style="padding: 20px;">
                   <div class="menu-programs-list__graduates">
                     <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                      <li><a href="https://www.gnc.edu.in/Best-DHM-Colleges-in-Dehradun" class="program-link">Diploma in Hotel Management (DHM)</a></li>
+                      <li><a href="/best-dhm-colleges-in-dehradun" class="program-link">Diploma in Hotel Management (DHM)</a></li>
                     </ul>
                   </div>
                 </div>
@@ -2264,13 +2186,13 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://gnc.edu.in/Best-bmlt-college-in-dehradun" class="program-link">Bachelor of Medical Laboratory Technology</a></li>
-                    <li><a href="https://gnc.edu.in/Best-BMRIT-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun" class="program-link">Bachelor of Medical Radio Diagnosis And Imaging Technology</a></li>
-                    <li><a href="https://gnc.edu.in/Best-operation-theatre-technology-colleges-in-dehradun" class="program-link">B.Sc. Operation theatre</a></li>
-                    <li><a href="https://gnc.edu.in/Best-BPT-college-in-Dehradun-Uttarakhand" class="program-link">Bachelor of Physiotherapy</a></li>
-                    <li><a href="https://www.gnc.edu.in/Best-bsc-optometry-College-in-dehradun" class="program-link">B.Sc. Optometry</a></li>
-                    <li><a href="https://gnc.edu.in/masters-in-lab-technician" class="program-link">Master of Medical Laboratory Technology</a></li>
-                    <li><a href="https://gnc.edu.in/Best-MPT-Master-of-Physiotherapy-College.php" class="program-link">Master of Physiotherapy</a></li>
+                    <li><a href="/best-bmlt-college-in-dehradun" class="program-link">Bachelor of Medical Laboratory Technology</a></li>
+                    <li><a href="/best-bmrit-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun" class="program-link">Bachelor of Medical Radio Diagnosis And Imaging Technology</a></li>
+                    <li><a href="/best-operation-theatre-technology-colleges-in-dehradun" class="program-link">B.Sc. Operation theatre</a></li>
+                    <li><a href="/best-bpt-college-in-dehradun-uttarakhand" class="program-link">Bachelor of Physiotherapy</a></li>
+                    <li><a href="/best-bsc-optometry-college-in-dehradun" class="program-link">B.Sc. Optometry</a></li>
+                    <li><a href="/masters-in-lab-technician" class="program-link">Master of Medical Laboratory Technology</a></li>
+                    <li><a href="/best-mpt-master-of-physiotherapy-college" class="program-link">Master of Physiotherapy</a></li>
                   </ul>
                 </div>
               </div>
@@ -2279,9 +2201,9 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li class=""><a href="https://gnc.edu.in/best-College-for-B-Pharmacy-in-Dehradun-Uttarakhand" class="program-link">Bachelor of Pharmacy</a></li>
-                    <li><a href="https://gnc.edu.in/B-Pharm-Lateral-Entry-Colleges-in-Dehradun-Uttarakhand" class="program-link">Lateral Entry in B. Pharma</a></li>
-                    <li><a href="https://gnc.edu.in/Best-College-for-D-Pharm-in-Dehradun-Uttarakhand" class="program-link">Diploma in Pharmacy</a></li>
+                    <li class=""><a href="/best-college-for-b-pharmacy-in-dehradun-uttarakhand" class="program-link">Bachelor of Pharmacy</a></li>
+                    <li><a href="/b-pharm-lateral-entry-colleges-in-dehradun-uttarakhand" class="program-link">Lateral Entry in B. Pharma</a></li>
+                    <li><a href="/best-college-for-d-pharm-in-dehradun-uttarakhand" class="program-link">Diploma in Pharmacy</a></li>
                   </ul>
                 </div>
               </div>
@@ -2290,9 +2212,9 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://gnc.edu.in/Best-B-Sc-Nursing-Colleges-in-dehradun" class="program-link">Bachelor of Science in Nursing</a></li>
-                    <li><a href="https://gnc.edu.in/best-gnm-college-in-dehradun" class="program-link">General Nursing and Midwifery (GNM)</a></li>
-                    <li><a href="https://gnc.edu.in/post-basic-nursing" class="program-link">Post Basic Nursing</a></li>
+                    <li><a href="/best-b-sc-nursing-colleges-in-dehradun" class="program-link">Bachelor of Science in Nursing</a></li>
+                    <li><a href="/best-gnm-college-in-dehradun" class="program-link">General Nursing and Midwifery (GNM)</a></li>
+                    <li><a href="/post-basic-nursing" class="program-link">Post Basic Nursing</a></li>
                   </ul>
                 </div>
               </div>
@@ -2301,8 +2223,8 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://gnc.edu.in/master-of-public-health" class="program-link">Master of Public Health</a></li>
-                    <li><a href="https://gnc.edu.in/master-of-hospital-administration" class="program-link">Master of Hospital Administration</a></li>
+                    <li><a href="/master-of-public-health" class="program-link">Master of Public Health</a></li>
+                    <li><a href="/master-of-hospital-administration" class="program-link">Master of Hospital Administration</a></li>
                   </ul>
                 </div>
               </div>
@@ -2311,18 +2233,18 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://gnc.edu.in/Bsc-microbiology-Colleges-in-Dehradun-Uttarakhand" class="program-link">Bachelor of Science in Microbiology</a></li>
-                    <li><a href="https://gnc.edu.in/bsc-biotechnology" class="program-link">Bachelor of Science in Biotechnology</a></li>
-                    <li><a href="https://gnc.edu.in/bsc-food-technology" class="program-link">Bachelor of Science in Food Technology</a></li>
-                    <li><a href="https://gnc.edu.in/Bsc-pcm-Colleges-in-Dehradun-Uttarakhand" class="program-link">Bachelor of Science in PCM</a></li>
-                    <li><a href="https://gnc.edu.in/bsc-cbz" class="program-link">Bachelor of Science in CBZ</a></li>
-                    <li><a href="https://gnc.edu.in/bsc-geology" class="program-link">Bachelor of Science in Geology</a></li>
-                    <li><a href="https://gnc.edu.in/msc-microbiology-Colleges-in-Dehradun" class="program-link">Master of Science in Microbiology</a></li>
-                    <li><a href="https://gnc.edu.in/msc-food-tech-Colleges-in-Dehradun-Uttarakhand" class="program-link">Master of Science in Food Technology</a></li>
-                    <li><a href="https://gnc.edu.in/msc-zoology-Colleges-in-Dehradun-Uttarakhand" class="program-link">Master of Science in Zoology</a></li>
-                    <li><a href="https://gnc.edu.in/msc-chemistry-Colleges-in-Dehradun-Uttarakhand" class="program-link">Master of Science in Chemistry</a></li>
-                    <li><a href="https://gnc.edu.in/msc-physics-College-in-Dehradun-Uttarakhand" class="program-link">Master of Science in Physics</a></li>
-                    <li><a href="https://gnc.edu.in/msc-botany" class="program-link">Master of Science in Botany</a></li>
+                    <li><a href="/bsc-microbiology-colleges-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in Microbiology</a></li>
+                    <li><a href="/bsc-biotechnology" class="program-link">Bachelor of Science in Biotechnology</a></li>
+                    <li><a href="/bsc-food-technology" class="program-link">Bachelor of Science in Food Technology</a></li>
+                    <li><a href="/bsc-pcm-colleges-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in PCM</a></li>
+                    <li><a href="/bsc-cbz" class="program-link">Bachelor of Science in CBZ</a></li>
+                    <li><a href="/bsc-geology-college-in-dehradun-uttarakhand" class="program-link">Bachelor of Science in Geology</a></li>
+                    <li><a href="/msc-microbiology-colleges-in-dehradun" class="program-link">Master of Science in Microbiology</a></li>
+                    <li><a href="/msc-food-tech-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Food Technology</a></li>
+                    <li><a href="/msc-zoology-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Zoology</a></li>
+                    <li><a href="/msc-chemistry-colleges-in-dehradun-uttarakhand" class="program-link">Master of Science in Chemistry</a></li>
+                    <li><a href="/msc-physics-college-in-dehradun-uttarakhand" class="program-link">Master of Science in Physics</a></li>
+                    <li><a href="/msc-botany-colleges-in-uttarakhand" class="program-link">Master of Science in Botany</a></li>
                   </ul>
                 </div>
               </div>
@@ -2331,10 +2253,10 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://gnc.edu.in/agriculture-science" class="program-link">Bachelor of Science in Agriculture</a></li>
-                    <li><a href="https://gnc.edu.in/Best-Bsc-Forestry-colleges-in-Dehradun" class="program-link">Bachelor of Science in Forestry</a></li>
-                    <li><a href="https://gnc.edu.in/Best-Msc-Agronomy-Colleges-in-Dehradun" class="program-link">Master of Science in Agronomy</a></li>
-                    <li><a href="https://gnc.edu.in/msc-horticulture" class="program-link">Master of Science in Horticulture</a></li>
+                    <li><a href="/agriculture-science" class="program-link">Bachelor of Science in Agriculture</a></li>
+                    <li><a href="/best-bsc-forestry-colleges-in-dehradun" class="program-link">Bachelor of Science in Forestry</a></li>
+                    <li><a href="/best-msc-agronomy-colleges-in-dehradun" class="program-link">Master of Science in Agronomy</a></li>
+                    <li><a href="/msc-horticulture" class="program-link">Master of Science in Horticulture</a></li>
                   </ul>
                 </div>
               </div>
@@ -2343,8 +2265,8 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://gnc.edu.in/Best-College-for-BCA-in-Dehradun-Uttarakhand" class="program-link">Bachelor of Computer Applications (BCA)</a></li>
-                     <li><a href="https://gnc.edu.in/Best-College-for-BTech-Computer-Science-in-Dehradun-Uttarakhand" class="program-link">B.Tech Computer Science </a></li>
+                    <li><a href="/best-college-for-bca-in-dehradun-uttarakhand" class="program-link">Bachelor of Computer Applications (BCA)</a></li>
+                     <li><a href="/best-college-for-btech-computer-science-in-dehradun-uttarakhand" class="program-link">B.Tech Computer Science </a></li>
                   </ul>
                 </div>
               </div>
@@ -2353,7 +2275,7 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://gnc.edu.in/best-bba-college-in-dehradun" class="program-link">Bachelor of Business Administration (BBA)</a></li>
+                    <li><a href="/best-bba-college-in-dehradun" class="program-link">Bachelor of Business Administration (BBA)</a></li>
                   </ul>
                 </div>
               </div>
@@ -2362,7 +2284,7 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
               <div class="accordion-body" style="padding: 20px;">
                 <div class="menu-programs-list__graduates">
                   <ul class="p-0 list-unstyled list-icon-2" style="font-size: 16px;">
-                    <li><a href="https://www.gnc.edu.in/Best-DHM-Colleges-in-Dehradun" class="program-link">Diploma in Hotel Management (DHM)</a></li>
+                    <li><a href="/best-dhm-colleges-in-dehradun" class="program-link">Diploma in Hotel Management (DHM)</a></li>
                   </ul>
                 </div>
               </div>
@@ -2380,7 +2302,7 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
             <img src="upload/icon-1.webp" alt="Guru Nanak College" loading="lazy" width="41" height="41" title="col-icon-1" decoding="async" />
             <h3>Higher Education Courses</h3>
             <p>Join GNC for diplomas and bachelor's in nursing, pharmacy, and paramedical, blending theory with practical expertise.</p>
-            <a href="https://www.gnc.edu.in/admissions">Explore Courses</a>
+            <a href="/admissions">Explore Courses</a>
           </div>
         </div>
         <div class="col-lg-3 col-md-3 col-sm-6 col-12">
@@ -2388,7 +2310,7 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
             <img src="upload/icon-2.webp" alt="Guru Nanak College" loading="lazy" decoding="async" width="43" height="45" title="col-icon-2" />
             <h3>Global Opportunities</h3>
             <p>Find your path with GNC and Career Buddy Club, offering national and international placements in nursing, pharmacy, and paramedical fields.</p>
-            <a href="https://gnc.edu.in/admissions">Explore Opportunities</a>
+            <a href="/admissions">Explore Opportunities</a>
           </div>
         </div>
         <div class="col-lg-3 col-md-3 col-sm-6 col-12">
@@ -2396,7 +2318,7 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
             <img src="upload/icon-3.webp" alt="Guru Nanak College" loading="lazy" decoding="async" width="40" height="43" title="col-icon-3" />
             <h3>Student Academic Services</h3>
             <p>Boost success in paramedical & pharmacy studies at GNC with tailored tutoring, lab support, drug research aids.</p>
-            <a href="https://www.gnc.edu.in/academic-overview">More about academics</a>
+            <a href="/academic-overview">More about academics</a>
           </div>
         </div>
         <div class="col-lg-3 col-md-3 col-sm-6 col-12">
@@ -2404,7 +2326,7 @@ Paramedical, BCA, BBA, Agriculture, and more programs.",
             <img src="upload/icon-4.webp" alt="Guru Nanak College" loading="lazy" decoding="async" width="47" height="47" title="col-icon-4" />
             <h3>Campus Life</h3>
             <p>Discover GNC's campus life: modern labs, active student clubs, and a vibrant community tailored for paramedical & pharmacy studies!</p>
-            <a href="https://www.gnc.edu.in/campus-life">Explore Campus Life</a>
+            <a href="/campus-life">Explore Campus Life</a>
           </div>
         </div>
       </div>
@@ -2752,7 +2674,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <div class="col-md-6">
                 <div class="facMsg position-relative">
                   <p class="mb-5"><b>“Empowerment through education leads to limitless possibilities” </b>As the Chairman of Guru Nanak College, Dehradun, I am proud to lead an institution that emphasizes comprehensive education. We at GNC are committed to equipping our students with the skills and knowledge necessary for success in a rapidly changing world. Our experienced faculty fosters a dynamic learning environment that prioritizes understanding and practical application. Through personal development programs and industry exposure, we prepare our students to face real-world challenges confidently. Together, we inspire our learners to achieve their aspirations and make a meaningful impact in their fields, paving the way for a brighter future...</p>
-                  <a href="leadership.php" class="btn btn-sm btn-primary btn-shadow">Read More <i class="fa fa-long-arrow-right ms-1" aria-hidden="true"></i></a>
+                  <a href="leadership" class="btn btn-sm btn-primary btn-shadow">Read More <i class="fa fa-long-arrow-right ms-1" aria-hidden="true"></i></a>
                   <div class="facName">
                     <h4>Mr. JOGINDER SINGH ARORA</h4>
                     <small>CHAIRMAN</small>
@@ -2773,7 +2695,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <div class="col-md-6">
                 <div class="facMsg position-relative">
                   <p class="mb-5"><b>“Leadership is not about being in charge. It is about taking care of those in your charge.” </b>At GNC Dehradun, we believe effective leadership is the cornerstone of success. As Vice Chairman, I am dedicated to fostering an environment that nurtures innovative thinking, collaboration, and integrity. Our leadership program emphasizes adaptability and resilience, equipping students with essential skills to navigate a dynamic world. We encourage future leaders to embrace diversity, inspire others, and drive positive change in their communities. By promoting critical thinking, ethical decision-making, and effective communication, we aim to prepare our students to face global challenges with confidence and creativity, shaping compassionate and visionary leaders for tomorrow....</p>
-                  <a href="leadership.php" class="btn btn-sm btn-primary btn-shadow">Read More <i class="fa fa-long-arrow-right ms-1" aria-hidden="true"></i></a>
+                  <a href="leadership" class="btn btn-sm btn-primary btn-shadow">Read More <i class="fa fa-long-arrow-right ms-1" aria-hidden="true"></i></a>
                   <div class="facName">
                     <h4>Mrs. RAJENDRA KAUR ARORA</h4>
                     <small>VICE CHAIRMAN</small>
@@ -2794,7 +2716,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <div class="col-md-6">
                 <div class="facMsg position-relative">
                   <p class="mb-5"><b>“Empowering youth today shapes a brighter tomorrow for all” </b>As the CEO of Guru Nanak College, Dehradun, I warmly welcome you to our esteemed institution, a true temple of learning. We at GNC are dedicated to fostering innovation and creativity, particularly in cutting-edge technologies. Our commitment to quality education is unwavering, ensuring that every aspect of our institute reflects excellence. We believe that the future belongs to those who harness the potential of young minds. In a world facing numerous challenges, we strive to instill strong moral values and environmental consciousness in our students, preparing them to excel in their chosen fields and contribute positively to society...</p>
-                  <a href="leadership.php" class="btn btn-sm btn-primary btn-shadow">Read More <i class="fa fa-long-arrow-right ms-1" aria-hidden="true"></i></a>
+                  <a href="leadership" class="btn btn-sm btn-primary btn-shadow">Read More <i class="fa fa-long-arrow-right ms-1" aria-hidden="true"></i></a>
                   <div class="facName">
                     <h4>Mr. BHUPINDER SINGH ARORA</h4>
                     <small>CEO</small>
@@ -2815,7 +2737,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <div class="col-md-6">
                 <div class="facMsg position-relative">
                   <p class="mb-5"><b>“Empowering students today shapes visionary leaders for tomorrow.” </b>As the COO of Guru Nanak College, Dehradun, I warmly welcome all students, faculty, staff, and visitors. At GNC, we are committed to fostering an environment that promotes academic excellence and personal growth through a diverse range of programs. Our dedicated faculty not only impart knowledge but also instill essential values such as integrity, teamwork, and resilience, which are vital for success in today’s world. We celebrate diversity and inclusivity, creating a dynamic community where collaboration flourishes. Beyond academics, we prioritize social responsibility and community engagement, encouraging students to become compassionate leaders. Together, we strive to develop ethical individuals who are prepared to face the challenges of the future. Thank you for being an integral part of our journey towards excellence...</p>
-                  <a href="leadership.php" class="btn btn-sm btn-primary btn-shadow">Read More <i class="fa fa-long-arrow-right ms-1" aria-hidden="true"></i></a>
+                  <a href="leadership" class="btn btn-sm btn-primary btn-shadow">Read More <i class="fa fa-long-arrow-right ms-1" aria-hidden="true"></i></a>
                   <div class="facName">
                     <h4>Mrs. VINEET ARORA</h4>
                     <small>COO</small>
@@ -2835,11 +2757,11 @@ document.addEventListener("DOMContentLoaded", () => {
               </div>
               <div class="col-md-6">
                 <div class="facMsg position-relative">
-                  <p class="mb-5"><b>“ Empowering financial knowledge today ensures a brighter tomorrow for all” </b>As the Chief Financial Officer of Guru Nanak College, Dehradun, I am dedicated to fostering a culture of financial responsibility and transparency within our institution. We at GNC understand that sound financial management is crucial for sustaining our commitment to academic excellence. By effectively allocating resources, we ensure that our diverse programs and initiatives receive the support they need to thrive. Additionally, we prioritize financial literacy, equipping our students and staff with the knowledge to make informed decisions. Together, we are building a strong financial foundation that will empower our community and pave the way for future success...</p>
-                  <a href="leadership.php" class="btn btn-sm btn-primary btn-shadow">Read More <i class="fa fa-long-arrow-right ms-1" aria-hidden="true"></i></a>
+                  <p class="mb-5"><b>“Empowering minds today to build a brighter tomorrow.” </b>As the Chief Strategy Officer (CSO) of Guru Nanak College, Dehradun, I am committed to driving innovation, strategic growth, and new opportunities. At GNC, we align our vision with emerging trends to strengthen academics, industry collaboration, and student success. Together, we are building a progressive institution prepared for a successful and sustainable future.</p>
+                  <a href="leadership" class="btn btn-sm btn-primary btn-shadow">Read More <i class="fa fa-long-arrow-right ms-1" aria-hidden="true"></i></a>
                   <div class="facName">
                     <h4>Mr. SAITHJEET SINGH ARORA</h4>
-                    <small>CFO</small>
+                    <small>CSO</small>
                   </div>
                 </div>
               </div>
@@ -2851,15 +2773,15 @@ document.addEventListener("DOMContentLoaded", () => {
             <div class="row">
               <div class="col-md-6 text-end">
                 <div class="facDp br-20 d-inline-block me-3">
-                  <img src="upload/infra/lalit.webp" alt="Dr. LALIT KUMAR" loading="lazy" decoding="async" width="auto" height="auto">
+                  <img src="upload/infra/lalit.jpg" alt="Dr. Mohit Gupta" loading="lazy" decoding="async" width="auto" height="auto">
                 </div>
               </div>
               <div class="col-md-6">
                 <div class="facMsg position-relative">
                   <p class="mb-5"><b>“ Empowering students today shapes responsible leaders for tomorrow” </b>As the Registrar of Guru Nanak College, Dehradun, I extend a heartfelt welcome to all students, faculty, staff, and visitors. We at GNC are dedicated to fostering academic excellence through a diverse array of programs that prepare students for successful careers. Our esteemed faculty instills essential values such as discipline, responsibility, and time management, crucial for personal and professional growth. We celebrate diversity and inclusivity, creating a vibrant community where collaboration thrives. Beyond academics, we emphasize empathy and social responsibility through community outreach initiatives...</p>
-                  <a href="leadership.php" class="btn btn-sm btn-primary btn-shadow">Read More <i class="fa fa-long-arrow-right ms-1" aria-hidden="true"></i></a>
+                  <a href="leadership" class="btn btn-sm btn-primary btn-shadow">Read More <i class="fa fa-long-arrow-right ms-1" aria-hidden="true"></i></a>
                   <div class="facName">
-                    <h4>Dr. LALIT KUMAR</h4>
+                    <h4>Dr. Mohit Gupta</h4>
                     <small>REGISTRAR</small>
                   </div>
                 </div>
@@ -2885,12 +2807,12 @@ document.addEventListener("DOMContentLoaded", () => {
           <img src="upload/infra/leaderships-5.webp" alt="MR. SAITHJEET SINGH ARORA" loading="lazy" decoding="async" width="auto" height="auto">
         </button>
         <button type="button" data-bs-target="#carouselExampleControls2" data-bs-slide-to="5" aria-label="Slide 6">
-          <img src="upload/infra/lalit.webp" alt="Dr. LALIT KUMAR" loading="lazy" decoding="async" width="auto" height="auto">
+          <img src="upload/infra/lalit.jpg" alt="Dr. LALIT KUMAR" loading="lazy" decoding="async" width="auto" height="auto">
         </button>
       </div>
     </div>
     <div class="text-center mt-5">
-      <a href="leadership.php" class="btn btn-lg btn-primary btn-shadow">View All <i class="fa fa-long-arrow-right ms-1" aria-hidden="true"></i></a>
+      <a href="leadership" class="btn btn-lg btn-primary btn-shadow">View All <i class="fa fa-long-arrow-right ms-1" aria-hidden="true"></i></a>
     </div>
   </section>
   <?php require "research-sample.php"; ?>
@@ -2915,7 +2837,7 @@ foreach ($latest as $p) {
     "title" => $p["title"] ?? "",
     "date" => $dateFormatted,
     "image" => $p["image"] ?? "",
-    "link" => !empty($p["url"]) ? urlencode($p["url"]) . ".php" : ""
+    "link" => !empty($p["url"]) ? $p["url"] : ""
   ];
 }
 ?>

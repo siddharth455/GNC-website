@@ -23,14 +23,14 @@
                 <div class="col-6 col-sm-4 col-lg-3">
                     <h5>Learn Here</h5>
                     <ul class="m-0 list-unstyled">
-                        <li><a href="https://www.gnc.edu.in/Paramedical-College-in-Dehradun-Uttarakhand">Paramedical</a></li>
-                        <li><a href="https://www.gnc.edu.in/Pharmacy-College-in-Dehradun-Uttarakhand">Pharmacy</a></li>
-                        <li><a href="https://www.gnc.edu.in/Nursing-College-in-Dehradun-Uttarakhand">Nursing</a></li>
-                        <li><a href="https://gnc.edu.in/Top-Health-Science-College-in-Dehradun-Uttarakhand">Health Science</a></li>
-                        <li><a href="https://www.gnc.edu.in/approvals-accreditation-memberships">Approvals &amp; Accreditation</a></li>
-                        <li><a href="https://www.gnc.edu.in/admissions">Admission Overview</a></li>
-                        <li><a href="grievance.php">Grievance & Redressal Cell</a></li>
-                        <li><a href="AICTE-documents.php">AICTE Documents</a></li>
+                        <li><a href="/paramedical-college-in-dehradun-uttarakhand">Paramedical</a></li>
+                        <li><a href="/pharmacy-college-in-dehradun-uttarakhand">Pharmacy</a></li>
+                        <li><a href="/nursing-college-in-dehradun-uttarakhand">Nursing</a></li>
+                        <li><a href="/top-health-science-college-in-dehradun-uttarakhand">Health Science</a></li>
+                        <li><a href="/approvals-accreditation-memberships">Approvals &amp; Accreditation</a></li>
+                        <li><a href="/admissions">Admission Overview</a></li>
+                        <li><a href="grievance">Grievance & Redressal Cell</a></li>
+                        <li><a href="aicte-documents">AICTE Documents</a></li>
                         <li><a href="https://www.aicte-india.org/feedback/index.php">AICTE Feedback</a></li>
 
                     </ul>
@@ -38,26 +38,26 @@
                 <div class="col-6 col-sm-4 col-lg-3">
                     <h5>Visit Here</h5>
                     <ul class="m-0 list-unstyled">
-                        <li><a href="https://www.gnc.edu.in/placement-overview">Placement Overview</a></li>
-                        <li><a href="https://www.gnc.edu.in/corporate-partners">Corporate Partners</a></li>
-                        <li><a href="https://www.gnc.edu.in/vision-mission">Vision &amp; Mission</a></li>
-                        <li><a href="https://www.gnc.edu.in/iai">Industry-Academia Interface</a></li>
-                        <li><a href="https://www.gnc.edu.in/scholarships">Scholarships</a></li>
-                        <li><a href="https://www.gnc.edu.in/cultural">Cultural Activities</a></li>
-                        <li><a href="https://www.gnc.edu.in/upload/GNC-fee-structure-2025-26.pdf">Fee Structure</a></li>
-                        <li><a href="global-learning.php">CBC-Global Pathways</a></li>
+                        <li><a href="/placement-overview">Placement Overview</a></li>
+                        <li><a href="/corporate-partners">Corporate Partners</a></li>
+                        <li><a href="/vision-mission">Vision &amp; Mission</a></li>
+                        <li><a href="/iai">Industry-Academia Interface</a></li>
+                        <li><a href="/scholarships">Scholarships</a></li>
+                        <li><a href="/cultural">Cultural Activities</a></li>
+                        <li><a href="/upload/pdf/fee-structure-2026-27.pdf">Fee Structure</a></li>
+                        <li><a href="global-learning">CBC-Global Pathways</a></li>
                     </ul>
                 </div>
                 <div class="col-6 col-sm-4 col-lg-3">
                     <h5>Live Here</h5>
                     <ul class="m-0 list-unstyled">
-                        <li><a href="https://www.gnc.edu.in/contact">Contact Us</a></li>
+                        <li><a href="/contact">Contact Us</a></li>
                         <li><a href="https://application.gnc.edu.in/">Apply Now</a></li>
-                        <li><a href="https://www.gnc.edu.in/campus-life">Campus Life Overview</a></li>
-                        <li><a href="https://www.gnc.edu.in/about-us">About Us</a></li>
+                        <li><a href="/campus-life">Campus Life Overview</a></li>
+                        <li><a href="/about-us">About Us</a></li>
                         <li><a href="https://wa.me/917300900900?text=Hi GNC" target="_blank">Chat on WhatsApp</a></li>
-                        <li><a href="https://gnc.edu.in/careers">Careers</a></li>
-                        <li><a href="alumni.php">Alumni</a></li>
+                        <li><a href="/careers">Careers</a></li>
+                        <li><a href="alumni">Alumni</a></li>
 
                     </ul>
                 </div>
@@ -72,10 +72,10 @@
                 <div class="col-12 col-lg-6 col-md-7 nirf-links">
                     <ul class="m-0 list-unstyled d-flex justify-content-between">
                         <!-- <li><a href="assets/upload/nats.pdf" target="_blank">NATS</a></li>
-                        <li><a href="anti-ragging-policy/anti-ragging-policy.php">Anti-Ragging</a></li>
-                        <li><a href="anti-ragging-policy/national-ragging-prevention-programme.php">National Ragging Prevention Programme</a></li> -->
+                        <li><a href="anti-ragging-policy/anti-ragging-policy">Anti-Ragging</a></li>
+                        <li><a href="anti-ragging-policy/national-ragging-prevention-programme">National Ragging Prevention Programme</a></li> -->
                         <li>
-                            <p class="mt-1">© All rights reserved 2025</p>
+                            <p class="mt-1">© All rights reserved 2026</p>
                         </li>
                     </ul>
                 </div>
@@ -445,12 +445,12 @@ document.getElementById('gnc-chat-btn').addEventListener('click', function () {
     // Define UTM parameters
     const utmParams = "utm_source=Website&utm_medium=Online&utm_campaign=GNC-Website";
 
-    // Select all anchor (`<a>`) tags except those inside `.social-links`
-    document.querySelectorAll("a:not(.social-links a)").forEach(function (link) {
+    // Tag only links that go to the application portal; internal links stay clean
+    document.querySelectorAll('a[href*="application.gnc.edu.in"]').forEach(function (link) {
         let href = link.getAttribute("href");
 
-        // Ensure the link is valid and is not a JavaScript, anchor, tel, or mailto link
-        if (href && !href.startsWith("#") && !href.startsWith("javascript") && !href.startsWith("tel:") && !href.startsWith("mailto:")) {
+        // Skip links that already carry UTM parameters
+        if (href && href.indexOf("utm_source=") === -1) {
             // Append UTM parameters correctly
             link.href = href.includes("?") ? href + "&" + utmParams : href + "?" + utmParams;
         }
@@ -616,3 +616,10 @@ document.getElementById('gnc-chat-btn').addEventListener('click', function () {
         }, 5000);
     });
 </script>
+<?php
+// Release the buffered page and print the FAQPage JSON-LD built from the FAQ
+// accordion above, so the schema always matches the visible questions.
+if (function_exists('gnc_faq_buffer_end')) {
+    gnc_faq_buffer_end();
+}
+?>

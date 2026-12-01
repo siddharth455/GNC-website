@@ -105,7 +105,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             padding: 100px 0px 0px 20px;
         }
     </style>
-  <link rel="canonical" href="https://www.gnc.edu.in/thank-you">
+  <link rel="canonical" href="https://gnc.edu.in/thank-you">
 </head>
 
 <body>
@@ -139,7 +139,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="card-box pt-3">
                     <img src="images/logo.webp" alt="Logo" width="auto" height="auto">
                     <div class="card-img">
-                        <a href="https://www.gnc.edu.in/"><img src="upload/home-icon.webp" alt="Home icon" width="auto" height="auto">
+                        <a href="/"><img src="upload/home-icon.webp" alt="Home icon" width="auto" height="auto">
                             Back to Home Page of GNC</a>
                     </div>
                 </div>

@@ -2,15 +2,13 @@
 <html lang="en">
 <head>
    <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Top GNM Nursing College in Dehradun | GNC Uttarakhand</title>
+    <title>GNM Nursing Admission 2027 Dehradun | Best GNM College | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College, Dehradun's best Nursing & Midway (GNM) institution. With a comprehensive curriculum, experienced faculty, and hands-on clinical training, Guru Nanak College nurtures future nursing professionals ready to make a difference in healthcare.">
-    <link rel="canonical" href="https://www.gnc.edu.in/best-gnm-college-in-dehradun">
+    <meta name="description" content="GNM Nursing admission 2027 in Dehradun at Guru Nanak College. Hands-on clinical training, experienced faculty and placement support. Check eligibility and apply.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Top GNM Nursing College in Dehradun, Uttarakhand - Guru Nanak College" />
-    <meta property="og:description" content="Guru Nanak College, Dehradun's best Nursing & Midway (GNM) institution. With a comprehensive curriculum, experienced faculty, and hands-on clinical training, Guru Nanak College nurtures future nursing professionals ready to make a difference in healthcare."/>
-    <meta property="og:url" content="https://gnc.edu.in/best-gnm-college-in-dehradun" />
+    <meta property="og:title" content="GNM Nursing Admission 2027 Dehradun | Best GNM College | GNC" />
+    <meta property="og:description" content="GNM Nursing admission 2027 in Dehradun at Guru Nanak College. Hands-on clinical training, experienced faculty and placement support. Check eligibility and apply." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -883,6 +881,23 @@
       .cta-card-premium { padding: 40px 30px; }
     }
   </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "General Nursing and Midwifery (GNM)",
+  "description": "3-year diploma program in clinical nursing, patient care, community health, and midwifery approved by Indian Nursing Council (INC) at Guru Nanak College, Dehradun.",
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "duration": "P3Y",
+    "courseMode": "Full-time",
+    "location": "Dehradun, Uttarakhand"
+  }
+}
+</script>
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 <body>
 <?php require "common/header.php"; ?>
@@ -900,7 +915,7 @@
     <div class="hero-text">
       <div class="hero-badge"><i class="fas fa-star"></i> Top Ranked Nursing College</div>
       <h1 class="hero-title">
-        General Nursing<br>& <span class="highlight">Midwifery</span><br>Programme
+        Best <span class="highlight">GNM Nursing</span> College <br>in Dehradun, Uttarakhand <br>– Guru Nanak College
       </h1>
       <p class="hero-sub">Guru Nanak College, Dehradun — shaping compassionate healthcare professionals with world-class curriculum, clinical training, and expert faculty.</p>
       <div class="hero-actions">
@@ -920,6 +935,7 @@
     </div>
   </div>
 </section>
+<?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
 
 <!-- TICKER -->
 <div class="ticker-wrap">
@@ -1300,7 +1316,7 @@
 <section class="apply-renew">
     <div class="apply-grid">
         <div class="apply-steps-column">
-            <div class="section-label reveal">Admissions 2026-27</div>
+            <div class="section-label reveal">Admissions 2027-28</div>
             <h2 class="section-title reveal" style="margin-bottom: 50px;">How to Apply?</h2>
             
             <div class="apply-steps">
@@ -1405,7 +1421,8 @@
   <div style="position:relative;z-index:1;">
     <div class="section-label" style="justify-content:center;">Limited Seats</div>
     <h2 class="section-title reveal">Ready to Begin Your<br>Nursing Journey?</h2>
-    <p class="reveal delay-1">Join hundreds of students who chose Guru Nanak College to build a rewarding career in healthcare. Applications open for 2026–27.</p>
+    <p class="reveal delay-1">Join hundreds of students who chose Guru Nanak College to build a rewarding career in healthcare. Applications open for 2027–28.</p>
+    <p class="reveal delay-1">Read our full guide: <a href="/gnm-nursing-admission-2027-dehradun" style="color:inherit;text-decoration:underline;">GNM Nursing Admission 2027 in Dehradun – Eligibility, Fees and Admission Process</a></p>
     <div class="cta-btns reveal delay-2">
       <a href="https://application.gnc.edu.in/" target="_blank" class="btn-primary"><i class="fas fa-graduation-cap"></i> Apply Now</a>
       <a href="upload/pdf/GNM.pdf" target="_blank" class="btn-outline"><i class="fas fa-download"></i> Download Brochure</a>

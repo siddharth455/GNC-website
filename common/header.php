@@ -1,862 +1,21 @@
-<html lang="en">
-
-<head>
-  <meta charset="utf-8">
-  <title></title>
-  <meta name="robots" content="INDEX, FOLLOW">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- ✅ Preload critical CSS -->
-  <link rel="preload" as="style" href="css/bootstrap.min.css">
-  <link rel="preload" as="style" href="css/slick.css">
-  <link rel="preload" as="style" href="css/style.css">
-  <!-- ✅ Preload hero image (LCP) -->
-  <link rel="preload" as="image" href="upload/infra/accredition-banner.webp" fetchpriority="high">
-  <link href="./css/main-purged-2024.css" rel="stylesheet">
-  <link rel="stylesheet" href="./css/header.css">
-  <link rel="stylesheet" href="./css/addtohomescreen.css">
-  <link rel="stylesheet" href="./css/style.css">
-  <link rel="stylesheet" href="./css/animate.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
-  <link rel="stylesheet" href="https://getbootstrap.com/docs/5.3/assets/css/docs.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
-  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"> -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
-  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-  <!-- SWIPER JS (place before your init, near end of body) -->
-  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
-  <link rel="preload" as="image"
-    href="upload/infra/accredition-banner.webp"
-    fetchpriority="high">
-
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "CollegeOrUniversity",
-      "name": "Guru Nanak College",
-      "alternateName": "GNC Dehradun, Guru Nanak College of Pharmaceutical & Paramedical Sciences",
-      "url": "https://gnc.edu.in",
-      "logo": "https://gnc.edu.in/images/logo.webp",
-      "sameAs": [
-        "https://www.facebook.com/gncmh",
-        "https://www.instagram.com/gncdehradun",
-        "https://www.linkedin.com/company/gncdehradun/",
-        "https://www.youtube.com/@gncdehradun"
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Jhajhra, Chakrata Rd",
-        "addressLocality": "Dehradun",
-        "addressRegion": "Uttarakhand",
-        "postalCode": "248007",
-        "addressCountry": "IN"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-7300900900",
-        "contactType": "Admissions"
-      }
-    }
-  </script>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-KGJTL3SJ');</script>
-<!-- End Google Tag Manager -->
-  <style>
-    /* base resets */
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box;
-    }
-
-    body,
-    ul {
-      margin: 0;
-      padding: 0;
-    }
-
-    ul {
-      list-style: none;
-    }
-
-    body {
-      font-family: 'Poppins', sans-serif;
-      color: #222;
-    }
-
-    .gnc-header {
-      color: white;
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      z-index: 9999;
-    }
-
-    /* Top Bar */
-    .top-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background-color: rgba(0, 0, 0, 0.6);
-      padding: 5px 20px;
-      color: white;
-      transition: background-color 0.4s ease, color 0.4s ease;
-      z-index: 999;
-    }
-
-    /* When scrolled */
-    .top-bar.scrolled {
-      background-color: rgba(0, 0, 0, 0.6);
-      transition: background-color 0.4s ease, color 0.4s ease;
-      backdrop-filter: blur(8px);
-    }
-
-    .top-bar.scrolled a,
-    .top-bar.scrolled i {
-      color: #fff !important;
-    }
-
-    .marquee-container {
-      flex: 0 0 60%;
-      box-shadow: 1px 0 0 0 rgba(255, 255, 255, 0.12);
-    }
-
-    .marquee-container marquee {
-      color: white;
-      font-size: 14px;
-      font-weight: 500;
-      transition: color 0.4s ease;
-    }
-
-    /* When the top bar is scrolled */
-    .top-bar.scrolled .marquee-container marquee {
-      color: #fff !important;
-    }
-
-    .social-icons {
-      flex: 0 0 40%;
-      text-align: right;
-    }
-
-    .social-icons a {
-      color: white;
-      margin-left: 15px;
-      font-size: 16px;
-      transition: color 0.3s;
-    }
-
-    .social-icons a:hover {
-      color: #ff3b3b;
-    }
-
-    /* Middle Bar */
-    .middle-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background-color: rgba(0, 0, 0, 0.6);
-      padding: 10px 40px;
-      position: relative;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
-      transition: background-color 0.4s ease, color 0.4s ease;
-    }
-
-    /* When scrolled */
-    .middle-bar.scrolled {
-      background-color: rgba(0, 0, 0, 0.6);
-      transition: background-color 0.4s ease, color 0.4s ease;
-      backdrop-filter: blur(8px);
-    }
-
-    .middle-bar.scrolled a,
-    .middle-bar.scrolled i,
-    .middle-bar.scrolled span {
-      color: #fff !important;
-    }
-
-    .navbar-brand img {
-      display: block;
-      max-width: 180px;
-      height: auto;
-    }
-
-    /* center area holds top-links; we keep layout same as your code */
-    .middle-right {
-      display: flex;
-      align-items: center;
-      gap: 40px;
-      flex: 1;
-      justify-content: center;
-    }
-
-    .top-links {
-      display: flex;
-      gap: 25px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    .top-links li {
-      list-style: none;
-    }
-
-    .top-links a {
-      color: white;
-      text-decoration: none;
-      font-size: 14px;
-      position: relative;
-      padding-bottom: 6px;
-    }
-
-    /* underline on hover */
-    .top-links a::after {
-      content: "";
-      position: absolute;
-      bottom: -4px;
-      left: 0;
-      width: 0;
-      height: 2px;
-      background: #ff3b3b;
-      transition: width 0.25s ease;
-    }
-
-    .top-links a:hover::after {
-      width: 100%;
-    }
-
-    /* Admission Helpline Button (kept larger) */
-    .admission-btn {
-      background-color: #0f9af1;
-      color: white;
-      border: none;
-      padding: 10px 22px;
-      border-radius: 8px;
-      font-size: 16px;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      transition: background 0.3s;
-      font-weight: 600;
-      white-space: nowrap;
-    }
-.admission-apply-btn {
-      background-color: #0f9af1;
-      color: white;
-      border: none;
-      margin: 5px;
-      padding: 10px 22px;
-      border-radius: 8px;
-      font-size: 16px;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      transition: background 0.3s;
-      font-weight: 600;
-      white-space: nowrap;
-    }
-    .admission-apply-btn:hover {
-      background: #e52d2d;
-    }
-    .admission-btn:hover {
-      background: #e52d2d;
-    }
-
-    /* Full-page Admission Overlay (slide-down) */
-    .admission-overlay {
-      position: fixed;
-      top: -100%;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: rgba(0, 0, 0, 0.65);
-      backdrop-filter: blur(6px);
-      display: flex;
-      justify-content: center;
-      align-items: flex-start;
-      /* align to top when slide down */
-      opacity: 0;
-      pointer-events: none;
-      transition: all 0.55s ease;
-      z-index: 9999;
-      overflow: auto;
-      padding: 40px 20px;
-    }
-
-    .admission-overlay.show {
-      top: 0;
-      opacity: 1;
-      pointer-events: auto;
-    }
-
-    .admission-content {
-      background: #fff;
-      color: #000;
-      border-radius: 10px;
-      display: flex;
-      width: 90%;
-      max-width: 1100px;
-      overflow: hidden;
-      box-shadow: 0 6px 30px rgba(0, 0, 0, 0.3);
-      transform: translateY(-40px);
-      transition: transform 0.45s ease;
-      margin-top: 30px;
-    }
-
-    .admission-overlay.show .admission-content {
-      transform: translateY(0);
-    }
-
-    .admission-images {
-      flex: 1;
-      min-width: 300px;
-      background: #f4f4f4;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-
-    .admission-images img {
-      width: 100%;
-      max-width: 420px;
-      border-radius: 8px;
-      display: none;
-      object-fit: cover;
-    }
-
-    .admission-images img.active {
-      display: block;
-    }
-
-    .admission-list {
-      flex: 1;
-      min-width: 300px;
-      padding: 28px 34px;
-      display: flex;
-      align-items: center;
-    }
-
-    .admission-list ul {
-      width: 100%;
-      padding: 0;
-      margin: 0;
-    }
-
-    .admission-list ul li {
-      padding: 12px 0;
-      border-bottom: 1px solid #e6e6e6;
-      cursor: pointer;
-      font-weight: 600;
-      transition: color 0.25s;
-      position: relative;
-    }
-
-    .admission-list ul li:hover {
-      color: #ff3b3b;
-    }
-
-    .admission-list ul li:last-child {
-      border-bottom: 0;
-    }
-
-    .close-overlay {
-      position: absolute;
-      top: 18px;
-      right: 28px;
-      font-size: 28px;
-      color: #fff;
-      cursor: pointer;
-      z-index: 1001;
-    }
-
-    /* Bottom menu: full-width bar with partitions and gaps */
-    .bottom-menu {
-  background-color: rgba(0, 0, 0, 0.6);
-  width: 100%;
-  box-sizing: border-box;
-  padding: 10px 0;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
-  transition: background-color 0.4s ease, color 0.4s ease;
-}
-
-/* When scrolled */
-.bottom-menu.scrolled {
-  background-color: rgba(0, 0, 0, 0.6);
-      transition: background-color 0.4s ease, color 0.4s ease;
-      backdrop-filter: blur(8px);
-}
-.bottom-menu.scrolled a {
-  color: #fff !important;
-}
-/* Make only top-level nav items (not dropdowns) black on scroll */
-
-/* ✅ Keep dropdown menu styles unaffected */
-.bottom-menu .dropdown,
-.bottom-menu .dropdown a,
-.bottom-menu .dropdown i {
-  color: white !important;
-}
-
-    .bottom-menu .menu-inner {
-      max-width: 1400px;
-      /* control central width to match header */
-      margin: 0 auto;
-      /* center inner content */
-      padding: 0 20px;
-      /* small side padding */
-      display: flex;
-      align-items: center;
-      width: 100%;
-    }
-
-    .bottom-menu ul {
-      display: flex;
-      justify-content: space-between;
-      /* distribute items evenly within inner */
-      gap: 0;
-      flex-wrap: nowrap;
-      margin: 0;
-      padding: 0;
-      width: 100%;
-    }
-
-    .bottom-menu ul li {
-      list-style: none;
-      padding: 10px 30px;
-      /* horizontal gap for each item */
-      position: relative;
-      display: flex;
-      align-items: center;
-      height: 100%;
-    }
-
-    /* vertical partition line between menu items (except last) */
-    .bottom-menu ul li:not(:last-child)::after {
-      content: "";
-      position: absolute;
-      right: 0;
-      top: 22%;
-      width: 1px;
-      height: 56%;
-      background-color: rgba(255, 255, 255, 0.12);
-    }
-
-    .bottom-menu a {
-      color: white;
-      text-decoration: none;
-      font-weight: 500;
-      letter-spacing: 0.6px;
-      position: relative;
-      font-size: 16px;
-      padding-bottom: 6px;
-    }
-
-    .bottom-menu a::after {
-      content: "";
-      position: absolute;
-      bottom: -6px;
-      left: 0;
-      width: 0;
-      height: 2px;
-      background: #ff3b3b;
-      transition: width 0.25s;
-    }
-
-    .bottom-menu a:hover::after {
-      width: 100%;
-    }
-
-    .bottom-menu a:hover {
-      color: #ff3b3b;
-    }
-
-    /* responsive */
-    @media (max-width: 1000px) {
-      .admission-content {
-        flex-direction: column;
-        width: 94%;
-      }
-
-      .admission-images,
-      .admission-list {
-        min-width: 100%;
-      }
-
-      .middle-bar {
-        padding: 12px 20px;
-      }
-
-      .bottom-menu .menu-inner {
-        padding: 0 12px;
-        max-width: 100%;
-      }
-
-      .bottom-menu ul {
-        gap: 4px;
-        overflow-x: auto;
-        -webkit-overflow-scrolling: touch;
-      }
-
-      .bottom-menu ul li {
-        padding: 10px 20px;
-        white-space: nowrap;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .top-links {
-        gap: 12px;
-        font-size: 13px;
-      }
-
-      .admission-btn {
-        padding: 8px 12px;
-        font-size: 14px;
-      }
-
-      .navbar-brand img {
-        width: 140px;
-      }
-    }
-
-    .bottom-menu ul li {
-      position: relative;
-    }
-
-    .dropdown {
-      position: absolute;
-      top: 100%;
-      left: 0;
-      width: 1000px;
-      background: #0d0d0d;
-      color: #fff;
-      display: none;
-      padding: 30px 40px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
-      border-radius: 0 0 8px 8px;
-      z-index: 200;
-    }
-
-    .bottom-menu ul li:hover .dropdown {
-      display: flex;
-      align-items: flex-start;
-      gap: 25px;
-      /* tighter space between columns */
-      justify-content: flex-start;
-    }
-
-
-    /* Dropdown container */
-    .bottom-menu ul li .dropdown {
-      position: absolute;
-      top: 100%;
-      left: 0;
-      width: auto;
-      background-color: #000;
-      color: #fff;
-      padding: 20px 10px;
-      display: flex;
-      align-items: stretch;
-      /* ✅ ensures equal height columns */
-      justify-content: flex-start;
-      opacity: 0;
-      visibility: hidden;
-      transform: translateY(15px);
-      transition: all 0.35s ease;
-      border-radius: 0 0 10px 10px;
-      z-index: 1000;
-      gap: 50px;
-      box-sizing: border-box;
-    }
-
-    /* Smooth dropdown reveal */
-    .bottom-menu ul li:hover .dropdown {
-      opacity: 1;
-      visibility: visible;
-      transform: translateY(0);
-    }
-
-    /* Each column */
-    .dropdown-column {
-      flex: 0 0 220px;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-start;
-      align-items: flex-start;
-      gap: 6px;
-      padding: 10px 0;
-      box-sizing: border-box;
-    }
-
-    /* Headings */
-    .dropdown-column h4 {
-      color: #0f9af1;
-      font-size: 17px;
-      margin: 0 0 12px 0;
-      height: 30px;
-      text-transform: uppercase;
-      font-weight: 600;
-      line-height: 1.2;
-    }
-
-    /* UL - vertical links */
-    .dropdown-column ul {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .dropdown-column ul li {
-      display: block;
-      padding: 0px;
-    }
-/* Ensure dropdown never goes off-screen to the right */
-.bottom-menu ul li .dropdown {
-  left: 0;
-  right: auto;
-  transform-origin: top left; /* smooth animation from left side */
-}
-
-/* For right-side items like 'Placements', open from the left edge instead */
-.bottom-menu ul li.dropdown-align-left .dropdown {
-  left: auto;
-  right: 0;
-  transform-origin: top right;
-}
-
-    .dropdown-column ul li a {
-      color: #fff;
-      text-decoration: none;
-      font-size: 15px;
-      transition: all 0.25s ease;
-      display: inline-block;
-      line-height: 1.6;
-    }
-
-    .dropdown-column ul li a:hover {
-      color: #00bcd4;
-      padding-left: 4px;
-    }
-
-    /* Right side box with icons */
-    .dropdown-image {
-      flex: 0 0 300px;
-      background: linear-gradient(135deg, #005f99, #0099cc);
-      padding: 25px;
-      border-radius: 10px;
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 25px;
-      align-items: center;
-      justify-items: center;
-      transition: all 0.3s ease;
-      box-sizing: border-box;
-    }
-
-    /* ✅ Match height of dropdown columns */
-    .dropdown-column,
-    .dropdown-image {
-      height: 100%;
-      /* makes all columns equal height */
-    }
-
-    /* Icon section styling */
-    .dropdown-image div {
-      text-align: center;
-      color: #fff;
-    }
-
-    .dropdown-image i {
-      font-size: 28px;
-      margin-bottom: 8px;
-      transition: transform 0.3s ease;
-    }
-
-    .dropdown-image div:hover i {
-      transform: scale(1.2);
-    }
-
-    .dropdown-image p {
-      font-size: 14px;
-      margin: 0;
-      font-weight: 500;
-    }
-
-    /* Tagline below icons */
-    .dropdown-tagline {
-      grid-column: 1 / -1;
-      /* span full width of the grid */
-      text-align: center;
-      margin-top: 15px;
-      border-top: 1px solid rgba(255, 255, 255, 0.3);
-      padding-top: 12px;
-    }
-
-    .dropdown-tagline h3 {
-      font-size: 18px;
-      color: #fff;
-      margin: 0;
-      font-weight: 600;
-      letter-spacing: 0.5px;
-    }
-
-    .dropdown-tagline p {
-      font-size: 14px;
-      color: #e0f7fa;
-      margin: 4px 0 0;
-      font-style: italic;
-    }
-
-    /* Apply this ONLY to the Programs menu */
-    li:has(> a[href="#"]:contains("Programs")) .dropdown {
-      position: absolute;
-      top: 100%;
-      left: 0;
-      transform: none;
-      display: flex;
-      flex-wrap: nowrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      width: 100vw;
-      background: #000;
-      /* keep consistent */
-      padding: 25px 40px;
-      box-sizing: border-box;
-    }
-
-    /* Properly align all columns horizontally */
-    li:has(> a[href="#"]:contains("Programs")) .dropdown-column {
-      flex: 1 1 20%;
-      min-width: 220px;
-      max-width: 280px;
-    }
-
-    /* Compact spacing & readable style */
-    li:has(> a[href="#"]:contains("Programs")) .dropdown-column h4 {
-      margin-bottom: 6px;
-      font-size: 15px;
-      text-transform: uppercase;
-    }
-
-    li:has(> a[href="#"]:contains("Programs")) .dropdown-column ul {
-      list-style: none;
-      padding: 0;
-      margin: 0 0 12px 0;
-    }
-
-    li:has(> a[href="#"]:contains("Programs")) .dropdown-column ul li a {
-      display: block;
-      padding: 3px 0;
-      font-size: 14px;
-    }
-
-    /* Align right-side visual box properly */
-    li:has(> a[href="#"]:contains("Programs")) .dropdown-image {
-      flex: 1 1 250px;
-      max-width: 280px;
-      background: linear-gradient(135deg, #0078d7, #00aaff);
-      padding: 20px;
-      border-radius: 12px;
-      color: #fff;
-      text-align: center;
-      align-self: stretch;
-    }
-
-    /* Make headings clickable but keep color same */
-    .dropdown-column h4 a {
-      color: inherit;
-      text-decoration: none;
-      display: inline-block;
-    }
-
-    /* Adjust dropdown position logic */
-    .programs-menu .dropdown {
-      left: auto;
-      right: 0;
-      transform-origin: top right;
-      min-width: max-content;
-      max-width: 95vw;
-      overflow-x: auto;
-    }
-/* ===== Hide Desktop Header/Menu on Mobile ===== */
-@media (max-width: 991px) {
-  .gnc-header,
-  .navbar,
-  .main-menu,
-  header .lower-header,
-  .header-menu,
-  .step-first-menu {
-    display: none !important;
-  }
-}
-/* === Header Shrink Effect on Scroll (Desktop Only) === */
-@media (min-width: 992px) {
-  .middle-bar,
-  .top-bar,
-  .bottom-menu {
-    transition: all 0.4s ease;
-  }
-
-  /* When scrolled */
-  .middle-bar.scrolled {
-    padding: 6px 40px !important;
-  }
-
-  .top-bar.scrolled {
-    padding: 2px 20px !important;
-  }
-
-  .bottom-menu.scrolled {
-    padding: 6px 0 !important;
-  }
-
-  /* Shrink the logo */
-  .middle-bar.scrolled .navbar-brand img {
-    max-width: 140px !important;
-    transition: all 0.4s ease;
-  }
-
-  /* Optionally shrink menu text a little */
-  .bottom-menu.scrolled a {
-    font-size: 15px !important;
-  }
-}
-
-</style>
-<script>
-window.addEventListener("scroll", function () {
-  const scrollY = window.scrollY;
-  const topBar = document.querySelector(".top-bar");
-  const middleBar = document.querySelector(".middle-bar");
-  const bottomMenu = document.querySelector(".bottom-menu");
-
-  if (scrollY > 50) {
-    topBar?.classList.add("scrolled");
-    middleBar?.classList.add("scrolled");
-    bottomMenu?.classList.add("scrolled");
-  } else {
-    topBar?.classList.remove("scrolled");
-    middleBar?.classList.remove("scrolled");
-    bottomMenu?.classList.remove("scrolled");
-  }
-});
-</script>
-
-
-</head>
-<body>
+<?php
+/**
+ * common/header.php
+ * ---------------------------------------------------------------------------
+ * Site header markup only. This file is required from inside each page's
+ * <body>, so it must not open <html>, <head> or <body> - everything that
+ * belongs in <head> now lives in common/head.php.
+ */
+
+// Safety net: if a page forgot to include the shared <head>, pull it in here
+// so the stylesheets and schema still load.
+require_once __DIR__ . '/head.php';
+
+// Start buffering the page so common/footer.php can print a FAQPage block
+// generated from the FAQ accordion that is actually on the page.
+require_once __DIR__ . '/schema-faq.php';
+gnc_faq_buffer_start();
+?>
      <header class="gnc-header">
           <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KGJTL3SJ"
@@ -868,7 +27,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <marquee behavior="scroll" direction="left">
           <i class="fa-solid fa-circle-arrow-right"></i>
           Disclaimer: This is our official website. There is no other website for any admission to Guru Nanak College, Jhajra, Dehradun. Please do not send any amount to any account other than the official one.
-          <a href="bank-details.php" class="btn btn-danger btn-sm ms-2" style="background:#0f9af1;color:#fff;padding:2px 8px;border-radius:4px;text-decoration:none;">CLICK HERE for account details</a> 
+          <a href="bank-details" class="btn btn-danger btn-sm ms-2" style="background:#0f9af1;color:#fff;padding:2px 8px;border-radius:4px;text-decoration:none;">CLICK HERE for account details</a> 
         </marquee>
       </div>
       
@@ -886,18 +45,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <!-- Middle Logo + Links -->
     <div class="middle-bar">
-      <a class="navbar-brand" href="index.php">
+      <a class="navbar-brand" href="./">
+        
         <img src="images/logo.webp" alt="Guru Nanak College logo" width="180">
       </a>
       <div class="middle-right">
         <ul class="top-links">
           <li><a href="https://student.gncdehradun.com/" target="_blank" rel="noopener noreferrer">Student ERP Login</a></li>
-          <li><a href="https://staff.gncdehradun.com/" target="_blank" rel="noopener noreferrer">Staff ERP Login</a></li>
-          <li><a href="library.php">Library</a></li>
-          <li><a href="careers.php">Careers</a></li>
-          <li><a href="alumni.php">Alumni</a></li>
-          <li><a href="contact.php"> Contact Us</a></li>
-          <li><a href="blog.php"> Blog</a></li>
+          <li><a href="https://staff.gncdehradun.com/AccSoft_GNC" target="_blank" rel="noopener noreferrer">Staff ERP Login</a></li>
+          <li><a href="library">Library</a></li>
+          <li><a href="careers">Careers</a></li>
+          <li><a href="alumni">Alumni</a></li>
+          <li><a href="contact"> Contact Us</a></li>
+          <li><a href="blog"> Blog</a></li>
           
         </ul>
       </div>
@@ -922,16 +82,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <div class="dropdown-column">
                 <h4>About Guru Nanak College</h4>
                 <ul>
-                  <li><a href="about-us.php">The Guru Nanak College</a></li>
-                  <li><a href="leadership.php">Leadership</a></li>
+                  <li><a href="about-us">The Guru Nanak College</a></li>
+                  <li><a href="leadership">Leadership</a></li>
                   <li>
-                    <a href="vision-mission.php">Vision &amp; Mission</a>
+                    <a href="vision-mission">Vision &amp; Mission</a>
                   </li>
                   <li>
-                    <a href="iai.php">Industry-Academia Interface</a>
+                    <a href="iai">Industry-Academia Interface</a>
                   </li>
                   <li>
-                    <a href="approvals-accreditation-memberships.php">Approvals,
+                    <a href="approvals-accreditation-memberships">Approvals,
                       Accreditation &amp; Memberships</a>
                   </li>
                 </ul>
@@ -940,15 +100,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <h4>Related Links</h4>
                 <ul>
                   <li>
-                    <a href="admissions.php">Admissions</a>
+                    <a href="admissions">Admissions</a>
                   </li>
                   <li>
-                    <a href="scholarships.php">Scholarships</a>
+                    <a href="scholarships">Scholarships</a>
                   </li>
                   <li>
-                    <a href="campus-life.php">Campus Life</a>
+                    <a href="campus-life">Campus Life</a>
                   </li>
-                  <li><a href="contact.php">How to Reach Us?</a></li>
+                  <li><a href="contact">How to Reach Us?</a></li>
                 </ul>
               </div>
               <div class="dropdown-image">
@@ -957,7 +117,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <p>Human Dignity</p>
                 </div>
                 <div>
-                  <i class="fa-solid fa-heart"></i>
+                  <i class="fa-solid fa-heart"></i>  
                   <p>Empathy</p>
                 </div>
                 <div>
@@ -970,7 +130,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
                 <!-- ✅ Added tagline -->
                 <div class="dropdown-tagline">
-                  <h3>GNC College</h3>
+                  <span class="tagline-title">GNC College</span>
                   <p>Best Educational Institution</p>
                 </div>
               </div>
@@ -981,80 +141,83 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="dropdown">
               <!-- Column 1 -->
               <div class="dropdown-column">
-                <h4><a href="Paramedical-College-in-Dehradun-Uttarakhand.php" style="color: #0f9af1 !important;">Paramedical Programs</a></h4>
+                <h4><a href="paramedical-college-in-dehradun-uttarakhand" style="color: #0f9af1 !important;">Paramedical Programs</a></h4>
                 <ul>
-                  <li><a href="Best-BMRIT-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun.php">Bachelor of Medical Radio Diagnosis And Imaging Technology</a></li>
-                  <li><a href="Best-bmlt-college-in-dehradun.php">Bachelor of Medical Laboratory Technology</a></li>
-                  <li><a href="Best-BPT-college-in-Dehradun-Uttarakhand.php">Bachelor of Physiotherapy</a></li>
-                  <li><a href="Best-bsc-optometry-College-in-dehradun.php">Bachelor of Optometry</a></li>
-                  <li><a href="Best-operation-theatre-technology-colleges-in-dehradun.php">Bachelor of Operation Theatre Technology</a></li>
-                  <li><a href="masters-in-lab-technician.php">Master of Medical Laboratory Technology</a></li>
-                  <li><a href="Best-MPT-Master-of-Physiotherapy-College.php">Master of Physiotherapy</a></li>
-                  <!-- <li><a href="Best-Diploma-in-Dialysis-Technology.php">Diploma in Dialysis Technology</a></li> -->
+                  <li><a href="best-bmrit-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun">Bachelor of Medical Radio Diagnosis And Imaging Technology</a></li>
+                  <li><a href="best-bmlt-college-in-dehradun">Bachelor of Medical Laboratory Technology</a></li>
+                  <li><a href="best-bpt-college-in-dehradun-uttarakhand">Bachelor of Physiotherapy</a></li>
+                  <li><a href="bpt-global">BPT (Global Track)</a></li>
+                  <li><a href="best-bsc-optometry-college-in-dehradun">Bachelor of Optometry</a></li>
+                  <li><a href="best-operation-theatre-technology-colleges-in-dehradun">Bachelor of Operation Theatre Technology</a></li>
+                  <li><a href="masters-in-lab-technician">Master of Medical Laboratory Technology</a></li>
+                  <li><a href="best-mpt-master-of-physiotherapy-college">Master of Physiotherapy</a></li>
+                  <!-- <li><a href="best-diploma-in-dialysis-technology">Diploma in Dialysis Technology</a></li> -->
                 </ul>
               </div>
               <!-- Column 2 -->
               <div class="dropdown-column">
-                <h4><a href="Pharmacy-College-in-Dehradun-Uttarakhand.php" style="color: #0f9af1 !important;">Pharmacy Programs</a></h4>
+                <h4><a href="pharmacy-college-in-dehradun-uttarakhand" style="color: #0f9af1 !important;">Pharmacy Programs</a></h4>
                 <ul>
-                  <li><a href="best-College-for-B-Pharmacy-in-Dehradun-Uttarakhand.php">Bachelor of Pharmacy</a></li>
-                  <li><a href="B-Pharm-Lateral-Entry-Colleges-in-Dehradun-Uttarakhand.php">Lateral Entry in B. Pharma</a></li>
-                  <li><a href="Best-College-for-D-Pharm-in-Dehradun-Uttarakhand.php">Diploma in Pharmacy</a></li>
+                  <li><a href="best-college-for-b-pharmacy-in-dehradun-uttarakhand">Bachelor of Pharmacy</a></li>
+                  <li><a href="b-pharm-lateral-entry-colleges-in-dehradun-uttarakhand">Lateral Entry in B. Pharma</a></li>
+                  <li><a href="best-college-for-d-pharm-in-dehradun-uttarakhand">Diploma in Pharmacy</a></li>
                 </ul>
-                <h4><a href="Top-Health-Science-College-in-Dehradun-Uttarakhand.php" style="color: #0f9af1 !important;">Health Science</a></h4>
+                <h4><a href="top-health-science-college-in-dehradun-uttarakhand" style="color: #0f9af1 !important;">Health Science</a></h4>
                 <ul>
-                  <li><a href="master-of-public-health.php">Master of Public Health</a></li>
-                  <li><a href="master-of-hospital-administration.php">Master of Hospital Administration</a></li>
+                  <li><a href="master-of-public-health">Master of Public Health</a></li>
+                  <li><a href="master-of-hospital-administration">Master of Hospital Administration</a></li>
                 </ul>
-                <h4><a href="Nursing-College-in-Dehradun-Uttarakhand.php" style="color: #0f9af1 !important;">Nursing Program</a></h4>
+                <h4><a href="nursing-college-in-dehradun-uttarakhand" style="color: #0f9af1 !important;">Hotel Management </a></h4>
                 <ul>
-                  <li><a href="Best-B-Sc-Nursing-Colleges-in-dehradun.php">B.Sc. Nursing</a></li>
-                  <li><a href="best-gnm-college-in-dehradun.php">General Nursing and Midwifery</a></li>
-                  <li><a href="post-basic-nursing.php">Post Basic B.Sc. Nursing</a></li>
+                  <li><a href="best-dhm-colleges-in-dehradun">Diploma in Hotel Management</a></li>
                 </ul>
               </div>
               <!-- Column 3 -->
               <div class="dropdown-column">
-                <h4><a href="Top-College-for-Life-and-Allied-Sciences-in-Dehradun-Uttarakhand.php" style="color: #0f9af1 !important;">Life & Allied Science</a></h4>
+                <h4><a href="top-college-for-life-and-allied-sciences-in-dehradun-uttarakhand" style="color: #0f9af1 !important;">Life & Allied Science</a></h4>
                 <ul>
-                  <li><a href="Bsc-microbiology-Colleges-in-Dehradun-Uttarakhand.php">B.Sc. Microbiology</a></li>
-                  <li><a href="bsc-biotechnology.php">B.Sc. Biotechnology</a></li>
-                  <li><a href="bsc-food-technology.php">B.Sc. Food Technology</a></li>
-                  <li><a href="Bsc-pcm-Colleges-in-Dehradun-Uttarakhand.php">B.Sc. PCM</a></li>
-                  <li><a href="bsc-cbz.php">B.Sc. CBZ</a></li>
-                  <li><a href="Bsc-geology-College-in-Dehradun-Uttarakhand.php">B.Sc. Geology</a></li>
-                  <li><a href="msc-microbiology-Colleges-in-Dehradun.php">M.Sc. Microbiology</a></li>
-                  <li><a href="msc-food-tech-Colleges-in-Dehradun-Uttarakhand.php">M.Sc. Food Technology</a></li>
-                  <li><a href="msc-chemistry-Colleges-in-Dehradun-Uttarakhand.php">M.Sc. Chemistry</a></li>
-                  <li><a href="msc-physics-College-in-Dehradun-Uttarakhand.php">M.Sc. Physics</a></li>
-                  <li><a href="msc-botany-Colleges-in-Uttarakhand.php">M.Sc. Botany</a></li>
-                  <li><a href="msc-zoology-Colleges-in-Dehradun-Uttarakhand.php">M.Sc. Zoology</a></li>
+                  <li><a href="bsc-microbiology-colleges-in-dehradun-uttarakhand">B.Sc. Microbiology</a></li>
+                  <li><a href="bsc-biotechnology">B.Sc. Biotechnology</a></li>
+                  <li><a href="bsc-food-technology">B.Sc. Food Technology</a></li>
+                  <li><a href="bsc-pcm-colleges-in-dehradun-uttarakhand">B.Sc. PCM</a></li>
+                  <li><a href="bsc-cbz">B.Sc. CBZ</a></li>
+                  <li><a href="bsc-geology-college-in-dehradun-uttarakhand">B.Sc. Geology</a></li>
+                  <li><a href="msc-microbiology-colleges-in-dehradun">M.Sc. Microbiology</a></li>
+                  <li><a href="msc-food-tech-colleges-in-dehradun-uttarakhand">M.Sc. Food Technology</a></li>
+                  <li><a href="msc-chemistry-colleges-in-dehradun-uttarakhand">M.Sc. Chemistry</a></li>
+                  <li><a href="msc-physics-college-in-dehradun-uttarakhand">M.Sc. Physics</a></li>
+                  <li><a href="msc-botany-colleges-in-uttarakhand">M.Sc. Botany</a></li>
+                  <li><a href="msc-zoology-colleges-in-dehradun-uttarakhand">M.Sc. Zoology</a></li>
                 </ul>
               </div>
               <!-- Column 4 -->
               <div class="dropdown-column">
-                <h4><a href="Best-College-For-Computer-Science-in-Dehradun.php" style="color: #0f9af1 !important;">Computer Sciences</a></h4>
+                <h4><a href="best-college-for-computer-science-in-dehradun" style="color: #0f9af1 !important;">Computer Sciences</a></h4>
                 <ul>
-                  <li><a href="Best-College-for-BTech-Computer-Science-in-Dehradun-Uttarakhand.php">B.Tech Computer Science</a></li>
-                  <li><a href="Best-College-for-BCA-in-Dehradun-Uttarakhand.php">Bachelor of Computer Applications</a></li>
+                  <li><a href="best-college-for-btech-computer-science-in-dehradun-uttarakhand">B.Tech Computer Science</a></li>
+                  <li><a href="best-college-for-bca-in-dehradun-uttarakhand">Bachelor of Computer Applications</a></li>
                   
                 </ul>
-                <h4><a href="Best-Management-College-in-Dehradun.php" style="color: #0f9af1 !important;">Business School</a></h4>
+                <h4><a href="best-management-college-in-dehradun" style="color: #0f9af1 !important;">Business School</a></h4>
                 <ul>
-                  <li><a href="best-bba-college-in-dehradun.php">Bachelor of Business Administration</a></li>
+                  <li><a href="best-bba-college-in-dehradun">Bachelor of Business Administration</a></li>
                 </ul>
-                <h4><a href="Best-Bsc-Agriculture-College-in-Dehradun-Uttarakhand.php" style="color: #0f9af1 !important;">Agriculture Science</a></h4>
+                <h4><a href="best-bsc-agriculture-college-in-dehradun-uttarakhand" style="color: #0f9af1 !important;">Agriculture Science</a></h4>
                 <ul>
-                  <li><a href="agriculture-science.php">B.Sc. Agriculture</a></li>
-                  <li><a href="Best-Bsc-Forestry-colleges-in-Dehradun.php">B.Sc. Forestry</a></li>
-                  <li><a href="Best-Msc-Agronomy-Colleges-in-Dehradun.php">M.Sc. Agronomy</a></li>
-                  <li><a href="msc-horticulture.php">M.Sc. Horticulture</a></li>
+                  <li><a href="agriculture-science">B.Sc. Agriculture</a></li>
+                  <li><a href="best-bsc-forestry-colleges-in-dehradun">B.Sc. Forestry</a></li>
+                  <li><a href="best-msc-agronomy-colleges-in-dehradun">M.Sc. Agronomy</a></li>
+                  <li><a href="msc-horticulture">M.Sc. Horticulture</a></li>
                 </ul>
               </div>
               <div class="dropdown-column">
-                <h4><a href="Best-Hotel-Management-College-in-Dehradun.php" style="color: #0f9af1 !important;">Hotel Management</a></h4>
+                <h4><a href="best-hotel-management-college-in-dehradun" style="color: #0f9af1 !important;">Nursing Program</a></h4>
                 <ul>
-                  <li><a href="Best-DHM-Colleges-in-Dehradun.php">Diploma in Hotel Management</a></li>
+                  <li><a href="best-b-sc-nursing-colleges-in-dehradun">B.Sc. Nursing</a></li>
+                  <li><a href="nursing-global">B.Sc. Nursing (Global Track)</a></li>
+                  <li><a href="best-gnm-college-in-dehradun">GNM</a></li>
+                  <li><a href="gnm-global">GNM (Global Track)</a></li>
+                  <li><a href="post-basic-nursing">Post Basic B.Sc. Nursing</a></li>
                 </ul>
                
                 <!-- Right Section -->
@@ -1064,7 +227,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <div><i class="fa-solid fa-dna"></i></div>
                   <div><i class="fa-solid fa-computer"></i></div>
                   <div class="dropdown-tagline">
-                    <h3>Explore GNC Programs</h3>
+                    <span class="tagline-title">Explore GNC Programs</span>
                     <p>Choose Your Path to Excellence</p>
                   </div>
                 </div>
@@ -1078,12 +241,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <div class="dropdown-column">
                 <h4>Academics</h4>
                 <ul>
-                  <li><a href="academic-overview.php">Academics Overview</a></li>
-                  <li><a href="college-and-department.php">Colleges & Departments</a></li>
-                  <li><a href="library.php">Libraries</a></li>
-                  <li><a href="lab.php">Lab Infrastructure</a></li>
-                  <li><a href="sport.php">Sports & Adventure</a></li>
-                  <li><a href="calendar.php">Academic Calendar</a></li>
+                  <li><a href="academic-overview">Academics Overview</a></li>
+                  <li><a href="college-and-department">Colleges & Departments</a></li>
+                  <li><a href="library">Libraries</a></li>
+                  <li><a href="lab">Lab Infrastructure</a></li>
+                  <li><a href="sport">Sports & Adventure</a></li>
+                  <li><a href="calendar">Academic Calendar</a></li>
                 </ul>
               </div>
               <div class="dropdown-image">
@@ -1105,7 +268,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
 
                 <div class="dropdown-tagline">
-                  <h3>Academic Brilliance</h3>
+                  <span class="tagline-title">Academic Brilliance</span>
                   <p>Building Bright Futures with Quality Education</p>
                 </div>
               </div>
@@ -1118,17 +281,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <div class="dropdown-column">
                 <h4>Job Oriented Programs</h4>
                 <ul>
-                  <li><a href="after-12.php">After 12th</a></li>
-                  <li><a href="after-graduation.php">After Graduation</a></li>
-                  <li><a href="admissions.php">Admission Overview</a></li>
+                  <li><a href="after-12">After 12th</a></li>
+                  <li><a href="after-graduation">After Graduation</a></li>
+                  <li><a href="admissions">Admission Overview</a></li>
                 </ul>
               </div>
               <div class="dropdown-column">
                 <h4>Admission</h4>
                 <ul>
-                  <li><a href="iai.php">Industry-Academia Interface</a></li>
+                  <li><a href="iai">Industry-Academia Interface</a></li>
                   <li><a href="https://application.gnc.edu.in/">How to Apply</a></li>
-                  <li><a href="scholarships.php">Scholarships</a></li>
+                  <li><a href="scholarships">Scholarships</a></li>
                 </ul>
               </div>
               <div class="dropdown-image">
@@ -1149,14 +312,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <p>Admission Helpdesk</p>
                 </div>
                 <div class="dropdown-tagline">
-                  <h3>Join GNC Today</h3>
+                  <span class="tagline-title">Join GNC Today</span>
                   <p>Start Your Journey Toward Excellence</p>
                 </div>
               </div>
             </div>
           </li>
           <li>
-            <a href="global-learning.php">CBC-Global Pathways</a>
+            <a href="global-learning">CBC-Global Pathways</a>
             
           </li>
           <li>
@@ -1166,10 +329,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <div class="dropdown-column">
                 <h4>A Home away from Home</h4>
                 <ul>
-                  <li><a href="campus-life.php">Campus Life Overview</a></li>
-                  <li><a href="cultural.php">Cultural Activities</a></li>
-                  <li><a href="nss.php">NSS</a></li>
-                  <li><a href="events.php">Events</a></li>
+                  <li><a href="campus-life">Campus Life Overview</a></li>
+                  <li><a href="cultural">Cultural Activities</a></li>
+                  <li><a href="nss">NSS</a></li>
+                  <li><a href="events">Events</a></li>
                 </ul>
               </div>
               <div class="dropdown-image">
@@ -1191,7 +354,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
 
                 <div class="dropdown-tagline">
-                  <h3>Vibrant Campus Life</h3>
+                  <span class="tagline-title">Vibrant Campus Life</span>
                   <p>Experience, Explore & Grow Beyond Classrooms</p>
                 </div>
               </div>
@@ -1204,9 +367,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <div class="dropdown-column">
                 <h4>Placements</h4>
                 <ul>
-                  <li><a href="placement-overview.php">Placement Overview</a></li>
-                  <li><a href="corporate-partners.php">Corporate Partners</a></li>
-                  <li><a href="industrial-visit.php">Industrial Visit</a></li>
+                  <li><a href="placement-overview">Placement Overview</a></li>
+                  <li><a href="corporate-partners">Corporate Partners</a></li>
+                  <li><a href="industrial-visit">Industrial Visit</a></li>
                 </ul>
               </div>
               <div class="dropdown-image">
@@ -1228,7 +391,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
 
                 <div class="dropdown-tagline">
-                  <h3>Empowering Careers</h3>
+                  <span class="tagline-title">Empowering Careers</span>
                   <p>Bridging Talent with Global Opportunities</p>
                 </div>
               </div>
@@ -1241,8 +404,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <div class="dropdown-column">
                 <h4>Research Intensive College</h4>
                 <ul>
-                  <li><a href="research.php">Research Papers</a></li>
-                  <li><a href="research-committee.php">R & D Cell And Code of Ethics</a></li>
+                  <li><a href="research">Research Papers</a></li>
+                  <li><a href="research-committee">R & D Cell And Code of Ethics</a></li>
                 </ul>
               </div>
               <div class="dropdown-image">
@@ -1263,7 +426,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <p>Ideas</p>
                 </div>
                 <div class="dropdown-tagline">
-                  <h3>Research & Innovation</h3>
+                  <span class="tagline-title">Research & Innovation</span>
                   <p>Advancing Knowledge Through Discovery & Creativity</p>
                 </div>
               </div>
@@ -1291,15 +454,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <div class="admission-list">
         <ul>
-          <li> data-index="0"><a href ="Paramedical-College-in-Dehradun-Uttarakhand.php">Paramedical Programs</a></li>
-          <li> data-index="1"><a href ="Pharmacy-College-in-Dehradun-Uttarakhand.php">Pharmacy Programs</a></li>
-          <li> data-index="2"><a href ="Nursing-College-in-Dehradun-Uttarakhand.php">Nursing Programs</a></li>
-          <li> data-index="3"><a href ="Top-Health-Science-College-in-Dehradun-Uttarakhand.php">Health Science</a></li>
-          <li> data-index="4"><a href ="Top-College-for-Life-and-Allied-Sciences-in-Dehradun-Uttarakhand.php">Life & Allied Sciences Programs</a></li>
-          <li> data-index="5"><a href ="Best-Bsc-Agriculture-College-in-Dehradun-Uttarakhand.php">Agriculture Science Programs</a></li>
-          <li> data-index="6"><a href ="Best-College-For-Computer-Science-in-Dehradun.php">Computer Science Programs</a></li>
-          <li> data-index="7"><a href ="Best-Management-College-in-Dehradun.php">Business School Programs</a></li>
-          <li> data-index="8"><a href ="Best-Hotel-Management-College-in-Dehradun.php">Hotel Management</a></li>
+          <li><a href ="paramedical-college-in-dehradun-uttarakhand">Paramedical Programs</a></li>
+          <li><a href ="pharmacy-college-in-dehradun-uttarakhand">Pharmacy Programs</a></li>
+          <li><a href ="nursing-college-in-dehradun-uttarakhand">Nursing Programs</a></li>
+          <li><a href ="top-health-science-college-in-dehradun-uttarakhand">Health Science</a></li>
+          <li><a href ="top-college-for-life-and-allied-sciences-in-dehradun-uttarakhand">Life & Allied Sciences Programs</a></li>
+          <li><a href ="best-bsc-agriculture-college-in-dehradun-uttarakhand">Agriculture Science Programs</a></li>
+          <li><a href ="best-college-for-computer-science-in-dehradun">Computer Science Programs</a></li>
+          <li><a href ="best-management-college-in-dehradun">Business School Programs</a></li>
+          <li><a href ="best-hotel-management-college-in-dehradun">Hotel Management</a></li>
         </ul>
       </div>
     </div>
@@ -1313,10 +476,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!--<a href="https://application.gnc.edu.in/"-->
 <!--   id="admission-popup"-->
 <!--   class="admission-popup"-->
-<!--   aria-label="Admissions Open 2026">-->
+<!--   aria-label="Admissions Open 2027">-->
 
 <!--  <div class="popup-content">-->
-<!--    <strong>Admissions Open 2026</strong>-->
+<!--    <strong>Admissions Open 2027</strong>-->
 <!--    <p>Click to Apply Now</p>-->
 <!--  </div>-->
 
@@ -1481,32 +644,10 @@ document.addEventListener("DOMContentLoaded", function () {
   </script>
   <!-- ================= MOBILE HEADER START ================= -->
   <header class="mobile-header">
-  <!-- ================== TOP BAR ================== -->
-  <div class="top-bar">
-    <div class="marquee-container">
-      <marquee behavior="scroll" direction="left" scrollamount="5">
-        <i class="fa-solid fa-circle-arrow-right"></i>
-        Disclaimer: This is our official website. There is no other website for any admission to Guru Nanak College, Jhajra, Dehradun.
-        Please do not send any amount to any account other than the official one.
-        <a href="bank-details.php" class="btn btn-danger btn-sm ms-2"
-          style="background:#0f9af1;color:#fff;padding:2px 8px;border-radius:4px;text-decoration:none;">CLICK HERE for account details</a>
-      </marquee>
-    </div>
-    <div class="social-icons">
-      <a href="https://wa.me/917300900900?text=Hi GNC" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
-      <a href="tel:+917300900900"><i class="fa fa-phone"></i></a>
-      <a href="https://maps.app.goo.gl/WWNhKqccPRahyEya9" target="_blank" rel="noopener noreferrer"><i class="fa fa-location-arrow"></i></a>
-      <a href="https://www.facebook.com/gncmh"><i class="fa-brands fa-facebook-f"></i></a>
-      <a href="https://www.instagram.com/gncdehradun/"><i class="fa-brands fa-instagram"></i></a>
-      <a href="https://www.linkedin.com/company/gncdehradun/"><i class="fa-brands fa-linkedin-in"></i></a>
-      <a href="https://www.youtube.com/@gncdehradun"><i class="fa-brands fa-youtube"></i></a>
-    </div>
-  </div>
-
   <!-- ================== MOBILE HEADER BAR ================== -->
   <div class="mobile-header-bar">
     <!-- Logo -->
-    <a class="mobile-logo" href="index.php">
+    <a class="mobile-logo" href="./">
       <img src="images/logo.webp" alt="Guru Nanak College logo" width="140">
     </a>
     <!-- Admission Helpline -->
@@ -1528,15 +669,15 @@ document.addEventListener("DOMContentLoaded", function () {
       <li>
         <a href="#">About <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
         <ul class="mobile-dropdown">
-          <li><a href="about-us.php">The Guru Nanak College</a></li>
-          <li><a href="leadership.php">Leadership</a></li>
-          <li><a href="vision-mission.php">Vision & Mission</a></li>
-          <li><a href="iai.php">Industry-Academia Interface</a></li>
-          <li><a href="approvals-accreditation-memberships.php">Approvals & Memberships</a></li>
-          <li><a href="admissions.php">Admissions</a></li>
-          <li><a href="scholarships.php">Scholarships</a></li>
-          <li><a href="campus-life.php">Campus Life</a></li>
-          <li><a href="contact.php">How to Reach Us?</a></li>
+          <li><a href="about-us">The Guru Nanak College</a></li>
+          <li><a href="leadership">Leadership</a></li>
+          <li><a href="vision-mission">Vision & Mission</a></li>
+          <li><a href="iai">Industry-Academia Interface</a></li>
+          <li><a href="approvals-accreditation-memberships">Approvals & Memberships</a></li>
+          <li><a href="admissions">Admissions</a></li>
+          <li><a href="scholarships">Scholarships</a></li>
+          <li><a href="campus-life">Campus Life</a></li>
+          <li><a href="contact">How to Reach Us?</a></li>
         </ul>
       </li>
 
@@ -1545,92 +686,95 @@ document.addEventListener("DOMContentLoaded", function () {
         <ul class="mobile-dropdown">
 
           <li>
-            <a href="Paramedical-College-in-Dehradun-Uttarakhand.php">Paramedical Programs <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
+            <a href="paramedical-college-in-dehradun-uttarakhand">Paramedical Programs <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
             <ul class="mobile-sub-dropdown">
-              <li><a href="Best-BMRIT-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun.php">B.Sc. Medical Radio Diagnosis & Imaging Technology</a></li>
-              <li><a href="Best-bmlt-college-in-dehradun.php">B.Sc. Medical Laboratory Technology</a></li>
-              <li><a href="Best-BPT-college-in-Dehradun-Uttarakhand.php">Bachelor of Physiotherapy</a></li>
-              <li><a href="Best-bsc-optometry-College-in-dehradun.php">Bachelor of Optometry</a></li>
-              <li><a href="Best-operation-theatre-technology-colleges-in-dehradun.php">Bachelor of Operation Theatre Technology</a></li>
-              <li><a href="masters-in-lab-technician.php">M.Sc. Medical Laboratory Technology</a></li>
-              <li><a href="Best-MPT-Master-of-Physiotherapy-College.php">Master of Physiotherapy</a></li>
-              <!-- <li><a href="Best-Diploma-in-Dialysis-Technology.php">Diploma in Dialysis Technology</a></li> -->
+              <li><a href="best-bmrit-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun">B.Sc. Medical Radio Diagnosis & Imaging Technology</a></li>
+              <li><a href="best-bmlt-college-in-dehradun">B.Sc. Medical Laboratory Technology</a></li>
+              <li><a href="best-bpt-college-in-dehradun-uttarakhand">Bachelor of Physiotherapy</a></li>
+              <li><a href="bpt-global">BPT (Global Track)</a></li>
+              <li><a href="best-bsc-optometry-college-in-dehradun">Bachelor of Optometry</a></li>
+              <li><a href="best-operation-theatre-technology-colleges-in-dehradun">Bachelor of Operation Theatre Technology</a></li>
+              <li><a href="masters-in-lab-technician">M.Sc. Medical Laboratory Technology</a></li>
+              <li><a href="best-mpt-master-of-physiotherapy-college">Master of Physiotherapy</a></li>
+              <!-- <li><a href="best-diploma-in-dialysis-technology">Diploma in Dialysis Technology</a></li> -->
             </ul>
           </li>
 
           <li>
-            <a href="Pharmacy-College-in-Dehradun-Uttarakhand.php">Pharmacy Programs <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
+            <a href="pharmacy-college-in-dehradun-uttarakhand">Pharmacy Programs <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
             <ul class="mobile-sub-dropdown">
-              <li><a href="best-College-for-B-Pharmacy-in-Dehradun-Uttarakhand.php">Bachelor of Pharmacy</a></li>
-              <li><a href="B-Pharm-Lateral-Entry-Colleges-in-Dehradun-Uttarakhand.php">Lateral Entry in B. Pharma</a></li>
-              <li><a href="Best-College-for-D-Pharm-in-Dehradun-Uttarakhand.php">Diploma in Pharmacy</a></li>
+              <li><a href="best-college-for-b-pharmacy-in-dehradun-uttarakhand">Bachelor of Pharmacy</a></li>
+              <li><a href="b-pharm-lateral-entry-colleges-in-dehradun-uttarakhand">Lateral Entry in B. Pharma</a></li>
+              <li><a href="best-college-for-d-pharm-in-dehradun-uttarakhand">Diploma in Pharmacy</a></li>
             </ul>
           </li>
 
           <li>
-            <a href="Top-Health-Science-College-in-Dehradun-Uttarakhand.php">Health Science <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
+            <a href="top-health-science-college-in-dehradun-uttarakhand">Health Science <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
             <ul class="mobile-sub-dropdown">
-              <li><a href="master-of-public-health.php">Master of Public Health</a></li>
-              <li><a href="master-of-hospital-administration.php">Master of Hospital Administration</a></li>
+              <li><a href="master-of-public-health">Master of Public Health</a></li>
+              <li><a href="master-of-hospital-administration">Master of Hospital Administration</a></li>
             </ul>
           </li>
 
           <li>
-            <a href="Nursing-College-in-Dehradun-Uttarakhand.php">Nursing Programs <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
+            <a href="nursing-college-in-dehradun-uttarakhand">Nursing Programs <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
             <ul class="mobile-sub-dropdown">
-              <li><a href="Best-B-Sc-Nursing-Colleges-in-dehradun.php">B.Sc. Nursing</a></li>
-              <li><a href="best-gnm-college-in-dehradun.php">General Nursing & Midwifery</a></li>
-              <li><a href="post-basic-nursing.php">Post Basic B.Sc. Nursing</a></li>
+              <li><a href="best-b-sc-nursing-colleges-in-dehradun">B.Sc. Nursing</a></li>
+              <li><a href="nursing-global">B.Sc. Nursing (Global Track)</a></li>
+              <li><a href="best-gnm-college-in-dehradun">General Nursing & Midwifery</a></li>
+              <li><a href="gnm-global">GNM (Global Track)</a></li>
+              <li><a href="post-basic-nursing">Post Basic B.Sc. Nursing</a></li>
             </ul>
           </li>
 
           <li>
-            <a href="Top-College-for-Life-and-Allied-Sciences-in-Dehradun-Uttarakhand.php">Life & Allied Science <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
+            <a href="top-college-for-life-and-allied-sciences-in-dehradun-uttarakhand">Life & Allied Science <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
             <ul class="mobile-sub-dropdown">
-              <li><a href="Bsc-microbiology-Colleges-in-Dehradun-Uttarakhand.php">B.Sc. Microbiology</a></li>
-              <li><a href="bsc-biotechnology.php">B.Sc. Biotechnology</a></li>
-              <li><a href="bsc-food-technology.php">B.Sc. Food Technology</a></li>
-              <li><a href="Bsc-pcm-Colleges-in-Dehradun-Uttarakhand.php">B.Sc. PCM</a></li>
-              <li><a href="bsc-cbz.php">B.Sc. CBZ</a></li>
-              <li><a href="Bsc-geology-College-in-Dehradun-Uttarakhand.php">B.Sc. Geology</a></li>
-              <li><a href="msc-microbiology-Colleges-in-Dehradun.php">M.Sc. Microbiology</a></li>
-              <li><a href="msc-food-tech-Colleges-in-Dehradun-Uttarakhand.php">M.Sc. Food Technology</a></li>
-              <li><a href="msc-chemistry-Colleges-in-Dehradun-Uttarakhand.php">M.Sc. Chemistry</a></li>
-              <li><a href="msc-physics-College-in-Dehradun-Uttarakhand.php">M.Sc. Physics</a></li>
-              <li><a href="msc-botany-Colleges-in-Uttarakhand.php">M.Sc. Botany</a></li>
-              <li><a href="msc-zoology-Colleges-in-Dehradun-Uttarakhand.php">M.Sc. Zoology</a></li>
+              <li><a href="bsc-microbiology-colleges-in-dehradun-uttarakhand">B.Sc. Microbiology</a></li>
+              <li><a href="bsc-biotechnology">B.Sc. Biotechnology</a></li>
+              <li><a href="bsc-food-technology">B.Sc. Food Technology</a></li>
+              <li><a href="bsc-pcm-colleges-in-dehradun-uttarakhand">B.Sc. PCM</a></li>
+              <li><a href="bsc-cbz">B.Sc. CBZ</a></li>
+              <li><a href="bsc-geology-college-in-dehradun-uttarakhand">B.Sc. Geology</a></li>
+              <li><a href="msc-microbiology-colleges-in-dehradun">M.Sc. Microbiology</a></li>
+              <li><a href="msc-food-tech-colleges-in-dehradun-uttarakhand">M.Sc. Food Technology</a></li>
+              <li><a href="msc-chemistry-colleges-in-dehradun-uttarakhand">M.Sc. Chemistry</a></li>
+              <li><a href="msc-physics-college-in-dehradun-uttarakhand">M.Sc. Physics</a></li>
+              <li><a href="msc-botany-colleges-in-uttarakhand">M.Sc. Botany</a></li>
+              <li><a href="msc-zoology-colleges-in-dehradun-uttarakhand">M.Sc. Zoology</a></li>
             </ul>
           </li>
 
           <li>
-            <a href="Best-College-For-Computer-Science-in-Dehradun.php">Computer Sciences <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
+            <a href="best-college-for-computer-science-in-dehradun">Computer Sciences <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
             <ul class="mobile-sub-dropdown">
-              <li><a href="Best-College-for-BTech-Computer-Science-in-Dehradun-Uttarakhand.php">B.Tech Computer Science</a></li>
-              <li><a href="Best-College-for-BCA-in-Dehradun-Uttarakhand.php">Bachelor of Computer Applications</a></li>
+              <li><a href="best-college-for-btech-computer-science-in-dehradun-uttarakhand">B.Tech Computer Science</a></li>
+              <li><a href="best-college-for-bca-in-dehradun-uttarakhand">Bachelor of Computer Applications</a></li>
             </ul>
           </li>
 
           <li>
-            <a href="Best-Management-College-in-Dehradun.php">Business School <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
+            <a href="best-management-college-in-dehradun">Business School <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
             <ul class="mobile-sub-dropdown">
-              <li><a href="best-bba-college-in-dehradun.php">Bachelor of Business Administration</a></li>
+              <li><a href="best-bba-college-in-dehradun">Bachelor of Business Administration</a></li>
             </ul>
           </li>
 
           <li>
-            <a href="Best-Bsc-Agriculture-College-in-Dehradun-Uttarakhand.php">Agriculture Science<i class="fa-solid fa-chevron-down arrow-icon"></i></a>
+            <a href="best-bsc-agriculture-college-in-dehradun-uttarakhand">Agriculture Science<i class="fa-solid fa-chevron-down arrow-icon"></i></a>
             <ul class="mobile-sub-dropdown">
-              <li><a href="agriculture-science.php">B.Sc. Agriculture</a></li>
-              <li><a href="Best-Bsc-Forestry-colleges-in-Dehradun.php">B.Sc. Forestry</a></li>
-              <li><a href="Best-Msc-Agronomy-Colleges-in-Dehradun.php">M.Sc. Agronomy</a></li>
-              <li><a href="msc-horticulture.php">M.Sc. Horticulture</a></li>
+              <li><a href="agriculture-science">B.Sc. Agriculture</a></li>
+              <li><a href="best-bsc-forestry-colleges-in-dehradun">B.Sc. Forestry</a></li>
+              <li><a href="best-msc-agronomy-colleges-in-dehradun">M.Sc. Agronomy</a></li>
+              <li><a href="msc-horticulture">M.Sc. Horticulture</a></li>
             </ul>
           </li>
 
           <li>
-            <a href="Best-Hotel-Management-College-in-Dehradun.php">Hotel Management<i class="fa-solid fa-chevron-down arrow-icon"></i></a>
+            <a href="best-hotel-management-college-in-dehradun">Hotel Management<i class="fa-solid fa-chevron-down arrow-icon"></i></a>
             <ul class="mobile-sub-dropdown">
-              <li><a href="Best-DHM-Colleges-in-Dehradun.php">Diploma in Hotel Management</a></li>
+              <li><a href="best-dhm-colleges-in-dehradun">Diploma in Hotel Management</a></li>
             </ul>
           </li>
 
@@ -1640,22 +784,22 @@ document.addEventListener("DOMContentLoaded", function () {
       <li>
         <a href="#">Academics <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
         <ul class="mobile-dropdown">
-          <li><a href="academic-overview.php">Academic Overview</a></li>
-          <li><a href="college-and-department.php">Colleges & Departments</a></li>
-          <li><a href="library.php">Libraries</a></li>
-          <li><a href="lab.php">Lab Infrastructure</a></li>
-          <li><a href="sport.php">Sports & Adventure</a></li>
-          <li><a href="calendar.php">Academic Calendar</a></li>
+          <li><a href="academic-overview">Academic Overview</a></li>
+          <li><a href="college-and-department">Colleges & Departments</a></li>
+          <li><a href="library">Libraries</a></li>
+          <li><a href="lab">Lab Infrastructure</a></li>
+          <li><a href="sport">Sports & Adventure</a></li>
+          <li><a href="calendar">Academic Calendar</a></li>
         </ul>
       </li>
 
       <li>
         <a href="#">Admissions <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
         <ul class="mobile-dropdown">
-          <li><a href="after-12.php">After 12th</a></li>
-          <li><a href="after-graduation.php">After Graduation</a></li>
-          <li><a href="admissions.php">Admission Overview</a></li>
-          <li><a href="scholarships.php">Scholarships</a></li>
+          <li><a href="after-12">After 12th</a></li>
+          <li><a href="after-graduation">After Graduation</a></li>
+          <li><a href="admissions">Admission Overview</a></li>
+          <li><a href="scholarships">Scholarships</a></li>
           <li><a href="https://application.gnc.edu.in/">How to Apply</a></li>
         </ul>
       </li>
@@ -1663,37 +807,37 @@ document.addEventListener("DOMContentLoaded", function () {
       <li>
         <a href="#">Campus Life <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
         <ul class="mobile-dropdown">
-          <li><a href="campus-life.php">Campus Life Overview</a></li>
-          <li><a href="cultural.php">Cultural Activities</a></li>
-          <li><a href="nss.php">NSS</a></li>
-          <li><a href="events.php">Events</a></li>
+          <li><a href="campus-life">Campus Life Overview</a></li>
+          <li><a href="cultural">Cultural Activities</a></li>
+          <li><a href="nss">NSS</a></li>
+          <li><a href="events">Events</a></li>
         </ul>
       </li>
 
       <li>
         <a href="#">Placements <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
         <ul class="mobile-dropdown">
-          <li><a href="placement-overview.php">Placement Overview</a></li>
-          <li><a href="corporate-partners.php">Corporate Partners</a></li>
-          <li><a href="industrial-visit.php">Industrial Visit</a></li>
+          <li><a href="placement-overview">Placement Overview</a></li>
+          <li><a href="corporate-partners">Corporate Partners</a></li>
+          <li><a href="industrial-visit">Industrial Visit</a></li>
         </ul>
       </li>
 
       <li>
         <a href="#">Research & Innovations <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
         <ul class="mobile-dropdown">
-          <li><a href="research.php">Research Papers</a></li>
-          <li><a href="research-committee.php">R & D Cell & Code of Ethics</a></li>
+          <li><a href="research">Research Papers</a></li>
+          <li><a href="research-committee">R & D Cell & Code of Ethics</a></li>
         </ul>
       </li>
-<li><a href="global-learning.php">CBC-Global Pathways</a></li>
+<li><a href="global-learning">CBC-Global Pathways</a></li>
       <li><a href="https://student.gncdehradun.com/AccSoft_GNC/" target="_blank" rel="noopener noreferrer">Student ERP Login</a></li>
       <li><a href="https://staff.gncdehradun.com/AccSoft_GNC/Login.aspx" target="_blank" rel="noopener noreferrer">Staff ERP Login</a></li>
-      <li><a href="library.php">Library</a></li>
-      <li><a href="careers.php">Careers</a></li>
-      <li><a href="alumni.php">Alumni</a></li>
-      <li><a href="contact.php">Contact Us</a></li>
-      <li><a href="blog.php">Blog</a></li>
+      <li><a href="library">Library</a></li>
+      <li><a href="careers">Careers</a></li>
+      <li><a href="alumni">Alumni</a></li>
+      <li><a href="contact">Contact Us</a></li>
+      <li><a href="blog">Blog</a></li>
     </ul>
   </nav>
 </header>
@@ -1871,6 +1015,3 @@ document.querySelectorAll('.mobile-menu li > a').forEach(link => {
   });
 });
 </script>
-
-</body>
-</html>

@@ -8095,7 +8095,9 @@ section {
 }
 
 .subHeading h1,
-.subHeading h3 {
+.subHeading h3,
+.subHeading h2.sh-h3,
+.subHeading .sh-caption {
     color: var(--bs-black);
     font-family: var(--alt-font) !important;
     font-size: 44px;
@@ -8104,13 +8106,15 @@ section {
 }
 
 .subHeading h1.position-relative,
-.subHeading h3.position-relative {
+.subHeading h3.position-relative,
+.subHeading h2.sh-h3.position-relative {
     margin-bottom: 30px;
     padding-bottom: 30px;
 }
 
 .subHeading h1.position-relative::after,
-.subHeading h3.position-relative::after {
+.subHeading h3.position-relative::after,
+.subHeading h2.sh-h3.position-relative::after {
     content: "";
     position: absolute;
     bottom: 0;
@@ -8121,8 +8125,16 @@ section {
     display: none;
 }
 
+.subHeading .sh-caption,
+.tbi-low .tbi-count {
+    margin-top: 0;
+    margin-bottom: .5rem;
+}
+
 .subHeading h1 small,
-.subHeading h3 small {
+.subHeading h3 small,
+.subHeading h2.sh-h3 small,
+.subHeading .sh-caption small {
     font-size: 24px;
     line-height: 24px;
     display: block;
@@ -8188,7 +8200,8 @@ section {
     background: rgba(13, 49, 106, .9);
 }
 
-.paramedical-edge-sec h3::after {
+.paramedical-edge-sec h3::after,
+.paramedical-edge-sec h2::after {
     display: none;
 }
 
@@ -8253,7 +8266,8 @@ section {
     background: var(--bs-white);
 }
 
-.paramedical-edge-item h4 {
+.paramedical-edge-item h4,
+.paramedical-edge-item h3 {
     color: var(--bs-black);
     font-family: var(--alt-font) !important;
     font-size: 20px;
@@ -9034,7 +9048,8 @@ section {
     max-width: 90%;
 }
 
-.tbi-low h2 {
+.tbi-low h2,
+.tbi-low .tbi-count {
     color: #FB7B1C;
     font-size: 70px;
     line-height: 70px;
@@ -9061,7 +9076,8 @@ section {
     justify-content: space-between;
 }
 
-.tbi-item h2 {
+.tbi-item h2,
+.tbi-item .tbi-title {
     position: absolute;
     top: 72%;
     left: 50%;
@@ -9325,7 +9341,8 @@ section {
     background: #FB7B1C;
 }
 
-.career-sec .paramedical-edge-item h4 {
+.career-sec .paramedical-edge-item h4,
+.career-sec .paramedical-edge-item h3 {
     font-size: 24px;
     font-weight: 800;
     transition: all .3s;
@@ -9953,7 +9970,9 @@ section {
     }
 
     .subHeading h1,
-    .subHeading h3 {
+    .subHeading h3,
+    .subHeading h2.sh-h3,
+    .subHeading .sh-caption {
         font-size: 34px;
         line-height: 34px;
     }
@@ -9979,7 +9998,9 @@ section {
     }
 
     .subHeading h1 small,
-    .subHeading h3 small {
+    .subHeading h3 small,
+    .subHeading h2.sh-h3 small,
+    .subHeading .sh-caption small {
         font-size: 20px;
         line-height: 20px;
     }
@@ -10032,7 +10053,8 @@ section {
         line-height: 24px;
     }
 
-    .tbi-low h2 {
+    .tbi-low h2,
+    .tbi-low .tbi-count {
         font-size: 64px;
         line-height: 64px;
     }
@@ -10042,7 +10064,8 @@ section {
         line-height: 30px;
     }
 
-    .career-sec .paramedical-edge-item h4 {
+    .career-sec .paramedical-edge-item h4,
+    .career-sec .paramedical-edge-item h3 {
         font-size: 22px;
     }
 
@@ -10297,7 +10320,9 @@ section {
     }
 
     .subHeading h1,
-    .subHeading h3 {
+    .subHeading h3,
+    .subHeading h2.sh-h3,
+    .subHeading .sh-caption {
         font-size: 30px;
         line-height: 30px;
     }
@@ -10343,7 +10368,9 @@ section {
     }
 
     .subHeading h1 small,
-    .subHeading h3 small {
+    .subHeading h3 small,
+    .subHeading h2.sh-h3 small,
+    .subHeading .sh-caption small {
         font-size: 16px;
         line-height: 16px;
     }
@@ -10375,13 +10402,16 @@ section {
         line-height: 22px;
     }
 
-    .tbi-low h2 {
+    .tbi-low h2,
+    .tbi-low .tbi-count {
         font-size: 58px;
         line-height: 58px;
     }
 
     .subHeading h1 small,
-    .subHeading h3 small {
+    .subHeading h3 small,
+    .subHeading h2.sh-h3 small,
+    .subHeading .sh-caption small {
         font-size: 14px;
         line-height: 14px;
     }
@@ -10482,7 +10512,9 @@ section {
     }
 
     .subHeading h1,
-    .subHeading h3 {
+    .subHeading h3,
+    .subHeading h2.sh-h3,
+    .subHeading .sh-caption {
         font-size: 28px;
         line-height: 28px;
     }
@@ -10495,7 +10527,8 @@ section {
         display: none;
     }
 
-    .paramedical-edge-item h4 {
+    .paramedical-edge-item h4,
+    .paramedical-edge-item h3 {
         font-size: 18px;
         line-height: 22px;
         margin-bottom: 22px;
@@ -10791,7 +10824,9 @@ section {
     }
 
     .subHeading h1,
-    .subHeading h3 {
+    .subHeading h3,
+    .subHeading h2.sh-h3,
+    .subHeading .sh-caption {
         font-size: 24px;
         line-height: 24px;
     }
@@ -10836,7 +10871,8 @@ section {
         height: 250px;
     }
 
-    .paramedical-edge-item h4 {
+    .paramedical-edge-item h4,
+    .paramedical-edge-item h3 {
         font-size: 16px;
         line-height: 20px;
         margin-bottom: 18px;
@@ -10970,7 +11006,8 @@ section {
         line-height: 20px;
     }
 
-    .tbi-low h2 {
+    .tbi-low h2,
+    .tbi-low .tbi-count {
         font-size: 50px;
         line-height: 50px;
     }
@@ -10980,13 +11017,17 @@ section {
     }
 
     .subHeading h1,
-    .subHeading h3 {
+    .subHeading h3,
+    .subHeading h2.sh-h3,
+    .subHeading .sh-caption {
         font-size: 22px;
         line-height: 22px;
     }
 
     .subHeading h1 small,
-    .subHeading h3 small {
+    .subHeading h3 small,
+    .subHeading h2.sh-h3 small,
+    .subHeading .sh-caption small {
         font-size: 16px;
         line-height: 16px;
     }
@@ -10998,7 +11039,8 @@ section {
         margin-left: 15px;
     }
 
-    .tbi-item h2 {
+    .tbi-item h2,
+    .tbi-item .tbi-title {
         font-size: 30px;
         line-height: 30px;
     }

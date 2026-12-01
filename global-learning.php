@@ -5,14 +5,12 @@
     <link rel="icon" type="image/webp" href="images/logog.webp">
     <title>Global Learning Track | International Healthcare Exposure | Guru Nanak College Dehradun</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore the Global Learning Track at Guru Nanak College Dehradun, in partnership with Career Buddy College — international hospital exposure across Dubai, China, Singapore, Japan & Germany for Nursing, GNM and Physiotherapy students.">
-    <link rel="canonical" href="https://www.gnc.edu.in/global-learning">
+    <meta name="description" content="Global Learning Track at Guru Nanak College Dehradun with Career Buddy College. International hospital exposure in Dubai, China, Singapore, Japan & Germany.">
     <!-- Open Graph Tags -->
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Global Learning Track | Guru Nanak College Dehradun x Career Buddy College" />
-    <meta property="og:description" content="International hospital exposure across Dubai, China, Singapore, Japan & Germany for healthcare students at GNC Dehradun, in partnership with Career Buddy College." />
-    <meta property="og:url" content="https://gnc.edu.in/global-learning" />
+    <meta property="og:title" content="Global Learning Track | International Healthcare Exposure | Guru Nanak College Dehradun" />
+    <meta property="og:description" content="Global Learning Track at Guru Nanak College Dehradun with Career Buddy College. International hospital exposure in Dubai, China, Singapore, Japan & Germany." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
 
@@ -43,10 +41,18 @@
             --gl-grad-gold: linear-gradient(135deg, #ffc233, #ff8a3d);
         }
 
-        html, body {
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
             max-width: 100%;
             overflow-x: hidden;
-            scroll-behavior: smooth;
+        }
+
+        .gl-content-clip {
+            overflow-x: hidden;
+            width: 100%;
         }
 
         #gl-apply-form {
@@ -137,7 +143,7 @@
             position: relative;
             background: var(--gl-grad);
             padding: 250px 0 110px;
-            overflow-y: visible;
+            overflow: hidden;
             color: #fff;
             width: 100%;
             max-width: 100vw;
@@ -356,8 +362,15 @@
             border-radius: 20px;
             padding: 23px 23px 10px;
             animation: glFadeUp 1s ease .3s both;
+            max-width: 100%;
+            box-sizing: border-box;
             /* Intentionally no fixed/max height and no overflow clipping here —
                that combination is what was cutting the form in half before. */
+        }
+
+        .gl-apply-card * {
+            max-width: 100%;
+            box-sizing: border-box;
         }
 
 
@@ -441,6 +454,7 @@
         .gl-cta-partner img {
             height: 100px;
             width: auto;
+            max-width: 100%;
             margin-bottom: 20px;
             border-radius: 12px;
         }
@@ -1020,20 +1034,22 @@
         }
 
     </style>
+
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 
 <body class="gl-page">
-    <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;">Global Learning Track at Guru Nanak College Dehradun</h1>
-
     <?php require "common/header.php" ?>
+
+    <div class="gl-content-clip">
 
     <!-- ================= HERO ================= -->
     <section class="gl-hero">
         <div class="gl-hero-bgdots"></div>
         <div class="container position-relative">
             <div class="row align-items-center">
-                <div class="col-lg-7">
-                    <span class="gl-badge"><i class="fa-solid fa-earth-asia"></i> Admissions Open — 2026 Batch</span>
+                <div class="col-lg-6">
+                    <span class="gl-badge"><i class="fa-solid fa-earth-asia"></i> Admissions Open — 2027 Batch</span>
                     <h1>Go Global With Your <span>Healthcare Career</span></h1>
                     <p class="lead">Since 2009, Guru Nanak College has been building INC-recognized nurses, GNM practitioners and physiotherapists in Dehradun. The Global Learning Track — delivered with our industry partner Career Buddy College — adds structured international hospital exposure across Dubai, China and Singapore, plus a dedicated Japan/Germany career pathway, on top of your regular GNC degree.</p>
                     <div class="gl-hero-ctas">
@@ -1048,12 +1064,13 @@
                         <span class="gl-flag-chip"><img class="gl-flag-img" src="https://flagcdn.com/40x30/de.png" srcset="https://flagcdn.com/80x60/de.png 2x" alt="Germany flag" width="20" height="15" loading="lazy">Germany</span>
                     </div>
                 </div>
-               <div class="col-lg-4" id="gl-apply-form" style="position:relative;">
+               <div class="col-lg-2" id="logo" style="position:relative;">
 
-    <img src="upload/cbc-gnc-partnership.webp"
+    <img src="upload/cbc-x-gnc-logo.png"
          alt="Career Buddy College x Guru Nanak College Dehradun partnership"
-         style="position:absolute; left:-180px; top:50%; transform:rotate(270deg); width:300px; height:auto;">
-
+         style="width:200px; height:auto;">
+               </div>
+<div class="col-lg-4" id="gl-apply-form" style="position:relative;">
     <div class="gl-apply-card gl-reveal-right is-visible">
         <span id="ee-form-36">
             <script src="https://eeconfigstaticfiles.blob.core.windows.net/staticfiles/applyadmission.gnc/ee-form-widget/form-36/widget.js"></script>
@@ -1659,7 +1676,7 @@ Unlike a study tour, this is long-term career development pathway that prepares 
     <div class="admsn-container">
         <div class="admsn-section-header">
             <div class="admsn-section-label">Your Path to <span class="text-accent">Career Buddy College</span><sup class="logo-sup">+<sup></div>
-            <h1 class="admsn-section-title">Admission Process</h1>
+            <h2 class="admsn-section-title">Admission Process</h2>
             <p class="admsn-section-subtitle">A simple 4-step journey from application to enrollment.</p>
         </div>
 
@@ -1834,11 +1851,13 @@ Unlike a study tour, this is long-term career development pathway that prepares 
                     <img src="upload/cbc-gnc-partnership.webp" alt="Career Buddy College x Guru Nanak College Dehradun" loading="lazy" width="200" height="40">
                 </div>
                 <h3>Ready to Build a Global Healthcare Career?</h3>
-                <p>Limited seats available for the 2026 batch under the Global Learning Track, in partnership with Career Buddy College. Call our Admission Helpline at 7300900900 or apply online.</p>
+                <p>Limited seats available for the 2027 batch under the Global Learning Track, in partnership with Career Buddy College. Call our Admission Helpline at 7300900900 or apply online.</p>
                 <a href="#gl-apply-form" class="gl-btn-gold">Apply Now <i class="fa-solid fa-arrow-right"></i></a>
             </div>
         </div>
     </section>
+
+    </div>
 
     <?php require "common/footer.php" ?>
 

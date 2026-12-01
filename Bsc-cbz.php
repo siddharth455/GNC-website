@@ -3,15 +3,13 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College | Best B.Sc CBZ College in | GNC</title>
+    <title>Guru Nanak College | Best B.Sc CBZ College in Dehradun Uttarakhand</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"content="Guru Nanak College, Dehradun's top college for B.Sc. CBZ. With an engaging curriculum, exceptional faculty, and vibrant academic community, Guru Nanak College ignites passion for chemistry, botany, and zoology, preparing students to excel in the dynamic scientific arena.">
-    <link rel="canonical" href="https://www.gnc.edu.in/Bsc-cbz">
     <meta property="og:locale" content="en_US"/>
     <meta property="og:type" content="website"/>
-    <meta property="og:title"content="Best Paramedical, Nursing, Pharmacy, Vocational, Health Science, Life & Allied Sciences, Agriculture Science, Management & Technology College in Dehradun, Uttarakhand, India - GNC Dehradun" />
+    <meta property="og:title"content="Guru Nanak College | Best B.Sc CBZ College in | GNC" />
     <meta property="og:description" content="Guru Nanak College, Dehradun's best college for B.Sc. CBZ. With a stimulating curriculum, top-tier faculty, and a vibrant academic community, Guru Nanak College sparks a passion for Chemistry, Botany, and Zoology, shaping future innovators and scientists."/>
-    <meta property="og:url" content="https://gnc.edu.in/Bsc-cbz"/>
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://www.gnc.edu.in/upload/about-us-head.webp" />
@@ -1171,6 +1169,23 @@
             }
         }
     </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Bachelor of Science in CBZ (Chemistry, Botany, Zoology)",
+  "description": "3-year undergraduate biological science program covering plant physiology, animal taxonomy, cell biology, and environmental chemistry at Guru Nanak College, Dehradun.",
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "duration": "P3Y",
+    "courseMode": "Full-time",
+    "location": "Dehradun, Uttarakhand"
+  }
+}
+</script>
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 
 <body>
@@ -1188,7 +1203,7 @@
                             Sciences</b></h2>
                     <p class="mt-4 mb-0 fw-bold" data-aos="fade-right" data-aos-duration="600">(B.Sc. CBZ)</p>
                     <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Bachelor of <br>Science in
-                        CBZ<br> at Guru Nanak College</h1>
+                        CBZ <br> at Guru Nanak College</h1>
                     <div class="mt-4 d-flex" data-aos="fade-up" data-aos-duration="800">
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc btn-gnc-primary">
                             APPLY NOW
@@ -1210,6 +1225,7 @@
             </div>
         </div>
     </section>
+    <?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
 
     <!-- 2. Recruiters Section -->
     <section class="gnc-mb-recruiters">
@@ -1727,7 +1743,7 @@
             <div class="gnc-mb-journey-content">
                 <div class="gnc-mb-journey-title-box" data-aos="fade-right" data-aos-duration="500">
                     <h2 class="gnc-mb-title-h2 text-white">Inspiring Stories of Our B.Sc. CBZ Students’ Journeys</h2>
-                    <a href="https://gnc.edu.in/placement-overview.php"
+                    <a href="https://gnc.edu.in/placement-overview"
                         class="btn-gnc  bg-white border-0 mt-3">VIEW ALL Stories →</a>
                 </div>
 
@@ -1791,7 +1807,7 @@
                                     <li>Diverse Cultural Events</li>
                                     <li>Advanced Sports Facilities</li>
                                 </ul>
-                                <a href="https://gnc.edu.in/campus-life.php" class="gnc-mb-feature-btn">EXPLORE →</a>
+                                <a href="https://gnc.edu.in/campus-life" class="gnc-mb-feature-btn">EXPLORE →</a>
                             </div>
                             <div class="gnc-mb-feature-img">
                                 <img src="images/campus-life.webp" alt="Campus Life" width="auto" height="auto">
@@ -1805,7 +1821,7 @@
                                 <p class="gnc-mb-text-p">Empowering meritorious students with generous financial aid
                                     programs based on
                                     academic excellence.</p>
-                                <a href="https://gnc.edu.in/scholarships.php" class="gnc-mb-feature-btn">VIEW →</a>
+                                <a href="https://gnc.edu.in/scholarships" class="gnc-mb-feature-btn">VIEW →</a>
                             </div>
                             <div class="gnc-mb-feature-img">
                                 <img src="upload/infra/placement.webp" alt="Scholarships" width="auto" height="auto">
@@ -1821,7 +1837,7 @@
                                     <li>1788+ Placement Drives</li>
                                     <li>Highest Package 1.01 CR</li>
                                 </ul>
-                                <a href="https://gnc.edu.in/placement-overview.php" class="gnc-mb-feature-btn">EXPLORE
+                                <a href="https://gnc.edu.in/placement-overview" class="gnc-mb-feature-btn">EXPLORE
                                     →</a>
                             </div>
                             <div class="gnc-mb-feature-img">
@@ -1836,7 +1852,7 @@
                                 <p class="gnc-mb-text-p">Our curriculum is meticulously designed to foster analytical
                                     prowess and research
                                     acumen.</p>
-                                <a href="https://gnc.edu.in/academic-overview.php" class="gnc-mb-feature-btn">VIEW
+                                <a href="https://gnc.edu.in/academic-overview" class="gnc-mb-feature-btn">VIEW
                                     →</a>
                             </div>
                             <div class="gnc-mb-feature-img">
@@ -1855,9 +1871,6 @@
 
 
 
-   <script src="new-assets/js/jquery-3.7.1.min.js"></script>
-    <script src="latest-assets/js/bootstrap.bundle.min.js" defer></script>
-    <script src="latest-assets/js/plugins.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
     <script>

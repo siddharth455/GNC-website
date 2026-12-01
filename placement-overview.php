@@ -3,8 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admissions | GNC Dehradun</title>
-  <meta name="description" content="Explore placement opportunities at Guru Nanak College Dehradun. Our students are placed in top companies with excellent salary packages.">
+    <title>Placements at Guru Nanak College (GNC), Dehradun</title>
+    <meta property="og:title" content="Placements at Guru Nanak College (GNC), Dehradun" />
+    <meta property="og:description" content="Placements at Guru Nanak College (GNC), Dehradun — recruiters, training and placement support for Pharmacy, Nursing, Paramedical, BBA, BCA and other programmes." />
+  <meta name="description" content="Placements at Guru Nanak College (GNC), Dehradun — recruiters, training and placement support for Pharmacy, Nursing, Paramedical, BBA, BCA and other programmes.">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -383,7 +385,7 @@
 }
 
     </style>
-  <link rel="canonical" href="https://www.gnc.edu.in/placement-overview">
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 <body>
     
@@ -407,8 +409,8 @@
                 <div class="w-full grid grid-cols-1 lg-grid-cols-12 gap-8 items-start">
                     <div class="lg-col-span-6 text-white text-left animate-up">
                         <h1 class="text-2xl md-text-3xl lg-text-3xl font-normal mb-3 uppercase leading-tight">
-                            Best-Rated Pharmaceutical <span class="font-black text-cyan-600">College</span> <br>
-                            in Dehradun (Uttarakhand)
+                            Placements at <span class="font-black text-cyan-600">Guru Nanak College</span>, <br>
+                            Dehradun
                         </h1>
                         <div class="w-12 h-1 bg-cyan-600 mb-6"></div>
                         <p class="text-sm md-text-base opacity-90 max-w-md mb-8 font-normal leading-relaxed">
@@ -455,7 +457,7 @@
                         <p class="text-sm md-text-base opacity-90 max-w-md mb-8 font-normal leading-relaxed">
                             Join the university ranked amongst the top 5% globally with a track record of 9500+ placement offers.
                         </p>
-                        <a  href ='https://www.gnc.edu.in/admissions.php' class="bg-custom-blue hover-bg-cyan-700 text-white font-bold py-4 px-10 text-12px uppercase tracking-widest mb-10 inline-flex items-center transition-all rounded-sm shadow-xl group">
+                        <a  href="admissions" class="bg-custom-blue hover-bg-cyan-700 text-white font-bold py-4 px-10 text-12px uppercase tracking-widest mb-10 inline-flex items-center transition-all rounded-sm shadow-xl group">
                             Explore Programs <i class="fa-solid fa-arrow-right ml-3 group-hover-translate-x-1 transition-transform"></i>
                       </a>
 

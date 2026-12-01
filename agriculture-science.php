@@ -2,15 +2,13 @@
 <html lang="en">
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>B.Sc. Agriculture at Guru Nanak College Dehradun - | GNC</title>
+    <title>B.Sc Agriculture in Dehradun 2027 | Admission &amp; Fees | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Cultivate a deep understanding of agriculture with the B.Sc. Agriculture program at Guru Nanak College, Dehradun, for a thriving career in agronomy.">
-    <link rel="canonical" href="https://www.gnc.edu.in/agriculture-science">
+    <meta name="description" content="B.Sc Agriculture at Guru Nanak College, Dehradun. Curriculum, eligibility, fees and career scope. B.Sc Agriculture admission 2027 open — apply online.">
     <meta property="og:locale" content="en_US"/>
     <meta property="og:type" content="website"/>
-    <meta property="og:title" content="B.Sc. Agriculture at Guru Nanak College Dehradun - Best Agriculture College in Uttarakhand"/>
-    <meta property="og:description" content="Cultivate a deep understanding of agriculture with the B.Sc. Agriculture program at Guru Nanak College, Dehradun, for a thriving career in agronomy." />
-    <meta property="og:url" content="https://gnc.edu.in/agriculture-science" />
+    <meta property="og:title" content="B.Sc Agriculture in Dehradun 2027 | Admission &amp; Fees | GNC"/>
+    <meta property="og:description" content="B.Sc Agriculture at Guru Nanak College, Dehradun. Curriculum, eligibility, fees and career scope. B.Sc Agriculture admission 2027 open — apply online." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
     <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
@@ -336,6 +334,24 @@
 
 
     </style>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Bachelor of Science in Agriculture (B.Sc Agriculture)",
+  "description": "4-year professional agricultural degree program covering agronomy, horticulture, plant pathology, soil science, and agricultural genetics at Guru Nanak College, Dehradun.",
+  "provider": { "@id": "https://gnc.edu.in/#organization" },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "duration": "P4Y",
+    "courseMode": "Full-time",
+    "location": "Dehradun, Uttarakhand"
+  }
+}
+</script>
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 <body>
 <?php require("common/header.php"); ?>
@@ -348,12 +364,14 @@
                 
                 <h2 class="fw-light">Department of <br><b>Agriculture Science</b></h2>
                 <p class="mt-4 mb-0 fw-bold">(B.Sc. Agriculture)</p>
-                <h1>Bachelor of <br>Science in Agriculture<br> at Guru Nanak College</h1>
+                <h1>Bachelor of <br>Science in Agriculture <br> at Guru Nanak College</h1>
                 <div class="mt-4 d-flex gap-2">
                    <a href="https://application.gnc.edu.in/" target="_blank"> <button class="btn px-4 py-2 fw-bold text-white" style="background: var(--gnc-orange);">APPLY NOW</button></a>
-                    <a href="upload/pdf/BBA.pdf" target="_blank" id="printButton1" target="_blank">
+                    <?php if (is_file(__DIR__ . '/upload/pdf/BSc-Agriculture.pdf')) { /* shown once the brochure is uploaded */ ?>
+                    <a href="upload/pdf/BSc-Agriculture.pdf" target="_blank">
                         <button class="btn px-4 py-2 fw-bold text-white" style="background: var(--gnc-blue);">Download Brochure</button>
                     </a>
+                    <?php } ?>
                 </div>
                 
             </div>
@@ -367,6 +385,7 @@
         </div>
     </div>
 </section>
+<?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
 
     <section class="gnc-agri-about-sec">
         <div class="container gnc-agri-px-188">
@@ -1525,7 +1544,7 @@
         
         if (count($bba_blogs) == 1):
             $post = reset($bba_blogs);
-            $link = $post['url'] . ".php";
+            $link = $post['url'];
         ?>
         <div class="row align-items-center">
             <div class="col-lg-6 mb-4 mb-lg-0">
@@ -1550,7 +1569,7 @@
                 <div class="text-center text-lg-start">
                     <h2 class="section-title">Our latest <span>blogs</span></h2>
                     <p class="section-desc">Welcome to our blog section, where knowledge meets inspiration. Explore insightful articles, expert tips, and the latest trends in our field.</p>
-                    <a href="blog.php" class="view-all-btn">View All</a>
+                    <a href="blog" class="view-all-btn">View All</a>
                 </div>
                 <div class="slider-controls justify-content-center justify-content-lg-start">
                     <div class="bba-blog-prev">
@@ -1570,7 +1589,7 @@
                     <div class="swiper-wrapper">
                         <?php
                         foreach ($bba_blogs as $post):
-                            $link = $post['url'] . ".php";
+                            $link = $post['url'];
                         ?>
                         <div class="swiper-slide">
                             <div class="blog-card">
@@ -1936,7 +1955,7 @@
         <div class="gnc-orange-line"></div>
         
         <p class="gnc-sidebar-text">
-            Secure your seat for B.Sc. Agriculture Admission 2026 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your journey in agricultural sciences.
+            Secure your seat for B.Sc. Agriculture Admission 2027 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your journey in agricultural sciences.
         </p>
 
         <div class="gnc-contact-item">

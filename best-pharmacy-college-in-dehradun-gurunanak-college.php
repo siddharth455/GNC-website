@@ -4,6 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Best Pharmacy College in Dehradun – Gurunanak College</title>
+    <meta property="og:title" content="Best Pharmacy College in Dehradun – Gurunanak College" />
   <meta name="description" content="Best Pharmacy College in Dehradun – Gurunanak College. D.Pharm, B.Pharm, PCI approval, labs, placements and more." />
   <link rel="icon" href="images/logog.webp">
 
@@ -67,7 +68,7 @@
   .suggest-card .sc-meta { color:var(--muted); font-size:0.88rem; }
   @media (min-width:992px){ aside .suggested { position:sticky; top:110px; } }
   </style>
-  <link rel="canonical" href="https://www.gnc.edu.in/best-pharmacy-college-in-dehradun-gurunanak-college">
+    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 <body>
 <?php require "common/header.php"; ?>
@@ -157,7 +158,7 @@
           <p><strong>📞 For admissions and more information:</strong><br>
             <strong>Call:</strong> <a href="tel:7300900900">7300900900</a></p>
 
-          <p><strong>🌐 Check our website:</strong> <a href="https://www.gnc.edu.in/Pharmacy-College-in-Dehradun-Uttarakhand" target="_blank" rel="noopener">https://www.gnc.edu.in/Pharmacy-College-in-Dehradun-Uttarakhand</a></p>
+          <p><strong>🌐 Check our website:</strong> <a href="/pharmacy-college-in-dehradun-uttarakhand">https://gnc.edu.in/pharmacy-college-in-dehradun-uttarakhand</a></p>
         </article>
 
         <div class="post-nav" aria-label="Post navigation">
@@ -166,7 +167,7 @@
         </div>
 
         <div style="text-align:center;margin-top:18px">
-          <a href="blog.php" class="btn-ghost">← Back to All Posts</a>
+          <a href="blog" class="btn-ghost">← Back to All Posts</a>
         </div>
       </main>
 
@@ -174,26 +175,7 @@
       <aside>
         <div class="suggested" aria-labelledby="you-may-like">
           <h3 id="you-may-like">You May Also Like</h3>
-          <a class="suggest-card" href="top-5-bca-colleges-in-dehradun-2025-course-and-fees-guide.php">
-            <img class="sc-image" src="upload/blog/2.webp" alt="Designing Modern Static Blog Pages" width="auto" height="auto">
-            <div class="sc-title">Top 5 BCA Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun • 2025-07-21</div>
-          </a>
-          <a class="suggest-card" href="top-5-bpt-colleges-in-dehradun-gnc-ultimate-guide.php">
-            <img class="sc-image" src="upload/blog/3.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top 5 BPT Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun• 2025-06-30</div>
-          </a>
-          <a class="suggest-card" href="top-5-nursing-colleges-in-dehradun.php">
-            <img class="sc-image" src="upload/blog/4.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top 5 Nursing Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun• 2025-06-27</div>
-          </a>
-          <a class="suggest-card" href="top-5-bba-colleges-in-dehradun-2025-gnc-guide.php">
-            <img class="sc-image" src="upload/blog/5.webp" alt="BMLT at GNC" width="auto" height="auto">
-            <div class="sc-title">Top 5 BBA Colleges in Dehradun 2025 | Course and Fees Guide</div>
-            <div class="sc-meta">GNC Dehradun• 2025-06-21</div>
-          </a>
+          <?php require_once __DIR__ . '/common/related-posts.php'; gnc_related_posts(); ?>
         </div>
       </aside>
     </div>
