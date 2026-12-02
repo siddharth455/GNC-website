@@ -3,13 +3,13 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>BCA Admission in Dehradun 2027 | Best BCA College | GNC</title>
+    <title>BCA College in Dehradun 2027 | Bachelor of Computer Applications | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="BCA admission in Dehradun 2027 at Guru Nanak College (GNC). Industry-aligned curriculum, modern computer labs and placements. Check eligibility and apply online.">
     <meta property="og:locale" content="en_US" />
     <meta name="keywords" content="bca college in dehradun 2027 · BCA Admission in Dehradun 2027 · BCA college Admission in Dehradun 2027 · top 5 bca colleges in dehradun" />
     <meta property="og:type" content="website"/>
-    <meta property="og:title" content="BCA Admission in Dehradun 2027 | Best BCA College | GNC" />
+    <meta property="og:title" content="BCA College in Dehradun 2027 | Bachelor of Computer Applications | GNC" />
     <meta property="og:description" content="BCA admission in Dehradun 2027 at Guru Nanak College (GNC). Industry-aligned curriculum, modern computer labs and placements. Check eligibility and apply online." />
     <meta property="og:site_name" content="Guru Nanak College,Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
@@ -62,7 +62,7 @@
                         <div class="paramedical-hero-content">
                             <div class="paramedical-hero-title-slider">
                                 <div class="w-100">
-                                    <h1 class="position-relative"><span>Best BCA College</span> in Dehradun 2027 <div class="hidethis">–</div> <small>BCA at Guru Nanak College (GNC)</small></h1>
+                                    <h1 class="position-relative"><span>Best BCA (Computer Applications)</span> College in Dehradun 2027 <div class="hidethis">–</div> <small>Guru Nanak College</small></h1>
                                 </div>
                                 <div class="w-100">
                                     <h2 class="position-relative"><span>Launch</span> Your Career with Top MNCs</h2>
@@ -193,7 +193,7 @@
         <div class="container">
             <div class="row flex-cr align-items-end">
                 <div class="subHeading text-center">    
-                    <h2 data-aos="fade-up" data-aos-duration="500" class="sh-h3 position-relative">Best BCA College in Dehradun — Admission 2027</h2>
+                    <h2 data-aos="fade-up" data-aos-duration="500" class="sh-h3 position-relative">Bachelor of Computer Applications (BCA) in Dehradun — Admission 2027</h2>
                 </div>
                 <div class="col-lg-6">
                     <div class="dept-cover position-relative">
@@ -1243,6 +1243,30 @@
       <div class="accordion-body">Students must have passed 10+2 from a recognized board with minimum required marks.</div>
     </div>
   </div>
+
+
+  <div class="accordion-item">
+    <h3 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseCA1" aria-expanded="false" aria-controls="flush-collapseCA1">
+        Which is a good computer applications college in Dehradun?
+      </button>
+    </h3>
+    <div id="flush-collapseCA1" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body"> Guru Nanak College, Jhajhra, Chakrata Road, offers a three-year Bachelor of Computer Applications (BCA) with programming in C, C++, Java and Python, web development, databases, live projects and placement support. Admission 2027 is open.</div>
+    </div>
+  </div>
+
+   <div class="accordion-item">
+    <h3 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseCA2" aria-expanded="false" aria-controls="flush-collapseCA2">
+        Is BCA the same as Bachelor of Computer Applications?
+      </button>
+    </h3>
+    <div id="flush-collapseCA2" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body"> Yes. BCA stands for Bachelor of Computer Applications, a three-year undergraduate degree in software development, databases, networking and web technologies. </div>
+    </div>
+  </div>
+
   <div class="accordion-item">
     <h3 class="accordion-header">
       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">

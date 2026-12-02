@@ -940,6 +940,65 @@
         </div>
     </section>
     <!-- INTEGRATED SECTION END -->
+
+    <!-- BMRIT FAQs (FAQPage schema is generated from this accordion by common/schema-faq.php) -->
+    <section class="bmrit-faq-sec py-5" id="faqs">
+        <div class="container">
+            <h2 class="fw-bold mb-4 text-center">Radiology and Imaging Technology Course in Dehradun – FAQs</h2>
+            <div class="accordion accordion-flush faq-accordion" id="bmritFaqs">
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#bmritFaq1" aria-expanded="false" aria-controls="bmritFaq1">
+                        What is BMRIT?
+                    </button>
+                </h3>
+                <div id="bmritFaq1" class="accordion-collapse collapse" data-bs-parent="#bmritFaqs">
+                    <div class="accordion-body">Bachelor of Medical Radiology and Imaging Technology: an undergraduate course that trains students to operate X-ray, CT, MRI and ultrasound equipment.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#bmritFaq2" aria-expanded="false" aria-controls="bmritFaq2">
+                        How long is the BMRIT course at GNC?
+                    </button>
+                </h3>
+                <div id="bmritFaq2" class="accordion-collapse collapse" data-bs-parent="#bmritFaqs">
+                    <div class="accordion-body">3 years plus a 6-month internship.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#bmritFaq3" aria-expanded="false" aria-controls="bmritFaq3">
+                        What is the eligibility for BMRIT?
+                    </button>
+                </h3>
+                <div id="bmritFaq3" class="accordion-collapse collapse" data-bs-parent="#bmritFaqs">
+                    <div class="accordion-body">10+2 with Physics, Chemistry and Biology (PCB) with at least 45% marks.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#bmritFaq4" aria-expanded="false" aria-controls="bmritFaq4">
+                        What jobs can I get after BMRIT?
+                    </button>
+                </h3>
+                <div id="bmritFaq4" class="accordion-collapse collapse" data-bs-parent="#bmritFaqs">
+                    <div class="accordion-body">Radiology technician, CT/MRI technologist, imaging assistant in hospitals and diagnostic centres, and further study such as M.Sc Radiology.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#bmritFaq5" aria-expanded="false" aria-controls="bmritFaq5">
+                        Where is the radiology imaging technology course in Dehradun offered?
+                    </button>
+                </h3>
+                <div id="bmritFaq5" class="accordion-collapse collapse" data-bs-parent="#bmritFaqs">
+                    <div class="accordion-body">At Guru Nanak College’s School of Paramedical Sciences, Jhajhra, Chakrata Road, Dehradun.</div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
    <?php require "application-process.php"; ?>
     <?php require "testimoni-2.php"; ?>
 <script>

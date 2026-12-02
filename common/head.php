@@ -60,7 +60,10 @@ if (!defined('GNC_HEAD_INCLUDED')) {
         }
     }
 
-    $gncCanonical = gnc_canonical_url();
+    /* A page that duplicates another can point its canonical at the main page
+       by calling  define('GNC_CANONICAL', 'https://gnc.edu.in/main-page');
+       just before this file is required. */
+    $gncCanonical = defined('GNC_CANONICAL') ? GNC_CANONICAL : gnc_canonical_url();
 ?>
 <link rel="canonical" href="<?= htmlspecialchars($gncCanonical, ENT_QUOTES, 'UTF-8') ?>">
 <meta property="og:url" content="<?= htmlspecialchars($gncCanonical, ENT_QUOTES, 'UTF-8') ?>" />

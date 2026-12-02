@@ -5,7 +5,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 
-<title>Top Career Options After B.Sc Agriculture — Salary, Scope & Opportunities 2026 | GNC</title>
+<title>Career Options After B.Sc Agriculture — Salary, Scope & Placements 2027 | GNC</title>
 
 <meta name="description"
 content="What can you do after B.Sc Agriculture? Explore career options, salary scope, and higher study paths for agriculture graduates from Guru Nanak College." />
@@ -15,7 +15,7 @@ content="career after B.Sc Agriculture, agriculture college Dehradun, B.Sc Agric
 
 
 <!-- Open Graph -->
-<meta property="og:title" content="Top Career Options After B.Sc Agriculture — Salary, Scope &amp; Opportunities 2026 | GNC" />
+<meta property="og:title" content="Career Options After B.Sc Agriculture — Salary, Scope &amp; Placements 2027 | GNC" />
 <meta property="og:description" content="What can you do after B.Sc Agriculture? Explore career options, salary scope, and higher study paths for agriculture graduates from Guru Nanak College." />
 <meta property="og:image" content="https://gnc.edu.in/upload/blog/career-after-bsc-agriculture.webp" />
 <meta property="og:image:width" content="1200" />
@@ -25,7 +25,7 @@ content="career after B.Sc Agriculture, agriculture college Dehradun, B.Sc Agric
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Top Career Options After B.Sc Agriculture — Salary, Scope &amp; Opportunities 2026 | GNC" />
+<meta name="twitter:title" content="Career Options After B.Sc Agriculture — Salary, Scope &amp; Placements 2027 | GNC" />
 <meta name="twitter:description" content="What can you do after B.Sc Agriculture? Explore career options, salary scope, and higher study paths for agriculture graduates from Guru Nanak College." />
 <meta name="twitter:image" content="https://gnc.edu.in/upload/blog/career-after-bsc-agriculture.webp" />
 
@@ -36,7 +36,7 @@ content="career after B.Sc Agriculture, agriculture college Dehradun, B.Sc Agric
 {
  "@context": "https://schema.org",
  "@type": "Article",
- "headline": "Top Career Options After B.Sc Agriculture — Salary, Scope & Opportunities 2026",
+ "headline": "Career Options After B.Sc Agriculture — Salary, Scope & Placements 2027",
  "description": "What can you do after B.Sc Agriculture? Explore career options, salary scope, and higher study paths for agriculture graduates from Guru Nanak College.",
  "image": "https://gnc.edu.in/upload/blog/career-after-bsc-agriculture.webp",
  "author": {
@@ -52,7 +52,7 @@ content="career after B.Sc Agriculture, agriculture college Dehradun, B.Sc Agric
    }
  },
  "datePublished": "2026-06-05",
- "dateModified": "2026-06-05",
+ "dateModified": "2026-12-01",
  "mainEntityOfPage": {
    "@type": "WebPage",
    "@id": "https://www.gnc.edu.in/career-options-after-bsc-agriculture/"
@@ -81,7 +81,7 @@ content="career after B.Sc Agriculture, agriculture college Dehradun, B.Sc Agric
    {
      "@type": "ListItem",
      "position": 3,
-     "name": "Top Career Options After B.Sc Agriculture — Salary, Scope & Opportunities 2026",
+     "name": "Career Options After B.Sc Agriculture — Salary, Scope & Placements 2027",
      "item": "https://www.gnc.edu.in/career-options-after-bsc-agriculture/"
    }
  ]
@@ -485,7 +485,7 @@ content="career after B.Sc Agriculture, agriculture college Dehradun, B.Sc Agric
 <div class="align-items-center">
 <div class="pageBanner-inner__content inner-content head-sm text-md-start">
 <div class="upper-banner-content">
-<h1 class="mb-1 mt-3 text-center">Top Career Options After B.Sc Agriculture — Salary, Scope &amp; Opportunities 2026</h1>
+<h1 class="mb-1 mt-3 text-center">Career Options After B.Sc Agriculture — Salary, Scope &amp; Placements 2027</h1>
 </div>
 </div>
 </div>
@@ -500,12 +500,14 @@ content="career after B.Sc Agriculture, agriculture college Dehradun, B.Sc Agric
 
 <main class="post-card">
 
-<h2 style="margin:0 0 10px">Top Career Options After B.Sc Agriculture — Salary, Scope &amp; Opportunities 2026</h2>
+<h2 style="margin:0 0 10px">Career Options After B.Sc Agriculture — Salary, Scope &amp; Placements 2027</h2>
 
 <div class="post-meta">
 <div><strong>GNC Dehradun Academic Team</strong></div>
 <div>&bull;</div>
 <div>Published: 2026-06-05</div>
+<div>&bull;</div>
+<div>Updated: <time datetime="2026-12-01">1 December 2026</time></div>
 </div>
 
 <img src="upload/blog/career-after-bsc-agriculture.webp"

@@ -18,7 +18,7 @@
                     <div class="col-sm-7">
                         <div class="legacy-badge-wrapper" data-aos="fade-up" data-aos-duration="600">
                             <div class="v-label"></div>
-                            <div class="big-num">18<span>+</span></div>
+                            <div class="big-num"><?= (int) date('Y') - 2009 ?><span>+</span></div>
                             <div class="nirf-info">
                                 <span class="nirf-h">YEARS OF <br><span class="txt-orange">ACADEMIC</span></span>
                                 <span class="nirf-p">EXCELLENCE</span>
@@ -50,7 +50,7 @@
                     <div class="col-sm-8">
                         <div class="legacy-info-integrated" data-aos="fade-right" data-aos-duration="800">
                             <h5>A Legacy of Quality Education & Industry Readiness</h5>
-                            <p>Guru Nanak College (GNC) focuses on practical skills and industry-relevant curriculum. With 18+ years of sustained commitment, we ensure our graduates are career-ready.</p>
+                            <p>Guru Nanak College (GNC) focuses on practical skills and industry-relevant curriculum. With <?= (int) date('Y') - 2009 ?>+ years of sustained commitment, we ensure our graduates are career-ready.</p>
                         </div>
                     </div>
                 </div>

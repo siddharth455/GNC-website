@@ -5,7 +5,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 
-<title>D.Pharma vs B.Pharma — Complete Guide for 2026 Admissions | GNC</title>
+<title>D.Pharma vs B.Pharma — Complete Guide for 2027 Admissions | GNC</title>
 
 <meta name="description"
 content="D.Pharma or B.Pharma — which pharmacy course should you choose? Compare duration, career scope, and salary potential at Guru Nanak College, Dehradun." />
@@ -15,7 +15,7 @@ content="D.Pharma vs B.Pharma, pharmacy college Dehradun, D.Pharma Dehradun, B.P
 
 
 <!-- Open Graph -->
-<meta property="og:title" content="D.Pharma vs B.Pharma — Complete Guide for 2026 Admissions | GNC" />
+<meta property="og:title" content="D.Pharma vs B.Pharma — Complete Guide for 2027 Admissions | GNC" />
 <meta property="og:description" content="D.Pharma or B.Pharma — which pharmacy course should you choose? Compare duration, career scope, and salary potential at Guru Nanak College, Dehradun." />
 <meta property="og:image" content="https://gnc.edu.in/upload/blog/d-pharma-vs-b-pharma.jpg" />
 <meta property="og:image:width" content="1200" />
@@ -25,7 +25,7 @@ content="D.Pharma vs B.Pharma, pharmacy college Dehradun, D.Pharma Dehradun, B.P
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="D.Pharma vs B.Pharma — Complete Guide for 2026 Admissions | GNC" />
+<meta name="twitter:title" content="D.Pharma vs B.Pharma — Complete Guide for 2027 Admissions | GNC" />
 <meta name="twitter:description" content="D.Pharma or B.Pharma — which pharmacy course should you choose? Compare duration, career scope, and salary potential at Guru Nanak College, Dehradun." />
 <meta name="twitter:image" content="https://gnc.edu.in/upload/blog/d-pharma-vs-b-pharma.jpg" />
 
@@ -36,7 +36,7 @@ content="D.Pharma vs B.Pharma, pharmacy college Dehradun, D.Pharma Dehradun, B.P
 {
  "@context": "https://schema.org",
  "@type": "Article",
- "headline": "D.Pharma vs B.Pharma — Complete Guide for 2026 Admissions",
+ "headline": "D.Pharma vs B.Pharma — Complete Guide for 2027 Admissions",
  "description": "D.Pharma or B.Pharma — which pharmacy course should you choose? Compare duration, career scope, and salary potential at Guru Nanak College, Dehradun.",
  "image": "https://gnc.edu.in/upload/blog/d-pharma-vs-b-pharma.jpg",
  "author": {
@@ -52,7 +52,7 @@ content="D.Pharma vs B.Pharma, pharmacy college Dehradun, D.Pharma Dehradun, B.P
    }
  },
  "datePublished": "2026-05-22",
- "dateModified": "2026-05-22",
+ "dateModified": "2026-12-01",
  "mainEntityOfPage": {
    "@type": "WebPage",
    "@id": "https://gnc.edu.in/d-pharma-vs-b-pharma-complete-guide/"
@@ -81,7 +81,7 @@ content="D.Pharma vs B.Pharma, pharmacy college Dehradun, D.Pharma Dehradun, B.P
    {
      "@type": "ListItem",
      "position": 3,
-     "name": "D.Pharma vs B.Pharma — Complete Guide for 2026 Admissions",
+     "name": "D.Pharma vs B.Pharma — Complete Guide for 2027 Admissions",
      "item": "https://gnc.edu.in/d-pharma-vs-b-pharma-complete-guide/"
    }
  ]
@@ -485,7 +485,7 @@ content="D.Pharma vs B.Pharma, pharmacy college Dehradun, D.Pharma Dehradun, B.P
 <div class="align-items-center">
 <div class="pageBanner-inner__content inner-content head-sm text-md-start">
 <div class="upper-banner-content">
-<h1 class="mb-1 mt-3 text-center">D.Pharma vs B.Pharma — Complete Guide for 2026 Admissions</h1>
+<h1 class="mb-1 mt-3 text-center">D.Pharma vs B.Pharma — Complete Guide for 2027 Admissions</h1>
 </div>
 </div>
 </div>
@@ -500,12 +500,14 @@ content="D.Pharma vs B.Pharma, pharmacy college Dehradun, D.Pharma Dehradun, B.P
 
 <main class="post-card">
 
-<h2 style="margin:0 0 10px">D.Pharma vs B.Pharma — Complete Guide for 2026 Admissions</h2>
+<h2 style="margin:0 0 10px">D.Pharma vs B.Pharma — Complete Guide for 2027 Admissions</h2>
 
 <div class="post-meta">
 <div><strong>GNC Dehradun Academic Team</strong></div>
 <div>&bull;</div>
 <div>Published: 2026-05-22</div>
+<div>&bull;</div>
+<div>Updated: <time datetime="2026-12-01">1 December 2026</time></div>
 </div>
 
 <img src="upload/blog/b-pharm-vs-d-pharm.jpg"

@@ -64,6 +64,7 @@
   .suggest-card .sc-meta { color:var(--muted); font-size:0.88rem; }
   @media (min-width:992px){ aside .suggested { position:sticky; top:110px; } }
   </style>
+    <?php define('GNC_CANONICAL', 'https://gnc.edu.in/msc-horticulture'); ?>
     <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 <body>
@@ -116,7 +117,7 @@
       </nav>
 
       <article class="post-body" id="post-content">
-        <p>Guru Nanak College (GNC), known for its lush green landscapes and educational excellence, stands out as one of the premier institutions for pursuing a Master of Science in Horticulture (M.Sc. Horticulture) in Dehradun. If you're an aspiring horticulturist, here’s why GNC should be your top choice.</p>
+        <p>Guru Nanak College (GNC), known for its lush green landscapes and educational excellence, stands out as one of the premier institutions for pursuing a Master of Science in Horticulture (M.Sc. Horticulture) in Dehradun. If you're an aspiring horticulturist, here’s why GNC should be your top choice. For current dates, fees and eligibility, see <a href="/msc-horticulture">M.Sc Horticulture admission 2027</a>.</p>
 
         <h2 id="curriculum">Comprehensive Curriculum</h2>
         <p>GNC offers a well-structured M.Sc. Horticulture program covering a broad range of topics essential for a successful career in horticulture. The curriculum includes:</p>

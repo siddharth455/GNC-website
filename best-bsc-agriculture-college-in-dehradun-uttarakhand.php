@@ -1,15 +1,14 @@
 <!DOCTYPE html>
 <html>
-
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best B.Sc Agriculture College in Dehradun 2027 | GNC</title>
+    <title>Best Agriculture College in Dehradun, Uttarakhand 2027 | Placements | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Agriculture college admission 2027 in Dehradun. B.Sc Agriculture, Forestry, M.Sc Agronomy and Horticulture at Guru Nanak College, with farms, labs and placements." />
     <meta name="keywords" content="Best Agriculture College in Dehradun, Agriculture College in Uttarakhand" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best B.Sc Agriculture College in Dehradun 2027 | GNC" />
+    <meta property="og:title" content="Best Agriculture College in Dehradun, Uttarakhand 2027 | Placements | GNC" />
     <meta property="og:description" content="Agriculture college admission 2027 in Dehradun. B.Sc Agriculture, Forestry, M.Sc Agronomy and Horticulture at Guru Nanak College, with farms, labs and placements." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
@@ -873,6 +872,8 @@
             </div>
         </div>
     </section>
+
+    <?php require __DIR__ . "/common/agri-placements.php"; ?>
 
     <!-- Standardized CSS -->
     <style>

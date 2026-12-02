@@ -64,6 +64,7 @@
   .suggest-card .sc-meta { color:var(--muted); font-size:0.88rem; }
   @media (min-width:992px){ aside .suggested { position:sticky; top:110px; } }
   </style>
+    <?php define('GNC_CANONICAL', 'https://gnc.edu.in/agriculture-science'); ?>
     <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 <body>

@@ -3,13 +3,13 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best Computer Science College in Dehradun | B.Tech & BCA</title>
+    <title>Computer Science &amp; Computer Applications College in Dehradun | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="School of Computer Science at Guru Nanak College, Dehradun — B.Tech CSE and BCA with modern labs, industry projects and placements. Admissions 2027 open." />
     <meta name="keywords" content="Best Computer Science College in Dehradun, BCA College in Dehradun" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best Computer Science College in Dehradun | B.Tech &amp; BCA" />
+    <meta property="og:title" content="Computer Science &amp; Computer Applications College in Dehradun | GNC" />
     <meta property="og:description" content="School of Computer Science at Guru Nanak College, Dehradun — B.Tech CSE and BCA with modern labs, industry projects and placements. Admissions 2027 open." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />

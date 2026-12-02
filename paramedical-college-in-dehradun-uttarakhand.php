@@ -3,13 +3,13 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best Paramedical College in Dehradun | Admission 2027 | GNC</title>
+    <title>Best Paramedical College in Dehradun, Uttarakhand 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Paramedical admission 2027 in Dehradun at Guru Nanak College — BMLT, BMRIT, BPT, Optometry and OT Technology. Allied health sciences courses after 12th." />
     <meta name="keywords" content="Best Paramedical College in Dehradun, Paramedical College in Uttarakhand" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best Paramedical College in Dehradun | Admission 2027 | GNC" />
+    <meta property="og:title" content="Best Paramedical College in Dehradun, Uttarakhand 2027 | GNC" />
     <meta property="og:description" content="Paramedical admission 2027 in Dehradun at Guru Nanak College — BMLT, BMRIT, BPT, Optometry and OT Technology. Allied health sciences courses after 12th." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
@@ -902,6 +902,15 @@
                     }
                 </style>
             </div>
+        </div>
+    </section>
+
+    <!-- Paramedical Institute in Uttarakhand -->
+    <section class="py-5 bg-light" id="paramedical-institute-uttarakhand">
+        <div class="container">
+            <h2 class="fw-black mb-3">Paramedical Institute in Uttarakhand – School of Paramedical Sciences, GNC</h2>
+            <div class="accent-bar mb-4"></div>
+            <p class="text-secondary leading-relaxed mb-0">Students from across Uttarakhand choose Guru Nanak College’s School of Paramedical Sciences in Dehradun for <a href="/best-bmlt-college-in-dehradun">BMLT</a>, <a href="/best-bmrit-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun">BMRIT</a>, <a href="/best-operation-theatre-technology-colleges-in-dehradun">Operation Theatre Technology</a>, <a href="/best-bpt-college-in-dehradun-uttarakhand">Physiotherapy (BPT)</a> and <a href="/best-bsc-optometry-college-in-dehradun">B.Sc Optometry</a>, along with <a href="/masters-in-lab-technician">MMLT</a> and <a href="/best-mpt-master-of-physiotherapy-college">MPT</a> at postgraduate level. Every programme combines classroom teaching with laboratory work and hospital training, so students graduate ready for diagnostic labs, imaging centres, hospitals and clinics in Uttarakhand and beyond.</p>
         </div>
     </section>
 
@@ -2138,6 +2147,32 @@
                             <div id="q5" class="accordion-collapse collapse" data-bs-parent="#gncFaqs">
                                 <div class="accordion-body">
                                     Students can work in hospitals, diagnostic labs, clinics, and healthcare organizations.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Q6 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q6">
+                                    6. Which is the best paramedical institute in Uttarakhand?
+                                </button>
+                            </h2>
+                            <div id="q6" class="accordion-collapse collapse" data-bs-parent="#gncFaqs">
+                                <div class="accordion-body">
+                                    Guru Nanak College, Dehradun is one of the best paramedical institutes in Uttarakhand. Its School of Paramedical Sciences offers <a href="/best-bmlt-college-in-dehradun">BMLT</a>, <a href="/best-bmrit-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun">BMRIT</a>, <a href="/best-operation-theatre-technology-colleges-in-dehradun">Operation Theatre Technology</a>, <a href="/best-bpt-college-in-dehradun-uttarakhand">Physiotherapy (BPT)</a> and <a href="/best-bsc-optometry-college-in-dehradun">B.Sc Optometry</a>, plus <a href="/masters-in-lab-technician">MMLT</a> and <a href="/best-mpt-master-of-physiotherapy-college">MPT</a>, with laboratory work and hospital training in every programme.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Q7 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q7">
+                                    7. Which paramedical colleges in Uttarakhand offer BMLT and BMRIT?
+                                </button>
+                            </h2>
+                            <div id="q7" class="accordion-collapse collapse" data-bs-parent="#gncFaqs">
+                                <div class="accordion-body">
+                                    Guru Nanak College, Dehradun offers both <a href="/best-bmlt-college-in-dehradun">BMLT</a> and <a href="/best-bmrit-bachelor-in-medical-radio-imagingtechnology-college-in-dehradun">BMRIT</a>, along with <a href="/best-operation-theatre-technology-colleges-in-dehradun">Operation Theatre Technology</a>, <a href="/best-bpt-college-in-dehradun-uttarakhand">BPT</a>, <a href="/best-bsc-optometry-college-in-dehradun">B.Sc Optometry</a>, <a href="/masters-in-lab-technician">MMLT</a> and <a href="/best-mpt-master-of-physiotherapy-college">MPT</a> at its School of Paramedical Sciences, Jhajhra, Chakrata Road.
                                 </div>
                             </div>
                         </div>

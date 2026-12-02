@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Best M.Sc Horticulture College in Dehradun | Admission 2027</title>
+    <title>M.Sc Horticulture College in Dehradun, Uttarakhand 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="M.Sc Horticulture admission 2027 in Uttarakhand at Guru Nanak College, Dehradun. Research-led teaching, labs and field work. Check eligibility and apply.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Best M.Sc Horticulture College in Dehradun | Admission 2027" />
+    <meta property="og:title" content="M.Sc Horticulture College in Dehradun, Uttarakhand 2027 | GNC" />
     <meta property="og:description" content="M.Sc Horticulture admission 2027 in Uttarakhand at Guru Nanak College, Dehradun. Research-led teaching, labs and field work. Check eligibility and apply." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh"/>
@@ -303,7 +303,7 @@
                 
                 <h2 class="fw-light">Department of <br><b>Agriculture Science</b></h2>
                 <p class="mt-4 mb-0 fw-bold">(M.Sc. Horticulture)</p>
-                <h1>Master of <br>Science in Horticulture <br> at Guru Nanak College</h1>
+                <h1>M.Sc Horticulture in Dehradun, Uttarakhand <br>– Guru Nanak College</h1>
                 <div class="mt-4 d-flex gap-2">
                    <a href="https://application.gnc.edu.in/" target="_blank"> <button class="btn px-4 py-2 fw-bold text-white" style="background: var(--gnc-orange);">APPLY NOW</button></a>
                     <a href="upload/pdf/MSc-Horticulture.pdf" target="_blank" id="printButton1" target="_blank">
