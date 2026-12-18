@@ -4,7 +4,7 @@
     <link rel="icon" type="image/webp" href="images/logog.webp">
     <title>Best B.Sc Forestry College in Dehradun | Admission 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College, the top college for B.Sc. Forestry in Dehradun, Uttarakhand. Renowned for its comprehensive curriculum, expert faculty, and dedication to sustainable forestry practices, Guru Nanak College prepares students for leadership roles in environmental stewardship.">
+    <meta name="description" content="B.Sc Forestry admission 2027 at Guru Nanak College, Dehradun. Four-year course with field training in forest management. Check eligibility and fees.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Best B.Sc Forestry College in Dehradun | Admission 2027 | GNC" />

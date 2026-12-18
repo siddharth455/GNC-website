@@ -6,9 +6,9 @@
     <title>Best B Pharma College in Dehradun | B.Pharm 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Study B.Pharm at Guru Nanak College, one of the best B Pharma colleges in Dehradun. Modern labs, experienced faculty and placement support. Admission 2027 open.">
-    <meta property="og:locale" content="en_US"/>
-    <meta property="og:type" content="website"/>
-    <meta property="og:title" content="Best B Pharma College in Dehradun | B.Pharm 2027 | GNC"/>
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Best B Pharma College in Dehradun | B.Pharm 2027 | GNC" />
     <meta property="og:description" content="Study B.Pharm at Guru Nanak College, one of the best B Pharma colleges in Dehradun. Modern labs, experienced faculty and placement support. Admission 2027 open." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
@@ -16,6 +16,9 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:type" content="image/webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -31,1374 +34,1915 @@
       }
     }
     </script>
-    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;600;700;800&family=Syne:wght@400;700&display=swap" rel="stylesheet">
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-   <link href="new-assets/css/all-styles.css" rel="stylesheet">
-    <script src="new-assets/js/all-scripts.js"></script>
-<style>
-        /* --- Root Variables & Design Tokens --- */
+
+    <?php require_once __DIR__ . '/common/head.php'; ?>
+
+    <style>
+        /* =====================================================================
+           GNC B.PHARM PAGE — CLEAN EDITORIAL REDESIGN
+           Brand Palette: Deep Navy #0b2254 | GNC Orange #fb7b1c | Sky #0f9af1
+           ===================================================================== */
         :root {
-            --ink: #00192d;
-            --ink-2: #1e293b;
-            --paper: #ffffff;
-            --acid: #FB7B1C;
-            --fire: #0f9af1;
-            --sky: #0f9af1;
-            --fog: #f4f7fa;
-            --ghost: rgba(255,255,255,0.06);
-            
-            --bs-white: #fff;
-            --bs-black: #222;
-            --alt-font: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            --gnc-orange: #ff5722;
-            --gnc-blue: #00b7ff;
-            --primary-color: #0f9af1;
-            --accent-color: #f39c12;
-            --text-dark: #333333;
-            --text-gray: #555555;
-            --light-bg: #f8f9fa;
-            --border-color: #dee2e6;
+            --bp-navy: #0b2254;
+            --bp-navy-deep: #07173a;
+            --bp-navy-soft: #132f6e;
+            --bp-orange: #fb7b1c;
+            --bp-orange-hover: #e5680d;
+            --bp-sky: #0f9af1;
+            --bp-sky-soft: rgba(15, 154, 241, 0.1);
+            --bp-ink: #111827;
+            --bp-body: #4b5563;
+            --bp-muted: #6b7280;
+            --bp-surface: #f5f7fa;
+            --bp-surface-alt: #eef3f9;
+            --bp-border: #e5e7eb;
+            --bp-white: #ffffff;
+            --bp-radius-sm: 8px;
+            --bp-radius-md: 14px;
+            --bp-radius-lg: 20px;
+            --bp-shadow-sm: 0 4px 16px rgba(11, 34, 84, 0.06);
+            --bp-shadow-md: 0 12px 32px rgba(11, 34, 84, 0.1);
+            --bp-shadow-lg: 0 22px 50px rgba(7, 23, 58, 0.18);
+            --bp-transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
         }
 
-        /* --- Section Utilities --- */
-        .section-label {
-            font-family: var(--font-ui);
-            font-size: 0.7rem;
+        .bp-page {
+            font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+            color: var(--bp-ink);
+            background: var(--bp-white);
+            overflow-x: hidden;
+            line-height: 1.65;
+        }
+
+        .bp-page *,
+        .bp-page *::before,
+        .bp-page *::after {
+            box-sizing: border-box;
+        }
+
+        .bp-container {
+            width: 100%;
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .bp-sec {
+            padding: 84px 0;
+        }
+
+        .bp-sec-sm {
+            padding: 64px 0;
+        }
+
+        .bp-bg-light {
+            background: var(--bp-surface);
+        }
+
+        .bp-bg-white {
+            background: var(--bp-white);
+        }
+
+        /* Eyebrow & Headings */
+        .bp-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.72rem;
             font-weight: 700;
-            letter-spacing: 4px;
+            letter-spacing: 0.16em;
             text-transform: uppercase;
-            color: var(--acid);
-            margin-bottom: 20px;
+            color: var(--bp-orange);
+            margin-bottom: 12px;
+        }
+
+        .bp-eyebrow::before {
+            content: '';
+            width: 24px;
+            height: 2px;
+            background: var(--bp-orange);
+            display: inline-block;
+        }
+
+        .bp-heading {
+            font-size: clamp(1.85rem, 3.2vw, 2.65rem);
+            font-weight: 800;
+            line-height: 1.15;
+            letter-spacing: -0.02em;
+            color: var(--bp-navy);
+            margin: 0 0 16px;
+        }
+
+        .bp-heading span {
+            color: var(--bp-orange);
+        }
+
+        .bp-heading .bp-sky-txt {
+            color: var(--bp-sky);
+        }
+
+        .bp-lead {
+            font-size: 1.02rem;
+            color: var(--bp-body);
+            max-width: 680px;
+            margin: 0;
+        }
+
+        /* Buttons */
+        .bp-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 13px 26px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            border-radius: var(--bp-radius-sm);
+            text-decoration: none;
+            cursor: pointer;
+            transition: var(--bp-transition);
+            border: 2px solid transparent;
+            white-space: nowrap;
+        }
+
+        .bp-btn-orange {
+            background: var(--bp-orange);
+            color: var(--bp-white);
+            border-color: var(--bp-orange);
+        }
+
+        .bp-btn-orange:hover {
+            background: var(--bp-orange-hover);
+            border-color: var(--bp-orange-hover);
+            color: var(--bp-white);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(251, 123, 28, 0.32);
+        }
+
+        .bp-btn-navy {
+            background: var(--bp-navy);
+            color: var(--bp-white);
+            border-color: var(--bp-navy);
+        }
+
+        .bp-btn-navy:hover {
+            background: var(--bp-navy-soft);
+            border-color: var(--bp-navy-soft);
+            color: var(--bp-white);
+            transform: translateY(-2px);
+        }
+
+        .bp-btn-outline-light {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--bp-white);
+            border-color: rgba(255, 255, 255, 0.45);
+        }
+
+        .bp-btn-outline-light:hover {
+            background: var(--bp-white);
+            color: var(--bp-navy);
+            border-color: var(--bp-white);
+        }
+
+        .bp-btn-outline-navy {
+            background: transparent;
+            color: var(--bp-navy);
+            border-color: var(--bp-navy);
+        }
+
+        .bp-btn-outline-navy:hover {
+            background: var(--bp-navy);
+            color: var(--bp-white);
+        }
+
+        /* =====================================================================
+           1. HERO SECTION + INTEGRATED BOTTOM STATS BAR
+           ===================================================================== */
+        .bp-hero {
+            position: relative;
+            background: var(--bp-navy-deep);
+            color: var(--bp-white);
+            min-height: 100vh;
+            padding-top: 118px;
             display: flex;
             align-items: center;
-            gap: 12px;
-        }
-
-        .section-label::before {
-            content: '';
-            display: block;
-            width: 30px;
-            height: 2px;
-            background: var(--acid);
-        }
-
-        .section-title-about {
-            font-family: var(--font-display);
-            font-size: 2.5rem;
-            line-height: 1.2;
-            letter-spacing: -1px;
-            color: var(--ink);
-            margin-bottom: 30px;
-        }
-
-        .section-title-about .accent {
-            color: var(--acid);
-        }
-
-        .section-title-about .outline {
-            -webkit-text-stroke: 1px rgba(10, 14, 26, 0.15);
-            color: transparent;
-        }
-
-        /* --- Scroll reveal --- */
-        .reveal {
-            opacity: 0;
-            transform: translateY(50px);
-            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-
-        .reveal.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        .reveal-left {
-            opacity: 0;
-            transform: translateX(-50px);
-            transition: all 0.9s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-
-        .reveal-left.visible {
-            opacity: 1;
-            transform: translateX(0);
-        }
-
-        /* Delay utilities */
-        .d1 {
-            transition-delay: 0.1s;
-        }
-
-        .d2 {
-            transition-delay: 0.2s;
-        }
-
-        .d3 {
-            transition-delay: 0.3s;
-        }
-
-        .d4 {
-            transition-delay: 0.4s;
-        }
-
-        /* --- About Section --- */
-        .about-section {
-            padding: 120px 5%;
-            background: linear-gradient(rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0.92)), url('images/stude-4.jpeg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-            position: relative;
             overflow: hidden;
         }
 
-        .about-noise {
+        .bp-hero-bg {
             position: absolute;
             inset: 0;
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
-            opacity: 0.1;
-            pointer-events: none;
+            background: url('upload/hero/B.Pharm.webp') center center / cover no-repeat;
+            opacity: 1;
+            filter: saturate(1.2) contrast(1.06) brightness(1.06);
         }
 
-        .about-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 60px;
-            align-items: stretch;
+        .bp-hero-overlay {
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(95deg, rgba(6, 20, 52, 0.84) 0%, rgba(11, 34, 84, 0.52) 45%, rgba(11, 34, 84, 0.1) 78%, rgba(6, 20, 52, 0.24) 100%),
+                linear-gradient(180deg, rgba(6, 20, 52, 0.16) 0%, rgba(6, 20, 52, 0) 45%, rgba(6, 20, 52, 0.45) 100%);
         }
 
-        .about-left {
+        .bp-hero-body {
             position: relative;
-            display: flex;
-            flex-direction: column;
-            height: 100%;
-        }
-
-        .about-image-wrap {
-            position: relative;
-            aspect-ratio: 1 / 1.05;
-            overflow: hidden;
-            background: var(--ink);
-            height: 100%;
-        }
-
-        .about-right {
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            height: 100%;
-        }
-
-        .about-image-wrap img {
+            z-index: 4;
             width: 100%;
-            height: 100%;
-            object-fit: cover;
-            filter: grayscale(10%);
-            transition: transform 0.6s ease;
+            padding: 36px 0;
         }
 
-        .about-image-wrap:hover img {
-            transform: scale(1.04);
+        .bp-hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.18fr) minmax(320px, 390px);
+            gap: 44px;
+            align-items: center;
         }
 
-        .about-image-overlay {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(to top, rgba(10, 14, 26, 0.2) 0%, transparent 50%);
+        .bp-hero-crumb {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.68);
+            margin-bottom: 18px;
         }
 
-        .about-image-tag {
-            position: absolute;
-            bottom: 24px;
-            left: 24px;
-            background: var(--acid);
-            color: var(--ink);
-            padding: 10px 18px;
-            font-family: var(--font-ui);
+        .bp-hero-crumb a {
+            color: rgba(255, 255, 255, 0.72);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .bp-hero-crumb a:hover {
+            color: var(--bp-orange);
+        }
+
+        .bp-hero-crumb .bp-sep {
+            color: var(--bp-orange);
+        }
+
+        .bp-hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: rgba(15, 154, 241, 0.16);
+            border: 1px solid rgba(15, 154, 241, 0.42);
+            color: #7dd3fc;
             font-size: 0.75rem;
             font-weight: 700;
-            letter-spacing: 2px;
+            letter-spacing: 0.06em;
             text-transform: uppercase;
+            margin-bottom: 16px;
         }
 
-        .about-right p {
-            font-size: 1.15rem;
-            color: var(--ink);
-            opacity: 0.8;
-            line-height: 1.8;
-            margin-bottom: 24px;
+        .bp-hero-title {
+            font-size: clamp(1.5rem, 2.5vw, 2rem);
+            font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: -0.025em;
+            color: var(--bp-white);
+            margin: 0 0 16px;
+            text-shadow: 0 4px 20px rgba(4, 14, 38, 0.45);
         }
 
-        .about-tags {
+        .bp-hero-title span {
+            color: var(--bp-orange);
+        }
+
+        .bp-hero-subtitle {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.92);
+            max-width: 580px;
+            margin: 0 0 28px;
+            text-shadow: 0 2px 12px rgba(4, 14, 38, 0.45);
+        }
+
+        .bp-hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        @media (min-width: 769px) {
+            .bp-hero-actions {
+                margin-left: 24px;
+            }
+        }
+
+        .bp-hero-form-card {
+            position: relative;
+            z-index: 5;
+            width: 100%;
+            max-width: 390px;
+            margin-left: auto;
+            border-radius: var(--bp-radius-md);
+            overflow: hidden;
+            box-shadow: var(--bp-shadow-lg);
+            background: var(--bp-white);
+        }
+
+        /* Override global css/style.css #ee-form-6 absolute/padding rules */
+        .bp-hero-form-card #ee-form-6,
+        .bp-hero-form-card #ee-form-6[id] {
+            position: static !important;
+            display: block !important;
+            width: 100% !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            left: auto !important;
+            right: auto !important;
+            top: auto !important;
+            z-index: 1 !important;
+        }
+
+        .bp-hero-form-card .ee-form-header {
+            width: 100% !important;
+            height: auto !important;
+            min-height: 52px;
+            margin: 0 !important;
+            padding: 12px 16px !important;
+        }
+
+        /* 4-Stat Highlights Strip (Immediately After 100vh Hero) */
+        .bp-hero-stats {
+            position: relative;
+            z-index: 2;
+            background: #06122e;
+            border-top: 1px solid rgba(255, 255, 255, 0.14);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .bp-hero-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+        }
+
+        .bp-hero-stat {
+            padding: 24px 20px;
+            border-right: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 4px;
+        }
+
+        .bp-hero-stat:last-child {
+            border-right: none;
+        }
+
+        .bp-hero-stat-val {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--bp-orange);
+            line-height: 1.2;
+        }
+
+        .bp-hero-stat-lbl {
+            font-size: 0.78rem;
+            color: rgba(255, 255, 255, 0.78);
+            font-weight: 500;
+        }
+
+        /* =====================================================================
+           2. PROGRAM OVERVIEW (2-Col + Quick Snapshot Card)
+           ===================================================================== */
+        .bp-overview-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.85fr);
+            gap: 52px;
+            align-items: start;
+        }
+
+        .bp-overview-copy p {
+            color: var(--bp-body);
+            font-size: 1rem;
+            line-height: 1.78;
+            margin-bottom: 18px;
+        }
+
+        .bp-pill-row {
             display: flex;
             flex-wrap: wrap;
             gap: 10px;
+            margin-top: 24px;
+        }
+
+        .bp-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 8px 14px;
+            border-radius: 999px;
+            background: var(--bp-surface);
+            border: 1px solid var(--bp-border);
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--bp-navy);
+        }
+
+        .bp-pill i {
+            color: var(--bp-sky);
+            font-size: 0.78rem;
+        }
+
+        .bp-snapshot-card {
+            background: var(--bp-surface);
+            border: 1px solid var(--bp-border);
+            border-top: 4px solid var(--bp-orange);
+            border-radius: var(--bp-radius-md);
+            padding: 28px 26px;
+            box-shadow: var(--bp-shadow-sm);
+        }
+
+        .bp-snapshot-title {
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: var(--bp-muted);
+            margin-bottom: 18px;
+        }
+
+        .bp-snapshot-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-bottom: 22px;
+        }
+
+        .bp-snapshot-item {
+            padding-bottom: 12px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .bp-snapshot-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .bp-snapshot-item small {
+            display: block;
+            font-size: 0.74rem;
+            font-weight: 600;
+            color: var(--bp-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-bottom: 2px;
+        }
+
+        .bp-snapshot-item strong {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--bp-navy);
+        }
+
+        .bp-snapshot-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .bp-snapshot-actions .bp-btn {
+            width: 100%;
+        }
+
+        /* =====================================================================
+           3. ELIGIBILITY CRITERIA (3-Column Reference Layout)
+           ===================================================================== */
+        .bp-elig-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 24px;
             margin-top: 32px;
         }
 
-        .about-tag {
-            border: 1px solid rgba(10, 14, 26, 0.1);
-            padding: 8px 18px;
-            font-family: var(--font-ui);
-            font-size: 0.75rem;
-            letter-spacing: 1px;
-            color: var(--ink);
-            opacity: 0.6;
-            transition: all 0.2s;
+        .bp-elig-card {
+            background: var(--bp-surface);
+            border: 1px solid var(--bp-border);
+            border-top: 3px solid var(--bp-orange);
+            border-radius: var(--bp-radius-md);
+            padding: 30px 26px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
         }
 
-        .about-tag:hover {
-            border-color: var(--acid);
-            color: var(--acid);
-            background: rgba(251, 123, 28, 0.05);
+        .bp-elig-card.bp-elig-sky {
+            border-top-color: var(--bp-sky);
         }
 
-        @media (max-width: 900px) {
-            .about-grid {
-                grid-template-columns: 1fr;
-                gap: 40px;
-            }
-            .about-image-wrap {
-                aspect-ratio: 16 / 9; /* More standard wide aspect ratio for mobile */
-                height: auto;
-            }
-        }
-
-        /* --- Page Scope Wrapper --- */
-        .gnc-mb-page-wrapper {
-            font-family: var(--alt-font);
-            color: var(--text-dark);
-            line-height: 1.6;
-            overflow-x: hidden;
-            background-color: #fff;
-        }
-
-        /* --- Action Controls --- */
-        .btn-gnc {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            padding: 12px 30px;
-            font-weight: 700;
-            border-radius: 6px;
-            transition: 0.3s ease;
-            text-decoration: none;
-            gap: 10px;
-        }
-
-        .btn-gnc-primary {
-            background: var(--gnc-orange);
-            color: #fff;
-            border: 1px solid var(--gnc-orange);
-        }
-
-        .btn-gnc-primary:hover {
-            background: #e64a19;
-            transform: translateY(-2px);
-            color: #fff;
-        }
-
-        /* --- Hero Section --- */
-        .gnc-mb-hero {
-            position: relative;
-            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('upload/hero/13.webp') no-repeat center center;
-            background-size: cover;
-            padding: 270px 0 80px;
-            color: #fff;
-        }
-
-        .gnc-mb-hero .gnc-mb-hero-h1 {
-            font-size: calc(1.8rem + 1.5vw);
-            font-weight: 400;
-            line-height: 1.1;
-            margin: 20px 0;
-        }
-
-        .gnc-mb-hero .d-flex {
-            gap: 15px;
-        }
-
-        /* --- Form Widget --- */
-        .internal-form {
-            position: relative;
-            z-index: 10;
-        }
-
-        /* --- Marquee Section --- */
-        .marquee-section {
-            background: #FB7B1C; /* Using hex directly or mapping to --gnc-orange */
-            padding: 16px 0;
-            overflow: hidden;
-            white-space: nowrap;
-        }
-        .marquee-track {
-            display: inline-flex;
-            animation: marquee 60s linear infinite;
-        }
-        .marquee-track span {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.1rem;
-            letter-spacing: 3px;
-            color: #00192d;
-            padding: 0 40px;
-        }
-        .marquee-track .dot {
-            color: #0f9af1;
-            padding: 0 10px;
-        }
-        @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-
-        .content-wrapper {
-            max-width: 1350px;
-            margin: 60px auto;
-            padding: 0 20px;
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 50px;
-        }
-
-        .text-section h1 {
-            font-size: clamp(2rem, 3vw, 2.5rem);
+        .bp-elig-kicker {
+            font-size: 0.72rem;
             font-weight: 800;
-            margin-bottom: 25px;
-            line-height: 1.2;
-            color: var(--text-dark);
-        }
-
-        .text-section p {
-            color: var(--text-gray);
-            line-height: 1.8;
-            margin-bottom: 20px;
-        }
-
-        .director-message {
-            border-left: 4px solid var(--gnc-orange);
-            padding: 30px;
-            background: #f8f9fa;
-            height: fit-content;
-        }
-
-        .director-message .label {
-            font-size: 12px;
-            color: var(--gnc-orange);
+            letter-spacing: 0.12em;
             text-transform: uppercase;
-            font-weight: 700;
-            display: block;
+            color: var(--bp-muted);
+            margin-bottom: 14px;
+        }
+
+        .bp-elig-stat {
+            font-size: clamp(1.85rem, 3vw, 2.3rem);
+            font-weight: 800;
+            color: var(--bp-orange);
+            line-height: 1.1;
             margin-bottom: 10px;
         }
 
-        .director-message h2 {
-            font-size: 1.5rem;
-            font-weight: 800;
-            margin-bottom: 20px;
-            color: var(--text-dark);
+        .bp-elig-sky .bp-elig-stat {
+            color: var(--bp-sky);
         }
 
-        .director-message blockquote {
-            font-style: italic;
-            color: var(--text-gray);
-            line-height: 1.7;
-            margin: 0;
-            font-size: 1.05rem;
+        .bp-elig-card p {
+            font-size: 0.92rem;
+            color: var(--bp-body);
+            margin: 0 0 16px;
+            line-height: 1.65;
         }
 
-        @media (min-width: 1024px) {
-            .content-wrapper {
-                grid-template-columns: 2fr 1fr;
-            }
+        .bp-elig-note {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--bp-navy);
+            padding-top: 14px;
+            border-top: 1px dashed #cbd5e1;
         }
 
-        .about-noise {
-            position: absolute; inset: 0;
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
-            opacity: 0.1;
-            pointer-events: none;
-            z-index: 1;
-        }
-
-        /* --- Global Utility Styles (Needed for migrated sections) --- */
-        .pharmacy-label {
-            font-family: 'Segoe UI', sans-serif;
-            font-size: 0.75rem;
-            font-weight: 700;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: var(--gnc-orange);
-            margin-bottom: 20px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-        .pharmacy-label::before { content: ''; width: 24px; height: 1px; background: currentColor; }
-
-        .pharmacy-title {
-            
-            font-size: clamp(2rem, 5vw, 3.5rem);
-            line-height: 1;
-            font-weight: 800;
-            /* letter-spacing: -1px; */
-        }
-        .pharmacy-title .accent { color: var(--gnc-orange); }
-        .pharmacy-title .outline { -webkit-text-stroke: 1px rgba(10,14,26,0.15); color: transparent; }
-
-        /* --- Curriculum Gallery Styles --- */
-        .curriculum-gallery {
-            padding: 100px 5% 60px;
-            background: var(--ink);
-            overflow: hidden;
-        }
-        .curriculum-gallery .pharmacy-title { color: var(--paper); }
-        .curriculum-gallery .pharmacy-title .outline { -webkit-text-stroke: 1px rgba(255,255,255,0.15); }
-        .curriculum-header {
-            display: flex;
-            justify-content: space-around;
-            align-items: center;
-             margin-bottom: 60px;
-        }
-        .curriculum-header > div:first-child {
-            flex: 0 1 40%;
-        }
-        .curriculum-summary {
-            flex: 0 1 45%;
-        }
-        .curriculum-summary p {
-            font-size: 1.25rem;
-            color: var(--paper);
-            opacity: 0.7;
-            line-height: 1.6;
-        }
-        .curriculum-viewport {
-            overflow-x: auto;
-            padding-bottom: 20px;
-            scrollbar-width: thin;
-            scrollbar-color: var(--acid) rgba(255,255,255,0.05);
-            cursor: grab;
-        }
-        .curriculum-viewport:active { cursor: grabbing; }
-        .curriculum-viewport::-webkit-scrollbar { height: 3px; }
-        .curriculum-viewport::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); }
-        .curriculum-viewport::-webkit-scrollbar-thumb { background: var(--acid); }
-        .curriculum-list {
-            display: flex;
-            gap: 20px;
-            padding: 10px 0;
-            width: max-content;
-        }
-        .curriculum-item {
-            width: 260px;
-            padding: 40px 32px;
-            border: 1px solid rgba(255,255,255,0.1);
-            background: rgba(255,255,255,0.03);
-            flex-shrink: 0;
-            transition: all 0.3s;
+        .bp-elig-spotlight {
             position: relative;
+            border-radius: var(--bp-radius-md);
             overflow: hidden;
+            min-height: 290px;
+            background: var(--bp-navy);
+            display: flex;
+            align-items: flex-end;
+            box-shadow: var(--bp-shadow-md);
         }
-        .curriculum-item::before {
-            content: '';
+
+        .bp-elig-spotlight img {
             position: absolute;
-            bottom: 0; left: 0; right: 0;
-            height: 3px;
-            background: var(--acid);
-            transform: scaleX(0);
-            transform-origin: left;
-            transition: transform 0.3s;
-        }
-        .curriculum-item:hover { background: rgba(255,255,255,0.05); transform: translateY(-6px); border-color: var(--acid); }
-        .curriculum-item:hover::before { transform: scaleX(1); }
-        .curriculum-step {
-            font-family: 'Playfair Display', serif;
-            font-size: 3rem;
-            color: rgba(255,255,255,0.06);
-            line-height: 1;
-            margin-bottom: 20px;
-        }
-        .curriculum-symbol {
-            font-size: 1.8rem;
-            margin-bottom: 16px;
-        }
-        .curriculum-title {
-            font-family: 'Segoe UI', sans-serif;
-            font-size: 0.9rem;
-            font-weight: 700;
-            color: var(--paper);
-            margin-bottom: 12px;
-            line-height: 1.3;
-        }
-        .curriculum-info {
-            font-size: 0.8rem;
-            color: var(--paper);
-            opacity: 0.5;
-            line-height: 1.6;
-        }
-        .curriculum-guide {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-top: 20px;
-            font-family: 'Segoe UI', sans-serif;
-            font-size: 0.7rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            color: rgba(245,242,235,0.25);
-        }
-        .hint-arrow { font-size: 1.2rem; animation: bounceX 1.5s infinite; }
-        @keyframes bounceX { 0%,100% { transform: translateX(0); } 50% { transform: translateX(8px); } }
-
-        @media (max-width: 1024px) {
-            .curriculum-header { flex-direction: column; gap: 30px; align-items: flex-start; }
-            .curriculum-header > div:first-child, .curriculum-summary { flex: 0 1 100%; }
-        }
-
-        /* --- Fee & Video Content Section --- */
-        .gnc-mb-section-heading .gnc-mb-title-h2 {
-            font-weight: 700;
-            margin-bottom: 20px;
-            font-size: 2rem;
-            color: var(--primary-color);
-        }
-        .gnc-mb-fees {
-            padding: 80px 0;
-            background: #fff;
-        }
-        .gnc-mb-fee-container {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 30px;
-        }
-
-        .gnc-mb-fee-col {
-            flex: 1 1 65%;
-            min-width: 300px;
-        }
-
-        .gnc-mb-video-sidebar {
-            flex: 1 1 25%;
-            min-width: 280px;
-            display: flex;
-            flex-direction: column;
-            gap: 30px;
-        }
-
-        .gnc-mb-note-card {
-            background: var(--light-bg);
-            padding: 25px;
-            border-radius: 8px;
-            border-left: 5px solid var(--primary-color);
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-        }
-
-        .gnc-mb-btn-fee-download {
-            display: inline-block;
-            background: var(--accent-color);
-            color: #fff !important;
-            padding: 10px 20px;
-            border-radius: 5px;
-            font-weight: 600;
-            margin-bottom: 30px;
-            transition: 0.3s;
-            text-decoration: none;
-        }
-
-        .gnc-mb-fee-nav .nav-link {
-            border: none;
-            font-weight: 600;
-            padding: 12px 25px;
-            color: var(--text-gray);
-        }
-
-        .gnc-mb-fee-nav .nav-link.active {
-            color: var(--primary-color);
-            border-bottom: 3px solid var(--primary-color);
-            background: none;
-        }
-
-        .gnc-mb-fee-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 10px;
-            background: #fff;
-        }
-
-        .gnc-mb-fee-table th,
-        .gnc-mb-fee-table td {
-            border: 1px solid var(--border-color);
-            padding: 12px 15px;
-            text-align: left;
-            font-size: 0.95rem;
-        }
-
-        .gnc-mb-fee-table th {
-            background-color: var(--primary-color);
-            color: #fff;
-            text-transform: uppercase;
-            font-size: 0.85rem;
-        }
-
-        .gnc-mb-fee-table tbody tr:nth-child(even) {
-            background-color: #fcfcfc;
-        }
-
-        .gnc-mb-fee-table tbody tr:hover {
-            background-color: #f1f7ff;
-        }
-
-        .gnc-mb-fee-table td strong {
-            color: var(--primary-color);
-        }
-
-        /* --- Video Sidebar Card --- */
-        .video-promo-card {
-            padding: 0;
-            box-shadow: none;
-        }
-
-        .video-btn-play {
-            color: #000;
-            font-weight: 800;
-            font-size: 1.1rem;
-            text-transform: uppercase;
-            text-decoration: none;
-            margin-bottom: 15px;
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            cursor: pointer;
-        }
-
-        .video-play-icon {
-            width: 45px;
-            height: 45px;
-            background: red;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .video-thumb-link {
-            display: block;
-            border-radius: 12px;
-            overflow: hidden;
-            margin-bottom: 25px;
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
-            cursor: pointer;
-        }
-
-        .video-thumb-link img {
-            width: 100%;
-            height: auto;
-            display: block;
-        }
-
-        @media (max-width: 991px) {
-            .gnc-mb-fee-container {
-                flex-direction: column;
-            }
-
-            .gnc-mb-fee-col,
-            .gnc-mb-video-sidebar {
-                flex-basis: 100%;
-            }
-        }
-
-        @media (max-width: 576px) {
-            .gnc-mb-fee-col .gnc-mb-title-h2 {
-                font-size: 1.5rem;
-            }
-
-            .gnc-mb-fee-nav .nav-link {
-                padding: 10px 15px;
-                font-size: 0.9rem;
-            }
-
-            .gnc-mb-fee-table th,
-            .gnc-mb-fee-table td {
-                padding: 8px 10px;
-                font-size: 0.85rem;
-            }
-        }
-
-        @media (max-width: 576px) {
-            .btn-gnc {
-                display: block !important;
-                max-width: 180px !important;
-                width: 100% !important;
-                margin: 10px auto !important;
-                text-align: center !important;
-                padding: 10px 20px !important;
-                font-size: 14px !important;
-            }
-
-            .mt-4.d-flex {
-                flex-direction: column;
-                align-items: flex-start !important;
-                gap: 0 !important;
-            }
-
-            .gnc-mb-hero {
-                text-align: left !important;
-            }
-
-            .gnc-mb-hero .btn-gnc {
-                margin: 5px 0 !important;
-            }
-        }
-
-        /* --- Pharmacy Career Opportunities Section --- */
-        .pharmacy-container {
-            max-width: 1250px;
-            margin: 0 auto;
-            padding: 60px 20px;
-            display: flex;
-            gap: 45px;
-            align-items: stretch;
-            box-sizing: border-box;
-            overflow: hidden;
-        }
-
-        .grid-left {
-            flex: 1;
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            grid-template-rows: repeat(2, 1fr);
-            gap: 12px;
-            width: 100%;
-        }
-
-        .grid-left .img-box {
-            overflow: hidden;
-            background: #f1f5f9;
-            border-radius: 10px;
-            height: 100%;
-        }
-
-        .grid-left .img-box img {
+            inset: 0;
             width: 100%;
             height: 100%;
             object-fit: cover;
             transition: transform 0.6s ease;
-            display: block;
         }
 
-        .content-right {
-            flex: 1;
-            width: 100%;
-            min-width: 0;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
+        .bp-elig-spotlight:hover img {
+            transform: scale(1.05);
         }
 
-        .content-right h3 {
-            font-size: clamp(1.6rem, 4.5vw, 2.6rem);
-            font-weight: 800;
-            line-height: 1.2;
-            margin-bottom: 15px;
-            color: var(--bs-black);
-            letter-spacing: -0.5px;
+        .bp-elig-spotlight::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(11, 34, 84, 0.15) 0%, rgba(7, 23, 58, 0.92) 100%);
         }
 
-        .content-right .intro-text {
-            font-size: 1.1rem;
-            line-height: 1.5;
-            color: var(--text-gray);
-            margin-bottom: 12px;
-        }
-
-        .slider-wrap {
-            margin-top: 25px;
-            border-top: 1px solid var(--border-color);
-            padding-top: 20px;
+        .bp-elig-spotlight-cap {
             position: relative;
+            z-index: 2;
+            padding: 24px;
+            color: var(--bp-white);
         }
 
-        .slider-head {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 20px;
-        }
-
-        .slider-head span {
-            font-weight: 800;
-            text-transform: uppercase;
-            color: var(--gnc-blue);
-            font-size: 0.8rem;
-        }
-
-        .slider-view {
-            overflow: hidden;
-            width: 100%;
-            cursor: grab;
-        }
-
-        .slider-track {
-            display: flex;
-            gap: 15px;
-            transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-            will-change: transform;
-        }
-
-        .pathway-card {
-            flex: 0 0 300px;
-            background: var(--light-bg);
-            padding: 22px;
-            border-left: 4px solid var(--gnc-orange);
-            transition: 0.3s ease;
-            box-sizing: border-box;
-        }
-
-        .pathway-card:hover {
-            background: #fff;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.07);
-            border-left-color: var(--gnc-blue);
-        }
-
-        .pathway-card h5 {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            font-size: 1.05rem;
-            color: var(--bs-black);
-            margin: 0 0 8px 0;
+        .bp-elig-spotlight-cap span {
+            display: inline-block;
+            font-size: 0.7rem;
             font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: var(--bp-orange);
+            margin-bottom: 6px;
         }
 
-        .pathway-card p {
-            font-size: 0.88rem;
-            line-height: 1.5;
-            color: var(--text-gray);
+        .bp-elig-spotlight-cap h4 {
+            font-size: 1.08rem;
+            font-weight: 700;
+            color: var(--bp-white);
+            margin: 0 0 4px;
+        }
+
+        .bp-elig-spotlight-cap p {
+            font-size: 0.84rem;
+            color: rgba(255, 255, 255, 0.82);
             margin: 0;
         }
 
-        .nav-ctrl {
-            display: flex;
-            gap: 8px;
+        /* =====================================================================
+           4. FEE STRUCTURE & SCHOLARSHIPS (Tabs + Tables + Video Sidebar)
+           ===================================================================== */
+        .bp-fee-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1.45fr) minmax(280px, 0.75fr);
+            gap: 40px;
+            align-items: start;
         }
 
-        .btn-nav {
-            width: 36px;
-            height: 36px;
-            border: 2px solid var(--gnc-blue);
-            background: #fff;
-            color: var(--gnc-blue);
+        .bp-fee-header-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .bp-tabs {
+            display: inline-flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            background: var(--bp-white);
+            border: 1px solid var(--bp-border);
+            padding: 5px;
+            border-radius: var(--bp-radius-sm);
+            margin-bottom: 24px;
+        }
+
+        .bp-tab-btn {
+            border: none;
+            background: transparent;
+            padding: 10px 20px;
+            font-size: 0.86rem;
+            font-weight: 700;
+            color: var(--bp-body);
+            border-radius: 6px;
+            cursor: pointer;
+            transition: var(--bp-transition);
+        }
+
+        .bp-tab-btn.active {
+            background: var(--bp-navy);
+            color: var(--bp-white);
+            box-shadow: 0 4px 12px rgba(11, 34, 84, 0.22);
+        }
+
+        .bp-tab-panel {
+            display: none;
+        }
+
+        .bp-tab-panel.active {
+            display: block;
+            animation: bpFadeIn 0.25s ease;
+        }
+
+        @keyframes bpFadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .bp-table-title {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--bp-navy);
+            margin: 22px 0 10px;
+            padding-left: 12px;
+            border-left: 3px solid var(--bp-sky);
+        }
+
+        .bp-table-wrap {
+            overflow-x: auto;
+            border-radius: var(--bp-radius-sm);
+            border: 1px solid var(--bp-border);
+            background: var(--bp-white);
+        }
+
+        .bp-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 460px;
+        }
+
+        .bp-table th {
+            background: var(--bp-navy);
+            color: var(--bp-white);
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 13px 16px;
+            text-align: left;
+        }
+
+        .bp-table td {
+            padding: 12px 16px;
+            font-size: 0.9rem;
+            color: var(--bp-body);
+            border-top: 1px solid var(--bp-border);
+        }
+
+        .bp-table tbody tr:hover {
+            background: #f8fafc;
+        }
+
+        .bp-table td strong {
+            color: var(--bp-navy);
+        }
+
+        .bp-fee-sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+
+        .bp-video-card {
+            background: var(--bp-white);
+            border: 1px solid var(--bp-border);
+            border-radius: var(--bp-radius-md);
+            overflow: hidden;
+            box-shadow: var(--bp-shadow-sm);
+        }
+
+        .bp-video-thumb {
+            position: relative;
+            display: block;
+            aspect-ratio: 16 / 9;
+            background: var(--bp-navy-deep);
+            overflow: hidden;
+            border: none;
+            width: 100%;
+            padding: 0;
+            cursor: pointer;
+        }
+
+        .bp-video-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .bp-video-thumb:hover img {
+            transform: scale(1.04);
+        }
+
+        .bp-video-play {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background: var(--bp-orange);
+            color: var(--bp-white);
             display: flex;
             align-items: center;
             justify-content: center;
-            cursor: pointer;
+            font-size: 1.2rem;
+            box-shadow: 0 10px 25px rgba(251, 123, 28, 0.45);
+            transition: var(--bp-transition);
+        }
+
+        .bp-video-thumb:hover .bp-video-play {
+            transform: translate(-50%, -50%) scale(1.08);
+        }
+
+        .bp-video-meta {
+            padding: 20px;
+        }
+
+        .bp-video-meta h4 {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--bp-navy);
+            margin: 0 0 12px;
+            line-height: 1.3;
+        }
+
+        .bp-video-meta h4 span {
+            color: var(--bp-orange);
+        }
+
+        .bp-note-box {
+            background: var(--bp-white);
+            border: 1px solid var(--bp-border);
+            border-left: 4px solid var(--bp-sky);
+            border-radius: var(--bp-radius-md);
+            padding: 22px;
+        }
+
+        .bp-note-box h5 {
+            font-size: 0.96rem;
+            font-weight: 800;
+            color: var(--bp-navy);
+            margin: 0 0 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .bp-note-box h5 i {
+            color: var(--bp-sky);
+        }
+
+        .bp-note-box ul,
+        .bp-note-box ol {
+            padding-left: 18px;
+            margin: 0;
+            font-size: 0.86rem;
+            color: var(--bp-body);
+        }
+
+        .bp-note-box li {
+            margin-bottom: 8px;
+        }
+
+        /* =====================================================================
+           5. WHAT THIS PROGRAM AIMS FOR (6 Outcomes Grid + Full 12-Subject Carousel)
+           ===================================================================== */
+        .bp-outcomes-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+            margin-top: 36px;
+        }
+
+        .bp-outcome-card {
+            background: var(--bp-white);
+            border: 1px solid var(--bp-border);
+            border-radius: var(--bp-radius-md);
+            padding: 26px 24px;
+            transition: var(--bp-transition);
+            position: relative;
+        }
+
+        .bp-outcome-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--bp-sky);
+            box-shadow: var(--bp-shadow-md);
+        }
+
+        .bp-outcome-num {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.14em;
+            color: var(--bp-orange);
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .bp-outcome-card h4 {
+            font-size: 1.04rem;
+            font-weight: 700;
+            color: var(--bp-navy);
+            margin: 0 0 8px;
+        }
+
+        .bp-outcome-card p {
+            font-size: 0.88rem;
+            color: var(--bp-body);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .bp-subjects-strip {
+            margin-top: 42px;
+            background: var(--bp-white);
+            border: 1px solid var(--bp-border);
+            border-radius: var(--bp-radius-md);
+            padding: 28px;
+        }
+
+        .bp-subjects-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .bp-subjects-top h3 {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--bp-navy);
+            margin: 0;
+        }
+
+        .bp-swiper-controls {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .bp-circle-btn {
+            width: 38px;
+            height: 38px;
             border-radius: 50%;
-            transition: 0.3s;
+            border: 1px solid var(--bp-border);
+            background: var(--bp-white);
+            color: var(--bp-navy);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--bp-transition);
         }
 
-        .btn-nav:hover {
-            background: var(--gnc-orange);
+        .bp-circle-btn:hover {
+            background: var(--bp-orange);
+            border-color: var(--bp-orange);
+            color: var(--bp-white);
+        }
+
+        .bp-subject-slide {
+            background: var(--bp-surface);
+            border: 1px solid var(--bp-border);
+            border-left: 3px solid var(--bp-sky);
+            border-radius: var(--bp-radius-sm);
+            padding: 20px;
+            height: auto;
+        }
+
+        .bp-subject-code {
+            font-size: 0.72rem;
+            font-weight: 800;
+            color: var(--bp-orange);
+            letter-spacing: 0.1em;
+            margin-bottom: 6px;
+        }
+
+        .bp-subject-slide h5 {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--bp-navy);
+            margin: 0 0 6px;
+        }
+
+        .bp-subject-slide p {
+            font-size: 0.84rem;
+            color: var(--bp-body);
+            margin: 0;
+            line-height: 1.55;
+        }
+
+        /* =====================================================================
+           6. LEARNING THAT LEADS SOMEWHERE + ENHANCED WEBP LAB CAROUSEL
+           ===================================================================== */
+        .bp-learning-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-top: 32px;
+            margin-bottom: 32px;
+        }
+
+        .bp-learning-card {
+            background: var(--bp-surface);
+            border: 1px solid var(--bp-border);
+            border-radius: var(--bp-radius-md);
+            padding: 28px;
+        }
+
+        .bp-learning-card h3 {
+            font-size: 1.12rem;
+            font-weight: 800;
+            color: var(--bp-navy);
+            margin: 0 0 12px;
+        }
+
+        .bp-learning-card p {
+            font-size: 0.94rem;
+            color: var(--bp-body);
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        .bp-check-ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .bp-check-ul li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.92rem;
+            color: var(--bp-body);
+        }
+
+        .bp-check-ul li i {
+            color: var(--bp-orange);
+            margin-top: 4px;
+            font-size: 0.82rem;
+            flex-shrink: 0;
+        }
+
+        /* Lab Carousel Showcase */
+        .bp-lab-carousel-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 18px;
+        }
+
+        .bp-lab-carousel-head h3 {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--bp-navy);
+            margin: 0;
+        }
+
+        .bp-lab-carousel-head h3 span {
+            color: var(--bp-sky);
+        }
+
+        .bp-lab-slide {
+            position: relative;
+            border-radius: var(--bp-radius-md);
+            overflow: hidden;
+            background: var(--bp-navy);
+            aspect-ratio: 16 / 10;
+            box-shadow: var(--bp-shadow-sm);
+        }
+
+        .bp-lab-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.55s ease;
+        }
+
+        .bp-lab-slide:hover img {
+            transform: scale(1.04);
+        }
+
+        .bp-lab-slide-caption {
+            position: absolute;
+            inset: auto 0 0 0;
+            padding: 28px 20px 16px;
+            background: linear-gradient(180deg, rgba(7, 23, 58, 0) 0%, rgba(7, 23, 58, 0.9) 100%);
+            color: var(--bp-white);
+        }
+
+        .bp-lab-slide-tag {
+            display: inline-block;
+            font-size: 0.68rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--bp-orange);
+            margin-bottom: 3px;
+        }
+
+        .bp-lab-slide-caption h4 {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--bp-white);
+            margin: 0;
+        }
+
+        .bp-lab-swiper .swiper-pagination {
+            position: static;
+            margin-top: 18px;
+        }
+
+        .bp-lab-swiper .swiper-pagination-bullet-active {
+            background: var(--bp-orange);
+        }
+
+        /* =====================================================================
+           7. WHERE THIS PROGRAM TAKES YOU (Deep Navy Dark Section)
+           ===================================================================== */
+        .bp-careers-dark {
+            background: linear-gradient(135deg, var(--bp-navy-deep) 0%, var(--bp-navy) 100%);
+            color: var(--bp-white);
+            position: relative;
+        }
+
+        .bp-careers-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+            gap: 48px;
+            align-items: center;
+        }
+
+        .bp-careers-dark .bp-heading {
+            color: var(--bp-white);
+        }
+
+        .bp-careers-dark .bp-lead {
+            color: rgba(255, 255, 255, 0.82);
+            margin-bottom: 28px;
+        }
+
+        .bp-career-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px 22px;
+        }
+
+        .bp-career-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 12px 14px;
+            border-radius: var(--bp-radius-sm);
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: var(--bp-transition);
+        }
+
+        .bp-career-row:hover {
+            background: rgba(255, 255, 255, 0.09);
+            border-color: rgba(251, 123, 28, 0.5);
+        }
+
+        .bp-career-dot {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: rgba(251, 123, 28, 0.18);
+            color: var(--bp-orange);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.72rem;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .bp-career-row strong {
+            display: block;
+            font-size: 0.94rem;
+            color: var(--bp-white);
+            margin-bottom: 2px;
+        }
+
+        .bp-career-row span {
+            display: block;
+            font-size: 0.78rem;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.45;
+        }
+
+        .bp-career-media {
+            position: relative;
+        }
+
+        .bp-career-swiper {
+            border-radius: var(--bp-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--bp-shadow-lg);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+        }
+
+        .bp-career-slide {
+            position: relative;
+            aspect-ratio: 4 / 3;
+            background: var(--bp-navy-deep);
+        }
+
+        .bp-career-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .bp-career-slide-badge {
+            position: absolute;
+            bottom: 16px;
+            left: 16px;
+            right: 16px;
+            padding: 12px 16px;
+            border-radius: var(--bp-radius-sm);
+            background: rgba(7, 23, 58, 0.85);
+            backdrop-filter: blur(6px);
+            color: var(--bp-white);
+            font-size: 0.84rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .bp-career-slide-badge span {
+            color: var(--bp-orange);
+            font-weight: 700;
+        }
+
+        /* =====================================================================
+           8. WHY CHOOSE GNC (UTTARAKHAND PHARMA HUB) & HOW TO APPLY
+           ===================================================================== */
+        .bp-why-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+            gap: 48px;
+            align-items: center;
+        }
+
+        .bp-why-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 24px;
+        }
+
+        .bp-why-box {
+            background: var(--bp-surface);
+            border: 1px solid var(--bp-border);
+            border-radius: var(--bp-radius-sm);
+            padding: 18px;
+        }
+
+        .bp-why-box h5 {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--bp-navy);
+            margin: 0 0 6px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .bp-why-box h5 i {
+            color: var(--bp-orange);
+        }
+
+        .bp-why-box p {
+            font-size: 0.85rem;
+            color: var(--bp-body);
+            margin: 0;
+            line-height: 1.55;
+        }
+
+        .bp-why-photo {
+            border-radius: var(--bp-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--bp-shadow-md);
+            border: 1px solid var(--bp-border);
+        }
+
+        .bp-why-photo img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* How to Apply Steps */
+        .bp-apply-tabs {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            max-width: 780px;
+            margin: 0 auto 32px;
+            background: var(--bp-surface);
+            padding: 8px;
+            border-radius: var(--bp-radius-md);
+            border: 1px solid var(--bp-border);
+        }
+
+        .bp-apply-tab {
+            border: none;
+            background: transparent;
+            padding: 14px 12px;
+            border-radius: var(--bp-radius-sm);
+            cursor: pointer;
+            text-align: center;
+            transition: var(--bp-transition);
+        }
+
+        .bp-apply-tab span {
+            display: block;
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--bp-muted);
+            margin-bottom: 3px;
+        }
+
+        .bp-apply-tab strong {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--bp-navy);
+        }
+
+        .bp-apply-tab.active {
+            background: var(--bp-white);
+            box-shadow: var(--bp-shadow-sm);
+        }
+
+        .bp-apply-tab.active strong {
+            color: var(--bp-orange);
+        }
+
+        .bp-apply-panel {
+            display: none;
+            grid-template-columns: 1.1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            background: var(--bp-surface);
+            border: 1px solid var(--bp-border);
+            border-radius: var(--bp-radius-lg);
+            padding: 32px;
+        }
+
+        .bp-apply-panel.active {
+            display: grid;
+            animation: bpFadeIn 0.3s ease;
+        }
+
+        .bp-apply-img {
+            border-radius: var(--bp-radius-md);
+            overflow: hidden;
+            aspect-ratio: 16 / 10;
+            box-shadow: var(--bp-shadow-sm);
+        }
+
+        .bp-apply-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .bp-apply-copy h4 {
+            font-size: 1.45rem;
+            font-weight: 800;
+            color: var(--bp-navy);
+            margin: 0 0 12px;
+        }
+
+        .bp-apply-copy p {
+            color: var(--bp-body);
+            margin: 0 0 22px;
+            line-height: 1.7;
+        }
+
+        /* =====================================================================
+           9. QUESTIONS, ANSWERED (2-Col FAQ Matching Reference & schema-faq.php)
+           ===================================================================== */
+        #gnc-faq-wrapper.bp-faq-sec {
+            background: var(--bp-white);
+            padding: 84px 0;
+        }
+
+        .bp-faq-grid {
+            display: grid;
+            grid-template-columns: minmax(260px, 0.78fr) minmax(0, 1.35fr);
+            gap: 52px;
+            align-items: start;
+        }
+
+        .bp-faq-contact {
+            margin: 22px 0 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .bp-faq-contact-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.92rem;
+            color: var(--bp-ink);
+        }
+
+        .bp-faq-contact-row i {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: var(--bp-surface);
+            color: var(--bp-sky);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .bp-faq-list {
+            border-top: 1px solid var(--bp-border);
+        }
+
+        .bp-faq-list .gnc-faq-item {
+            border-bottom: 1px solid var(--bp-border);
+        }
+
+        .bp-faq-list .gnc-faq-item summary {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 20px 4px;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--bp-navy);
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+
+        .bp-faq-list .gnc-faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .bp-faq-list .gnc-faq-item summary::after {
+            content: '+';
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: var(--bp-surface);
+            color: var(--bp-orange);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.15rem;
+            font-weight: 600;
+            flex-shrink: 0;
+            transition: var(--bp-transition);
+        }
+
+        .bp-faq-list .gnc-faq-item[open] summary::after {
+            content: '−';
+            background: var(--bp-orange);
+            color: var(--bp-white);
+        }
+
+        .bp-faq-list .gnc-faq-item summary:hover {
+            color: var(--bp-orange);
+        }
+
+        .bp-faq-list .gnc-faq-answer {
+            padding: 0 4px 20px;
+            font-size: 0.94rem;
+            color: var(--bp-body);
+            line-height: 1.7;
+        }
+
+        /* =====================================================================
+           10. OTHER PROGRAMS IN THE SCHOOL OF PHARMACY
+           ===================================================================== */
+        .bp-other-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 26px;
+        }
+
+        .bp-other-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 20px;
+            background: var(--bp-white);
+            border: 1px solid var(--bp-border);
+            border-radius: var(--bp-radius-sm);
+            color: var(--bp-navy);
+            font-size: 0.92rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: var(--bp-transition);
+            box-shadow: 0 2px 8px rgba(11, 34, 84, 0.04);
+        }
+
+        .bp-other-pill i {
+            color: var(--bp-orange);
+            transition: transform 0.2s;
+        }
+
+        .bp-other-pill:hover {
+            border-color: var(--bp-orange);
+            color: var(--bp-orange);
+            transform: translateY(-2px);
+            box-shadow: var(--bp-shadow-sm);
+        }
+
+        .bp-other-pill:hover i {
+            transform: translateX(3px);
+        }
+
+        /* =====================================================================
+           11. BOTTOM CTA BANNER
+           ===================================================================== */
+        .bp-cta-banner {
+            background: linear-gradient(135deg, var(--bp-navy-deep) 0%, var(--bp-navy) 100%);
+            color: var(--bp-white);
+            text-align: center;
+            padding: 72px 24px;
+        }
+
+        .bp-cta-banner h2 {
+            font-size: clamp(1.75rem, 3.4vw, 2.5rem);
+            font-weight: 800;
+            color: var(--bp-white);
+            margin: 0 0 12px;
+        }
+
+        .bp-cta-banner h2 span {
+            color: var(--bp-orange);
+        }
+
+        .bp-cta-banner p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1.02rem;
+            margin: 0 0 28px;
+        }
+
+        .bp-cta-btns {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 14px;
+        }
+
+        /* Video Modal */
+        .bp-video-modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(7, 23, 58, 0.88);
+            z-index: 10000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .bp-video-modal.is-open {
+            display: flex;
+        }
+
+        .bp-video-modal-box {
+            position: relative;
+            width: 100%;
+            max-width: 880px;
+            background: #000;
+            border-radius: var(--bp-radius-md);
+            overflow: hidden;
+            aspect-ratio: 16 / 9;
+            box-shadow: var(--bp-shadow-lg);
+        }
+
+        .bp-video-modal-box iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .bp-video-close {
+            position: fixed;
+            top: 20px;
+            right: 24px;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            background: rgba(11, 34, 84, 0.8);
             color: #fff;
-            border-color: var(--gnc-orange);
+            font-size: 1.4rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
         }
 
+        /* =====================================================================
+           RESPONSIVE BREAKPOINTS
+           ===================================================================== */
         @media (max-width: 1024px) {
-            .pharmacy-container {
-                flex-direction: column;
-                gap: 30px;
-                align-items: center;
+            .bp-hero {
+                min-height: auto;
             }
 
-            .grid-left {
-                order: 2;
-                grid-template-rows: repeat(2, auto);
+            .bp-hero-form-card {
+                margin-left: 0;
+                max-width: 440px;
             }
 
-            .grid-left .img-box {
-                aspect-ratio: 1 / 1;
+            .bp-hero-grid,
+            .bp-overview-grid,
+            .bp-fee-layout,
+            .bp-careers-grid,
+            .bp-why-grid,
+            .bp-faq-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
             }
 
-            .content-right {
-                order: 1;
+            .bp-elig-grid,
+            .bp-outcomes-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
             }
 
-            .pathway-card {
-                flex: 0 0 85%;
+            .bp-hero-stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .bp-hero-stat:nth-child(2) {
+                border-right: none;
+            }
+
+            .bp-hero-stat:nth-child(1),
+            .bp-hero-stat:nth-child(2) {
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .bp-hero {
+                min-height: auto;
+                padding-top: 92px;
+            }
+
+            .bp-hero-body {
+                padding: 28px 0 36px;
+            }
+
+            .bp-sec {
+                padding: 58px 0;
+            }
+
+            .bp-sec-sm {
+                padding: 46px 0;
+            }
+
+            .bp-elig-grid,
+            .bp-outcomes-grid,
+            .bp-learning-grid,
+            .bp-career-list,
+            .bp-why-features,
+            .bp-apply-panel.active {
+                grid-template-columns: 1fr;
+            }
+
+            .bp-apply-tabs {
+                grid-template-columns: 1fr;
+            }
+
+            .bp-hero-actions .bp-btn,
+            .bp-cta-btns .bp-btn {
+                width: 100%;
             }
         }
 
         @media (max-width: 480px) {
-            .pharmacy-container {
-                padding: 40px 15px;
+            .bp-container {
+                padding: 0 16px;
             }
 
-            .grid-left {
-                gap: 8px;
-            }
-
-            .pathway-card {
-                flex: 0 0 calc(100vw - 60px);
-            }
-
-            .slider-head span {
-                font-size: 0.7rem;
-            }
-        }
-
-        /* New CSS for Why Choose Us Section */
-        #why-choose-us-new {
-            background: linear-gradient(135deg, #00192d, #003366);
-            color: #fff;
-            padding: 80px 0;
-            font-family: 'Inter', sans-serif;
-            position: relative;
-            overflow: hidden;
-            margin-top:2rem;
-            margin-bottom: 2rem;
-        }
-
-        #why-choose-us-new::before {
-            content: '';
-            position: absolute;
-            top: -50px;
-            left: -50px;
-            width: 200px;
-            height: 200px;
-            background: rgba(255, 255, 255, 0.05);
-            border-radius: 20px;
-            transform: rotate(45deg);
-        }
-
-        #why-choose-us-new::after {
-            content: '';
-            position: absolute;
-            bottom: -50px;
-            right: -50px;
-            width: 200px;
-            height: 200px;
-            background: rgba(255, 255, 255, 0.05);
-            border-radius: 20px;
-            transform: rotate(45deg);
-        }
-
-        .why-choose-us-container {
-            max-width: 1320px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        .why-choose-us-layout {
-            display: grid;
-            grid-template-columns: 0.8fr 1.2fr;
-            gap: 50px;
-            align-items: center;
-        }
-
-        .why-choose-us-images {
-            position: relative;
-            height: 500px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .image-stack {
-            position: relative;
-            width: 100%;
-            max-width: 450px;
-            height: 100%;
-        }
-
-        .stack-img {
-            position: absolute;
-            width: 320px;
-            height: 320px;
-            object-fit: cover;
-            border-radius: 15px;
-            border: 5px solid rgba(255, 255, 255, 0.2);
-            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
-            transition: all 0.3s ease;
-        }
-
-        .stack-img.img-1 {
-            top: 0;
-            left: 0;
-            z-index: 1;
-        }
-
-        .stack-img.img-2 {
-            top: 260px;
-            left: 155px;
-            z-index: 2;
-        }
-
-        .why-choose-us-content {
-            padding-left: 20px;
-            padding-top: 1rem;
-        }
-
-        .why-choose-us-title {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(2.5rem, 5vw, 3.5rem);
-            font-weight: 700;
-            margin-bottom: 15px;
-            line-height: 1.1;
-        }
-
-        .why-choose-us-description {
-            font-size: 1.1rem;
-            line-height: 1.6;
-            margin-bottom: 40px;
-            opacity: 0.8;
-        }
-
-        .why-choose-us-features-list {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-
-        .feature-list-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 15px;
-        }
-
-        .feature-tick {
-            flex-shrink: 0;
-            width: 24px;
-            height: 24px;
-            background: #FB7B1C; /* GNC Orange */
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-top: 4px;
-            box-shadow: 0 4px 10px rgba(251, 123, 28, 0.3);
-        }
-
-        .feature-tick i {
-            color: #fff;
-            font-size: 12px;
-        }
-
-        .feature-content {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-        }
-
-        .feature-title {
-            font-size: 1.25rem;
-            font-weight: 700;
-            margin: 0;
-            color: #fff;
-        }
-
-        .feature-text {
-            font-size: 1.05rem;
-            line-height: 1.5;
-            opacity: 0.85;
-            margin: 0;
-        }
-
-        /* Responsive for Why Choose Us */
-        @media (max-width: 992px) {
-            .why-choose-us-layout {
-                grid-template-columns: 1fr;
-                text-align: left;
-            }
-            .why-choose-us-images {
-                height: 400px;
-                margin-bottom: 40px;
-                justify-content: flex-start;
-            }
-            .image-stack {
-                margin: 0;
-            }
-            .stack-img {
-                width: 240px;
-                height: 240px;
-            }
-            .stack-img.img-1 {
-                top: 0;
-                left: 0;
-            }
-            .stack-img.img-2 {
-                top: 150px;
-                left: 150px;
-            }
-            .why-choose-us-content {
-                padding-left: 0;
-            }
-            .why-choose-us-features-grid {
+            .bp-hero-stats-grid {
                 grid-template-columns: 1fr;
             }
-            .feature-item {
-                align-items: flex-start;
-            }
-        }
 
-        @media (max-width: 576px) {
-            #why-choose-us-new {
-                padding: 60px 0;
+            .bp-hero-stat {
+                border-right: none;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
             }
-            .why-choose-us-images {
-                height: 280px;
-                justify-content: flex-start;
-            }
-            .image-stack {
-                margin: 0;
-            }
-            .stack-img {
-                width: 230px;
-                height: 230px;
-            }
-            .stack-img.img-1 {
-                top: 0;
-                left: 0;
-            }
-            .stack-img.img-2 {
-                top: 150px;
-                left: 150px;
-            }
-            .why-choose-us-title {
-                font-size: 2rem;
-            }
-            .why-choose-us-description {
-                font-size: 1rem;
-            }
-            .feature-icon {
-                font-size: 2rem;
-            }
-            .feature-title {
-                font-size: 1.1rem;
-            }
-            .feature-text {
-                font-size: 0.9rem;
+
+            .bp-hero-stat:last-child {
+                border-bottom: none;
             }
         }
     </style>
-    <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
+
 <body>
     <?php require("common/header.php"); ?>
 
-    <!-- 1. Hero Section -->
-    <section class="gnc-mb-hero">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-7">
-                    <h2 class="fw-light" data-aos="fade-right" data-aos-duration="500">School of <br><b>Pharmaceutical
-                            Sciences</b></h2>
-                     <p class="mt-4 mb-0 fw-bold" data-aos="fade-right" data-aos-duration="600">(B.Pharm)</p>
-                    <h1 class="gnc-mb-hero-h1" data-aos="fade-right" data-aos-duration="700">Bachelor of <br>Pharmacy <br> at Guru Nanak College</h1>
-                    <div class="mt-4 d-flex" data-aos="fade-up" data-aos-duration="800">
-                        <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc btn-gnc-primary">
-                            APPLY NOW 2027-28
-                        </a>
-                        <a href="upload/pdf/b-pharma.pdf" target="_blank" class="btn-gnc btn-gnc-primary">
-                            Download Brochure
-                        </a>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-5 col-xl-3">
-                    <div class="internal-form">
-                        <span id="ee-form-6">
-                            <script
-                                src="https://eeconfigstaticfiles.blob.core.windows.net/staticfiles/applycbc/ee-form-widget/form-6/widget.js"
-                                defer></script>
-                        </span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
+    <main class="bp-page">
 
-    <!-- MARQUEE -->
-    <div class="marquee-section">
-      <div class="marquee-track" id="marqueeTrack">
-        <span>B.Pharm 2027 Admissions Open</span><span class="dot">◆</span>
-        <span>Guru Nanak College · Dehradun</span><span class="dot">◆</span>
-        <span>School of Pharmaceutical Sciences</span><span class="dot">◆</span>
-        <span>Scholarships Available</span><span class="dot">◆</span>
-        <span>24+ Years of Excellence</span><span class="dot">◆</span>
-        <span>Industry Placement Support</span><span class="dot">◆</span>
-        <span>Modern Pharmacy Labs</span><span class="dot">◆</span>
-        <span>4-Year Undergraduate Program</span><span class="dot">◆</span>
-        <!-- duplicate for seamless loop -->
-        <span>B.Pharm 2027 Admissions Open</span><span class="dot">◆</span>
-        <span>Guru Nanak College · Dehradun</span><span class="dot">◆</span>
-        <span>School of Pharmaceutical Sciences</span><span class="dot">◆</span>
-        <span>Scholarships Available</span><span class="dot">◆</span>
-        <span>24+ Years of Excellence</span><span class="dot">◆</span>
-        <span>Industry Placement Support</span><span class="dot">◆</span>
-        <span>Modern Pharmacy Labs</span><span class="dot">◆</span>
-        <span>4-Year Undergraduate Program</span><span class="dot">◆</span>
-      </div>
-    </div>
+        <!-- =================================================================
+             1. HERO SECTION + INTEGRATED BOTTOM STATS STRIP
+             ================================================================= -->
+        <section class="bp-hero">
+            <div class="bp-hero-bg" aria-hidden="true"></div>
+            <div class="bp-hero-overlay" aria-hidden="true"></div>
 
-    <section class="about-section" id="about">
-        <div class="about-noise"></div>
-        <div class="about-grid">
-            <div class="about-left reveal-left">
-                <div class="about-image-wrap">
-                    <div style="width:100%;height:100%; background: url('images/Class.webp') center/cover no-repeat; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;">
-                    </div>
-                    <div class="about-image-overlay"></div>
-                    <div class="about-image-tag">Est. 2009 · Dehradun</div>
-                </div>
-            </div>
-             <div class="about-right">
-                <div class="section-label reveal">About the Program</div>
-                <h2 class="section-title-about reveal">Guru Nanak College - Best <span class="accent">B.Pharm</span> College in Dehradun, <span class="">Uttarakhand</span></h2>
-                <p class="reveal d1">The Bachelor of Pharmacy (B.Pharm) program at Guru Nanak College is a comprehensive four-year undergraduate course designed to provide students with a deep understanding of pharmaceutical sciences. Our program is meticulously structured to cover all aspects of drug development, from discovery and formulation to clinical testing and regulatory approval.</p>
-                <p class="reveal d2">At Guru Nanak College, we emphasize a blend of theoretical knowledge and practical expertise. Students have access to state-of-the-art laboratories and are guided by experienced faculty members who are experts in their respective fields. This approach ensures that our graduates are well-equipped to meet the challenges of the dynamic pharmaceutical industry and contribute significantly to global healthcare.</p>
-                <p class="reveal d3">Our curriculum is continuously updated to stay in sync with the latest industry trends and technological advancements. Beyond academics, we provide extensive placement support and career counseling, helping students secure positions in top pharmaceutical companies, research organizations, and healthcare institutions worldwide. By choosing Guru Nanak College, students embark on a journey of excellence, innovation, and professional growth in the field of pharmacy.</p>
-                <div class="about-tags reveal d4">
-                    <div class="about-tag">8 Semesters</div>
-                    <div class="about-tag">PCI Approved</div>
-                    <div class="about-tag">Industry Aligned</div>
-                    <div class="about-tag">Clinical Focus</div>
-                    <div class="about-tag">Research Driven</div>
-                    <div class="about-tag">Career Ready</div>
-                </div>
-            </div>
-        </div>
-    </section>
+            <div class="bp-hero-body">
+                <div class="bp-container">
+                    <div class="bp-hero-grid">
+                        <div data-aos="fade-right" data-aos-duration="550">
+                            <nav class="bp-hero-crumb" aria-label="Breadcrumb">
+                                <a href="./">Home</a>
+                                <span class="bp-sep">/</span>
+                                <a href="pharmacy-college-in-dehradun-uttarakhand">School of Pharmacy</a>
+                                <span class="bp-sep">/</span>
+                                <span>Bachelor of Pharmacy (B.Pharm)</span>
+                            </nav>
 
- 
-
-    <!-- =============================================
-         CURRICULUM — HORIZONTAL SCROLL GALLERY
-    ============================================= -->
-    <section class="curriculum-gallery" id="subjects">
-      <div class="curriculum-header">
-        <div>
-          <div class="pharmacy-label">Curriculum</div>
-          <h2 class="pharmacy-title">Core <br><span class="accent">Subjects</span> <br><span class="outline">Covered</span></h2>
-        </div>
-        <div class="curriculum-summary">
-          <p>The B.Pharm curriculum at Guru Nanak College is strictly aligned with PCI standards, ensuring students gain a competitive edge in the pharmaceutical industry. The program focuses on advanced pharmaceutical sciences, covering critical subjects that bridge the gap between academic training and professional application.</p>
-        </div>
-      </div>
-
-      <div class="curriculum-viewport" id="curriculumScroll">
-        <div class="curriculum-list">
-          <div class="curriculum-item">
-            <div class="curriculum-step">01</div>
-            <div class="curriculum-symbol">🧪</div>
-            <div class="curriculum-title">Pharmaceutical Chemistry</div>
-            <div class="curriculum-info">Focus on drug design, chemical synthesis, and the study of molecular structures to develop effective medications.</div>
-          </div>
-          <div class="curriculum-item">
-            <div class="curriculum-step">02</div>
-            <div class="curriculum-symbol">💊</div>
-            <div class="curriculum-title">Pharmacology</div>
-            <div class="curriculum-info">Studying the effects of drugs on biological systems and how they interact with the body to treat diseases.</div>
-          </div>
-          <div class="curriculum-item">
-            <div class="curriculum-step">03</div>
-            <div class="curriculum-symbol">🏭</div>
-            <div class="curriculum-title">Pharmaceutics</div>
-            <div class="curriculum-info">The science of dosage form design, transforming new chemical entities into safe and effective medications.</div>
-          </div>
-          <div class="curriculum-item">
-            <div class="curriculum-step">04</div>
-            <div class="curriculum-symbol">🌿</div>
-            <div class="curriculum-title">Pharmacognosy</div>
-            <div class="curriculum-info">Study of medicinal drugs derived from plants, animals, and other natural sources for therapeutic use.</div>
-          </div>
-          <div class="curriculum-item">
-            <div class="curriculum-step">05</div>
-            <div class="curriculum-symbol">🧬</div>
-            <div class="curriculum-title">Biochemistry</div>
-            <div class="curriculum-info">Exploring the chemical processes within and relating to living organisms, essential for understanding drug action.</div>
-          </div>
-          <div class="curriculum-item">
-            <div class="curriculum-step">06</div>
-            <div class="curriculum-symbol">📊</div>
-            <div class="curriculum-title">Pharmaceutical Analysis</div>
-            <div class="curriculum-info">Developing techniques to identify and quantify components in pharmaceutical products for quality control.</div>
-          </div>
-          <div class="curriculum-item">
-            <div class="curriculum-step">07</div>
-            <div class="curriculum-symbol">🦴</div>
-            <div class="curriculum-title">Human Anatomy & Physiology</div>
-            <div class="curriculum-info">Study of the structure and function of the human body, essential for understanding drug effects.</div>
-          </div>
-          <div class="curriculum-item">
-            <div class="curriculum-step">08</div>
-            <div class="curriculum-symbol">🏥</div>
-            <div class="curriculum-title">Pathophysiology</div>
-            <div class="curriculum-info">Understanding the functional changes associated with disease or injury to better target therapies.</div>
-          </div>
-          <div class="curriculum-item">
-            <div class="curriculum-step">09</div>
-            <div class="curriculum-symbol">🧫</div>
-            <div class="curriculum-title">Pharmaceutical Microbiology</div>
-            <div class="curriculum-info">Study of microorganisms associated with the manufacture of pharmaceuticals and disease control.</div>
-          </div>
-          <div class="curriculum-item">
-            <div class="curriculum-step">10</div>
-            <div class="curriculum-symbol">⚙️</div>
-            <div class="curriculum-title">Pharmaceutical Engineering</div>
-            <div class="curriculum-info">Applying engineering principles to the design and operation of pharmaceutical manufacturing processes.</div>
-          </div>
-          <div class="curriculum-item">
-            <div class="curriculum-step">11</div>
-            <div class="curriculum-symbol">🧬</div>
-            <div class="curriculum-title">Pharmaceutical Biotechnology</div>
-            <div class="curriculum-info">Using biological systems or organisms to develop or make pharmaceutical products.</div>
-          </div>
-          <div class="curriculum-item">
-            <div class="curriculum-step">12</div>
-            <div class="curriculum-symbol">🏢</div>
-            <div class="curriculum-title">Industrial Pharmacy</div>
-            <div class="curriculum-info">Focus on large-scale drug production, quality assurance, and regulatory compliance in the industry.</div>
-          </div>
-        </div>
-      </div>
-      <div class="curriculum-guide">
-        <span class="hint-arrow">→</span>
-        Drag to explore all subjects
-      </div>
-    </section>
- <!-- 4. Fee & Video Sidebar Section -->
-     <section class="gnc-mb-section gnc-mb-fees">
-        <div class="container">
-            <div class="gnc-mb-fee-container">
-                <!-- Left Content -->
-                <div class="gnc-mb-fee-col">
-                    <div class="gnc-mb-section-heading" data-aos="fade-up" data-aos-duration="500">
-                        <h2 class="gnc-mb-title-h2">Eligibility & Fee Details</h2>
-                    </div>
-
-                    <a href="upload/pdf/fee/B.Pharmacy.jpeg" target="_blank" class="gnc-mb-btn-fee-download">
-                        <i class="fas fa-file-pdf me-2"></i> Download Fee Structure
-                    </a>
-
-                    <ul class="nav nav-tabs gnc-mb-fee-nav" id="feeTabs" role="tablist">
-                        <li class="nav-item">
-                            <button class="nav-link active" id="fee-tab" data-bs-toggle="tab" data-bs-target="#fee-pane"
-                                type="button" role="tab">Fee Structure</button>
-                        </li>
-                        <li class="nav-item">
-                            <button class="nav-link" id="other-tab" data-bs-toggle="tab" data-bs-target="#other-pane"
-                                type="button" role="tab">Other Fees</button>
-                        </li>
-                    </ul>
-
-                    <div class="tab-content pt-4">
-                        <div class="tab-pane fade show active" id="fee-pane" role="tabpanel">
-                            <div class="mb-4">
-                                <p class="gnc-mb-text-p"><strong>Eligibility</strong></p>
-                                <p class="gnc-mb-text-p" style="font-size: 1rem; line-height: 1.5;">The students who have passed 10+2 or had given senior secondary examination with Maths/Biology/Agriculture from any recognized board.<br>
-                                    The minimum percentage required is 45% for GENERAL/OBC and 40% for ST/SC.</p>
+                            <div class="bp-hero-badge">
+                                <i class="fa-solid fa-mortar-pestle"></i> School of Pharmaceutical Sciences · PCI Approved
                             </div>
 
-                            <h5 class="text-primary fw-bold mb-3 border-bottom pb-2">All India Quota (Amount of fee
-                                details in INR)</h5>
-                            <div class="table-responsive">
-                                <table class="gnc-mb-fee-table">
+                            <h1 class="bp-hero-title">
+                                Bachelor of <span>Pharmacy (B.Pharm)</span>
+                            </h1>
+
+                            <p class="bp-hero-subtitle">
+                                Best B.Pharm College in Dehradun, Uttarakhand — Guru Nanak College. A 4-year industry-aligned undergraduate degree blending drug formulation, pharmacology, modern lab practice, and global healthcare placement support.
+                            </p>
+
+                            <div class="bp-hero-actions">
+                                <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn-orange">
+                                    Apply Now 2027-28 <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                                <a href="upload/pdf/b-pharma.pdf" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn-outline-light">
+                                    <i class="fa-solid fa-download"></i> Download Brochure
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="bp-hero-form-card" data-aos="fade-left" data-aos-duration="600">
+                            <span id="ee-form-6">
+                                <script src="https://eeconfigstaticfiles.blob.core.windows.net/staticfiles/applycbc/ee-form-widget/form-6/widget.js" defer></script>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- 4-Stat Highlights Bar (Visible Right After Full-Viewport Hero) -->
+        <section class="bp-hero-stats" aria-label="Program Highlights">
+            <div class="bp-container">
+                <div class="bp-hero-stats-grid">
+                    <div class="bp-hero-stat">
+                        <span class="bp-hero-stat-val">4 Years</span>
+                        <span class="bp-hero-stat-lbl">8 Semesters · Full-Time Degree</span>
+                    </div>
+                    <div class="bp-hero-stat">
+                        <span class="bp-hero-stat-val">10+2 Science</span>
+                        <span class="bp-hero-stat-lbl">Min. 45% Gen/OBC · 40% SC/ST</span>
+                    </div>
+                    <div class="bp-hero-stat">
+                        <span class="bp-hero-stat-val">&#8377;85,000 / Yr</span>
+                        <span class="bp-hero-stat-lbl">Includes Power Degree Fee</span>
+                    </div>
+                    <div class="bp-hero-stat">
+                        <span class="bp-hero-stat-val">PCI &amp; HNBGU / UTU</span>
+                        <span class="bp-hero-stat-lbl">Approved &amp; Recognized Program</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             2. PROGRAM OVERVIEW (2-Col Editorial + Snapshot Card)
+             ================================================================= -->
+        <section class="bp-sec bp-bg-white" id="program-overview">
+            <div class="bp-container">
+                <div class="bp-overview-grid">
+                    <div class="bp-overview-copy" data-aos="fade-up">
+                        <div class="bp-eyebrow">About the Program</div>
+                        <h2 class="bp-heading">Program <span>overview</span></h2>
+                        <p>
+                            The Bachelor of Pharmacy (B.Pharm) program at Guru Nanak College is a comprehensive four-year undergraduate course designed to provide students with a deep understanding of pharmaceutical sciences. Our program is meticulously structured to cover all aspects of drug development, from discovery and formulation to clinical testing and regulatory approval.
+                        </p>
+                        <p>
+                            At Guru Nanak College, we emphasize a blend of theoretical knowledge and practical expertise. Students have access to state-of-the-art laboratories and are guided by experienced faculty members who are experts in their respective fields. This approach ensures that our graduates are well-equipped to meet the challenges of the dynamic pharmaceutical industry and contribute significantly to global healthcare.
+                        </p>
+                        <p>
+                            Our curriculum is continuously updated to stay in sync with the latest industry trends and technological advancements. Beyond academics, we provide extensive placement support and career counseling, helping students secure positions in top pharmaceutical companies, research organizations, and healthcare institutions worldwide.
+                        </p>
+
+                        <div class="bp-pill-row">
+                            <span class="bp-pill"><i class="fa-solid fa-layer-group"></i> 8 Semesters</span>
+                            <span class="bp-pill"><i class="fa-solid fa-shield-halved"></i> PCI Approved</span>
+                            <span class="bp-pill"><i class="fa-solid fa-industry"></i> Industry Aligned</span>
+                            <span class="bp-pill"><i class="fa-solid fa-stethoscope"></i> Clinical Focus</span>
+                            <span class="bp-pill"><i class="fa-solid fa-microscope"></i> Research Driven</span>
+                            <span class="bp-pill"><i class="fa-solid fa-briefcase"></i> Career Ready</span>
+                        </div>
+                    </div>
+
+                    <aside class="bp-snapshot-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="bp-snapshot-title">Key Program Details</div>
+                        <div class="bp-snapshot-list">
+                            <div class="bp-snapshot-item">
+                                <small>Program Duration</small>
+                                <strong>4 Years (8 Semesters, Full-Time)</strong>
+                            </div>
+                            <div class="bp-snapshot-item">
+                                <small>Campus Location</small>
+                                <strong>Jhajhra, Chakrata Road, Dehradun</strong>
+                            </div>
+                            <div class="bp-snapshot-item">
+                                <small>Annual Course Fee</small>
+                                <strong>&#8377;85,000 /- per year (Incl. Power Degree)</strong>
+                            </div>
+                            <div class="bp-snapshot-item">
+                                <small>Affiliation &amp; Approval</small>
+                                <strong>Pharmacy Council of India (PCI) · HNBGU / UTU</strong>
+                            </div>
+                        </div>
+                        <div class="bp-snapshot-actions">
+                            <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn-orange">
+                                Apply Now <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <a href="#fee-details" class="bp-btn bp-btn-outline-navy">
+                                View Fee &amp; Scholarships
+                            </a>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             3. ELIGIBILITY CRITERIA (3-Card Layout)
+             ================================================================= -->
+        <section class="bp-sec-sm bp-bg-white" style="padding-top: 10px;">
+            <div class="bp-container">
+                <div data-aos="fade-up">
+                    <div class="bp-eyebrow">Admission Requirements</div>
+                    <h2 class="bp-heading">Eligibility <span>criteria</span></h2>
+                </div>
+
+                <div class="bp-elig-grid">
+                    <div class="bp-elig-card" data-aos="fade-up" data-aos-delay="50">
+                        <div>
+                            <div class="bp-elig-kicker">Academic Qualification</div>
+                            <div class="bp-elig-stat">45% Marks</div>
+                            <p>
+                                Candidates must have passed 10+2 or senior secondary examination with Physics &amp; Chemistry along with Mathematics / Biology / Agriculture from a recognized board.
+                            </p>
+                        </div>
+                        <div class="bp-elig-note">
+                            Minimum Marks: 45% for General / OBC &amp; 40% for ST / SC
+                        </div>
+                    </div>
+
+                    <div class="bp-elig-card bp-elig-sky" data-aos="fade-up" data-aos-delay="120">
+                        <div>
+                            <div class="bp-elig-kicker">Merit Scholarships &amp; Lateral Entry</div>
+                            <div class="bp-elig-stat">Up to TFW</div>
+                            <p>
+                                First-year merit scholarships from 10% to full Tuition Fee Waiver (TFW) based on 12th marks, plus 10% Uttarakhand Domicile, Sports, Girl Candidate, Sibling &amp; Orphan support.
+                            </p>
+                        </div>
+                        <div class="bp-elig-note">
+                            D.Pharm graduates eligible for <a href="b-pharm-lateral-entry-colleges-in-dehradun-uttarakhand" style="color: var(--bp-sky); font-weight: 700; text-decoration: none;">B.Pharm Lateral Entry (2nd Year) &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="bp-elig-spotlight" data-aos="fade-up" data-aos-delay="180">
+                        <img src="images/b.pharma-1.webp" alt="B.Pharm students operating pharmaceutical machinery at Guru Nanak College Dehradun" loading="lazy">
+                        <div class="bp-elig-spotlight-cap">
+                            <span>School of Pharmacy</span>
+                            <h4>PCI-Aligned Practical Training</h4>
+                            <p>Hands-on formulation, analytical testing, and industrial exposure from Semester 1.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 28px;" data-aos="fade-up">
+                    <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn-orange">
+                        Apply Now <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             4. FEE STRUCTURE & SCHOLARSHIPS (Preserving All Fee Tables + Video)
+             ================================================================= -->
+        <section class="bp-sec bp-bg-light" id="fee-details">
+            <div class="bp-container">
+                <div class="bp-fee-header-row" data-aos="fade-up">
+                    <div>
+                        <div class="bp-eyebrow">Fee &amp; Scholarship Breakdown</div>
+                        <h2 class="bp-heading" style="margin-bottom: 0;">Eligibility &amp; <span class="bp-sky-txt">Fee Details</span></h2>
+                    </div>
+                    <a href="upload/pdf/fee/B.Pharmacy.jpeg" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn-orange">
+                        <i class="fa-solid fa-file-arrow-down"></i> Download Fee Structure
+                    </a>
+                </div>
+
+                <div class="bp-fee-layout">
+                    <div data-aos="fade-up">
+                        <div class="bp-tabs" role="tablist" aria-label="Fee details tabs">
+                            <button type="button" class="bp-tab-btn active" data-bp-tab="fee-pane" role="tab" aria-selected="true">Fee Structure</button>
+                            <button type="button" class="bp-tab-btn" data-bp-tab="other-pane" role="tab" aria-selected="false">Other Fees &amp; Hostel</button>
+                        </div>
+
+                        <!-- Tab 1: Academic Fee & Merit Scholarships -->
+                        <div class="bp-tab-panel active" id="fee-pane" role="tabpanel">
+                            <p style="font-size: 0.94rem; color: var(--bp-body); margin-bottom: 16px;">
+                                <strong>Eligibility:</strong> Students who have passed 10+2 or senior secondary examination with Maths/Biology/Agriculture from any recognized board. Minimum percentage required is <strong>45% for GENERAL/OBC</strong> and <strong>40% for ST/SC</strong>.
+                            </p>
+
+                            <div class="bp-table-title">All India Quota (Amount of fee details in INR)</div>
+                            <div class="bp-table-wrap">
+                                <table class="bp-table">
                                     <thead>
                                         <tr>
                                             <th>Year</th>
@@ -1408,7 +1952,7 @@
                                     </thead>
                                     <tbody>
                                         <tr>
-                                            <td rowspan="4" class="align-middle">1st Year</td>
+                                            <td rowspan="4" style="vertical-align: middle; font-weight: 700; color: var(--bp-navy);">1st Year</td>
                                             <td>Fee</td>
                                             <td>85,000 /- (Included Power Degree Fee)</td>
                                         </tr>
@@ -1432,39 +1976,38 @@
                                 </table>
                             </div>
 
-                            <h5 class="text-primary fw-bold mt-4 mb-3 border-bottom pb-2">Merit-Based Scholarships Based
-                                on 12th-grade marks applicable first year only</h5>
-                            <div class="table-responsive">
-                                <table class="gnc-mb-fee-table">
+                            <div class="bp-table-title">Merit-Based Scholarships Based on 12th-Grade Marks (Applicable 1st Year Only)</div>
+                            <div class="bp-table-wrap">
+                                <table class="bp-table">
                                     <thead>
                                         <tr>
                                             <th>Uttarakhand Domicile</th>
-                                            <th>65-75%</th>
-                                            <th>75-85%</th>
-                                            <th>85-95%</th>
+                                            <th>65–75%</th>
+                                            <th>75–85%</th>
+                                            <th>85–95%</th>
                                             <th>95% and above</th>
                                             <th>Sports Category</th>
                                         </tr>
                                     </thead>
                                     <tbody>
                                         <tr>
-                                            <td>10%</td>
-                                            <td>10%</td>
-                                            <td>15%</td>
-                                            <td>20%</td>
-                                            <td>Tuition fee waiver (TFW)</td>
-                                            <td>10%</td>
+                                            <td><strong>10%</strong></td>
+                                            <td><strong>10%</strong></td>
+                                            <td><strong>15%</strong></td>
+                                            <td><strong>20%</strong></td>
+                                            <td><strong>Tuition fee waiver (TFW)</strong></td>
+                                            <td><strong>10%</strong></td>
                                         </tr>
                                     </tbody>
                                 </table>
                             </div>
                         </div>
 
-                        <div class="tab-pane fade" id="other-pane" role="tabpanel">
-                            <h5 class="text-primary fw-bold mb-3 border-bottom pb-2">One Time Payable Charges in 1st
-                                Year (INR)</h5>
-                            <div class="table-responsive">
-                                <table class="gnc-mb-fee-table text-center">
+                        <!-- Tab 2: One-time, Other Yearly & Hostel Charges -->
+                        <div class="bp-tab-panel" id="other-pane" role="tabpanel">
+                            <div class="bp-table-title" style="margin-top: 0;">One Time Payable Charges in 1st Year (INR)</div>
+                            <div class="bp-table-wrap">
+                                <table class="bp-table">
                                     <thead>
                                         <tr>
                                             <th>Admission Fee</th>
@@ -1474,40 +2017,37 @@
                                     </thead>
                                     <tbody>
                                         <tr>
-                                            <td>8,000</td>
-                                            <td>1,200</td>
-                                            <td>5,999</td>
+                                            <td><strong>8,000</strong></td>
+                                            <td><strong>1,200</strong></td>
+                                            <td><strong>5,999</strong></td>
                                         </tr>
                                     </tbody>
                                 </table>
                             </div>
 
-                            <h5 class="text-primary fw-bold mt-4 mb-3 border-bottom pb-2">Other Charges Per Year (INR)
-                            </h5>
-                            <div class="table-responsive">
-                                <table class="gnc-mb-fee-table">
+                            <div class="bp-table-title">Other Charges Per Year (INR)</div>
+                            <div class="bp-table-wrap">
+                                <table class="bp-table">
                                     <thead>
                                         <tr>
                                             <th>Examination Fee</th>
-                                            <th>Lab, Library, Medical Consultation & Ambulance Service</th>
+                                            <th>Lab, Library, Medical Consultation &amp; Ambulance Service</th>
                                             <th>ERP Membership</th>
                                         </tr>
                                     </thead>
                                     <tbody>
                                         <tr>
-                                            <td>(Theory Internal / External, Practical Internal / External) As per the
-                                                University/Board/College Norms Payable</td>
-                                            <td>4,800</td>
-                                            <td>1,500</td>
+                                            <td>(Theory Internal / External, Practical Internal / External) As per the University/Board/College Norms Payable</td>
+                                            <td><strong>4,800</strong></td>
+                                            <td><strong>1,500</strong></td>
                                         </tr>
                                     </tbody>
                                 </table>
                             </div>
 
-                            <h5 class="text-primary fw-bold mt-4 mb-3 border-bottom pb-2">Optional Fee Par Year (INR)
-                            </h5>
-                            <div class="table-responsive">
-                                <table class="gnc-mb-fee-table">
+                            <div class="bp-table-title">Optional Hostel Fee Per Year (INR)</div>
+                            <div class="bp-table-wrap">
+                                <table class="bp-table">
                                     <thead>
                                         <tr>
                                             <th>Categories</th>
@@ -1537,1220 +2077,671 @@
                                             <td>1,10,000</td>
                                         </tr>
                                         <tr>
-                                            <td colspan="2">Hostel Enrollment & Furnishing Fee: Rs.5,000/- (To be paid
-                                                once)</td>
-                                            <td>Laundry Charges: Rs.4800/- Per Year</td>
+                                            <td colspan="2"><strong>Hostel Enrollment &amp; Furnishing Fee:</strong> Rs. 5,000/- (To be paid once)</td>
+                                            <td><strong>Laundry Charges:</strong> Rs. 4,800/- Per Year</td>
                                         </tr>
                                     </tbody>
                                 </table>
                             </div>
                         </div>
                     </div>
+
+                    <!-- Sidebar -->
+                    <aside class="bp-fee-sidebar" data-aos="fade-up" data-aos-delay="120">
+                        <div class="bp-video-card">
+                            <button type="button" class="bp-video-thumb" id="openBpharmVideoBtn" aria-label="Watch Guru Nanak College B.Pharm Campus Video">
+                                <img src="https://img.youtube.com/vi/7hk7G0SEhZ0/maxresdefault.jpg" alt="Guru Nanak College B.Pharm Campus Video Thumbnail" loading="lazy">
+                                <span class="bp-video-play"><i class="fa-solid fa-play"></i></span>
+                            </button>
+                            <div class="bp-video-meta">
+                                <h4>Education That <span>Ignites</span>, Futures That <span>Evolve</span></h4>
+                                <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn-orange" style="width: 100%;">
+                                    Apply Today <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="bp-note-box">
+                            <h5><i class="fa-solid fa-circle-info"></i> Additional Scholarship Notes</h5>
+                            <ul>
+                                <li>These scholarships are available in addition to merit-based scholarships (1st year only):
+                                    <ol style="margin-top: 6px;">
+                                        <li>10% scholarship on Tuition Fee (after merit scholarship) to Girl Candidate.</li>
+                                        <li>10% scholarship on Tuition Fee (after merit scholarship) to Orphan.</li>
+                                        <li>10% scholarship on Tuition Fee (after merit scholarship) to Sibling of Guru Nanak College student.</li>
+                                    </ol>
+                                </li>
+                                <li>Merit-based scholarships can be combined with other scholarships (e.g., Uttarakhand Domicile, Girl Child, etc.) upon approval.</li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             5. WHAT THIS PROGRAM AIMS FOR (Outcomes + 12 PCI Core Subjects Carousel)
+             ================================================================= -->
+        <section class="bp-sec bp-bg-light" style="border-top: 1px solid var(--bp-border);" id="subjects">
+            <div class="bp-container">
+                <div data-aos="fade-up">
+                    <div class="bp-eyebrow">Program Learning Outcomes &amp; Curriculum</div>
+                    <h2 class="bp-heading">What this program <span>aims for</span></h2>
+                    <p class="bp-lead">
+                        The B.Pharm curriculum at Guru Nanak College is strictly aligned with Pharmacy Council of India (PCI) standards, bridging pharmaceutical science, laboratory precision, and clinical healthcare application.
+                    </p>
                 </div>
 
-                <!-- Right Sidebar -->
-                <aside class="gnc-mb-video-sidebar">
-                    <div class="video-promo-card">
-                        <a href="javascript:void(0)" class="video-btn-play" onclick="openVideoPopup('7hk7G0SEhZ0')">
-                            <div class="video-play-icon">
-                                <i class="fas fa-play text-white"></i>
-                            </div>
-                            Watch Video
-                        </a>
-                        <a href="javascript:void(0)" class="video-thumb-link" onclick="openVideoPopup('7hk7G0SEhZ0')">
-                            <img src="https://img.youtube.com/vi/7hk7G0SEhZ0/maxresdefault.jpg" alt="Video Thumbnail" width="auto" height="auto">
-                        </a>
+                <div class="bp-outcomes-grid">
+                    <div class="bp-outcome-card" data-aos="fade-up" data-aos-delay="40">
+                        <span class="bp-outcome-num">Goal 01</span>
+                        <h4>Drug Discovery &amp; Chemistry</h4>
+                        <p>Master pharmaceutical organic, inorganic, and medicinal chemistry to design, synthesize, and evaluate therapeutic molecules.</p>
                     </div>
-                    <div class="video-promo-content" data-aos="fade-left" data-aos-duration="500">
-                        <h2 class="fw-bold mb-4" style="font-size: 2.2rem; line-height: 1.1;">
-                            Education That <span class="text-danger">Ignites</span>, <br>
-                            Futures That <span class="text-danger">Evolve</span>
-                        </h2>
-                        <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc btn-gnc-primary w-50"
-                            data-aos="fade-left" data-aos-duration="600">
-                            Apply Today <i class="fas fa-arrow-right"></i>
-                        </a>
+                    <div class="bp-outcome-card" data-aos="fade-up" data-aos-delay="80">
+                        <span class="bp-outcome-num">Goal 02</span>
+                        <h4>Formulation &amp; Dosage Design</h4>
+                        <p>Transform active pharmaceutical ingredients into safe, stable, and effective tablets, capsules, liquids, and novel delivery systems.</p>
+                    </div>
+                    <div class="bp-outcome-card" data-aos="fade-up" data-aos-delay="120">
+                        <span class="bp-outcome-num">Goal 03</span>
+                        <h4>Pharmacology &amp; Clinical Care</h4>
+                        <p>Understand drug mechanisms, receptor interactions, toxicology, and patient-centered therapeutics across biological systems.</p>
+                    </div>
+                    <div class="bp-outcome-card" data-aos="fade-up" data-aos-delay="160">
+                        <span class="bp-outcome-num">Goal 04</span>
+                        <h4>Analytical &amp; Quality Assurance</h4>
+                        <p>Apply titration, spectroscopy, chromatography, and GMP quality protocols to ensure purity, potency, and regulatory safety.</p>
+                    </div>
+                    <div class="bp-outcome-card" data-aos="fade-up" data-aos-delay="200">
+                        <span class="bp-outcome-num">Goal 05</span>
+                        <h4>Industrial &amp; Regulatory Readiness</h4>
+                        <p>Gain real-world competency in pharmaceutical engineering, large-scale production, pharmacovigilance, and regulatory compliance.</p>
+                    </div>
+                    <div class="bp-outcome-card" data-aos="fade-up" data-aos-delay="240">
+                        <span class="bp-outcome-num">Goal 06</span>
+                        <h4>Natural Products &amp; Biopharma</h4>
+                        <p>Explore pharmacognosy, phytochemistry, pharmaceutical microbiology, and biotechnology for modern healthcare innovation.</p>
+                    </div>
+                </div>
+
+                <!-- Full 12 Core Subjects Carousel -->
+                <div class="bp-subjects-strip" data-aos="fade-up">
+                    <div class="bp-subjects-top">
+                        <h3>Core PCI-Aligned Subjects Covered (12 Pillars)</h3>
+                        <div class="bp-swiper-controls">
+                            <button type="button" class="bp-circle-btn bp-subj-prev" aria-label="Previous subjects"><i class="fa-solid fa-chevron-left"></i></button>
+                            <button type="button" class="bp-circle-btn bp-subj-next" aria-label="Next subjects"><i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
                     </div>
 
-                    <div class="gnc-mb-note-card">
-                        <h4 class="fw-bold fs-5 mb-3">Note:</h4>
-                        <ul class="ps-3 text-secondary gnc-mb-text-p">
-                            <li class="mb-2">These scholarships are available in addition to merit-based scholarships:
-                                <ol class="mt-2">
-                                    <li>10% scholarship on Tuition Fee (after merit scholarship) to Girl Candidate (only
-                                        in 1st year).</li>
-                                    <li>10% scholarship on Tuition Fee (after merit scholarship) to Orphan (only in 1st
-                                        year).</li>
-                                    <li>10% scholarship on Tuition Fee (after merit scholarship) to Sibling of Guru
-                                        Nanak College (only in 1st year).</li>
-                                </ol>
-                            </li>
-                            <li>Merit-based scholarships can be combined with other scholarships (e.g., Uttarakhand
-                                Domicile, Girl Child, etc.) upon approval.</li>
+                    <div class="swiper bp-subject-swiper">
+                        <div class="swiper-wrapper">
+                            <?php
+                            $subjects = [
+                                ['code' => '01', 'title' => 'Pharmaceutical Chemistry', 'desc' => 'Focus on drug design, chemical synthesis, and the study of molecular structures to develop effective medications.'],
+                                ['code' => '02', 'title' => 'Pharmacology', 'desc' => 'Studying the effects of drugs on biological systems and how they interact with the body to treat diseases.'],
+                                ['code' => '03', 'title' => 'Pharmaceutics', 'desc' => 'The science of dosage form design, transforming new chemical entities into safe and effective medications.'],
+                                ['code' => '04', 'title' => 'Pharmacognosy', 'desc' => 'Study of medicinal drugs derived from plants, animals, and other natural sources for therapeutic use.'],
+                                ['code' => '05', 'title' => 'Biochemistry', 'desc' => 'Exploring chemical processes within and relating to living organisms, essential for understanding drug action.'],
+                                ['code' => '06', 'title' => 'Pharmaceutical Analysis', 'desc' => 'Developing techniques to identify and quantify components in pharmaceutical products for quality control.'],
+                                ['code' => '07', 'title' => 'Human Anatomy & Physiology', 'desc' => 'Study of the structure and function of the human body, essential for understanding drug effects.'],
+                                ['code' => '08', 'title' => 'Pathophysiology', 'desc' => 'Understanding the functional changes associated with disease or injury to better target therapies.'],
+                                ['code' => '09', 'title' => 'Pharmaceutical Microbiology', 'desc' => 'Study of microorganisms associated with the manufacture of pharmaceuticals and disease control.'],
+                                ['code' => '10', 'title' => 'Pharmaceutical Engineering', 'desc' => 'Applying engineering principles to the design and operation of pharmaceutical manufacturing processes.'],
+                                ['code' => '11', 'title' => 'Pharmaceutical Biotechnology', 'desc' => 'Using biological systems or organisms to develop or manufacture modern pharmaceutical products.'],
+                                ['code' => '12', 'title' => 'Industrial Pharmacy', 'desc' => 'Focus on large-scale drug production, quality assurance, and regulatory compliance in the industry.'],
+                            ];
+                            foreach ($subjects as $s): ?>
+                            <div class="swiper-slide bp-subject-slide">
+                                <div class="bp-subject-code">SUBJECT <?= htmlspecialchars($s['code'], ENT_QUOTES, 'UTF-8') ?></div>
+                                <h5><?= htmlspecialchars($s['title'], ENT_QUOTES, 'UTF-8') ?></h5>
+                                <p><?= htmlspecialchars($s['desc'], ENT_QUOTES, 'UTF-8') ?></p>
+                            </div>
+                            <?php endforeach; ?>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             6. LEARNING THAT LEADS SOMEWHERE + ENHANCED WEBP LAB CAROUSEL
+             ================================================================= -->
+        <section class="bp-sec bp-bg-white" id="pharmacy-labs">
+            <div class="bp-container">
+                <div data-aos="fade-up">
+                    <div class="bp-eyebrow">Beyond the Classroom</div>
+                    <h2 class="bp-heading">Learning that leads <span>somewhere</span></h2>
+                </div>
+
+                <div class="bp-learning-grid">
+                    <div class="bp-learning-card" data-aos="fade-up" data-aos-delay="50">
+                        <h3>Modern Pharmacy Laboratories</h3>
+                        <p>
+                            Guru Nanak College provides specialized pharmacy lab infrastructure equipped with cutting-edge instrumentation for drug formulation, volumetric and spectroscopic analysis, pharmacognosy microscopy, microbiology, and pharmaceutical research—giving students hands-on practical confidence from day one.
+                        </p>
+                    </div>
+                    <div class="bp-learning-card" data-aos="fade-up" data-aos-delay="120">
+                        <h3>Hands-On Practical &amp; Industry Exposure</h3>
+                        <ul class="bp-check-ul">
+                            <li><i class="fa-solid fa-circle-check"></i><span>Dedicated Pharmaceutics, Pharmaceutical Chemistry, Pharmacology, Pharmacognosy &amp; Machine Room labs.</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i><span>Volumetric titration, assay validation, hot-air sterilization, and formulation benchwork.</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i><span>Industrial visits to GMP-certified pharmaceutical &amp; nutraceutical manufacturing lines.</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i><span>Hospital &amp; clinical pharmacy orientation supported by experienced faculty mentors.</span></li>
                         </ul>
                     </div>
-                </aside>
-            </div>
-        </div>
-    </section>
-
-    <!-- Video Popup Modal -->
-     <div id="videoPopup" class="video-popup-overlay" style="display:none;">
-        <div class="video-popup-content">
-            <span class="close-video-popup" onclick="closeVideoPopup()">&times;</span>
-            <div class="video-wrapper">
-                <iframe id="youtubePlayer" width="560" height="315" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </div>
-        </div>
-    </div>
-
-    <style>
-        .video-popup-overlay {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.9);
-            z-index: 9999;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .video-popup-content {
-            position: relative;
-            width: 80%;
-            max-width: 900px;
-        }
-        .video-wrapper {
-            position: relative;
-            padding-bottom: 56.25%;
-            height: 0;
-        }
-        .video-wrapper iframe {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-        }
-        .close-video-popup {
-            position: absolute;
-            top: -40px;
-            right: 0;
-            color: #fff;
-            font-size: 35px;
-            cursor: pointer;
-            line-height: 1;
-        }
-    </style>
-
-
-
-    <div class="d-none d-lg-block">
-        <?php require "rankingbanner.php"; ?>
-    </div>
-
-
- <!-- Career Opportunities Section -->
-    <section class="pharmacy-container" data-aos="fade-up">
-        <div class="content-right">
-            <h3 class="" style="color: var(--gnc-blue);">Career Opportunities in <br>Pharmacy (B.Pharm)</h3>
-
-            <p class="intro-text">
-                After completing a Bachelor of Pharmacy (B.Pharm), graduates have diverse career paths available.
-                They can work as pharmacists in retail or hospital pharmacies, advising on and dispensing
-                medications. Opportunities also exist in the pharmaceutical industry, including roles in drug
-                manufacturing, quality control, and marketing. B.Pharm graduates can engage in research and
-                development, contributing to the creation of new drugs, or enter the academic field as educators
-                and researchers. Regulatory roles in agencies like the FDA are another option, focusing on drug
-                compliance and safety. The growing field of clinical research offers positions in drug trials
-                and safety analyses.
-            </p>
-
-            
-
-            <div class="slider-wrap">
-                <div class="slider-head">
-                    <span>Career Pathways</span>
-                    <div class="nav-ctrl">
-                        <button class="btn-nav" onclick="movePharmacySlide(-1)" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
-                        <button class="btn-nav" onclick="movePharmacySlide(1)" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
-                    </div>
                 </div>
 
-                <div class="slider-view" id="pharmacySliderView">
-                    <div class="slider-track" id="pharmacySliderTrack">
-                        <div class="pathway-card">
-                            <h5><i class="fas fa-microscope"></i> Drug Inspector</h5>
-                            <p>Monitor quality and compliance of medicines within government regulatory frameworks.</p>
+                <!-- Lab Image Carousel (Enhanced WebP Files Only) -->
+                <div data-aos="fade-up">
+                    <div class="bp-lab-carousel-head">
+                        <h3>Inside GNC <span>Pharmacy Laboratories</span></h3>
+                        <div class="bp-swiper-controls">
+                            <button type="button" class="bp-circle-btn bp-lab-prev" aria-label="Previous lab photo"><i class="fa-solid fa-chevron-left"></i></button>
+                            <button type="button" class="bp-circle-btn bp-lab-next" aria-label="Next lab photo"><i class="fa-solid fa-chevron-right"></i></button>
                         </div>
-                        <div class="pathway-card">
-                            <h5><i class="fas fa-flask"></i> Research Scientist</h5>
-                            <p>Leading innovations in drug formulation and breakthrough medical discovery.</p>
+                    </div>
+
+                    <div class="swiper bp-lab-swiper">
+                        <div class="swiper-wrapper">
+                            <?php
+                            $labPhotos = [
+                                ['src' => 'images/labs/bpharm-lab-01.webp', 'tag' => 'Pharmaceutical Chemistry Lab', 'title' => 'Volumetric Titration & Quantitative Analysis'],
+                                ['src' => 'images/labs/bpharm-lab-02.webp', 'tag' => 'Analytical Chemistry Lab', 'title' => 'Burette Assay & Reagent Preparation'],
+                                ['src' => 'images/labs/bpharm-lab-04.webp', 'tag' => 'Pharmacognosy & Microbiology', 'title' => 'Microscopic Drug Evaluation'],
+                                ['src' => 'images/labs/bpharm-lab-05.webp', 'tag' => 'Industrial Training', 'title' => 'GMP Cleanroom & Manufacturing Exposure'],
+                                ['src' => 'images/labs/bpharm-lab-06.webp', 'tag' => 'Quality Assurance Visit', 'title' => 'Pharmaceutical Packaging & Labeling Inspection'],
+                                ['src' => 'images/labs/bpharm-lab-07.webp', 'tag' => 'Faculty Mentored Practicals', 'title' => 'Glassware Calibration & Experimental Briefing'],
+                                ['src' => 'images/labs/bpharm-lab-08.webp', 'tag' => 'Pharmaceutics Lab', 'title' => 'Solution Compounding & Thermal Processing'],
+                                ['src' => 'images/labs/bpharm-lab-09.webp', 'tag' => 'Chemical Synthesis Lab', 'title' => 'Collaborative Formulation Experiments'],
+                                ['src' => 'images/labs/bpharm-lab-10.webp', 'tag' => 'Pharmaceutical Analysis', 'title' => 'Precision Solution Measurement'],
+                                ['src' => 'images/labs/bpharm-lab-11.webp', 'tag' => 'Clinical & Sterile Practice', 'title' => 'Aseptic Microscopy & Documentation'],
+                                ['src' => 'images/labs/bpharm-lab-03.webp', 'tag' => 'Practical Lab Bench', 'title' => 'Hands-On Individual Lab Training'],
+                            ];
+                            foreach ($labPhotos as $photo): ?>
+                            <div class="swiper-slide bp-lab-slide">
+                                <img src="<?= htmlspecialchars($photo['src'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($photo['title'] . ' at Guru Nanak College Dehradun', ENT_QUOTES, 'UTF-8') ?>" loading="lazy">
+                                <div class="bp-lab-slide-caption">
+                                    <span class="bp-lab-slide-tag"><?= htmlspecialchars($photo['tag'], ENT_QUOTES, 'UTF-8') ?></span>
+                                    <h4><?= htmlspecialchars($photo['title'], ENT_QUOTES, 'UTF-8') ?></h4>
+                                </div>
+                            </div>
+                            <?php endforeach; ?>
                         </div>
-                        <div class="pathway-card">
-                            <h5><i class="fas fa-check-circle"></i> Quality Control</h5>
-                            <p>Ensuring every batch meets the highest international purity and efficacy standards.</p>
-                        </div>
-                        <div class="pathway-card">
-                            <h5><i class="fas fa-user-md"></i> Clinical Associate</h5>
-                            <p>Managing trials and data safety for life-saving global healthcare innovations.</p>
-                        </div>
+                        <div class="swiper-pagination"></div>
                     </div>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <div class="grid-left">
-            <div class="img-box"><img src="images/b.pharma-1.webp" alt="Pharmacy students performing drug synthesis in GNC Dehradun chemistry lab" width="auto" height="auto"></div>
-            <div class="img-box"><img src="upload/programs/b-pharma-3.jpg" alt="Pharmaceutical quality control and medicine testing laboratory at Guru Nanak College" width="auto" height="auto"></div>
-            <div class="img-box"><img src="upload/programs/b-pharma-4.webp" alt="Pharmacology research and formulation development at GNC Dehradun" width="auto" height="auto"></div>
-            <div class="img-box"><img src="images/bp-4.jpg" alt="B.Pharm students working with advanced analytical instruments in pharmacy lab" width="auto" height="auto"></div>
-        </div>
-    </section>
+        <!-- =================================================================
+             7. WHERE THIS PROGRAM TAKES YOU (Deep Navy Dark Section + Carousel)
+             ================================================================= -->
+        <section class="bp-sec bp-careers-dark" id="careers">
+            <div class="bp-container">
+                <div class="bp-careers-grid">
+                    <div data-aos="fade-right">
+                        <div class="bp-eyebrow">Career Opportunities</div>
+                        <h2 class="bp-heading">Where this program <span>takes you</span></h2>
+                        <p class="bp-lead">
+                            After completing B.Pharm, graduates unlock diverse roles across retail and hospital pharmacies, pharmaceutical manufacturing, R&amp;D, quality control, regulatory agencies like the FDA/CDSCO, clinical trials, and academia.
+                        </p>
 
-
-     <!-- =============================================
-         WHY CHOOSE US
-    ============================================= -->
-     <section id="why-choose-us-new" class="section-padding">
-        <div class="container-main why-choose-us-container">
-            <div class="why-choose-us-layout">
-                <div class="why-choose-us-images">
-                    <div class="image-stack">
-                        <img src="images/bp-8.jpg" alt="B.Pharm students in pharmacy lab practical at Guru Nanak College Dehradun" class="stack-img img-1" width="auto" height="auto">
-                        <img src="images/bp-9.jpg" alt="Pharmacy students conducting experiment at Guru Nanak College campus" class="stack-img img-2" width="auto" height="auto">
+                        <div class="bp-career-list">
+                            <div class="bp-career-row">
+                                <span class="bp-career-dot"><i class="fa-solid fa-check"></i></span>
+                                <div>
+                                    <strong>Drug Inspector</strong>
+                                    <span>Monitor medicine quality and regulatory compliance.</span>
+                                </div>
+                            </div>
+                            <div class="bp-career-row">
+                                <span class="bp-career-dot"><i class="fa-solid fa-check"></i></span>
+                                <div>
+                                    <strong>Research Scientist</strong>
+                                    <span>Lead drug formulation and therapeutic discovery.</span>
+                                </div>
+                            </div>
+                            <div class="bp-career-row">
+                                <span class="bp-career-dot"><i class="fa-solid fa-check"></i></span>
+                                <div>
+                                    <strong>Quality Control Associate</strong>
+                                    <span>Ensure purity, potency, and batch safety standards.</span>
+                                </div>
+                            </div>
+                            <div class="bp-career-row">
+                                <span class="bp-career-dot"><i class="fa-solid fa-check"></i></span>
+                                <div>
+                                    <strong>Clinical Research Associate</strong>
+                                    <span>Manage clinical trials and drug safety analysis.</span>
+                                </div>
+                            </div>
+                            <div class="bp-career-row">
+                                <span class="bp-career-dot"><i class="fa-solid fa-check"></i></span>
+                                <div>
+                                    <strong>Hospital &amp; Retail Pharmacist</strong>
+                                    <span>Advise patients and dispense medications safely.</span>
+                                </div>
+                            </div>
+                            <div class="bp-career-row">
+                                <span class="bp-career-dot"><i class="fa-solid fa-check"></i></span>
+                                <div>
+                                    <strong>Production &amp; Regulatory Lead</strong>
+                                    <span>Oversee manufacturing, GMP, and drug approvals.</span>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                </div>
-                <div class="why-choose-us-content">
-                    <h2 class="why-choose-us-title">Why Choose Guru Nanak College for B.Pharm in Dehradun?</h2>
-                    <p class="why-choose-us-description">At the School of Pharmacy, part of the esteemed Guru Nanak College, Dehradun, we are dedicated to offering top-tier education in pharmaceutical sciences. Our aim is to develop skilled professionals equipped to meet global healthcare and pharmaceutical challenges. The campus boasts advanced educational facilities for a comprehensive learning experience.</p>
-                    <div class="why-choose-us-features-list">
-                        <div class="feature-list-item">
-                            <div class="feature-tick"><i class="fas fa-check"></i></div>
-                            <div class="feature-content">
-                                <h4 class="feature-title">Industry Aligned</h4>
-                                <p class="feature-text">Our course structure is aligned with current pharmaceutical industry standards, ensuring students gain relevant, employable skills.</p>
-                            </div>
-                        </div>
-                        <div class="feature-list-item">
-                            <div class="feature-tick"><i class="fas fa-check"></i></div>
-                            <div class="feature-content">
-                                <h4 class="feature-title">Modern Labs</h4>
-                                <p class="feature-text">Students receive practical training in modern labs equipped with advanced instruments for formulation, testing, and research.</p>
-                            </div>
-                        </div>
-                        <div class="feature-list-item">
-                            <div class="feature-tick"><i class="fas fa-check"></i></div>
-                            <div class="feature-content">
-                                <h4 class="feature-title">Expert Faculty</h4>
-                                <p class="feature-text">Learn from highly qualified pharmacy professionals with academic and industry experience.</p>
-                            </div>
-                        </div>
-                        <div class="feature-list-item">
-                            <div class="feature-tick"><i class="fas fa-check"></i></div>
-                            <div class="feature-content">
-                                <h4 class="feature-title">Placement Support</h4>
-                                <p class="feature-text">Dedicated placement training, industry collaborations, and career mentoring help students secure roles in top pharmaceutical companies.</p>
-                            </div>
-                        </div>
-                        <div class="feature-list-item">
-                            <div class="feature-tick"><i class="fas fa-check"></i></div>
-                            <div class="feature-content">
-                                <h4 class="feature-title">Research Focus</h4>
-                                <p class="feature-text">Students are encouraged to participate in research projects, seminars, and scientific conferences.</p>
+
+                    <div class="bp-career-media" data-aos="fade-left">
+                        <div class="swiper bp-career-swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide bp-career-slide">
+                                    <img src="upload/hero/pharm-1.webp" alt="B.Pharm graduate in pharmaceutical research laboratory at GNC Dehradun" loading="lazy">
+                                    <div class="bp-career-slide-badge">
+                                        <div>R&amp;D &amp; Formulation Readiness</div>
+                                        <span>100% Placement Support</span>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide bp-career-slide">
+                                    <img src="upload/hero/pharma-2.webp" alt="Pharmaceutical formulation and drug development career pathways" loading="lazy">
+                                    <div class="bp-career-slide-badge">
+                                        <div>Industrial GMP Immersion</div>
+                                        <span>SIDCUL &amp; Pharma Hubs</span>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide bp-career-slide">
+                                    <img src="upload/hero/pharma-3.webp" alt="Hospital and clinical pharmacy career opportunities after B.Pharm" loading="lazy">
+                                    <div class="bp-career-slide-badge">
+                                        <div>Quality Control &amp; Analysis</div>
+                                        <span>Career Mentoring</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Labs Section -->
+        <!-- =================================================================
+             8. WHY GNC DEHRADUN + RANKING BANNER + HOW TO APPLY
+             ================================================================= -->
+        <section class="bp-sec bp-bg-white" id="why-gnc">
+            <div class="bp-container">
+                <div class="bp-why-grid">
+                    <div data-aos="fade-up">
+                        <div class="bp-eyebrow">Top Pharmacy Colleges in Uttarakhand</div>
+                        <h2 class="bp-heading">Why Choose GNC for <span>B.Pharm in Dehradun?</span></h2>
+                        <p class="bp-lead">
+                            Uttarakhand has emerged as a premier pharmaceutical and educational hub in Northern India. Guru Nanak College gives you direct access to industrial exposure, PCI-approved labs, and dedicated placement training.
+                        </p>
 
-     <style>
-    /* Header styling */
-    .pharmacy-labs-header-title {
-        font-size: 2.5rem;
-        font-weight: 700;
-        color: #000;
-    }
-    .pharmacy-labs-header-title-italic {
-        font-style: italic;
-        font-weight: 400;
-        color: #000;
-    }
+                        <div class="bp-why-features">
+                            <div class="bp-why-box">
+                                <h5><i class="fa-solid fa-certificate"></i> PCI Approved Curriculum</h5>
+                                <p>Course structure aligned with Pharmacy Council of India and modern pharmaceutical industry standards.</p>
+                            </div>
+                            <div class="bp-why-box">
+                                <h5><i class="fa-solid fa-flask"></i> Modern Pharmacy Labs</h5>
+                                <p>Hands-on practical training in formulation, analytical testing, microbiology, and research labs.</p>
+                            </div>
+                            <div class="bp-why-box">
+                                <h5><i class="fa-solid fa-industry"></i> Proximity to Pharma Hubs</h5>
+                                <p>Close proximity to SIDCUL Haridwar and Pantnagar industrial corridors for internships and training.</p>
+                            </div>
+                            <div class="bp-why-box">
+                                <h5><i class="fa-solid fa-user-graduate"></i> Expert Faculty &amp; Placement</h5>
+                                <p>Qualified academic and industry mentors plus interview prep and corporate placement drives.</p>
+                            </div>
+                        </div>
+                    </div>
 
-    /* Carousel container adjustments for overflow and positioning */
-    .pharmacy-labs-carousel-wrapper {
-        overflow: hidden;
-        position: relative;
-    }
-
-    /* Carousel Inner - holds all lab items and handles the sliding transition */
-    .pharmacy-labs-carousel-inner-custom {
-        display: flex;
-        transition: transform 0.5s ease-in-out;
-        width: 100%; /* Initially 100% of the wrapper width */
-    }
-
-    /* Lab Item Card Styling */
-    .pharmacy-labs-lab-item {
-        flex: 0 0 100%; /* Default: 100% width on mobile (1 item) */
-        max-width: 100%;
-        height: 500px; /* Fixed height for visual consistency */
-        position: relative;
-        padding: 1rem;
-        box-sizing: border-box;
-    }
-
-    .pharmacy-labs-lab-card {
-        width: 100%;
-        height: 100%;
-        background-size: cover;
-        background-position: center;
-        border-radius: 0.5rem; /* Rounded corners */
-        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        cursor: pointer;
-        overflow: hidden;
-    }
-
-   
-    .pharmacy-labs-lab-overlay {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        display: flex;
-        align-items: center; 
-        justify-content: center; 
-        padding: 1rem; 
-    }
-
-    .pharmacy-labs-lab-title {
-        color: #fff;
-        font-size: 1.8rem;
-        font-weight: 600;
-        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
-        text-align: center; /* Ensure text is centered if it spans multiple lines */
-    }
-
-    /* Navigation Button Styling */
-    .pharmacy-labs-carousel-control-custom {
-        position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        z-index: 10;
-        width: 40px;
-        height: 40px;
-        background-color: white;
-        border-radius: 50%;
-        border: 1px solid #ccc;
-        opacity: 0.8;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        transition: opacity 0.2s;
-        cursor: pointer;
-        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    }
-    .pharmacy-labs-carousel-control-custom:hover {
-        opacity: 1;
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    }
-    .pharmacy-labs-carousel-control-prev-custom { left: 0; margin-left: -20px; }
-    .pharmacy-labs-carousel-control-next-custom { right: 0; margin-right: -20px; }
-    .pharmacy-labs-carousel-control-custom i {
-        color: #333;
-        font-size: 1rem;
-    }
-
-    /* Media Query for Desktop/Tablet (Bootstrap 'md' breakpoint and up) */
-    @media (min-width: 768px) {
-        .pharmacy-labs-lab-item {
-            flex: 0 0 50%; /* Desktop: 50% width (2 items visible) */
-            max-width: 50%;
-        }
-        .pharmacy-labs-carousel-control-prev-custom { left: 0; margin-left: -40px; }
-        .pharmacy-labs-carousel-control-next-custom { right: 0; margin-right: -40px; }
-
-        
-    }
-</style>
-
-<!-- MAIN SECTION START -->
-<section>
-    <div class="container-fluid px-md-5">
-
-        <!-- HEADER SECTION -->
-        <div class="text-center mb-5 px-3">
-            <h2 class="pharmacy-labs-header-title">Modern Pharmacy Laboratories <span class="pharmacy-labs-header-title-italic">Equipped with <br> Cutting-Edge Technology.</span></h2>
-            <p class="text-secondary mx-auto mt-3" style="max-width: 700px;">
-                Guru Nanak College provides specialized pharmacy lab infrastructure with state-of-the-art equipment for drug formulation, analysis, and research. Our facilities offer students hands-on clinical experience to master pharmaceutical sciences.
-            </p>
-        </div>
-
-        <!-- CAROUSEL SECTION -->
-        <div id="labCarousel" class="pharmacy-labs-carousel-wrapper">
-            
-            <!-- This is the container that holds all 14 labs and moves left/right -->
-            <div class="pharmacy-labs-carousel-inner-custom" id="carouselInner">
-                <!-- Labs will be injected here by JavaScript -->
-            </div>
-
-            <!-- Previous Button -->
-            <div class="pharmacy-labs-carousel-control-custom pharmacy-labs-carousel-control-prev-custom d-none d-md-flex" role="button" onclick="prevSlide()">
-                <i class="fas fa-chevron-left" aria-hidden="true"></i>
-                <span class="visually-hidden">Previous</span>
-            </div>
-            
-            <!-- Next Button -->
-            <div class="pharmacy-labs-carousel-control-custom pharmacy-labs-carousel-control-next-custom d-none d-md-flex" role="button" onclick="nextSlide()">
-                <i class="fas fa-chevron-right" aria-hidden="true"></i>
-                <span class="visually-hidden">Next</span>
-            </div>
-        </div>
-
-    </div>
-</section>
-<!-- MAIN SECTION END -->
-
-    <!-- Need Help FAQ Section -->
-
-    
-    <!-- UTTARAKHAND FOCUSED B.PHARM CONTENT BLOCK -->
-    <section class="py-5 bg-white" id="gnc-bpharm-uttarakhand-sec">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-7">
-                    <span class="text-primary fw-bold text-uppercase">Top Pharmacy Colleges in Uttarakhand</span>
-                    <h2 class="display-6 fw-bold mt-2">Why Pursue B.Pharmacy in Uttarakhand at Guru Nanak College?</h2>
-                    <p class="lead text-secondary">Uttarakhand, particularly Dehradun, has emerged as a premier pharmaceutical and educational hub in Northern India. Choosing Guru Nanak College for your Bachelor of Pharmacy (B.Pharm) gives you a competitive edge with direct access to industrial exposure, PCI-approved labs, and leading pharma companies across the state.</p>
-                    <ul class="list-unstyled mt-3">
-                        <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> <strong>PCI Approved Curriculum:</strong> Rigorous academic framework aligned with Pharmacy Council of India guidelines.</li>
-                        <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> <strong>Proximity to Pharma Hubs:</strong> Close proximity to SIDCUL Haridwar and Pantnagar industrial corridors for internship and training.</li>
-                        <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> <strong>100% Placement Support:</strong> Top recruiters from pharmaceutical manufacturing, R&amp;D, quality control, and clinical research.</li>
-                    </ul>
-                </div>
-                <div class="col-lg-5 text-center">
-                    <img src="upload/pharmacy.webp" alt="Top Pharmacy Colleges in Uttarakhand - Guru Nanak College" class="img-fluid rounded shadow-lg" loading="lazy">
+                    <div class="bp-why-photo" data-aos="fade-up" data-aos-delay="120">
+                        <img src="upload/pharmacy.webp" alt="Guru Nanak College School of Pharmacy Dehradun Campus" loading="lazy">
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
-    <section id="gnc-faq-wrapper">
-    <style>
-        #gnc-faq-wrapper {
-            width: 100%;
-            max-width: 1320px;
-            margin: 40px auto;
-            padding: 20px;
-            display: flex;
-            gap: 50px;
-            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            background-color: #fff;
-            box-sizing: border-box;
-        }
+        </section>
 
-        /* --- LEFT SIDEBAR: NEED ASSISTANCE --- */
-        .gnc-faq-sidebar {
-            width: 30%;
-            background-color: #f6f6f6;
-            padding: 40px 30px;
-            border-radius: 8px;
-            height: fit-content;
-        }
+        <!-- How to Apply -->
+        <section class="bp-sec bp-bg-light" id="how-to-apply">
+            <div class="bp-container">
+                <div style="text-align: center; margin-bottom: 34px;" data-aos="fade-up">
+                    <div class="bp-eyebrow" style="justify-content: center;">Simple Admission Process</div>
+                    <h2 class="bp-heading">How to <span>Apply?</span></h2>
+                </div>
 
-        .gnc-faq-sidebar h3 {
-            font-size: 18px;
-            color: #666;
-            margin-bottom: 10px;
-            font-weight: 500;
-        }
+                <div class="bp-apply-tabs" role="tablist" aria-label="Application steps">
+                    <button type="button" class="bp-apply-tab active" data-bp-step="0" role="tab" aria-selected="true">
+                        <span>Step 1</span>
+                        <strong>Signup</strong>
+                    </button>
+                    <button type="button" class="bp-apply-tab" data-bp-step="1" role="tab" aria-selected="false">
+                        <span>Step 2</span>
+                        <strong>Application Form</strong>
+                    </button>
+                    <button type="button" class="bp-apply-tab" data-bp-step="2" role="tab" aria-selected="false">
+                        <span>Step 3</span>
+                        <strong>Admission</strong>
+                    </button>
+                </div>
 
-        .gnc-faq-sidebar .gnc-orange-line {
-            width: 100%;
-            height: 1px;
-            background-color: var(--gnc-orange);
-            margin-bottom: 25px;
-        }
+                <div class="bp-apply-panel active" data-bp-step-panel="0">
+                    <div class="bp-apply-img">
+                        <img src="images/step-1.jpg" alt="GNC B.Pharm Online Signup" loading="lazy">
+                    </div>
+                    <div class="bp-apply-copy">
+                        <h4>Step 1 – Signup</h4>
+                        <p>Create your account and complete the registration process to reserve your place for the program. Enter your basic details to get started quickly and securely.</p>
+                        <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn-orange">Start Registration <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
 
-        .gnc-sidebar-text {
-            font-size: 14px;
-            color: #444;
-            line-height: 1.6;
-            margin-bottom: 25px;
-        }
+                <div class="bp-apply-panel" data-bp-step-panel="1">
+                    <div class="bp-apply-img">
+                        <img src="images/step-2.jpg" alt="GNC B.Pharm Application Form" loading="lazy">
+                    </div>
+                    <div class="bp-apply-copy">
+                        <h4>Step 2 – Application Form</h4>
+                        <p>Fill in the required academic and personal information, submit your application form, and upload necessary documents for review, processing, and verification.</p>
+                        <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn-orange">Complete Application <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
 
-        .gnc-contact-item {
-            display: flex;
-            align-items: flex-start;
-            margin-bottom: 20px;
-            gap: 15px;
-        }
-
-        .gnc-contact-icon {
-            width: 24px;
-            height: 24px;
-            fill: #999;
-            flex-shrink: 0;
-        }
-
-        .gnc-contact-info label {
-            display: block;
-            font-size: 12px;
-            color: #888;
-            margin-bottom: 2px;
-        }
-
-        .gnc-contact-info span {
-            display: block;
-            font-size: 15px;
-            font-weight: 700;
-            color: #000;
-        }
-
-        /* --- RIGHT CONTENT: FAQ LIST --- */
-        .gnc-faq-main {
-            width: 70%;
-        }
-
-        .gnc-faq-header {
-            margin-bottom: 40px;
-        }
-
-        .gnc-faq-header span {
-            color: var(--gnc-orange);
-            font-size: 24px;
-            font-weight: 500;
-        }
-
-        .gnc-faq-header h2 {
-            font-size: 24px;
-            color: #333;
-            display: inline;
-            font-weight: 400;
-        }
-
-        .gnc-faq-list {
-            list-style: none;
-            padding: 0;
-        }
-
-        /* Accordion Style using <details> */
-        .gnc-faq-item {
-            border-bottom: 1px solid #ddd;
-            padding: 20px 0;
-        }
-
-        .gnc-faq-item summary {
-            list-style: none;
-            display: flex;
-            align-items: center;
-            cursor: pointer;
-            font-size: 16px;
-            font-weight: 600;
-            color: #333;
-            outline: none;
-        }
-
-        /* Orange Plus Icon */
-        .gnc-faq-item summary::before {
-            content: '+';
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 22px;
-            height: 22px;
-            background-color: var(--gnc-orange);
-            color: #fff;
-            border-radius: 50%;
-            margin-right: 15px;
-            font-size: 16px;
-            flex-shrink: 0;
-            transition: transform 0.3s ease;
-        }
-
-        .gnc-faq-item[open] summary::before {
-            content: '-';
-            background-color: #333;
-        }
-
-        .gnc-faq-answer {
-            padding: 15px 0 0 37px;
-            font-size: 14.5px;
-            color: #666;
-            line-height: 1.6;
-        }
-
-        /* Hide default arrow in Firefox */
-        .gnc-faq-item summary::-webkit-details-marker {
-            display: none;
-        }
-
-        /* Responsive Logic */
-        @media (max-width: 900px) {
-            #gnc-faq-wrapper {
-                flex-direction: column;
-                gap: 30px;
-                padding: 20px 15px;
-            }
-            .gnc-faq-sidebar, .gnc-faq-main {
-                width: 100%;
-            }
-            .gnc-faq-sidebar {
-                text-align: center;
-            }
-        }
-    </style>
-
-    <!-- LEFT SIDEBAR: NEED ASSISTANCE -->
-    <aside class="gnc-faq-sidebar">
-        <h3>Need Assistance?</h3>
-        <div class="gnc-orange-line"></div>
-        
-        <p class="gnc-sidebar-text">
-            Secure your seat for Bachelor of Pharmacy (B.Pharm) Admission 2027 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your professional journey in pharmaceutical sciences.
-        </p>
-
-        <div class="gnc-contact-item">
-            <svg class="gnc-contact-icon" viewBox="0 0 24 24"><path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/></svg>
-            <div class="gnc-contact-info">
-                <label>Admission Helpline</label>
-                <span>7300900900</span>
+                <div class="bp-apply-panel" data-bp-step-panel="2">
+                    <div class="bp-apply-img">
+                        <img src="images/step-3.webp" alt="GNC B.Pharm Admission Confirmation" loading="lazy">
+                    </div>
+                    <div class="bp-apply-copy">
+                        <h4>Step 3 – Admission</h4>
+                        <p>Our admissions team will review your application and documents. Once approved, complete the fee payment and begin your academic journey in Pharmaceutical Sciences with us.</p>
+                        <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn-orange">Apply Now <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
             </div>
-        </div>
+        </section>
 
-        <div class="gnc-contact-item">
-            <svg class="gnc-contact-icon" viewBox="0 0 24 24"><path d="M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.11,4 20,4M20,18H4V8L12,13L20,8V18M12,11L4,6H20L12,11Z"/></svg>
-            <div class="gnc-contact-info">
-                <label>Email Support</label>
-                <span>info@gnc.edu.in</span>
+        <!-- =================================================================
+             9. QUESTIONS, ANSWERED (2-Col FAQ + Auto FAQPage Schema via #gnc-faq-wrapper)
+             ================================================================= -->
+        <section id="gnc-faq-wrapper" class="bp-faq-sec">
+            <div class="bp-container">
+                <div class="bp-faq-grid">
+                    <div data-aos="fade-up">
+                        <div class="bp-eyebrow">FAQ</div>
+                        <h2 class="bp-heading">Questions, <span>answered</span></h2>
+                        <p style="font-size: 0.94rem; color: var(--bp-body); margin: 0;">
+                            Secure your seat for Bachelor of Pharmacy (B.Pharm) Admission 2027 at Guru Nanak College, Dehradun. Apply online or reach out to our admissions desk.
+                        </p>
+
+                        <div class="bp-faq-contact">
+                            <div class="bp-faq-contact-row">
+                                <i class="fa-solid fa-phone"></i>
+                                <div>
+                                    <small style="display: block; color: var(--bp-muted); font-size: 0.74rem;">Admission Helpline</small>
+                                    <strong>7300900900</strong>
+                                </div>
+                            </div>
+                            <div class="bp-faq-contact-row">
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <small style="display: block; color: var(--bp-muted); font-size: 0.74rem;">Email Support</small>
+                                    <strong>info@gnc.edu.in</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn-orange">
+                            Apply Now <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="bp-faq-list" data-aos="fade-up" data-aos-delay="100">
+                        <details class="gnc-faq-item" open>
+                            <summary>Is admission open for B.Pharm 2027?</summary>
+                            <div class="gnc-faq-answer">
+                                Yes, Bachelor of Pharmacy (B.Pharm) admission for the 2027 academic session is currently open. Candidates are encouraged to apply early to secure their preference in this specialized pharmaceutical program.
+                            </div>
+                        </details>
+
+                        <details class="gnc-faq-item">
+                            <summary>What is the eligibility for the B.Pharm program?</summary>
+                            <div class="gnc-faq-answer">
+                                Candidates should have completed 10+2 with Physics and Chemistry as compulsory subjects along with Mathematics, Biology, or Agriculture from a recognized board, with at least 45% marks (40% for SC/ST candidates).
+                            </div>
+                        </details>
+
+                        <details class="gnc-faq-item">
+                            <summary>Are laboratory practicals and internships included in the B.Pharm curriculum?</summary>
+                            <div class="gnc-faq-answer">
+                                Yes, practical training in our state-of-the-art pharmacy labs and industrial internships are core parts of our B.Pharm program. Students gain hands-on experience in drug formulation, analysis, and clinical research.
+                            </div>
+                        </details>
+
+                        <details class="gnc-faq-item">
+                            <summary>What career roles can I expect after B.Pharm?</summary>
+                            <div class="gnc-faq-answer">
+                                Graduates can pursue roles such as Registered Pharmacist, Drug Inspector, Quality Control Associate, Clinical Research Coordinator, Production Manager in pharmaceutical industries, and Healthcare Consultant.
+                            </div>
+                        </details>
+
+                        <details class="gnc-faq-item">
+                            <summary>Are scholarships available for B.Pharm students?</summary>
+                            <div class="gnc-faq-answer">
+                                Yes. Guru Nanak College offers 1st-year merit scholarships ranging from 10% to full Tuition Fee Waiver (TFW) based on 12th-grade marks, plus 10% scholarships for Uttarakhand Domicile, Sports, Girl Candidates, Siblings, and Orphans.
+                            </div>
+                        </details>
+                    </div>
+                </div>
             </div>
-        </div>
-    </aside>
+        </section>
 
-    <!-- RIGHT CONTENT: FAQs -->
-   <main class="gnc-faq-main">
-        <div class="gnc-faq-header">
-            <span>Need Help?</span> <h2>Frequently Asked Questions</h2>
-        </div>
-
-        <div class="gnc-faq-list">
-            <!-- Q1 -->
-            <details class="gnc-faq-item">
-                <summary>Is admission open for B.Pharm 2027?</summary>
-                <div class="gnc-faq-answer">
-                    Yes, Bachelor of Pharmacy (B.Pharm) admission for the 2027 academic session is currently open. Candidates are encouraged to apply early to secure their preference in this specialized pharmaceutical program.
+        <!-- =================================================================
+             10. OTHER PROGRAMS IN THE SCHOOL OF PHARMACY
+             ================================================================= -->
+        <section class="bp-sec-sm bp-bg-light" style="border-top: 1px solid var(--bp-border);">
+            <div class="bp-container">
+                <div data-aos="fade-up">
+                    <div class="bp-eyebrow">Explore More</div>
+                    <h2 class="bp-heading" style="font-size: clamp(1.5rem, 2.6vw, 2.05rem);">Other programs in the <span>School of Pharmacy</span></h2>
                 </div>
-            </details>
 
-            <!-- Q2 -->
-            <details class="gnc-faq-item">
-                <summary>What is the eligibility for the B.Pharm program?</summary>
-                <div class="gnc-faq-answer">
-                    Candidates should have completed 10+2 with Physics and Chemistry as compulsory subjects along with Mathematics or Biology, with at least 45% marks (40% for SC/ST candidates) from a recognized board.
+                <div class="bp-other-links" data-aos="fade-up" data-aos-delay="80">
+                    <a href="b-pharm-lateral-entry-colleges-in-dehradun-uttarakhand" class="bp-other-pill">
+                        B.Pharm Lateral Entry (Direct 2nd Year) <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="best-college-for-d-pharm-in-dehradun-uttarakhand" class="bp-other-pill">
+                        Diploma in Pharmacy (D.Pharm) <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="pharmacy-college-in-dehradun-uttarakhand" class="bp-other-pill">
+                        School of Pharmaceutical Sciences Overview <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="d-pharma-vs-b-pharma-complete-guide" class="bp-other-pill">
+                        D.Pharm vs B.Pharm Complete Guide <i class="fa-solid fa-arrow-right"></i>
+                    </a>
                 </div>
-            </details>
+            </div>
+        </section>
 
-            <!-- Q3 -->
-            <details class="gnc-faq-item">
-                <summary>Are laboratory practicals and internships included in the B.Pharm curriculum?</summary>
-                <div class="gnc-faq-answer">
-                    Yes, practical training in our state-of-the-art labs and industrial internships are core parts of our B.Pharm program. Students gain hands-on experience in drug formulation, analysis, and clinical research.
+        <!-- =================================================================
+             11. BOTTOM CTA BANNER
+             ================================================================= -->
+        <section class="bp-cta-banner">
+            <div class="bp-container" data-aos="fade-up">
+                <h2>Start your journey in <span>Bachelor of Pharmacy (B.Pharm)</span></h2>
+                <p>Admissions open for 2027-28 · Guru Nanak College, Jhajhra, Dehradun</p>
+                <div class="bp-cta-btns">
+                    <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn-orange">
+                        Apply Now <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="upload/pdf/b-pharma.pdf" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn-outline-light">
+                        <i class="fa-solid fa-download"></i> Download Brochure
+                    </a>
                 </div>
-            </details>
+            </div>
+        </section>
 
-            <!-- Q4 -->
-            <details class="gnc-faq-item">
-                <summary>What career roles can I expect after B.Pharm?</summary>
-                <div class="gnc-faq-answer">
-                    Graduates can pursue roles such as Registered Pharmacist, Drug Inspector, Quality Control Associate, Clinical Research Coordinator, Production Manager in pharmaceutical industries, and Healthcare Consultant.
-                </div>
-            </details>
-        </div>
     </main>
 
-</section>
-
- <!-- How to Apply Section-->
-  <style>
-        :root {
-            --gnc-orange: #FB7B1C; /* Standard GNC Red */
-            --bg-light: #f8f9fa;
-            --text-dark: #333;
-            --transition-speed: 0.6s;
-        }
-
-        .hta-sec {
-            padding: 10px 20px;
-            font-family: 'Poppins', sans-serif;
-            background-color: #ffffff;
-            overflow: hidden;
-            padding-left: 107.5px;
-            padding-right: 107.5px;
-            margin-bottom: 20px;
-        }
-
-        .container-apply {
-            max-width: 1050px;
-            margin: 0 auto;
-        }
-
-        .subHeading-apply h3 {
-            font-size: 42px;
-            font-weight: 800;
-            margin-bottom: 20px;
-            text-align: center;
-            color: var(--text-dark);
-        }
-
-        /* Tab Navigation Bar */
-        .tabs-nav {
-            display: flex;
-            background: #f1f1f1;
-            border-radius: 15px;
-            max-width: 850px;
-            margin: 0 auto 30px auto;
-            padding: 8px;
-            position: relative;
-        }
-
-        .step-item {
-            flex: 1;
-            text-align: center;
-            padding: 18px 10px;
-            cursor: pointer;
-            border-radius: 12px;
-            transition: all 0.3s ease;
-            z-index: 2;
-        }
-
-        .step-item span {
-            display: block;
-            font-size: 13px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: #777;
-            margin-bottom: 4px;
-        }
-
-        .step-item h5 {
-            margin: 0;
-            font-size: 19px;
-            font-weight: 700;
-            color: #444;
-        }
-
-        /* Active Tab State */
-        .step-item.active {
-            background: #ffffff;
-            box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
-        }
-
-        .step-item.active h5 {
-            color: var(--gnc-orange);
-        }
-
-        /* Content Area Layout */
-        .content-wrapper-apply {
-            position: relative;
-            min-height: 350px;
-        }
-
-        .step-content {
-            display: none; /* Hidden by default */
-            align-items: center;
-            gap: 50px;
-            width: 100%;
-        }
-
-        /* The Animation Class */
-        .step-content.active {
-            display: flex;
-            animation: fadeInRight var(--transition-speed) ease forwards;
-        }
-
-        /* Image Sizing - ENSURING CONSISTENCY */
-        .step-left {
-            flex: 1.2;
-            height: 350px; /* Fixed Height */
-            overflow: hidden;
-            border-radius: 20px;
-            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
-        }
-
-        .step-left img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover; /* Ensures image fills the box without distortion */
-            display: block;
-        }
-
-        .step-right {
-            flex: 1;
-        }
-
-        .step-right h6 {
-            font-size: 28px;
-            font-weight: 700;
-            margin-bottom: 20px;
-            color: var(--text-dark);
-        }
-
-        .step-right p {
-            font-size: 16px;
-            line-height: 1.7;
-            color: #555;
-            margin-bottom: 15px;
-        }
-
-        /* Fade-in Right Keyframes */
-        @keyframes fadeInRight {
-            from {
-                opacity: 0;
-                transform: translateX(50px);
-            }
-            to {
-                opacity: 1;
-                transform: translateX(0);
-            }
-        }
-
-        /* Responsive Design */
-        @media (max-width: 991px) {
-            .hta-sec {
-                padding: 40px 15px;
-            }
-            .subHeading-apply h3 {
-                font-size: 28px;
-            }
-            .tabs-nav {
-                flex-direction: row !important; /* Keep horizontal on mobile */
-                max-width: 100%;
-                padding: 5px;
-                gap: 5px;
-                border-radius: 10px;
-            }
-            .step-item {
-                padding: 10px 5px;
-            }
-            .step-item span {
-                font-size: 10px;
-            }
-            .step-item h5 {
-                font-size: 13px;
-            }
-            .step-content.active {
-                flex-direction: column;
-                text-align: left; /* Align text to left as per image */
-                gap: 25px;
-            }
-            .step-left {
-                width: 100%;
-                height: 250px;
-                border-radius: 15px;
-            }
-            .step-right h6 {
-                font-size: 22px;
-                margin-bottom: 10px;
-            }
-            .step-right p {
-                font-size: 14px;
-            }
-        }
-    </style>
-
-
-<section class="hta-sec">
-    <div class="container-apply">
-        <div class="subHeading-apply">
-            <h3>How to Apply?</h3>
-        </div>
-
-        <!-- Step Navigation -->
-        <div class="tabs-nav" id="tab-nav">
-            <div class="step-item active" data-index="0">
-                <span>Step 1</span>
-                <h5>Signup</h5>
-            </div>
-            <div class="step-item" data-index="1">
-                <span>Step 2</span>
-                <h5>Application Form</h5>
-            </div>
-            <div class="step-item" data-index="2">
-                <span>Step 3</span>
-                <h5>Admission</h5>
-            </div>
-        </div>
-
-        <!-- Content Slides -->
-        <div class="content-wrapper-apply">
-            <!-- Step 1 -->
-            <div class="step-content active">
-                <div class="step-left">
-                    <img src="images/step-1.jpg" alt="GNC Signup" width="auto" height="auto">
-                </div>
-                <div class="step-right">
-                    <h6>Step 1 – Signup</h6>
-                    <p>Create your account and complete the registration process to reserve your place for the program. Enter your basic details to get started quickly and securely.</p>
-                </div>
-            </div>
-
-            <!-- Step 2 -->
-            <div class="step-content">
-                <div class="step-left">
-                    <img src="images/step-2.jpg" alt="GNC Application" width="auto" height="auto">
-                </div>
-                <div class="step-right">
-                    <h6>Step 2 – Application Form</h6>
-                    <p>Fill in the required information, submit your application form, and upload necessary documents for review, processing, and verification.</p>
-                </div>
-            </div>
-
-            <!-- Step 3 -->
-            <div class="step-content">
-                <div class="step-left">
-                    <img src="images/step-3.webp" alt="GNC Admission" width="auto" height="auto">
-                </div>
-                <div class="step-right">
-                    <h6>Step 3 – Admission</h6>
-                    <p>Our team will review your application and documents. Once approved, complete the fee payment and begin your academic journey with us.</p>
-                </div>
-            </div>
+    <!-- Video Modal -->
+    <div id="bpVideoModal" class="bp-video-modal" role="dialog" aria-modal="true" aria-label="Guru Nanak College Campus Video">
+        <button type="button" class="bp-video-close" id="closeBpharmVideoBtn" aria-label="Close video">&times;</button>
+        <div class="bp-video-modal-box">
+            <iframe id="bpYoutubeFrame" src="" title="Guru Nanak College B.Pharm Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
     </div>
-</section>
 
+    <?php require("common/footer.php"); ?>
 
-<!-- JavaScript Dependencies and Logic (Place these before the closing </body> tag) -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eE7uF36tW5m3g8k5tI8d" crossorigin="anonymous"></script>
-
-<script>
-    // Data for the 14 labs
-    const labData = [
-        { title: "Pharmaceutics-I", imageUrl: "images/labs/lab-1.webp" },
-        { title: "Pharmaceutics-II", imageUrl: "images/labs/lab-2.webp" },
-        { title: "Pharmaceutics-III", imageUrl: "images/labs/lab-3.webp" },
-        { title: "Pharmacognosy", imageUrl: "images/labs/lab-4.webp" },
-        { title: "Pharmaceutical Chemistry-I", imageUrl: "images/labs/lab-5.webp" },
-        { title: "Pharmaceutical Chemistry-II", imageUrl: "images/labs/lab-6.webp" },
-        { title: "Pharmacology-I", imageUrl: "images/labs/lab-8.webp" },
-        { title: "Pharmacology-II", imageUrl: "images/labs/lab-9.webp" },
-        { title: "Human Anatomy and Physiology", imageUrl: "images/labs/lab-10.webp" },
-        { title: "Machine Room", imageUrl: "images/labs/lab-11.webp" },
-        // { title: "Computer and Fundamental Lab", imageUrl: "images/labs/lab-12.webp" },
-        { title: "Pediatric Lab", imageUrl: "images/labs/lab-13.webp" },
-        { title: "Nutrition Lab", imageUrl: "images/labs/lab-14.webp" },
-        { title: "Fundamental of Nursing Lab", imageUrl: "images/labs/lab-15.webp" }
-    ];
-
-    let currentIndex = 0;
-    let itemsPerSlide = 1; // Default for mobile
-    let isMobile = false;
-    let autoSlideInterval;
-    const carouselInner = document.getElementById('carouselInner');
-    const mediaQuery = window.matchMedia('(min-width: 768px)');
-    const totalItems = labData.length;
-
-    /**
-     * Renders the lab cards into the carousel inner container.
-     */
-    function renderLabs() {
-        carouselInner.innerHTML = ''; // Clear existing content
-        labData.forEach(lab => {
-            const labHtml = `
-                <div class="pharmacy-labs-lab-item" role="group">
-                    <div class="pharmacy-labs-lab-card" style="background-image: url('${lab.imageUrl}')" 
-                            title="View ${lab.title}"
-                            onerror="this.style.backgroundImage='url(\'https://placehold.co/800x600/94a3b8/ffffff?text=Lab+Facility\')'">
-                        <div class="pharmacy-labs-lab-overlay">
-                            <span class="pharmacy-labs-lab-title">${lab.title}</span>
-                        </div>
-                    </div>
-                </div>
-            `;
-            carouselInner.insertAdjacentHTML('beforeend', labHtml);
-        });
-    }
-
-    /**
-     * Updates the `transform` property to slide the carousel based on the current index.
-     */
-    function updateCarouselPosition() {
-        // Calculate the percentage to translate (move) the carousel inner
-        // The item width is itemsPerSlide (100% on mobile, 50% on desktop)
-        const slideWidth = 100 / itemsPerSlide;
-        const translateValue = currentIndex * slideWidth;
-        carouselInner.style.transform = `translateX(-${translateValue}%)`;
-    }
-
-    /**
-     * Navigates to the next slide.
-     */
-    function nextSlide() {
-        // Calculate the max index we can show without wrapping
-        const maxIndex = totalItems - itemsPerSlide;
-        currentIndex = (currentIndex < maxIndex) ? currentIndex + 1 : 0;
-        updateCarouselPosition();
-    }
-
-    /**
-     * Navigates to the previous slide.
-     */
-    function prevSlide() {
-        const maxIndex = totalItems - itemsPerSlide;
-        currentIndex = (currentIndex > 0) ? currentIndex - 1 : maxIndex;
-        updateCarouselPosition();
-    }
-
-    /**
-     * Starts the auto-looping feature for all screen sizes.
-     */
-    function startAutoLoop() {
-        if (autoSlideInterval) {
-            clearInterval(autoSlideInterval);
-        }
-        // Auto-loop for both mobile and desktop (3000ms interval)
-        autoSlideInterval = setInterval(nextSlide, 4000);
-    }
-
-    /**
-     * Handles screen size changes (responsive logic).
-     */
-    function handleScreenChange(e) {
-        // Check if screen is desktop/tablet (768px or wider)
-        if (e.matches) {
-            // Desktop/Tablet setup
-            itemsPerSlide = 2;
-            isMobile = false;
-        } else {
-            // Mobile setup
-            itemsPerSlide = 1;
-            isMobile = true;
-        }
-
-        // Always restart the auto-loop to ensure it's active regardless of device.
-        startAutoLoop(); 
-
-        // Reset current index to 0 when breakpoint changes
-        currentIndex = 0;
-        updateCarouselPosition();
-    }
-    
-    // --- Initialization ---
-    
-    // 1. Initial render of labs
-    renderLabs();
-
-    // 2. Initial screen check and setup
-    handleScreenChange(mediaQuery);
-
-    // 3. Add listener for screen size changes
-    mediaQuery.addListener(handleScreenChange);
-
-    // Expose functions globally for the onclick attributes in HTML
-    window.nextSlide = nextSlide;
-    window.prevSlide = prevSlide;
-
-    // --- How to Apply Tab Logic ---
-    document.addEventListener("DOMContentLoaded", function() {
-        const tabs = document.querySelectorAll(".step-item");
-        const slides = document.querySelectorAll(".step-content");
-        let currentStepIndex = 0;
-        let autoPlayTimer;
-
-        function showStepSlide(index) {
-            // Remove active classes
-            tabs.forEach(tab => tab.classList.remove("active"));
-            slides.forEach(slide => slide.classList.remove("active"));
-
-            // Set new active state
-            if(tabs[index]) tabs[index].classList.add("active");
-            if(slides[index]) slides[index].classList.add("active");
-            currentStepIndex = index;
-        }
-
-        function nextStepSlide() {
-            let next = (currentStepIndex + 1) % tabs.length;
-            showStepSlide(next);
-        }
-
-        // Start Auto-Switching (5 Seconds)
-        function startStepAutoPlay() {
-            autoPlayTimer = setInterval(nextStepSlide, 5000);
-        }
-
-        function resetStepAutoPlay() {
-            clearInterval(autoPlayTimer);
-            startStepAutoPlay();
-        }
-
-        // Manual Click Handler
-        tabs.forEach((tab, index) => {
-            tab.addEventListener("click", () => {
-                showStepSlide(index);
-                resetStepAutoPlay(); // Reset timer so it doesn't switch immediately after clicking
-            });
-        });
-
-        // Initialize
-        if(tabs.length > 0) startStepAutoPlay();
-    });
-</script>
-
-
-
-  
     <script>
-        AOS.init();
-
-        function openVideoPopup(videoId) {
-            const popup = document.getElementById('videoPopup');
-            const player = document.getElementById('youtubePlayer');
-            player.src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
-            popup.style.display = 'flex';
-            document.body.style.overflow = 'hidden'; // Prevent scrolling
-        }
-
-        function closeVideoPopup() {
-            const popup = document.getElementById('videoPopup');
-            const player = document.getElementById('youtubePlayer');
-            player.src = '';
-            popup.style.display = 'none';
-            document.body.style.overflow = 'auto'; // Re-enable scrolling
-        }
-
-        // Close on escape key
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') closeVideoPopup();
-        });
-
-        // Close on click outside
-        document.getElementById('videoPopup').addEventListener('click', (e) => {
-            if (e.target.id === 'videoPopup') closeVideoPopup();
-        });
-
-        <!-- Horizontal Scroll for Curriculum -->
-        const curriculumScroll = document.getElementById('curriculumScroll');
-        if (curriculumScroll) {
-            let isDown = false;
-            let startX;
-            let scrollLeft;
-
-            curriculumScroll.addEventListener('mousedown', (e) => {
-                isDown = true;
-                curriculumScroll.classList.add('active');
-                startX = e.pageX - curriculumScroll.offsetLeft;
-                scrollLeft = curriculumScroll.scrollLeft;
-            });
-            curriculumScroll.addEventListener('mouseleave', () => {
-                isDown = false;
-                curriculumScroll.classList.remove('active');
-            });
-            curriculumScroll.addEventListener('mouseup', () => {
-                isDown = false;
-                curriculumScroll.classList.remove('active');
-            });
-            curriculumScroll.addEventListener('mousemove', (e) => {
-                if (!isDown) return;
-                e.preventDefault();
-                const x = e.pageX - curriculumScroll.offsetLeft;
-                const walk = (x - startX) * 2;
-                curriculumScroll.scrollLeft = scrollLeft - walk;
-            });
-        }
-
-        // --- Pharmacy Career Opportunities Slider ---
-        const pharmacyTrack = document.getElementById('pharmacySliderTrack');
-        const pharmacyView = document.getElementById('pharmacySliderView');
-        const pharmacyItems = pharmacyTrack.querySelectorAll('.pathway-card');
-
-        let pharmacyPos = 0;
-        let pharmacyAutoScrollInterval;
-        const PHARMACY_SCROLL_SPEED = 4000;
-
-        function getPharmacyVisibleCount() {
-            return (window.innerWidth <= 1024) ? 1 : 2;
-        }
-
-        function movePharmacySlide(dir) {
-            if (!pharmacyTrack || !pharmacyItems.length) return;
-            const visibleItems = getPharmacyVisibleCount();
-            const gap = 15;
-            const itemWidth = pharmacyItems[0].offsetWidth;
-            const totalMoveWidth = itemWidth + gap;
-
-            pharmacyPos += dir;
-
-            if (pharmacyPos > pharmacyItems.length - visibleItems) {
-                pharmacyPos = 0;
-            } else if (pharmacyPos < 0) {
-                pharmacyPos = pharmacyItems.length - visibleItems;
+        document.addEventListener('DOMContentLoaded', function () {
+            if (typeof AOS !== 'undefined') {
+                AOS.init({ once: true, duration: 550 });
             }
 
-            pharmacyTrack.style.transform = `translateX(-${pharmacyPos * totalMoveWidth}px)`;
-            startPharmacyAutoScroll();
-        }
+            /* --- Fee Tabs --- */
+            const feeTabBtns = document.querySelectorAll('[data-bp-tab]');
+            const feePanels = document.querySelectorAll('.bp-tab-panel');
+            feeTabBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const targetId = btn.getAttribute('data-bp-tab');
+                    feeTabBtns.forEach(function (b) {
+                        b.classList.remove('active');
+                        b.setAttribute('aria-selected', 'false');
+                    });
+                    feePanels.forEach(function (panel) {
+                        panel.classList.remove('active');
+                    });
+                    btn.classList.add('active');
+                    btn.setAttribute('aria-selected', 'true');
+                    const targetPanel = document.getElementById(targetId);
+                    if (targetPanel) {
+                        targetPanel.classList.add('active');
+                    }
+                });
+            });
 
-        function startPharmacyAutoScroll() {
-            stopPharmacyAutoScroll();
-            pharmacyAutoScrollInterval = setInterval(() => {
-                movePharmacySlide(1);
-            }, PHARMACY_SCROLL_SPEED);
-        }
+            /* --- How to Apply Step Tabs --- */
+            const stepBtns = document.querySelectorAll('[data-bp-step]');
+            const stepPanels = document.querySelectorAll('[data-bp-step-panel]');
+            let currentStep = 0;
+            let stepTimer = null;
 
-        function stopPharmacyAutoScroll() {
-            clearInterval(pharmacyAutoScrollInterval);
-        }
+            function activateStep(index) {
+                stepBtns.forEach(function (b) {
+                    b.classList.remove('active');
+                    b.setAttribute('aria-selected', 'false');
+                });
+                stepPanels.forEach(function (p) {
+                    p.classList.remove('active');
+                });
+                if (stepBtns[index]) {
+                    stepBtns[index].classList.add('active');
+                    stepBtns[index].setAttribute('aria-selected', 'true');
+                }
+                if (stepPanels[index]) {
+                    stepPanels[index].classList.add('active');
+                }
+                currentStep = index;
+            }
 
-        if (pharmacyView) {
-            let touchStartX = 0;
-            let touchEndX = 0;
+            function startStepAutoplay() {
+                if (stepTimer) clearInterval(stepTimer);
+                stepTimer = setInterval(function () {
+                    activateStep((currentStep + 1) % stepBtns.length);
+                }, 5500);
+            }
 
-            pharmacyView.addEventListener('touchstart', e => {
-                touchStartX = e.changedTouches[0].screenX;
-                stopPharmacyAutoScroll();
-            }, { passive: true });
+            if (stepBtns.length > 0) {
+                stepBtns.forEach(function (btn) {
+                    btn.addEventListener('click', function () {
+                        const idx = parseInt(btn.getAttribute('data-bp-step'), 10);
+                        if (!Number.isNaN(idx)) {
+                            activateStep(idx);
+                            startStepAutoplay();
+                        }
+                    });
+                });
+                startStepAutoplay();
+            }
 
-            pharmacyView.addEventListener('touchend', e => {
-                touchEndX = e.changedTouches[0].screenX;
-                if (touchStartX - touchEndX > 50) movePharmacySlide(1);
-                if (touchEndX - touchStartX > 50) movePharmacySlide(-1);
-                startPharmacyAutoScroll();
-            }, { passive: true });
+            /* --- Swiper Carousels (using Swiper 9 from common/head.php) --- */
+            if (typeof Swiper !== 'undefined') {
+                new Swiper('.bp-subject-swiper', {
+                    slidesPerView: 1,
+                    spaceBetween: 16,
+                    loop: true,
+                    autoplay: { delay: 4200, disableOnInteraction: true },
+                    navigation: { nextEl: '.bp-subj-next', prevEl: '.bp-subj-prev' },
+                    breakpoints: {
+                        640: { slidesPerView: 2 },
+                        1024: { slidesPerView: 3 },
+                        1200: { slidesPerView: 4 }
+                    }
+                });
 
-            pharmacyView.addEventListener('mouseenter', stopPharmacyAutoScroll);
-            pharmacyView.addEventListener('mouseleave', startPharmacyAutoScroll);
-        }
+                new Swiper('.bp-lab-swiper', {
+                    slidesPerView: 1,
+                    spaceBetween: 20,
+                    loop: true,
+                    autoplay: { delay: 3800, disableOnInteraction: false },
+                    pagination: { el: '.bp-lab-swiper .swiper-pagination', clickable: true },
+                    navigation: { nextEl: '.bp-lab-next', prevEl: '.bp-lab-prev' },
+                    breakpoints: {
+                        700: { slidesPerView: 2 },
+                        1080: { slidesPerView: 3 }
+                    }
+                });
 
-        window.addEventListener('resize', () => {
-            pharmacyPos = 0;
-            if (pharmacyTrack) pharmacyTrack.style.transform = `translateX(0)`;
-            startPharmacyAutoScroll();
-        });
+                new Swiper('.bp-career-swiper', {
+                    slidesPerView: 1,
+                    loop: true,
+                    effect: 'fade',
+                    fadeEffect: { crossFade: true },
+                    autoplay: { delay: 3600, disableOnInteraction: false }
+                });
+            }
 
-        /* ---- Scroll Reveal ---- */
-        const revealObserver = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
+            /* --- Video Modal --- */
+            const videoModal = document.getElementById('bpVideoModal');
+            const youtubeFrame = document.getElementById('bpYoutubeFrame');
+            const openVideoBtn = document.getElementById('openBpharmVideoBtn');
+            const closeVideoBtn = document.getElementById('closeBpharmVideoBtn');
+
+            function closeVideoModal() {
+                if (!videoModal || !youtubeFrame) return;
+                youtubeFrame.setAttribute('src', '');
+                videoModal.classList.remove('is-open');
+                document.body.style.overflow = '';
+            }
+
+            if (openVideoBtn && videoModal && youtubeFrame) {
+                openVideoBtn.addEventListener('click', function () {
+                    youtubeFrame.setAttribute('src', 'https://www.youtube.com/embed/7hk7G0SEhZ0?autoplay=1');
+                    videoModal.classList.add('is-open');
+                    document.body.style.overflow = 'hidden';
+                });
+            }
+
+            if (closeVideoBtn) {
+                closeVideoBtn.addEventListener('click', closeVideoModal);
+            }
+
+            if (videoModal) {
+                videoModal.addEventListener('click', function (e) {
+                    if (e.target === videoModal) closeVideoModal();
+                });
+            }
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && videoModal && videoModal.classList.contains('is-open')) {
+                    closeVideoModal();
                 }
             });
-        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-
-        document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale').forEach(el => {
-            revealObserver.observe(el);
         });
-
-        startPharmacyAutoScroll();
     </script>
-    <?php require("common/footer.php"); ?>
 </body>
+
 </html>

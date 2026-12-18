@@ -184,17 +184,33 @@
         /* --- Hero Section --- */
         .gnc-mb-hero {
             position: relative;
-            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('upload/hero/phy-1.webp') no-repeat center center;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/l-a/phy-1.webp') no-repeat center center;
             background-size: cover;
-            padding: 270px 0 80px;
+            padding: 145px 0 70px;
             color: #fff;
         }
 
+        .gnc-mb-hero h2 {
+            font-size: clamp(1.125rem, 1.4vw, 1.375rem);
+        }
+
+        .gnc-mb-hero p {
+            font-size: 0.875rem;
+        }
+
         .gnc-mb-hero .gnc-mb-hero-h1 {
-            font-size: calc(1.8rem + 1.5vw);
-            font-weight: 400;
-            line-height: 1.1;
-            margin: 20px 0;
+            font-size: clamp(1.5rem, 2.5vw, 2rem);
+            font-weight: 700;
+            line-height: 1.2;
+            margin: 16px 0 20px;
+        }
+
+        .gnc-mb-hero .btn-gnc {
+            font-size: 0.875rem;
+            padding: 10px 24px;
         }
 
         /* --- Form Widget --- */
@@ -430,7 +446,7 @@
             padding-top: 205px;
             overflow: visible;
             margin-top: 300px;
-            background-image: url('upload/about-bg.webp');
+            background-image: url('images/l-a/about-bg.webp');
         }
 
         .gnc-mb-advantage::before {
@@ -869,7 +885,7 @@
             position: relative;
             width: 100%;
             height: 100vh;
-            background-image: url('images/gnc-campus.jpg');
+            background-image: url('images/l-a/gnc-campus.jpg');
             background-size: cover;
             background-position: center;
             display: flex;
@@ -1223,8 +1239,13 @@
         }
 
         @media (max-width: 767px) {
+            .gnc-mb-hero {
+                min-height: auto;
+                padding: 115px 0 56px;
+            }
+
             .gnc-mb-hero .gnc-mb-hero-h1 {
-                font-size: 28px;
+                font-size: 1.5rem;
             }
 
             .gnc-mb-advantage {
@@ -1348,7 +1369,7 @@
                 <div class="row g-5 align-items-center">
                     <div class="col-lg-6">
                         <div class="content-img">
-                            <img src="images/msc-physics-1.webp" alt="Physics Laboratory" width="auto" height="auto">
+                            <img src="images/l-a/msc-physics-1.webp" alt="Physics Laboratory" width="auto" height="auto">
                         </div>
                     </div>
                     <div class="col-lg-6">
@@ -1676,7 +1697,7 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="gnc-mb-promo-bg lazy-bg" data-aos="fade-up" data-aos-duration="500" data-bg="images/student.png"></div>
+                        <div class="gnc-mb-promo-bg lazy-bg" data-aos="fade-up" data-aos-duration="500" data-bg="images/l-a/student.png"></div>
                     </div>
                 </div>
             </div>
@@ -1714,15 +1735,15 @@
 
                 <div class="gnc-mb-why-mosaic-col">
                     <div class="gnc-mb-why-mosaic-tall">
-                        <img src="upload/labs/cbz-2.webp" alt="Physics Research" width="auto" height="auto">
+                        <img src="images/l-a/cbz-2.webp" alt="Physics Research" width="auto" height="auto">
                     </div>
 
                     <div class="gnc-mb-why-mosaic-stacked">
                         <div class="gnc-mb-why-mosaic-square">
-                            <img src="upload/labs/geo-2.webp" alt="Physics Lab Session" width="auto" height="auto">
+                            <img src="images/l-a/geo-2.webp" alt="Physics Lab Session" width="auto" height="auto">
                         </div>
                         <div class="gnc-mb-why-mosaic-square">
-                            <img src="upload/labs/lab-8.webp" alt="Physics Students" width="auto" height="auto">
+                            <img src="images/l-a/lab-8.webp" alt="Physics Students" width="auto" height="auto">
                         </div>
                     </div>
                 </div>
@@ -1764,7 +1785,7 @@
                     </div>
                     <div class="col-lg-5">
                         <div class="gnc-mb-exchange-img position-relative h-100">
-                            <img src="images/msc-physics-2.webp" alt="Physics program"
+                            <img src="images/l-a/msc-physics-2.webp" alt="Physics program"
                                 class="w-100 h-100 object-fit-cover" width="auto" height="auto">
                         </div>
                     </div>
@@ -1829,7 +1850,7 @@
                         <div class="swiper-slide">
                             <div class="gnc-mb-feature-card">
                                 <div class="gnc-mb-feature-img">
-                                    <img src="images/gnc-s-26.jpeg" alt="Professional Programs after 12th" width="auto" height="auto">
+                                    <img src="images/l-a/gnc-s-26.jpeg" alt="Professional Programs after 12th" width="auto" height="auto">
                                 </div>
                                 <div class="gnc-mb-feature-body">
                                     <h3 class="gnc-mb-title-h3">Explore a Wide Range <br>of Courses After 12th</h3>
@@ -1841,7 +1862,7 @@
                         <div class="swiper-slide">
                             <div class="gnc-mb-feature-card">
                                 <div class="gnc-mb-feature-img">
-                                    <img src="images/unfold.webp" alt="Career Buddy Club" width="auto" height="auto">
+                                    <img src="images/l-a/unfold.webp" alt="Career Buddy Club" width="auto" height="auto">
                                 </div>
                                 <div class="gnc-mb-feature-body">
                                     <h3 class="gnc-mb-title-h3">Unfold Your Career<br> with Career Buddy Club</h3>

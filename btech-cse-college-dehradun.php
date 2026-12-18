@@ -5,17 +5,17 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 
-<title>B.Tech Computer Science in Dehradun 2027 — Fees, Scope, Salary & Admission | GNC</title>
+<title>B.Tech CSE in Dehradun 2027 | Fees, Scope &amp; Admission | GNC</title>
 
 <meta name="description"
-content="Complete guide to B.Tech Computer Science in Dehradun 2027. Fees, eligibility, syllabus, career scope, salary and why GNC Dehradun is the best BTech CSE college in Uttarakhand." />
+content="B.Tech Computer Science in Dehradun 2027: fees, eligibility, syllabus, salary and career scope, and why students choose Guru Nanak College." />
 
 <meta name="keywords"
 content="B.Tech Computer Science college Dehradun, BTech CSE Dehradun 2027, best BTech college Dehradun, BTech CSE fees Uttarakhand, BTech CSE admission 2027, BTech CSE scope salary India"/>
 
 
 <!-- Open Graph -->
-<meta property="og:title" content="B.Tech Computer Science in Dehradun 2027 — Fees, Scope, Salary & Admission | GNC" />
+<meta property="og:title" content="B.Tech CSE in Dehradun 2027 | Fees, Scope &amp; Admission | GNC" />
 <meta property="og:description" content="Complete guide to B.Tech Computer Science in Dehradun 2027. Fees, eligibility, syllabus, career scope, salary and why GNC Dehradun is the best BTech CSE college in Uttarakhand." />
 <meta property="og:image" content="https://gnc.edu.in/upload/blog/computer-lab.webp" />
 <meta property="og:image:width" content="1200" />

@@ -1,1787 +1,1261 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Top Master of Public Health College in Dehradun | GNC</title>
+    <title>BSc Food Technology Admission 2026 in Dehradun | Guru Nanak College</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Master of Public Health (MPH) at Guru Nanak College, Dehradun. Comprehensive curriculum, expert faculty & cutting-edge research opportunities.">
+    <meta name="description"
+        content="Apply for BSc Food Technology Admission 2026 at Guru Nanak College Dehradun. Industry-ready curriculum, modern labs, placements and career support.">
     <meta property="og:locale" content="en_US" />
+    <meta name="keywords"
+        content="BSc Food Technology Admission 2026, BSc Food Technology Dehradun, Best Food Technology College in Dehradun, BSc Food Tech Guru Nanak College, food science placements Dehradun" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Top Master of Public Health College in Dehradun | GNC" />
-    <meta property="og:description" content="Master of Public Health (MPH) at Guru Nanak College, Dehradun. Comprehensive curriculum, expert faculty & cutting-edge research opportunities." />
-    <meta property="og:site_name" content="GNC Dehradun" />
+    <meta property="og:title" content="BSc Food Technology Admission 2026 in Dehradun | Guru Nanak College" />
+    <meta property="og:description"
+        content="Apply for BSc Food Technology Admission 2026 at Guru Nanak College Dehradun. Industry-ready curriculum, modern labs, placements and career support." />
+    <meta property="og:site_name" content="Guru Nanak College,Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
-    <meta property="og:image" content="https://www.gnc.edu.in/upload/about-us-head.webp" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
-
-<style>
-/* ===================== ROOT & RESET ===================== */
-:root {
-    --orange: #da6b2a;
-    --blue: #0f9af1;
-    --orange-dark: #b8551e;
-    --blue-dark: #0a7ec5;
-    --white: #ffffff;
-    --dark: #0d1117;
-    --gray: #f5f7fa;
-    --text: #2d2d2d;
-    --text-light: #666;
-    --shadow: 0 20px 60px rgba(0,0,0,0.12);
-    --radius: 20px;
-}
-
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-main{
-    overflow-x: hidden;
-}
-body {
-    font-family: 'DM Sans', sans-serif;
-    color: var(--text);
-    background: #fff;
-    overflow-x: hidden;
-}
-
-h1,h2,h3,h4 { font-family: 'Playfair Display', serif; }
-
-/* ===================== SCROLL ANIMATIONS ===================== */
-.reveal {
-    opacity: 0;
-    transform: translateY(50px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
-}
-.reveal.active { opacity: 1; transform: translateY(0); }
-.reveal-left { opacity: 0; transform: translateX(-60px); transition: opacity 0.9s ease, transform 0.9s ease; }
-.reveal-left.active { opacity: 1; transform: translateX(0); }
-.reveal-right { opacity: 0; transform: translateX(60px); transition: opacity 0.9s ease, transform 0.9s ease; }
-.reveal-right.active { opacity: 1; transform: translateX(0); }
-.reveal-scale { opacity: 0; transform: scale(0.85); transition: opacity 0.8s ease, transform 0.8s ease; }
-.reveal-scale.active { opacity: 1; transform: scale(1); }
-
-.delay-1 { transition-delay: 0.1s; }
-.delay-2 { transition-delay: 0.2s; }
-.delay-3 { transition-delay: 0.3s; }
-.delay-4 { transition-delay: 0.4s; }
-.delay-5 { transition-delay: 0.5s; }
-.delay-6 { transition-delay: 0.6s; }
-
-/* ===================== HERO BANNER ===================== */
-.mph-hero {
-    position: relative;
-    min-height: 100vh;
-    background: url('upload/master-of-public-health-head.webp') center/cover no-repeat;
-    display: flex;
-    align-items: center;
-    overflow: hidden;
-}
-
-.mph-hero::before {
-    content: '';
-    position: absolute; inset: 0;
-    background: linear-gradient(120deg, rgba(21, 27, 36, 0.88));
-    z-index: 1;
-}
-
-/* Animated circles background */
-.mph-hero .circle-anim {
-    position: absolute;
-    border-radius: 50%;
-    opacity: 0.08;
-    animation: floatCircle 8s ease-in-out infinite;
-    z-index: 1;
-}
-.circle-anim:nth-child(1) { width: 600px; height: 600px; background: var(--orange); top: -200px; right: -150px; animation-delay: 0s; }
-.circle-anim:nth-child(2) { width: 350px; height: 350px; background: var(--blue); bottom: -100px; left: -100px; animation-delay: 2s; }
-.circle-anim:nth-child(3) { width: 200px; height: 200px; background: var(--orange); top: 40%; left: 55%; animation-delay: 4s; }
-
-@keyframes floatCircle {
-    0%,100% { transform: translateY(0) scale(1); }
-    50% { transform: translateY(-30px) scale(1.05); }
-}
-
-.mph-hero-content {
-    position: relative;
-    z-index: 2;
-    max-width: 1200px;
-    margin: 10px 80px;
-    padding: 0 40px;
-    padding-top: 200px;
-}
-
-.hero-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    background: rgba(218,107,42,0.2);
-    border: 1px solid rgba(218,107,42,0.5);
-    color: #ffa96b;
-    padding: 8px 20px;
-    border-radius: 50px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    margin-bottom: 24px;
-    animation: fadeInDown 0.8s ease forwards;
-}
-
-@keyframes fadeInDown {
-    from { opacity: 0; transform: translateY(-20px); }
-    to { opacity: 1; transform: translateY(0); }
-}
-
-.mph-hero h1 {
-    font-size: clamp(2.8rem, 6vw, 5.5rem);
-    color: #fff;
-    line-height: 1.1;
-    margin-bottom: 20px;
-    animation: fadeInUp 0.9s ease 0.2s both;
-}
-
-.mph-hero h1 span {
-    background: #0f9af1;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-}
-
-.mph-hero p {
-    font-size: 1.15rem;
-    color: rgba(255,255,255,0.82);
-    max-width: 600px;
-    line-height: 1.7;
-    margin-bottom: 36px;
-    animation: fadeInUp 1s ease 0.4s both;
-}
-
-@keyframes fadeInUp {
-    from { opacity: 0; transform: translateY(30px); }
-    to { opacity: 1; transform: translateY(0); }
-}
-
-.hero-btns {
-    display: flex;
-    gap: 16px;
-    flex-wrap: wrap;
-    animation: fadeInUp 1s ease 0.6s both;
-}
-
-.btn-primary-hero {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    background: linear-gradient(135deg, var(--orange), #f08040);
-    color: #fff;
-    padding: 16px 36px;
-    border-radius: 50px;
-    font-weight: 700;
-    font-size: 1rem;
-    text-decoration: none;
-    transition: all 0.3s ease;
-    box-shadow: 0 10px 30px rgba(218,107,42,0.4);
-}
-.btn-primary-hero:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 16px 40px rgba(218,107,42,0.6);
-    color: #fff;
-}
-
-.btn-secondary-hero {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    background: rgba(255,255,255,0.1);
-    border: 2px solid rgba(255,255,255,0.4);
-    color: #fff;
-    padding: 14px 32px;
-    border-radius: 50px;
-    font-weight: 600;
-    font-size: 1rem;
-    text-decoration: none;
-    transition: all 0.3s ease;
-    backdrop-filter: blur(8px);
-}
-.btn-secondary-hero:hover {
-    background: rgba(255,255,255,0.22);
-    transform: translateY(-3px);
-    color: #fff;
-}
-
-
-.stat-pill {
-    background: rgba(255,255,255,0.12);
-    backdrop-filter: blur(12px);
-    border: 1px solid rgba(255,255,255,0.2);
-    border-radius: 16px;
-    padding: 18px 26px;
-    text-align: center;
-    color: #fff;
-}
-.stat-pill .num {
-    font-family: 'Playfair Display', serif;
-    font-size: 2rem;
-    font-weight: 900;
-    color: var(--orange);
-    display: block;
-}
-.stat-pill .lbl { font-size: 0.78rem; opacity: 0.8; text-transform: uppercase; letter-spacing: 1px; }
-
-/* Scroll indicator */
-.scroll-indicator {
-    position: absolute;
-    bottom: 40px;
-    left: 50%;
-    transform: translateX(-50%);
-    z-index: 2;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
-    color: rgba(255,255,255,0.6);
-    font-size: 0.75rem;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    animation: bounce 2s infinite;
-}
-@keyframes bounce {
-    0%,100% { transform: translateX(-50%) translateY(0); }
-    50% { transform: translateX(-50%) translateY(-8px); }
-}
-.scroll-indicator .arrow { width: 30px; height: 30px; border-right: 2px solid rgba(255,255,255,0.5); border-bottom: 2px solid rgba(255,255,255,0.5); transform: rotate(45deg); }
-
-/* ===================== SECTION HEADERS ===================== */
-.section-label {
-    display: inline-block;
-    background: #da6b2a;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    font-weight: 700;
-    font-size: 0.82rem;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    margin-bottom: 14px;
-}
-
-.section-title {
-    font-size: clamp(1.9rem, 3.5vw, 2.8rem);
-    color: var(--dark);
-    line-height: 1.2;
-    margin-bottom: 16px;
-}
-
-.section-title span {
-    background: #0f9af1;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-}
-
-/* ===================== ABOUT SECTION ===================== */
-.mph-about {
-    padding: 100px 0;
-    background: #fff;
-}
-
-.mph-about .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 40px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 80px;
-    align-items: center;
-}
-
-.about-image-wrap {
-    position: relative;
-}
-
-.about-image-wrap img {
-    width: 100%;
-    border-radius: 24px;
-    display: block;
-    object-fit: cover;
-    height: 480px;
-}
-
-.about-image-wrap .img-accent {
-    position: absolute;
-    bottom: -24px;
-    right: -24px;
-    width: 160px;
-    height: 160px;
-    background: linear-gradient(135deg, var(--orange), var(--blue));
-    border-radius: 20px;
-    z-index: -1;
-}
-
-.about-image-wrap .experience-badge {
-    position: absolute;
-    top: 30px;
-    left: -30px;
-    background: #fff;
-    border-radius: 18px;
-    padding: 20px 24px;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
-    text-align: center;
-}
-.experience-badge .big-num {
-    font-family: 'Playfair Display', serif;
-    font-size: 2.5rem;
-    font-weight: 900;
-    color: var(--orange);
-    display: block;
-    line-height: 1;
-}
-.experience-badge .big-text { font-size: 0.75rem; color: var(--text-light); font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
-
-.about-text p {
-    color: var(--text-light);
-    line-height: 1.8;
-    font-size: 1.05rem;
-    margin-bottom: 20px;
-}
-
-.about-features {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-    margin-top: 30px;
-}
-
-.about-feat-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 14px;
-    padding: 16px;
-    background: var(--gray);
-    border-radius: 14px;
-    transition: all 0.3s ease;
-}
-.about-feat-item:hover {
-    background: linear-gradient(135deg, rgba(218,107,42,0.08), rgba(15,154,241,0.08));
-    transform: translateY(-3px);
-}
-.about-feat-item .feat-icon {
-    width: 42px;
-    height: 42px;
-    border-radius: 12px;
-    background: #0f9af1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #fff;
-    font-size: 1rem;
-    flex-shrink: 0;
-}
-.about-feat-item p { font-size: 0.88rem; color: var(--text); font-weight: 600; margin: 0; }
-
-/* ===================== STATS COUNTER ===================== */
-.stats-strip {
-    background: linear-gradient(135deg, var(--dark) 0%, #1a2332 100%);
-    padding: 70px 0;
-    position: relative;
-    overflow: hidden;
-}
-.stats-strip::before {
-    content: '';
-    position: absolute; inset: 0;
-    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.02'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
-}
-
-.stats-strip .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 40px;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 30px;
-    position: relative;
-    z-index: 1;
-}
-
-.stat-card {
-    text-align: center;
-    padding: 30px 20px;
-    border: 1px solid rgba(255,255,255,0.08);
-    border-radius: 20px;
-    background: rgba(255,255,255,0.04);
-    transition: all 0.3s ease;
-}
-.stat-card:hover {
-    background: rgba(255,255,255,0.08);
-    transform: translateY(-6px);
-    border-color: rgba(218,107,42,0.3);
-}
-.stat-card .count {
-    font-family: 'Playfair Display', serif;
-    font-size: 3rem;
-    font-weight: 900;
-    background: #0f9af1;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    display: block;
-    line-height: 1;
-    margin-bottom: 10px;
-}
-.stat-card .stat-icon {
-    font-size: 1.4rem;
-    color: var(--orange);
-    margin-bottom: 14px;
-}
-.stat-card p { color: rgba(255,255,255,0.7); font-size: 0.92rem; font-weight: 500; }
-
-/* ===================== PROGRAM HIGHLIGHTS ===================== */
-.program-highlights {
-    padding: 100px 0;
-    background: var(--gray);
-}
-.program-highlights .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 40px;
-}
-.highlights-header {
-    text-align: center;
-    margin-bottom: 60px;
-}
-
-.highlights-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 28px;
-}
-
-.highlight-card {
-    background: #fff;
-    border-radius: 24px;
-    padding: 40px 30px;
-    transition: all 0.4s ease;
-    position: relative;
-    overflow: hidden;
-    border: 1px solid rgba(0,0,0,0.05);
-}
-.highlight-card::before {
-    content: '';
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    height: 4px;
-    background: linear-gradient(90deg, var(--orange), var(--blue));
-    transform: scaleX(0);
-    transition: transform 0.4s ease;
-    transform-origin: left;
-}
-.highlight-card:hover::before { transform: scaleX(1); }
-.highlight-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 30px 60px rgba(0,0,0,0.12);
-}
-
-.hcard-icon {
-    width: 64px; height: 64px;
-    border-radius: 18px;
-    background: linear-gradient(135deg, rgba(218,107,42,0.12), rgba(15,154,241,0.12));
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.6rem;
-    margin-bottom: 22px;
-    color: var(--orange);
-    transition: all 0.3s ease;
-}
-.highlight-card:hover .hcard-icon {
-    background: #0f9af1;
-    color: #fff;
-}
-.highlight-card h4 {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1.1rem;
-    font-weight: 700;
-    color: var(--dark);
-    margin-bottom: 12px;
-}
-.highlight-card p { font-size: 0.9rem; color: var(--text-light); line-height: 1.7; }
-
-/* ===================== CURRICULUM SECTION ===================== */
-.curriculum-section {
-    padding: 100px 0;
-    background: #fff;
-}
-.curriculum-section .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 40px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 80px;
-    align-items: start;
-}
-.curriculum-visual {
-    position: relative;
-}
-.curriculum-visual img {
-    width: 100%;
-    border-radius: 24px;
-    height: 500px;
-    object-fit: cover;
-}
-.curriculum-visual .overlay-card {
-    position: absolute;
-    bottom: 30px;
-    right: -20px;
-    background: #fff;
-    border-radius: 18px;
-    padding: 24px 28px;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
-    max-width: 220px;
-}
-.overlay-card h5 { font-size: 0.85rem; font-weight: 700; color: var(--text-light); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
-.overlay-card .prog { display: flex; flex-direction: column; gap: 8px; }
-.overlay-card .prog-item { display: flex; align-items: center; gap: 10px; }
-.prog-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--orange); }
-.prog-dot.blue { background: var(--blue); }
-.prog-bar-wrap { flex: 1; height: 6px; background: #eee; border-radius: 10px; overflow: hidden; }
-.prog-bar { height: 100%; border-radius: 10px; background: linear-gradient(90deg, var(--orange), var(--blue)); }
-.prog-label { font-size: 0.75rem; font-weight: 600; color: var(--text-light); }
-
-.semester-tabs { display: flex; gap: 10px; margin-bottom: 28px; flex-wrap: wrap; }
-.sem-btn {
-    padding: 10px 20px;
-    border-radius: 30px;
-    border: 2px solid #e5e5e5;
-    background: #fff;
-    font-weight: 600;
-    font-size: 0.85rem;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    color: var(--text-light);
-}
-.sem-btn.active, .sem-btn:hover {
-    background: #0f9af1;
-    border-color: transparent;
-    color: #fff;
-    transform: translateY(-2px);
-}
-
-.sem-content { display: none; }
-.sem-content.active { display: block; }
-
-.subject-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-.subject-list li {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: 14px 18px;
-    background: var(--gray);
-    border-radius: 12px;
-    font-size: 0.92rem;
-    color: var(--text);
-    font-weight: 500;
-    transition: all 0.3s ease;
-}
-.subject-list li:hover {
-    background: linear-gradient(135deg, rgba(218,107,42,0.1), rgba(15,154,241,0.1));
-    transform: translateX(6px);
-}
-.subject-list li i { color: var(--orange); font-size: 0.9rem; }
-
-/* ===================== FEE SECTION ===================== */
-.fee-section {
-    padding: 100px 0;
-    background: linear-gradient(135deg, var(--dark) 0%, #1a2234 100%);
-    position: relative;
-    overflow: hidden;
-}
-.fee-section::after {
-    content: 'MPH';
-    position: absolute;
-    right: -40px;
-    top: 50%;
-    transform: translateY(-50%);
-    font-family: 'Playfair Display', serif;
-    font-size: 18rem;
-    font-weight: 900;
-    color: rgba(255,255,255,0.03);
-    pointer-events: none;
-    line-height: 1;
-}
-.fee-section .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 40px;
-    position: relative;
-    z-index: 1;
-}
-.fee-section .section-title { color: #fff; }
-.fee-header { text-align: center; margin-bottom: 60px; }
-
-.fee-tabs-wrap { display: flex; justify-content: center; gap: 12px; margin-bottom: 40px; }
-.fee-tab-btn {
-    padding: 12px 28px;
-    border-radius: 30px;
-    border: 2px solid rgba(255,255,255,0.2);
-    background: transparent;
-    color: rgba(255,255,255,0.6);
-    font-weight: 600;
-    font-size: 0.9rem;
-    cursor: pointer;
-    transition: all 0.3s ease;
-}
-.fee-tab-btn.active, .fee-tab-btn:hover {
-    background: #0f9af1;
-    border-color: transparent;
-    color: #fff;
-}
-
-.fee-tab-content { display: none; }
-.fee-tab-content.active { display: block; }
-
-.fee-card {
-    background: rgba(255,255,255,0.06);
-    border: 1px solid rgba(255,255,255,0.1);
-    border-radius: 24px;
-    overflow: hidden;
-}
-.fee-card table { width: 100%; border-collapse: collapse; }
-.fee-card thead { background: #0f9af1; }
-.fee-card thead th { color: #fff; padding: 18px 24px; text-align: left; font-size: 0.92rem; font-weight: 700; }
-.fee-card tbody tr { border-bottom: 1px solid rgba(255,255,255,0.06); transition: all 0.3s ease; }
-.fee-card tbody tr:hover { background: rgba(255,255,255,0.05); }
-.fee-card tbody td { padding: 16px 24px; color: rgba(255,255,255,0.8); font-size: 0.9rem; }
-.fee-card tbody td strong { color: var(--orange); }
-
-.eligibility-box {
-    background: rgba(218,107,42,0.15);
-    border: 1px solid rgba(218,107,42,0.3);
-    border-radius: 18px;
-    padding: 28px 32px;
-    margin-top: 30px;
-}
-.eligibility-box h4 { color: #ffa96b; font-family: 'DM Sans', sans-serif; font-size: 1rem; font-weight: 700; margin-bottom: 10px; }
-.eligibility-box p { color: rgba(255,255,255,0.75); font-size: 0.9rem; line-height: 1.7; }
-
-.scholarship-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    margin-top: 30px;
-}
-.scholarship-item {
-    background: rgba(15,154,241,0.1);
-    border: 1px solid rgba(15,154,241,0.2);
-    border-radius: 16px;
-    padding: 22px 20px;
-    text-align: center;
-    transition: all 0.3s ease;
-}
-.scholarship-item:hover { transform: translateY(-5px); background: rgba(15,154,241,0.18); }
-.scholarship-item .pct { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 900; color: var(--blue); display: block; }
-.scholarship-item p { color: rgba(255,255,255,0.7); font-size: 0.82rem; margin-top: 6px; }
-
-/* ===================== HOSTEL FEES ===================== */
-.hostel-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 16px;
-    margin-top: 10px;
-}
-.hostel-card {
-    background: rgba(255,255,255,0.06);
-    border: 1px solid rgba(255,255,255,0.1);
-    border-radius: 16px;
-    padding: 20px;
-    transition: all 0.3s ease;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-}
-.hostel-card:hover { background: rgba(255,255,255,0.1); transform: translateY(-4px); }
-.hostel-icon { width: 46px; height: 46px; border-radius: 12px; background: #0f9af1; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 1.1rem; flex-shrink: 0; }
-.hostel-card .room-type { font-size: 0.88rem; color: rgba(255,255,255,0.6); }
-.hostel-card .room-price { font-weight: 700; color: #fff; font-size: 1rem; }
-
-/* ===================== WHY CHOOSE US ===================== */
-.why-gnc {
-    padding: 100px 0;
-    background: #fff;
-    overflow: hidden;
-}
-.why-gnc .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 40px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 80px;
-    align-items: center;
-}
-.why-content h2 { margin-bottom: 18px; }
-.why-content p { color: var(--text-light); line-height: 1.8; font-size: 1rem; margin-bottom: 30px; }
-
-.why-list { display: flex; flex-direction: column; gap: 18px; }
-.why-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 18px;
-    padding: 20px;
-    border-radius: 16px;
-    border: 1px solid #eee;
-    transition: all 0.3s ease;
-}
-.why-item:hover {
-    border-color: var(--orange);
-    background: linear-gradient(135deg, rgba(218,107,42,0.05), rgba(15,154,241,0.05));
-    transform: translateX(6px);
-    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
-}
-.why-icon {
-    width: 48px; height: 48px;
-    border-radius: 14px;
-    background: #0f9af1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #fff;
-    font-size: 1.1rem;
-    flex-shrink: 0;
-}
-.why-item h5 { font-family: 'DM Sans', sans-serif; font-size: 1rem; font-weight: 700; color: var(--dark); margin-bottom: 5px; }
-.why-item p { font-size: 0.88rem; color: var(--text-light); line-height: 1.6; margin: 0; }
-
-.why-image-stack {
-    position: relative;
-    height: 550px;
-}
-.why-image-stack img {
-    border-radius: 24px;
-    object-fit: cover;
-    position: absolute;
-}
-.why-img-main {
-    width: 75%;
-    height: 420px;
-    top: 0; right: 0;
-}
-.why-img-sm {
-    width: 55%;
-    height: 250px;
-    bottom: 0; left: 0;
-    border: 5px solid #fff;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
-}
-.why-image-stack .float-badge {
-    position: absolute;
-    top: 30px;
-    left: 10px;
-    background: #0f9af1;
-    color: #fff;
-    border-radius: 14px;
-    padding: 14px 18px;
-    font-weight: 700;
-    font-size: 0.85rem;
-    z-index: 5;
-}
-
-/* ===================== CAREER SECTION ===================== */
-.career-section {
-    padding: 100px 0;
-    background: var(--gray);
-}
-.career-section .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 40px;
-}
-.career-header { text-align: center; margin-bottom: 60px; }
-
-.career-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-}
-
-.career-card {
-    background: #fff;
-    border-radius: 22px;
-    padding: 36px 28px;
-    transition: all 0.4s ease;
-    border: 1px solid rgba(0,0,0,0.04);
-    position: relative;
-    overflow: hidden;
-}
-.career-card::after {
-    content: '';
-    position: absolute;
-    bottom: 0; left: 0; right: 0;
-    height: 0;
-    background: #0f9af1;
-    transition: height 0.4s ease;
-    z-index: 0;
-}
-.career-card:hover::after { height: 4px; }
-.career-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 30px 60px rgba(0,0,0,0.12);
-}
-.career-card > * { position: relative; z-index: 1; }
-.career-card .career-num {
-    font-family: 'Playfair Display', serif;
-    font-size: 3rem;
-    font-weight: 900;
-    color: rgba(218,107,42,0.12);
-    position: absolute;
-    top: 20px;
-    right: 24px;
-    line-height: 1;
-    z-index: 0;
-}
-.career-icon {
-    width: 58px; height: 58px;
-    border-radius: 16px;
-    background: linear-gradient(135deg, rgba(218,107,42,0.1), rgba(15,154,241,0.1));
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.4rem;
-    color: var(--orange);
-    margin-bottom: 20px;
-    transition: all 0.3s ease;
-}
-.career-card:hover .career-icon {
-    background: #0f9af1;
-    color: #fff;
-}
-.career-card h4 { font-family: 'DM Sans', sans-serif; font-size: 1rem; font-weight: 700; color: var(--dark); margin-bottom: 10px; }
-.career-card p { font-size: 0.88rem; color: var(--text-light); line-height: 1.7; }
-
-/* ===================== ADMISSION PROCESS ===================== */
-.admission-section {
-    padding: 100px 0;
-    background: linear-gradient(135deg, rgba(218,107,42,0.05), rgba(15,154,241,0.05));
-}
-.admission-section .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 40px;
-}
-.admission-header { text-align: center; margin-bottom: 60px; }
-
-.steps-wrap {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 30px;
-    position: relative;
-}
-.steps-wrap::before {
-    content: '';
-    position: absolute;
-    top: 50px;
-    left: calc(12.5% + 20px);
-    right: calc(12.5% + 20px);
-    height: 2px;
-    background: linear-gradient(90deg, var(--orange), var(--blue));
-    z-index: 0;
-}
-
-.step-box {
-    text-align: center;
-    position: relative;
-    z-index: 1;
-}
-.step-circle {
-    width: 100px; height: 100px;
-    border-radius: 50%;
-    background: #fff;
-    border: 3px solid var(--orange);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 0 auto 20px;
-    font-size: 1.6rem;
-    color: var(--orange);
-    transition: all 0.4s ease;
-    box-shadow: 0 10px 30px rgba(218,107,42,0.15);
-}
-.step-box:nth-child(even) .step-circle { border-color: var(--blue); color: var(--blue); box-shadow: 0 10px 30px rgba(15,154,241,0.15); }
-.step-box:hover .step-circle {
-    background: #0f9af1;
-    color: #fff;
-    border-color: transparent;
-    transform: scale(1.1);
-}
-.step-box h5 { font-family: 'DM Sans', sans-serif; font-size: 1rem; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
-.step-box p { font-size: 0.85rem; color: var(--text-light); line-height: 1.6; }
-.step-num {
-    position: absolute;
-    top: 5px;
-    right: calc(50% - 55px);
-    background: #0f9af1;
-    color: #fff;
-    width: 24px; height: 24px;
-    border-radius: 50%;
-    font-size: 0.7rem;
-    font-weight: 700;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-/* ===================== GALLERY SECTION ===================== */
-.gallery-section {
-    padding: 100px 0;
-    background: #fff;
-}
-.gallery-section .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 40px;
-}
-.gallery-header { text-align: center; margin-bottom: 60px; }
-
-.gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(12, 1fr);
-    grid-template-rows: 220px 220px;
-    gap: 16px;
-}
-.gallery-item {
-    border-radius: 18px;
-    overflow: hidden;
-    position: relative;
-}
-.gallery-item img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.5s ease;
-}
-.gallery-item:hover img { transform: scale(1.08); }
-.gallery-item:nth-child(1) { grid-column: 1 / 6; grid-row: 1 / 2; }
-.gallery-item:nth-child(2) { grid-column: 6 / 9; grid-row: 1 / 2; }
-.gallery-item:nth-child(3) { grid-column: 9 / 13; grid-row: 1 / 3; }
-.gallery-item:nth-child(4) { grid-column: 1 / 4; grid-row: 2 / 3; }
-.gallery-item:nth-child(5) { grid-column: 4 / 9; grid-row: 2 / 3; }
-
-.gallery-overlay {
-    position: absolute; inset: 0;
-    background: linear-gradient(135deg, rgba(218,107,42,0.7), rgba(15,154,241,0.7));
-    opacity: 0;
-    transition: opacity 0.4s ease;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-.gallery-item:hover .gallery-overlay { opacity: 1; }
-.gallery-overlay i { color: #fff; font-size: 2rem; }
-
-/* ===================== CTA BANNER ===================== */
-.cta-banner {
-    padding: 100px 40px;
-    background: #0f9af1;
-    text-align: center;
-    position: relative;
-    overflow: hidden;
-}
-.cta-banner::before {
-    content: '';
-    position: absolute; inset: 0;
-    background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
-}
-.cta-banner > * { position: relative; z-index: 1; }
-.cta-banner h2 { font-size: clamp(2rem, 4vw, 3rem); color: #fff; margin-bottom: 16px; }
-.cta-banner p { color: rgba(255,255,255,0.85); font-size: 1.1rem; max-width: 600px; margin: 0 auto 36px; }
-.btn-white-cta {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    background: #fff;
-    color: var(--orange);
-    padding: 16px 38px;
-    border-radius: 50px;
-    font-weight: 700;
-    font-size: 1rem;
-    text-decoration: none;
-    transition: all 0.3s ease;
-    margin: 0 8px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-}
-.btn-white-cta:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 18px 40px rgba(0,0,0,0.3);
-    color: var(--orange);
-}
-.btn-outline-cta {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    background: transparent;
-    border: 2px solid rgba(255,255,255,0.6);
-    color: #fff;
-    padding: 14px 34px;
-    border-radius: 50px;
-    font-weight: 600;
-    font-size: 1rem;
-    text-decoration: none;
-    transition: all 0.3s ease;
-    margin: 0 8px;
-}
-.btn-outline-cta:hover {
-    background: rgba(255,255,255,0.15);
-    border-color: #fff;
-    transform: translateY(-4px);
-    color: #fff;
-}
-
-/* ===================== NOTES & INFO SECTION ===================== */
-.notes-section {
-    padding: 80px 0;
-    background: var(--gray);
-}
-.notes-section .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 40px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-}
-
-.note-panel {
-    background: #fff;
-    border-radius: 24px;
-    padding: 40px;
-    border-left: 5px solid var(--orange);
-    box-shadow: 0 10px 40px rgba(0,0,0,0.06);
-}
-.note-panel.blue-border { border-left-color: var(--blue); }
-.note-panel h4 { font-family: 'DM Sans', sans-serif; font-size: 1.1rem; font-weight: 800; color: var(--dark); margin-bottom: 20px; display: flex; align-items: center; gap: 12px; }
-.note-panel h4 i { color: var(--orange); }
-.note-panel.blue-border h4 i { color: var(--blue); }
-.note-panel ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
-.note-panel ul li { display: flex; align-items: flex-start; gap: 12px; font-size: 0.9rem; color: var(--text-light); line-height: 1.6; }
-.note-panel ul li i { color: var(--orange); font-size: 0.8rem; margin-top: 4px; }
-.note-panel.blue-border ul li i { color: var(--blue); }
-
-/* Kalpana Chawla */
-.kalpana-card {
-    background: linear-gradient(135deg, rgba(218,107,42,0.08), rgba(15,154,241,0.08));
-    border-radius: 24px;
-    padding: 40px;
-    border: 1px solid rgba(218,107,42,0.2);
-    margin-top: 20px;
-    display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 30px;
-    align-items: center;
-}
-.kalpana-card h4 { font-family: 'DM Sans', sans-serif; font-size: 1.1rem; font-weight: 800; color: var(--orange); margin-bottom: 12px; }
-.kalpana-card p { font-size: 0.9rem; color: var(--text-light); line-height: 1.7; }
-.kalpana-medal { width: 90px; height: 90px; border-radius: 50%; background: #0f9af1; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: #fff; flex-shrink: 0; }
-
-/* ===================== RESPONSIVE ===================== */
-@media (max-width: 1024px) {
-    .mph-about .container,
-    .curriculum-section .container,
-    .why-gnc .container { grid-template-columns: 1fr; gap: 40px; }
-    .highlights-grid, .career-grid { grid-template-columns: repeat(2, 1fr); }
-    .stats-strip .container { grid-template-columns: repeat(2, 1fr); }
-    .steps-wrap { grid-template-columns: repeat(2, 1fr); }
-    .steps-wrap::before { display: none; }
-    .hero-stats { display: none; }
-    .scholarship-grid { grid-template-columns: 1fr 1fr; }
-    .notes-section .container { grid-template-columns: 1fr; }
-}
-
-@media (max-width: 768px) {
-    .mph-hero h1 { font-size: 2.4rem; }
-    .highlights-grid, .career-grid { grid-template-columns: 1fr; }
-    .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
-    .gallery-item:nth-child(n) { grid-column: auto; grid-row: auto; }
-    .about-features { grid-template-columns: 1fr; }
-    .hostel-grid { grid-template-columns: 1fr; }
-    .scholarship-grid { grid-template-columns: 1fr; }
-    .steps-wrap { grid-template-columns: 1fr; }
-    .hero-btns { flex-direction: column; align-items: flex-start; }
-    .semester-tabs { justify-content: center; }
-    .kalpana-card { grid-template-columns: 1fr; text-align: center; }
-    .kalpana-medal { margin: 0 auto; }
-    .mph-hero-content {
-    position: relative;
-    z-index: 2;
-    max-width: 1200px;
-    margin: 0px;
-    padding: 0 40px;
-    padding-top: 200px;
-}
-}
-</style>
+    <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/webp" />
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="new-assets/css/all-styles.css">
+
+    <style>
+        :root {
+            --gnc-navy: #21337d;
+            --gnc-navy-deep: #16215a;
+            --gnc-orange: #ff5722;
+            --gnc-orange-dark: #e64a19;
+            --gnc-blue: #0f9af1;
+            --gnc-blue-dark: #0b7cc5;
+            --gnc-green: #61b239;
+            --gnc-gray: #f5f7fb;
+            --gnc-ink: #1e293b;
+            --gnc-muted: #64748b;
+            --gnc-line: #e6e9f2;
+            --gnc-ease: cubic-bezier(0.22, 1, 0.36, 1);
+            --gnc-shadow: 0 18px 44px rgba(15, 23, 42, 0.08);
+            --text-dark: #333;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            overflow-x: hidden;
+            color: var(--text-dark);
+        }
+
+        /* ==================== HERO SECTION (matching BMRIT) ==================== */
+        .gnc-bba-hero {
+            position: relative;
+            z-index: 2;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(105deg, rgba(7, 23, 58, 0.78), rgba(11, 34, 84, 0.68)), url("upload/hero/06.webp") no-repeat center center;
+            background-size: cover;
+            padding: 145px 0 70px;
+            color: #ffffff;
+        }
+        .gnc-bba-hero h1,
+        .gnc-bba-hero h2 {
+            color: #ffffff;
+        }
+        .gnc-bba-hero h2 {
+            font-size: clamp(1.125rem, 1.4vw, 1.375rem);
+        }
+        .gnc-bba-hero p {
+            font-size: 0.875rem;
+        }
+        .gnc-bba-hero .hero-sub {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            background: rgba(255, 255, 255, 0.18);
+            padding: 5px 12px;
+            border-radius: 4px;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+        .gnc-bba-hero h1 {
+            font-size: clamp(1.5rem, 2.5vw, 2rem);
+            font-weight: 700;
+            line-height: 1.2;
+            margin: 16px 0 20px;
+        }
+        .gnc-bba-hero .bmrit-hero-form-card {
+            position: relative;
+            z-index: 5;
+            width: 100%;
+            max-width: 390px;
+            margin-left: auto;
+            margin-right: 20px;
+            background: #ffffff;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 22px 54px rgba(4, 15, 42, 0.42);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+        }
+        /* Mandatory #ee-form-6 CSS Override */
+        .gnc-bba-hero .bmrit-hero-form-card #ee-form-6,
+        .gnc-bba-hero .bmrit-hero-form-card #ee-form-6[id] {
+            position: static !important;
+            display: block !important;
+            width: 100% !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            left: auto !important;
+            right: auto !important;
+            top: auto !important;
+            bottom: auto !important;
+            transform: none !important;
+            z-index: 1 !important;
+        }
+        .gnc-bba-hero .bmrit-hero-form-card .ee-form-header {
+            width: 100% !important;
+            height: auto !important;
+            min-height: 52px !important;
+            margin: 0 !important;
+            padding: 12px 16px !important;
+            border-radius: 0 !important;
+            background: linear-gradient(90deg, var(--gnc-blue), var(--gnc-navy)) !important;
+        }
+        .cu-video-trigger {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: transparent;
+            border: none;
+            color: var(--gnc-navy);
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 6px 4px;
+            cursor: pointer;
+            transition: color 0.2s ease;
+        }
+        .cu-video-trigger .cu-play-dot {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: var(--gnc-blue);
+            color: #ffffff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            transition: transform 0.22s var(--gnc-ease), background-color 0.2s ease;
+        }
+        .cu-video-trigger:hover .cu-play-dot {
+            background: var(--gnc-orange);
+            transform: scale(1.08);
+        }
+        /* Clean Lightbox Modal */
+        .bmrit-modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(7, 23, 58, 0.85);
+            z-index: 10050;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .bmrit-modal-backdrop.open {
+            display: flex;
+        }
+        .bmrit-modal-box {
+            background: #ffffff;
+            border-radius: 12px;
+            max-width: 860px;
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+        }
+        .bmrit-modal-close {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            z-index: 5;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: none;
+            background: var(--gnc-orange);
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        @media (max-width: 991.98px) {
+            .gnc-bba-hero { min-height: auto; padding: 115px 0 56px; }
+            .gnc-bba-hero .bmrit-hero-form-card { margin: 16px auto 0; }
+        }
+
+        /* ==================== SHARED LAYOUT ==================== */
+        .sec { padding: 80px 0; }
+        .sec-head { max-width: 780px; margin: 0 auto 46px; text-align: center; }
+        .sec-head.left { text-align: left; margin: 0 0 34px; }
+        .sec-eyebrow {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--gnc-orange);
+            background: rgba(255, 87, 34, 0.10);
+            padding: 6px 14px;
+            border-radius: 999px;
+            margin-bottom: 14px;
+        }
+        .sec-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--gnc-navy);
+            margin: 0 0 12px;
+            line-height: 1.25;
+        }
+        .sec-sub { font-size: 15px; color: var(--gnc-muted); line-height: 1.75; margin: 0; }
+        .btn-gnc {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            background: var(--gnc-orange);
+            color: #fff;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 13px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: 0.3s var(--gnc-ease);
+            box-shadow: 0 12px 26px rgba(255, 87, 34, 0.28);
+        }
+        .btn-gnc:hover { background: var(--gnc-navy); color: #fff; transform: translateY(-2px); }
+        .btn-gnc.light { background: #fff; color: var(--gnc-navy); box-shadow: none; }
+        .btn-gnc.light:hover { background: var(--gnc-orange); color: #fff; }
+
+        /* ==================== OVERVIEW ==================== */
+        .ov-para { font-size: 15px; line-height: 1.85; color: #555; margin-bottom: 16px; }
+        .hod-card {
+            position: relative;
+            background: linear-gradient(155deg, var(--gnc-navy), var(--gnc-navy-deep));
+            color: #fff;
+            border-radius: 16px;
+            padding: 30px 28px;
+            overflow: hidden;
+            margin-bottom: 28px;
+        }
+        .hod-card::before {
+            content: "\201C";
+            position: absolute;
+            top: -18px;
+            right: 22px;
+            font-size: 132px;
+            line-height: 1;
+            color: rgba(255, 255, 255, 0.09);
+            font-family: Georgia, serif;
+        }
+        .hod-card h5 { font-size: 18px; font-weight: 800; margin: 0 0 4px; }
+        .hod-card h6 { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gnc-orange); margin: 0 0 14px; }
+        .hod-card p { font-size: 14px; line-height: 1.8; color: rgba(255, 255, 255, 0.85); margin: 0; }
+        .attr-title { font-weight: 700; font-size: 15px; color: var(--gnc-navy); margin: 0 0 8px; }
+        .attr-list { list-style: none; padding: 0; margin: 0; }
+        .attr-list li {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+            padding: 10px 0;
+            font-size: 14.5px;
+            color: #334155;
+            border-bottom: 1px dashed var(--gnc-line);
+        }
+        .attr-list li:last-child { border-bottom: none; }
+        .attr-list li i { color: var(--gnc-orange); margin-top: 3px; }
+
+        /* ==================== STATS BAND ==================== */
+        .ft-stats { background: linear-gradient(120deg, var(--gnc-navy), var(--gnc-navy-deep)); padding: 50px 0; }
+        .stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; }
+        .stat-item .num { font-size: 42px; font-weight: 900; line-height: 1; color: #fff; }
+        .stat-item .num span { color: var(--gnc-orange); }
+        .stat-item .lbl { font-size: 13px; color: rgba(255, 255, 255, 0.82); margin-top: 10px; }
+
+        /* ==================== HIGHLIGHTS ==================== */
+        .ft-highlights { background: var(--gnc-gray); }
+        .hl-card {
+            background: #fff;
+            border: 1px solid var(--gnc-line);
+            border-radius: 16px;
+            padding: 30px 26px;
+            height: 100%;
+            transition: 0.3s var(--gnc-ease);
+        }
+        .hl-card:hover { transform: translateY(-6px); box-shadow: var(--gnc-shadow); border-color: transparent; }
+        .hl-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            background: rgba(33, 51, 125, 0.08);
+            color: var(--gnc-navy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            margin-bottom: 18px;
+        }
+        .hl-card h5 { font-size: 17px; font-weight: 700; color: var(--gnc-navy); margin: 0 0 10px; }
+        .hl-card p { font-size: 14px; color: var(--gnc-muted); line-height: 1.7; margin: 0; }
+
+        /* ==================== CAROUSEL (generic) ==================== */
+        .gnc-carousel { position: relative; }
+        .cc-nav { display: flex; gap: 10px; justify-content: flex-end; margin-bottom: 20px; }
+        .cc-nav button {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 1px solid var(--gnc-line);
+            background: #fff;
+            color: var(--gnc-navy);
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.25s var(--gnc-ease);
+        }
+        .cc-nav button:hover { background: var(--gnc-navy); color: #fff; border-color: var(--gnc-navy); }
+        .gnc-cc-track {
+            display: flex;
+            gap: 22px;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            padding: 4px 2px 16px;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+        .gnc-cc-track::-webkit-scrollbar { display: none; }
+        .gnc-cc-track > * { scroll-snap-align: start; flex: 0 0 calc((100% - 44px) / 3); }
+        @media (max-width: 991.98px) { .gnc-cc-track > * { flex: 0 0 calc((100% - 22px) / 2); } }
+        @media (max-width: 575.98px) { .gnc-cc-track > * { flex: 0 0 86%; } }
+
+        /* ==================== SPECIALIZATIONS ==================== */
+        .ft-spec { background: #fff; }
+        .spec-card {
+            background: #fff;
+            border: 1px solid var(--gnc-line);
+            border-radius: 16px;
+            overflow: hidden;
+            height: 100%;
+            transition: 0.35s var(--gnc-ease);
+        }
+        .spec-card:hover { transform: translateY(-6px); box-shadow: var(--gnc-shadow); }
+        .spec-img { height: 176px; background-size: cover; background-position: center; position: relative; }
+        .spec-img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(22, 33, 90, 0) 40%, rgba(22, 33, 90, 0.65)); }
+        .spec-ico {
+            position: absolute;
+            bottom: -22px;
+            left: 20px;
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: var(--gnc-orange);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            z-index: 2;
+            box-shadow: 0 10px 22px rgba(255, 87, 34, 0.35);
+        }
+        .spec-body { padding: 32px 22px 24px; }
+        .spec-body h5 { font-size: 16px; font-weight: 700; color: var(--gnc-navy); margin: 0 0 8px; }
+        .spec-body p { font-size: 13.5px; color: var(--gnc-muted); line-height: 1.7; margin: 0; }
+
+        /* ==================== ACHIEVERS ==================== */
+        .ft-achievers { background: var(--gnc-gray); }
+        .ach-card {
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            height: 100%;
+            transition: 0.35s var(--gnc-ease);
+            box-shadow: 0 10px 26px rgba(15, 23, 42, 0.05);
+        }
+        .ach-card:hover { transform: translateY(-6px); box-shadow: var(--gnc-shadow); }
+        .ach-img { height: 270px; background-size: cover; background-position: center top; }
+        .ach-body { padding: 18px 20px 20px; text-align: center; }
+        .ach-body h5 { font-size: 16px; font-weight: 700; color: var(--gnc-navy); margin: 0 0 4px; }
+        .ach-body span { font-size: 13px; font-weight: 600; color: var(--gnc-orange); }
+
+        /* ==================== OUTCOMES (PEO & PO) ==================== */
+        .ft-outcomes { background: #fff; }
+        .out-box { background: var(--gnc-gray); border-radius: 18px; padding: 34px 30px; height: 100%; border: 1px solid var(--gnc-line); }
+        .out-box h4 { font-size: 19px; font-weight: 800; color: var(--gnc-navy); margin: 0 0 20px; display: flex; align-items: center; gap: 10px; }
+        .out-box h4 i { color: var(--gnc-orange); }
+        .out-list { list-style: none; padding: 0; margin: 0; }
+        .out-list li { position: relative; padding: 0 0 16px 34px; font-size: 14px; line-height: 1.7; color: #475569; }
+        .out-list li::before {
+            content: attr(data-n);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: var(--gnc-navy);
+            color: #fff;
+            font-size: 11px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .out-list li:last-child { padding-bottom: 0; }
+
+        /* ==================== SCOPE BAND ==================== */
+        .ft-scope-band { background: linear-gradient(120deg, var(--gnc-navy), var(--gnc-navy-deep)); color: #fff; padding: 80px 0; }
+        .ft-scope-band .sec-title { color: #fff; }
+        .ft-scope-band p { color: rgba(255, 255, 255, 0.85); font-size: 15px; line-height: 1.85; }
+        .scope-list { list-style: none; padding: 0; margin: 22px 0 0; }
+        .scope-list li { display: flex; gap: 12px; align-items: flex-start; padding: 12px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.12); font-size: 14.5px; color: rgba(255, 255, 255, 0.9); }
+        .scope-list li:last-child { border-bottom: none; }
+        .scope-list li i { color: var(--gnc-orange); margin-top: 4px; }
+        .scope-img { border-radius: 18px; overflow: hidden; box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35); }
+        .scope-img img { width: 100%; height: 100%; min-height: 380px; object-fit: cover; display: block; }
+
+        /* ==================== BENEFITS ==================== */
+        .ft-benefits { background: var(--gnc-gray); }
+        .benefit-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+        .benefit-card { background: #fff; border: 1px solid var(--gnc-line); border-radius: 14px; padding: 26px 22px; transition: 0.3s var(--gnc-ease); height: 100%; }
+        .benefit-card:hover { transform: translateY(-5px); box-shadow: var(--gnc-shadow); border-color: transparent; }
+        .benefit-card i { font-size: 22px; color: var(--gnc-orange); margin-bottom: 14px; display: block; }
+        .benefit-card h6 { font-size: 15px; font-weight: 700; color: var(--gnc-navy); margin: 0 0 8px; }
+        .benefit-card p { font-size: 13.5px; color: var(--gnc-muted); line-height: 1.7; margin: 0; }
+
+        /* ==================== ELIGIBILITY ==================== */
+        .ft-eligibility { background: #fff; }
+        .ft-eligibility h2 { font-size: clamp(22px, 2.6vw, 30px); font-weight: 800; color: var(--gnc-navy); margin-bottom: 18px; line-height: 1.3; }
+        .ft-eligibility p { font-size: 14px; line-height: 1.75; color: #555; }
+        .ft-fee-table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+        .ft-fee-table thead th { background: var(--gnc-navy); color: #fff; font-size: 14px; font-weight: 600; text-align: left; padding: 14px 18px; }
+        .ft-fee-table tbody td { padding: 14px 18px; font-size: 14px; color: #475569; border-bottom: 1px solid var(--gnc-line); }
+        .ft-fee-table tbody tr:hover { background: #f8faff; }
+        .ft-sidebar { position: sticky; top: 100px; }
+        .ft-edu-box { background: linear-gradient(155deg, var(--gnc-orange), var(--gnc-orange-dark)); color: #fff; border-radius: 16px; padding: 30px 26px; margin-bottom: 24px; }
+        .ft-edu-box h3 { font-size: 24px; font-weight: 800; margin: 0; }
+        .ft-edu-box p { color: rgba(255, 255, 255, 0.92); font-size: 14px; }
+        .ft-side-links { background: var(--gnc-gray); border-radius: 16px; padding: 26px 24px; border: 1px solid var(--gnc-line); }
+        .ft-side-links h5 { font-size: 17px; font-weight: 800; color: var(--gnc-navy); margin: 0 0 14px; }
+        .ft-side-links a { display: block; padding: 11px 0; font-size: 14px; color: #475569; text-decoration: none; border-bottom: 1px solid var(--gnc-line); transition: 0.2s; }
+        .ft-side-links a:hover { color: var(--gnc-orange); padding-left: 4px; }
+        .ft-side-links a:last-child { border-bottom: none; }
+
+        /* ==================== PLACEMENT ==================== */
+        .ft-placement { background: linear-gradient(120deg, var(--gnc-navy), #0b1a4a); color: #fff; padding: 80px 0; overflow: hidden; }
+        .ft-placement .sec-title { color: #fff; }
+        .ft-placement .sec-eyebrow { background: rgba(255, 255, 255, 0.14); color: #fff; }
+        .pl-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 46px; }
+        .pl-stat { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 16px; padding: 28px 22px; text-align: center; }
+        .pl-stat .num { font-size: 40px; font-weight: 900; line-height: 1; color: var(--gnc-orange); }
+        .pl-stat .num span { font-size: 20px; }
+        .pl-stat .lbl { font-size: 13px; color: rgba(255, 255, 255, 0.82); margin-top: 10px; }
+        .pl-note { text-align: center; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255, 255, 255, 0.6); margin-bottom: 22px; }
+        .marquee { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+        .marquee-track { display: flex; gap: 16px; width: max-content; animation: gncMarquee 26s linear infinite; }
+        .marquee:hover .marquee-track { animation-play-state: paused; }
+        .company-chip { background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 10px; padding: 14px 26px; font-size: 14px; font-weight: 700; white-space: nowrap; }
+        @keyframes gncMarquee { to { transform: translateX(-50%); } }
+
+        /* ==================== INFRASTRUCTURE ==================== */
+        .ft-infra { background: #fff; }
+        .infra-card { border-radius: 16px; overflow: hidden; position: relative; flex: 0 0 calc((100% - 66px) / 4); }
+        .infra-card img { width: 100%; height: 280px; object-fit: cover; display: block; transition: 0.5s var(--gnc-ease); }
+        .infra-card:hover img { transform: scale(1.06); }
+        .infra-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 18px 16px; background: linear-gradient(180deg, rgba(0, 0, 0, 0) 30%, rgba(16, 24, 52, 0.85)); color: #fff; font-size: 14px; font-weight: 600; }
+        @media (max-width: 991.98px) { .infra-card { flex: 0 0 calc((100% - 22px) / 2); } }
+        @media (max-width: 575.98px) { .infra-card { flex: 0 0 86%; } }
+
+        /* ==================== VISION ==================== */
+        .ft-vision { background: var(--gnc-gray); padding: 80px 0; }
+        .vision-card { background: #fff; border-radius: 18px; padding: 34px 30px; height: 100%; border: 1px solid var(--gnc-line); transition: 0.3s var(--gnc-ease); }
+        .vision-card:hover { box-shadow: var(--gnc-shadow); }
+        .vision-card h3 { font-size: 22px; font-weight: 800; color: var(--gnc-navy); margin: 0 0 14px; }
+        .vision-card p { font-size: 14.5px; line-height: 1.85; color: #475569; margin: 0; }
+        .mission-list { list-style: none; padding: 0; margin: 16px 0 0; }
+        .mission-list li { position: relative; padding: 0 0 12px 26px; font-size: 14px; line-height: 1.7; color: #475569; }
+        .mission-list li::before { content: "\f058"; font-family: "Font Awesome 6 Free"; font-weight: 900; position: absolute; left: 0; top: 1px; color: var(--gnc-orange); }
+        .vision-img { border-radius: 18px; overflow: hidden; height: 100%; min-height: 420px; }
+        .vision-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+        /* ==================== TESTIMONIALS ==================== */
+        .ft-testimonials { background: #fff; }
+        .testi-card { background: var(--gnc-gray); border: 1px solid var(--gnc-line); border-radius: 16px; padding: 30px 28px; height: 100%; }
+        .testi-card .fa-quote-left { font-size: 22px; color: var(--gnc-orange); margin-bottom: 14px; display: block; }
+        .testi-card p { font-size: 14.5px; line-height: 1.85; color: #475569; margin: 0; }
+        .testi-person { display: flex; align-items: center; gap: 14px; margin-top: 22px; }
+        .testi-person img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; }
+        .testi-person h6 { font-size: 15px; font-weight: 700; color: var(--gnc-navy); margin: 0; }
+        .testi-person span { font-size: 12.5px; color: var(--gnc-muted); }
+
+        /* ==================== HOW TO APPLY ==================== */
+        .ft-howto { background: var(--gnc-gray); }
+        .step-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .step-card { background: #fff; border: 1px solid var(--gnc-line); border-radius: 16px; padding: 32px 28px; position: relative; height: 100%; transition: 0.3s var(--gnc-ease); }
+        .step-card:hover { transform: translateY(-5px); box-shadow: var(--gnc-shadow); }
+        .step-card .step-num { font-size: 12px; font-weight: 800; letter-spacing: 0.14em; color: var(--gnc-orange); }
+        .step-card .step-ico { width: 54px; height: 54px; border-radius: 14px; background: rgba(33, 51, 125, 0.08); color: var(--gnc-navy); display: flex; align-items: center; justify-content: center; font-size: 20px; margin: 14px 0 16px; }
+        .step-card h5 { font-size: 17px; font-weight: 700; color: var(--gnc-navy); margin: 0 0 8px; }
+        .step-card p { font-size: 13.5px; color: var(--gnc-muted); line-height: 1.7; margin: 0; }
+
+        /* ==================== CTA ==================== */
+        .ft-cta { background: linear-gradient(120deg, var(--gnc-orange), var(--gnc-orange-dark)); color: #fff; padding: 62px 0; }
+        .ft-cta h3 { font-size: clamp(24px, 3vw, 34px); font-weight: 800; margin: 0 0 12px; }
+        .ft-cta p { font-size: 15px; color: rgba(255, 255, 255, 0.92); margin: 0 0 26px; }
+
+        /* ==================== RESPONSIVE ==================== */
+        @media (max-width: 991.98px) {
+            .sec { padding: 60px 0; }
+            .stat-grid { grid-template-columns: repeat(2, 1fr); gap: 32px 20px; }
+            .pl-grid { grid-template-columns: repeat(3, 1fr); }
+            .benefit-grid { grid-template-columns: repeat(2, 1fr); }
+            .vision-img { min-height: 300px; margin-top: 30px; }
+        }
+        @media (max-width: 767.98px) {
+            .step-row { grid-template-columns: 1fr; }
+            .pl-grid { grid-template-columns: 1fr; }
+            .cc-nav { justify-content: flex-start; }
+        }
+        @media (max-width: 575.98px) {
+            .stat-grid { grid-template-columns: 1fr; }
+            .benefit-grid { grid-template-columns: 1fr; }
+        }
+    </style>
     <?php require_once __DIR__ . '/common/head.php'; ?>
 </head>
 
 <body>
+    <?php require("common/header.php"); ?>
 
-<?php require "common/header.php"; ?>
-<main>
-<!-- ============ HERO SECTION ============ -->
-<section class="mph-hero">
-    
-    <div class="mph-hero-content">
-        <div class="hero-badge"><i class="fas fa-star"></i> Top Ranked Program — Dehradun, Uttarakhand</div>
-        <h1>Master of <br><span>Public Health</span></h1>
-        <p>Empowering future public health leaders with cutting-edge curriculum, world-class faculty, and hands-on research experience at Guru Nanak College, Dehradun.</p>
-        <div class="hero-btns">
-            <a href="https://application.gnc.edu.in/" target="_blank" class="btn-primary-hero">
-                <i class="fas fa-paper-plane"></i> Apply Now
-            </a>
-            <a href="upload/pdf/MPH.pdf" target="_blank" class="btn-secondary-hero">
-                <i class="fas fa-download"></i> Download Brochure
-            </a>
-        </div>
-    </div>
-    
-   
-    
-    <div class="scroll-indicator">
-        <span>Scroll</span>
-        <div class="arrow"></div>
-    </div>
-</section>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="gnc-bba-hero">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-7">
+                    <span class="hero-sub text-uppercase">Best BSc Food Technology College in Dehradun, Uttarakhand</span>
 
-<?php require "companylogo1.php"; ?>
-<?php require "rankingbanner.php"; ?>
+                    <h2 class="fw-light">Guru Nanak College</h2>
+                    <p class="mt-3 mb-0 fw-bold">(School of Science &amp; Allied Health Sciences)</p>
+                    <h1>BSc Food Technology &ndash; Admission 2026</h1>
 
-<!-- ============ ABOUT SECTION ============ -->
-<section class="mph-about">
-    <div class="container">
-        <div class="about-image-wrap reveal-left">
-            <img src="upload/master-of-health-science.webp" alt="MPH Program at GNC">
-            <div class="img-accent"></div>
-            <div class="experience-badge">
-                <span class="big-num">24+</span>
-                <span class="big-text">Years of Excellence</span>
-            </div>
-        </div>
-        <div class="about-text reveal-right">
-            <span class="section-label">About The Program</span>
-            <h2 class="section-title">Best <span>Master of Public Health</span> College in Dehradun</h2>
-            <p>The Master of Public Health (MPH) at Guru Nanak College is an advanced graduate degree essential for professionals aspiring to impact public health and wellness at a national and global level.</p>
-            <p>Our two-year program delivers a comprehensive understanding of public health principles, epidemiology, health policy, biostatistics, and community health — blending theory with real-world clinical exposure.</p>
-            <div class="about-features">
-                <div class="about-feat-item">
-                    <div class="feat-icon"><i class="fas fa-microscope"></i></div>
-                    <p>Advanced Research Labs</p>
-                </div>
-                <div class="about-feat-item">
-                    <div class="feat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
-                    <p>Expert Faculty Members</p>
-                </div>
-                <div class="about-feat-item">
-                    <div class="feat-icon"><i class="fas fa-hospital"></i></div>
-                    <p>Clinical Field Exposure</p>
-                </div>
-                <div class="about-feat-item">
-                    <div class="feat-icon"><i class="fas fa-globe-asia"></i></div>
-                    <p>Global Health Perspective</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ============ STATS STRIP ============ -->
-<section class="stats-strip">
-    <div class="container">
-        <div class="stat-card reveal delay-1">
-            <div class="stat-icon"><i class="fas fa-user-graduate"></i></div>
-            <span class="count" data-target="1200">1200+</span>
-            <p>Students Trained</p>
-        </div>
-        <div class="stat-card reveal delay-2">
-            <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
-            <span class="count" data-target="95">0%</span>
-            <p>Placement Rate</p>
-        </div>
-        <div class="stat-card reveal delay-3">
-            <div class="stat-icon"><i class="fas fa-award"></i></div>
-            <span class="count" data-target="50">50+</span>
-            <p>Industry Partners</p>
-        </div>
-        <div class="stat-card reveal delay-4">
-            <div class="stat-icon"><i class="fas fa-flask"></i></div>
-            <span class="count" data-target="20">20+</span>
-            <p>Research Publications</p>
-        </div>
-    </div>
-</section>
-
-<!-- ============ PROGRAM HIGHLIGHTS ============ -->
-<section class="program-highlights">
-    <div class="container">
-        <div class="highlights-header">
-            <span class="section-label reveal">Program Highlights</span>
-            <h2 class="section-title reveal delay-1">What Makes Our <span>MPH Program</span> Unique?</h2>
-        </div>
-        <div class="highlights-grid">
-            <div class="highlight-card reveal delay-1">
-                <div class="hcard-icon"><i class="fas fa-dna"></i></div>
-                <h4>Epidemiology & Biostatistics</h4>
-                <p>Master data-driven disease analysis, health surveillance systems, and advanced statistical methods for public health decision-making.</p>
-            </div>
-            <div class="highlight-card reveal delay-2">
-                <div class="hcard-icon"><i class="fas fa-heartbeat"></i></div>
-                <h4>Community Health Programs</h4>
-                <p>Design and implement community-level health interventions with practical fieldwork across Uttarakhand's diverse health settings.</p>
-            </div>
-            <div class="highlight-card reveal delay-3">
-                <div class="hcard-icon"><i class="fas fa-balance-scale"></i></div>
-                <h4>Health Policy & Management</h4>
-                <p>Understand policy formulation, health systems administration, and strategic healthcare management at national levels.</p>
-            </div>
-            <div class="highlight-card reveal delay-4">
-                <div class="hcard-icon"><i class="fas fa-laptop-medical"></i></div>
-                <h4>Digital Health & Technology</h4>
-                <p>Explore telemedicine, health informatics, e-health tools, and AI-driven diagnostics shaping modern public health solutions.</p>
-            </div>
-            <div class="highlight-card reveal delay-5">
-                <div class="hcard-icon"><i class="fas fa-leaf"></i></div>
-                <h4>Environmental Health</h4>
-                <p>Study the intersection of environment and health — pollution, occupational hazards, and sustainable wellness initiatives.</p>
-            </div>
-            <div class="highlight-card reveal delay-6">
-                <div class="hcard-icon"><i class="fas fa-hands-helping"></i></div>
-                <h4>Global Health Leadership</h4>
-                <p>Develop leadership competencies to manage international health projects, WHO guidelines, and cross-cultural health programs.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ============ CURRICULUM SECTION ============ -->
-<section class="curriculum-section">
-    <div class="container">
-        <div class="curriculum-visual reveal-left">
-            <img src="upload/master-of-health-science.webp" alt="MPH Curriculum">
-            <div class="overlay-card">
-                <h5>Core Focus Areas</h5>
-                <div class="prog">
-                    <div class="prog-item">
-                        <div class="prog-dot"></div>
-                        <div class="prog-bar-wrap"><div class="prog-bar" style="width:85%"></div></div>
-                        <span class="prog-label">Research</span>
+                    <div class="mt-4 d-flex flex-wrap align-items-center gap-2">
+                        <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="btn px-4 py-2 fw-bold text-white" style="background: var(--gnc-orange);">APPLY NOW</a>
+                        <a href="upload/pdf/BSc-Foodtech.pdf" target="_blank" id="printButton1" class="btn px-4 py-2 fw-bold text-white" style="background: var(--gnc-blue);">Download Brochure</a>
+                        <button type="button" class="cu-video-trigger text-white ms-2" data-video-id="HiXcKSz8fJM">
+                            <span class="cu-play-dot"><i class="fa-solid fa-play"></i></span>
+                            <span class="text-white">Watch Video</span>
+                        </button>
                     </div>
-                    <div class="prog-item">
-                        <div class="prog-dot blue"></div>
-                        <div class="prog-bar-wrap"><div class="prog-bar" style="width:75%"></div></div>
-                        <span class="prog-label">Clinical</span>
-                    </div>
-                    <div class="prog-item">
-                        <div class="prog-dot"></div>
-                        <div class="prog-bar-wrap"><div class="prog-bar" style="width:90%"></div></div>
-                        <span class="prog-label">Policy</span>
+                </div>
+
+                <div class="col-md-6 col-lg-5 order-last order-sm-last">
+                    <div class="bmrit-hero-form-card">
+                        <span id="ee-form-6">
+                            <script src="https://eeconfigstaticfiles.blob.core.windows.net/staticfiles/applycbc/ee-form-widget/form-6/widget.js" defer></script>
+                        </span>
                     </div>
                 </div>
             </div>
         </div>
-        <div class="reveal-right">
-            <span class="section-label">Curriculum</span>
-            <h2 class="section-title">Structured <span>Learning Path</span></h2>
-            <p style="color:var(--text-light); line-height:1.8; margin-bottom:28px; font-size:0.95rem;">Our MPH curriculum is structured across 4 semesters, offering in-depth theoretical grounding and practical application in all aspects of public health.</p>
-            
-            <div class="semester-tabs">
-                <button class="sem-btn active" onclick="showSem('sem1', this)">Semester I</button>
-                <button class="sem-btn" onclick="showSem('sem2', this)">Semester II</button>
-                <button class="sem-btn" onclick="showSem('sem3', this)">Semester III</button>
-                <button class="sem-btn" onclick="showSem('sem4', this)">Semester IV</button>
-            </div>
-            
-            <div id="sem1" class="sem-content active">
-                <ul class="subject-list">
-                    <li><i class="fas fa-circle"></i> Principles & Practice of Public Health</li>
-                    <li><i class="fas fa-circle"></i> Biostatistics & Research Methodology</li>
-                    <li><i class="fas fa-circle"></i> Social & Behavioral Sciences in Public Health</li>
-                    <li><i class="fas fa-circle"></i> Environmental & Occupational Health</li>
-                    <li><i class="fas fa-circle"></i> Health Promotion & Education</li>
-                </ul>
-            </div>
-            <div id="sem2" class="sem-content">
-                <ul class="subject-list">
-                    <li><i class="fas fa-circle"></i> Epidemiology of Communicable Diseases</li>
-                    <li><i class="fas fa-circle"></i> Health Policy, Planning & Management</li>
-                    <li><i class="fas fa-circle"></i> Maternal & Child Health Nutrition</li>
-                    <li><i class="fas fa-circle"></i> Communicable Disease Control</li>
-                    <li><i class="fas fa-circle"></i> Practical & Field Work - I</li>
-                </ul>
-            </div>
-            <div id="sem3" class="sem-content">
-                <ul class="subject-list">
-                    <li><i class="fas fa-circle"></i> Non-Communicable Disease Management</li>
-                    <li><i class="fas fa-circle"></i> Health Economics & Financing</li>
-                    <li><i class="fas fa-circle"></i> Disaster Management & Health</li>
-                    <li><i class="fas fa-circle"></i> Global Health & International Cooperation</li>
-                    <li><i class="fas fa-circle"></i> Practical & Field Work - II</li>
-                </ul>
-            </div>
-            <div id="sem4" class="sem-content">
-                <ul class="subject-list">
-                    <li><i class="fas fa-circle"></i> Dissertation / Research Project</li>
-                    <li><i class="fas fa-circle"></i> Public Health Leadership & Ethics</li>
-                    <li><i class="fas fa-circle"></i> Digital Health & Health Informatics</li>
-                    <li><i class="fas fa-circle"></i> Elective: Rural / Urban Health</li>
-                    <li><i class="fas fa-circle"></i> Comprehensive Viva Voce</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</section>
+    </section>
 
-<!-- ============ FEE SECTION ============ -->
-<section class="fee-section">
-    <div class="container">
-        <div class="fee-header">
-            <span class="section-label" style="color:rgba(255,255,255,0.6)">Admission & Fees</span>
-            <h2 class="section-title reveal" style="color:#fff;">Eligibility & <span>Fee Structure</span></h2>
-            <a href="upload/pdf/fee-structure-2026-27.pdf" target="_blank" style="display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.3);color:#fff;padding:12px 28px;border-radius:30px;text-decoration:none;font-weight:600;font-size:0.9rem;margin-top:10px;transition:all 0.3s ease;backdrop-filter:blur(8px);">
-                <i class="fas fa-file-pdf"></i> Download Fee Structure 2026-27
-            </a>
-        </div>
-        
-        <div class="fee-tabs-wrap reveal">
-            <button class="fee-tab-btn active" onclick="showFeeTab('fee-main', this)">Course Fee</button>
-            <button class="fee-tab-btn" onclick="showFeeTab('fee-other', this)">Other Charges</button>
-            <button class="fee-tab-btn" onclick="showFeeTab('fee-hostel', this)">Hostel Fees</button>
-            <button class="fee-tab-btn" onclick="showFeeTab('fee-scholar', this)">Scholarships</button>
-        </div>
-        
-        <!-- Course Fee -->
-        <div id="fee-main" class="fee-tab-content active reveal delay-1">
-            <div class="eligibility-box">
-                <h4><i class="fas fa-clipboard-check"></i> &nbsp; Eligibility Criteria</h4>
-                <p>Minimum qualification: Graduation in Health Science or any related field from a recognized university. Minimum 50% marks for General category and 45% marks for SC/ST category candidates.</p>
-            </div>
-            <div class="fee-card" style="margin-top:24px;">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Year</th>
-                            <th>Fee Head</th>
-                            <th>Amount (INR)</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td rowspan="3" style="vertical-align:middle;">1st Year</td>
-                            <td>Tuition Fee</td>
-                            <td><strong>₹70,000/-</strong></td>
-                        </tr>
-                        <tr>
-                            <td>Power Degree (Optional)</td>
-                            <td>+₹20,000/-</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Net Academic Fee</strong></td>
-                            <td><strong>₹70,000/-</strong></td>
-                        </tr>
-                        <tr>
-                            <td colspan="2">Total Fee (Year-wise inclusive of other charges)</td>
-                            <td>As applicable</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-        
-        <!-- Other Charges -->
-        <div id="fee-other" class="fee-tab-content reveal">
-            <div class="fee-card">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>One-Time Charges (1st Year)</th>
-                            <th>Amount (INR)</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td>Admission Fee</td><td><strong>₹8,000/-</strong></td></tr>
-                        <tr><td>Registration Fee</td><td><strong>₹1,200/-</strong></td></tr>
-                        <tr><td>Uniform</td><td><strong>₹5,999/-</strong></td></tr>
-                    </tbody>
-                </table>
-            </div>
-            <div class="fee-card" style="margin-top:16px;">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Annual Charges</th>
-                            <th>Amount (INR)</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td>Examination Fee (Theory + Practical)</td><td>As per University/Board Norms</td></tr>
-                        <tr><td>Lab, Library, Medical & Ambulance</td><td><strong>₹4,800/-</strong></td></tr>
-                        <tr><td>ERP Membership</td><td><strong>₹1,500/-</strong></td></tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-        
-        <!-- Hostel -->
-        <div id="fee-hostel" class="fee-tab-content reveal">
-            <div class="hostel-grid">
-                <div class="hostel-card">
-                    <div class="hostel-icon"><i class="fas fa-users"></i></div>
-                    <div>
-                        <div class="room-type">Four Sharing Room</div>
-                        <div class="room-price">₹65,000 / ₹58,000 (with pkg)</div>
+    <!-- ==================== OVERVIEW ==================== -->
+    <section class="sec ft-overview" id="ft-about">
+        <div class="container">
+            <div class="row g-5 align-items-start">
+                <div class="col-lg-7" data-aos="fade-right" data-aos-duration="600">
+                    <span class="sec-eyebrow">About the Programme</span>
+                    <h2 class="sec-title">Explore the Future of Food &amp; Dairy Technology</h2>
+                    <p class="ov-para">Guru Nanak College offers a comprehensive BSc Food Technology programme designed to meet the growing demand for skilled professionals in the food processing and food science industry. This three-year undergraduate programme equips students with in-depth knowledge of food chemistry, food microbiology, food processing technology, and quality assurance.</p>
+                    <p class="ov-para">The curriculum is thoughtfully crafted to blend theoretical knowledge with practical exposure, ensuring students develop expertise in food preservation, packaging technology, food safety standards, and new product development. With India's food processing sector witnessing rapid growth, our graduates are well-positioned for rewarding careers in this dynamic field.</p>
+                    <p class="ov-para">Students gain hands-on experience through state-of-the-art laboratories, industrial visits, and internship opportunities with leading food companies. The programme also emphasises emerging areas such as nutraceuticals, functional foods, and food biotechnology to make graduates industry-ready.</p>
+                    <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc">Apply Today <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="col-lg-5" data-aos="fade-left" data-aos-duration="600">
+                    <div class="hod-card">
+                        <h5>Message from the HOD</h5>
+                        <h6>Department of Food Technology</h6>
+                        <p>Guru Nanak College provides an exceptional learning environment for Food Technology students. Our well-equipped food processing labs, experienced faculty, and industry partnerships ensure that every student graduates with the skills needed to thrive in the food science and technology sector.</p>
                     </div>
-                </div>
-                <div class="hostel-card">
-                    <div class="hostel-icon"><i class="fas fa-user-friends"></i></div>
-                    <div>
-                        <div class="room-type">Three Sharing Room</div>
-                        <div class="room-price">₹78,000 / ₹70,000 (with pkg)</div>
-                    </div>
-                </div>
-                <div class="hostel-card">
-                    <div class="hostel-icon"><i class="fas fa-bed"></i></div>
-                    <div>
-                        <div class="room-type">Two Sharing Room</div>
-                        <div class="room-price">₹90,000 / ₹80,000 (with pkg)</div>
-                    </div>
-                </div>
-                <div class="hostel-card">
-                    <div class="hostel-icon"><i class="fas fa-home"></i></div>
-                    <div>
-                        <div class="room-type">Single Room</div>
-                        <div class="room-price">₹1,20,000 / ₹1,10,000 (with pkg)</div>
-                    </div>
-                </div>
-            </div>
-            <p style="color:rgba(255,255,255,0.55);font-size:0.85rem;margin-top:20px;text-align:center;">Hostel Enrollment & Furnishing Fee: ₹5,000/- (One-time) &nbsp;|&nbsp; Laundry: ₹4,800/- per year</p>
-        </div>
-        
-        <!-- Scholarships -->
-        <div id="fee-scholar" class="fee-tab-content reveal">
-            <p style="color:rgba(255,255,255,0.7);text-align:center;margin-bottom:24px;font-size:0.95rem;">Merit-Based Scholarships on 12th Grade Marks (1st Year Only)</p>
-            <div class="scholarship-grid">
-                <div class="scholarship-item">
-                    <span class="pct">10%</span>
-                    <p>Uttarakhand Domicile (base)</p>
-                </div>
-                <div class="scholarship-item">
-                    <span class="pct">10–15%</span>
-                    <p>65%–85% marks in 12th</p>
-                </div>
-                <div class="scholarship-item">
-                    <span class="pct">20%</span>
-                    <p>85–95% marks in 12th</p>
-                </div>
-                <div class="scholarship-item">
-                    <span class="pct">TFW</span>
-                    <p>95%+ — Tuition Fee Waiver</p>
-                </div>
-                <div class="scholarship-item">
-                    <span class="pct">10%</span>
-                    <p>Girl Child (extra)</p>
-                </div>
-                <div class="scholarship-item">
-                    <span class="pct">10%</span>
-                    <p>Sibling / Orphan (extra)</p>
+                    <p class="attr-title">The programme focuses on enhancing the following key attributes:</p>
+                    <ul class="attr-list">
+                        <li><i class="fas fa-check-square"></i> Food Processing &amp; Preservation Techniques</li>
+                        <li><i class="fas fa-check-square"></i> Quality Control &amp; Food Safety Standards</li>
+                        <li><i class="fas fa-check-square"></i> Food Chemistry &amp; Microbiology</li>
+                        <li><i class="fas fa-check-square"></i> New Product Development Skills</li>
+                        <li><i class="fas fa-check-square"></i> Research &amp; Innovation Abilities</li>
+                    </ul>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- ============ WHY CHOOSE GNC ============ -->
-<section class="why-gnc">
-    <div class="container">
-        <div class="why-content reveal-left">
-            <span class="section-label">Why GNC</span>
-            <h2 class="section-title">Why Join Guru Nanak College <span>for MPH?</span></h2>
-            <p>School of Health Sciences at GNC Dehradun is dedicated to producing skilled professionals ready to face India's and the world's most pressing healthcare challenges.</p>
-            
-            <div class="why-list">
-                <div class="why-item">
-                    <div class="why-icon"><i class="fas fa-book-open"></i></div>
-                    <div>
-                        <h5>World-Class Library Resources</h5>
-                        <p>Centrally managed, well-stocked library with digital access to top public health journals and research databases.</p>
+    <!-- ==================== STATS BAND ==================== -->
+    <section class="ft-stats">
+        <div class="container">
+            <div class="stat-grid" data-aos="fade-up" data-aos-duration="600">
+                <div class="stat-item">
+                    <div class="num">500<span>+</span></div>
+                    <div class="lbl">Students Enrolled in Food Technology</div>
+                </div>
+                <div class="stat-item">
+                    <div class="num">15<span>+</span></div>
+                    <div class="lbl">Experienced Faculty Members</div>
+                </div>
+                <div class="stat-item">
+                    <div class="num">50<span>+</span></div>
+                    <div class="lbl">Industry Partnerships &amp; Collaborations</div>
+                </div>
+                <div class="stat-item">
+                    <div class="num">90<span>%</span></div>
+                    <div class="lbl">Placement Rate for Graduates</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROGRAM HIGHLIGHTS ==================== -->
+    <section class="sec ft-highlights" id="ft-highlights">
+        <div class="container">
+            <div class="sec-head">
+                <span class="sec-eyebrow">Programme Highlights</span>
+                <h2 class="sec-title">Why Students Choose BSc Food Technology</h2>
+                <p class="sec-sub">A future-ready curriculum built with industry experts, modern laboratories and a strong placement ecosystem.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="hl-card" data-aos="fade-up" data-aos-duration="400">
+                        <div class="hl-icon"><i class="fas fa-flask"></i></div>
+                        <h5>Industry-Oriented Curriculum</h5>
+                        <p>Our curriculum is designed in consultation with food industry experts, covering the latest technologies in food processing, quality assurance, and food safety management.</p>
                     </div>
                 </div>
-                <div class="why-item">
-                    <div class="why-icon"><i class="fas fa-flask"></i></div>
-                    <div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="hl-card" data-aos="fade-up" data-aos-duration="500">
+                        <div class="hl-icon"><i class="fas fa-microscope"></i></div>
                         <h5>Modern Laboratories</h5>
-                        <p>State-of-the-art labs equipped with the latest diagnostic and research technology for hands-on learning.</p>
+                        <p>State-of-the-art food processing, food chemistry, and microbiology labs equipped with industry-standard instruments for practical learning and research.</p>
                     </div>
                 </div>
-                <div class="why-item">
-                    <div class="why-icon"><i class="fas fa-user-tie"></i></div>
-                    <div>
-                        <h5>Highly Qualified Faculty</h5>
-                        <p>Learn from experienced professors, public health practitioners, and researchers with national and international recognition.</p>
+                <div class="col-md-6 col-lg-4">
+                    <div class="hl-card" data-aos="fade-up" data-aos-duration="600">
+                        <div class="hl-icon"><i class="fas fa-industry"></i></div>
+                        <h5>Industrial Training</h5>
+                        <p>Mandatory internship and training programmes with leading food companies including dairy, bakery, beverage, and food processing industries.</p>
                     </div>
                 </div>
-                <div class="why-item">
-                    <div class="why-icon"><i class="fas fa-rocket"></i></div>
-                    <div>
-                        <h5>Career Development & Placements</h5>
-                        <p>Extensive placement training and industry connections through our Career Buddy Club and Power Degree program.</p>
+                <div class="col-md-6 col-lg-4">
+                    <div class="hl-card" data-aos="fade-up" data-aos-duration="400">
+                        <div class="hl-icon"><i class="fas fa-award"></i></div>
+                        <h5>FSSAI &amp; ISO Training</h5>
+                        <p>Students receive hands-on training in FSSAI regulations, ISO 22000, HACCP, and other food safety management systems essential for the industry.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="hl-card" data-aos="fade-up" data-aos-duration="500">
+                        <div class="hl-icon"><i class="fas fa-users"></i></div>
+                        <h5>Expert Faculty</h5>
+                        <p>Learn from experienced faculty members with industry expertise and research backgrounds in food science, nutrition, and biotechnology.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="hl-card" data-aos="fade-up" data-aos-duration="600">
+                        <div class="hl-icon"><i class="fas fa-briefcase"></i></div>
+                        <h5>Placement Assistance</h5>
+                        <p>A dedicated placement cell with strong connections to top food companies, FMCG brands, quality testing labs, and government organisations.</p>
                     </div>
                 </div>
             </div>
         </div>
-        <div class="why-image-stack reveal-right">
-            <img class="why-img-main" src="upload/master-of-public-health-head.webp" alt="GNC Campus">
-            <img class="why-img-sm" src="upload/infra/student-1.webp" alt="GNC Students">
-            <div class="float-badge"><i class="fas fa-trophy" style="margin-right:8px;"></i> Top Ranked College</div>
-        </div>
-    </div>
-</section>
+    </section>
 
-<!-- ============ CAREER SECTION ============ -->
-<section class="career-section">
-    <div class="container">
-        <div class="career-header">
-            <span class="section-label reveal">Career Paths</span>
-            <h2 class="section-title reveal delay-1">Exciting <span>Career Opportunities</span> After MPH</h2>
-            <p class="reveal delay-2" style="color:var(--text-light);max-width:600px;margin:0 auto;line-height:1.7;">An MPH opens doors across healthcare, policy, research, and international health organizations around the globe.</p>
-        </div>
-        <div class="career-grid">
-            <div class="career-card reveal delay-1">
-                <span class="career-num">01</span>
-                <div class="career-icon"><i class="fas fa-hospital-user"></i></div>
-                <h4>Public Health Officer</h4>
-                <p>Lead community health programs, disease surveillance operations, and prevention campaigns at government or NGO levels.</p>
+    <!-- ==================== SPECIALIZATIONS CAROUSEL ==================== -->
+    <section class="sec ft-spec">
+        <div class="container">
+            <div class="sec-head left">
+                <span class="sec-eyebrow">Industry Insights</span>
+                <h2 class="sec-title">Industry Insights in the Specialized Areas</h2>
+                <p class="sec-sub">Deep-dive specialisations that prepare you for high-demand roles across the food and dairy industry.</p>
             </div>
-            <div class="career-card reveal delay-2">
-                <div class="career-icon"><i class="fas fa-chart-bar"></i></div>
-                <span class="career-num">02</span>
-                <h4>Epidemiologist</h4>
-                <p>Track, analyze, and investigate disease outbreaks and health trends to protect and improve population health.</p>
-            </div>
-            <div class="career-card reveal delay-3">
-                <div class="career-icon"><i class="fas fa-landmark"></i></div>
-                <span class="career-num">03</span>
-                <h4>Health Policy Analyst</h4>
-                <p>Shape national and international health policy through evidence-based research, advocacy, and stakeholder management.</p>
-            </div>
-            <div class="career-card reveal delay-4">
-                <div class="career-icon"><i class="fas fa-globe"></i></div>
-                <span class="career-num">04</span>
-                <h4>Global Health Consultant</h4>
-                <p>Work with WHO, UNICEF, and international NGOs on cross-border health projects and humanitarian health missions.</p>
-            </div>
-            <div class="career-card reveal delay-5">
-                <div class="career-icon"><i class="fas fa-search"></i></div>
-                <span class="career-num">05</span>
-                <h4>Health Researcher</h4>
-                <p>Conduct clinical and community-based research, publish findings, and contribute to advancing public health knowledge.</p>
-            </div>
-            <div class="career-card reveal delay-6">
-                <div class="career-icon"><i class="fas fa-stethoscope"></i></div>
-                <span class="career-num">06</span>
-                <h4>Healthcare Administrator</h4>
-                <p>Manage hospitals, health departments, and clinics ensuring efficient delivery of quality healthcare services.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ============ ADMISSION PROCESS ============ -->
-<section class="admission-section">
-    <div class="container">
-        <div class="admission-header">
-            <span class="section-label reveal">How to Apply</span>
-            <h2 class="section-title reveal delay-1">Simple <span>Admission Process</span></h2>
-        </div>
-        <div class="steps-wrap">
-            <div class="step-box reveal delay-1">
-                <div class="step-circle"><i class="fas fa-file-alt"></i></div>
-                <div class="step-num">1</div>
-                <h5>Fill Application</h5>
-                <p>Complete the online application form at application.gnc.edu.in with your academic details.</p>
-            </div>
-            <div class="step-box reveal delay-2">
-                <div class="step-circle"><i class="fas fa-file-upload"></i></div>
-                <div class="step-num">2</div>
-                <h5>Submit Documents</h5>
-                <p>Upload required documents including mark sheets, ID proof, and passport-size photographs.</p>
-            </div>
-            <div class="step-box reveal delay-3">
-                <div class="step-circle"><i class="fas fa-comments"></i></div>
-                <div class="step-num">3</div>
-                <h5>Counselling Round</h5>
-                <p>Attend the university counselling session to assess eligibility and course suitability.</p>
-            </div>
-            <div class="step-box reveal delay-4">
-                <div class="step-circle"><i class="fas fa-check-circle"></i></div>
-                <div class="step-num">4</div>
-                <h5>Secure Your Seat</h5>
-                <p>Pay the admission fee and confirm your enrollment. Welcome to Guru Nanak College!</p>
-            </div>
-        </div>
-        <div style="text-align:center;margin-top:50px;" class="reveal">
-            <a href="https://application.gnc.edu.in/" target="_blank" class="btn-primary-hero" style="display:inline-flex;">
-                <i class="fas fa-paper-plane"></i> Start Your Application
-            </a>
-        </div>
-    </div>
-</section>
-
-<!-- ============ GALLERY SECTION ============ -->
-<section class="gallery-section">
-    <div class="container">
-        <div class="gallery-header">
-            <span class="section-label reveal">Campus Life</span>
-            <h2 class="section-title reveal delay-1">Life at <span>Guru Nanak College</span></h2>
-        </div>
-        <div class="gallery-grid reveal">
-            <div class="gallery-item">
-                <img src="upload/master-of-public-health-head.webp" alt="Campus">
-                <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
-            </div>
-            <div class="gallery-item">
-                <img src="upload/master-of-health-science.webp" alt="Lab">
-                <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
-            </div>
-            <div class="gallery-item">
-                <img src="upload/infra/student-1.webp" alt="Students">
-                <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
-            </div>
-            <div class="gallery-item">
-                <img src="upload/master-of-health-science.webp" alt="Research">
-                <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
-            </div>
-            <div class="gallery-item">
-                <img src="upload/master-of-public-health-head.webp" alt="Classroom">
-                <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ============ NOTES & KALPANA SECTION ============ -->
-<section class="notes-section">
-    <div class="container">
-        <div class="note-panel reveal-left">
-            <h4><i class="fas fa-info-circle"></i> Important Academic Notes</h4>
-            <ul>
-                <li><i class="fas fa-chevron-right"></i> Examination Fees: External as per the University/Board/College norms, payable separately.</li>
-                <li><i class="fas fa-chevron-right"></i> Career Development & Entrepreneurship: Refer to Power Degree by Career Buddy Club for additional opportunities.</li>
-                <li><i class="fas fa-chevron-right"></i> Dissertation Charges: ₹5,000/- (payable in final year) applicable for selected courses per university curriculum.</li>
-                <li><i class="fas fa-chevron-right"></i> Transportation Fee (Optional): Applicable for Dehradun city commuters and internship/clinical posting for all students.</li>
-                <li><i class="fas fa-chevron-right"></i> Package seats are offered for the complete duration of course only, not for individual years.</li>
-                <li><i class="fas fa-chevron-right"></i> Merit-based scholarships can be combined with other scholarships (e.g., Uttarakhand Domicile, Girl Child) upon approval.</li>
-            </ul>
-        </div>
-        <div class="reveal-right">
-            <div class="note-panel blue-border">
-                <h4><i class="fas fa-gift"></i> Additional Scholarship Benefits</h4>
-                <ul>
-                    <li><i class="fas fa-chevron-right"></i> 10% on Tuition Fee (after merit scholarship) for Girl Candidates — 1st Year only.</li>
-                    <li><i class="fas fa-chevron-right"></i> 10% on Tuition Fee (after merit scholarship) for Orphan students — 1st Year only.</li>
-                    <li><i class="fas fa-chevron-right"></i> 10% on Tuition Fee (after merit scholarship) for Sibling of GNC student — 1st Year only.</li>
-                </ul>
-            </div>
-            <div class="kalpana-card" style="margin-top:24px;">
-                <div>
-                    <h4><i class="fas fa-star" style="margin-right:8px;"></i> Kalpana Chawla Scholarship</h4>
-                    <p>A special opportunity for the top-performing 5% students each academic calendar year. Students scoring the best in internal marks with 75% attendance are awarded 10% or 20% scholarship — recognizing academic excellence at its highest.</p>
+            <div class="gnc-carousel" data-carousel>
+                <div class="cc-nav">
+                    <button type="button" data-prev aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                    <button type="button" data-next aria-label="Next"><i class="fas fa-chevron-right"></i></button>
                 </div>
-                <div class="kalpana-medal">🏆</div>
+                <div class="gnc-cc-track" data-track>
+                    <article class="spec-card" data-aos="fade-up" data-aos-duration="400">
+                        <div class="spec-img" style="background-image: url('images/food-tech.webp');"><span class="spec-ico"><i class="fas fa-blender"></i></span></div>
+                        <div class="spec-body">
+                            <h5>Food Processing &amp; Preservation</h5>
+                            <p>Master thermal processing, drying, freezing, and shelf-life extension techniques used across modern food plants.</p>
+                        </div>
+                    </article>
+                    <article class="spec-card" data-aos="fade-up" data-aos-duration="500">
+                        <div class="spec-img" style="background-image: url('images/food-tech-3.webp');"><span class="spec-ico"><i class="fas fa-shield-alt"></i></span></div>
+                        <div class="spec-body">
+                            <h5>Food Safety &amp; Quality Assurance</h5>
+                            <p>Learn HACCP, FSSAI, ISO 22000 and GMP frameworks that keep food products safe and compliant.</p>
+                        </div>
+                    </article>
+                    <article class="spec-card" data-aos="fade-up" data-aos-duration="600">
+                        <div class="spec-img" style="background-image: url('images/food-tech-4.webp');"><span class="spec-ico"><i class="fas fa-disease"></i></span></div>
+                        <div class="spec-body">
+                            <h5>Food Microbiology</h5>
+                            <p>Understand microorganisms, fermentation, spoilage and pathogen control in food production systems.</p>
+                        </div>
+                    </article>
+                    <article class="spec-card" data-aos="fade-up" data-aos-duration="400">
+                        <div class="spec-img" style="background-image: url('images/food-tech-5.webp');"><span class="spec-ico"><i class="fas fa-vial"></i></span></div>
+                        <div class="spec-body">
+                            <h5>Food Chemistry &amp; Analysis</h5>
+                            <p>Analyse composition, nutrition and additives with instruments like HPLC, GC and spectrophotometers.</p>
+                        </div>
+                    </article>
+                    <article class="spec-card" data-aos="fade-up" data-aos-duration="500">
+                        <div class="spec-img" style="background-image: url('upload/hero/food-01.webp');"><span class="spec-ico"><i class="fas fa-box-open"></i></span></div>
+                        <div class="spec-body">
+                            <h5>Product Development &amp; Packaging</h5>
+                            <p>Innovate new products and design intelligent, sustainable packaging for a competitive market.</p>
+                        </div>
+                    </article>
+                    <article class="spec-card" data-aos="fade-up" data-aos-duration="600">
+                        <div class="spec-img" style="background-image: url('upload/hero/food-02.webp');"><span class="spec-ico"><i class="fas fa-seedling"></i></span></div>
+                        <div class="spec-body">
+                            <h5>Nutraceuticals &amp; Functional Foods</h5>
+                            <p>Explore health-focused foods, supplements and biotechnology-driven nutrition innovations.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ACHIEVERS CAROUSEL ==================== -->
+    <section class="sec ft-achievers">
+        <div class="container">
+            <div class="sec-head left">
+                <span class="sec-eyebrow">Our Achievers</span>
+                <h2 class="sec-title">Unveiling Brilliance: Celebrating Our Student Achievements</h2>
+                <p class="sec-sub">Our students excel in academics, research and placements — here are a few of our proud achievers.</p>
+            </div>
+            <div class="gnc-carousel" data-carousel>
+                <div class="cc-nav">
+                    <button type="button" data-prev aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                    <button type="button" data-next aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="gnc-cc-track" data-track>
+                    <article class="ach-card" data-aos="fade-up" data-aos-duration="400">
+                        <div class="ach-img" style="background-image: url('upload/infra/student.webp');"></div>
+                        <div class="ach-body"><h5>Aarushi Negi</h5><span>BSc Food Technology</span></div>
+                    </article>
+                    <article class="ach-card" data-aos="fade-up" data-aos-duration="500">
+                        <div class="ach-img" style="background-image: url('upload/infra/student-2.webp');"></div>
+                        <div class="ach-body"><h5>Rahul Bisht</h5><span>BSc Food Technology</span></div>
+                    </article>
+                    <article class="ach-card" data-aos="fade-up" data-aos-duration="600">
+                        <div class="ach-img" style="background-image: url('upload/infra/grad-girl.webp');"></div>
+                        <div class="ach-body"><h5>Priya Rawat</h5><span>BSc Food Technology</span></div>
+                    </article>
+                    <article class="ach-card" data-aos="fade-up" data-aos-duration="400">
+                        <div class="ach-img" style="background-image: url('upload/infra/student-3.webp');"></div>
+                        <div class="ach-body"><h5>Mohit Chauhan</h5><span>BSc Food Technology</span></div>
+                    </article>
+                    <article class="ach-card" data-aos="fade-up" data-aos-duration="500">
+                        <div class="ach-img" style="background-image: url('upload/infra/grad-cerem.webp');"></div>
+                        <div class="ach-body"><h5>Simran Kaur</h5><span>BSc Food Technology</span></div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PEO & PO ==================== -->
+    <section class="sec ft-outcomes" id="ft-outcomes">
+        <div class="container">
+            <div class="sec-head">
+                <span class="sec-eyebrow">Outcomes</span>
+                <h2 class="sec-title">Programme Educational Objectives &amp; Outcomes</h2>
+                <p class="sec-sub">A clearly defined framework that shapes competent, ethical and industry-ready food technologists.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-5" data-aos="fade-right" data-aos-duration="600">
+                    <div class="out-box">
+                        <h4><i class="fas fa-bullseye"></i> Program Educational Objectives</h4>
+                        <ul class="out-list">
+                            <li data-n="1">To produce graduates with strong fundamentals in food science, processing and technology for successful professional careers.</li>
+                            <li data-n="2">To prepare students to analyse, design and solve complex food engineering and quality problems with a research mindset.</li>
+                            <li data-n="3">To instil ethics, sustainability and entrepreneurial thinking so graduates contribute to society and industry.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left" data-aos-duration="600">
+                    <div class="out-box">
+                        <h4><i class="fas fa-list-check"></i> Program Outcomes</h4>
+                        <ul class="out-list">
+                            <li data-n="1">Apply knowledge of chemistry, microbiology and engineering to food systems.</li>
+                            <li data-n="2">Design food processes and products that meet safety, quality and regulatory standards.</li>
+                            <li data-n="3">Conduct analytical investigations and interpret experimental data effectively.</li>
+                            <li data-n="4">Use modern tools and instruments for food analysis and process control.</li>
+                            <li data-n="5">Communicate effectively and work collaboratively in multidisciplinary teams.</li>
+                            <li data-n="6">Demonstrate professional ethics, environmental awareness and lifelong learning.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SCOPE BAND ==================== -->
+    <section class="ft-scope-band">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="600">
+                    <span class="sec-eyebrow">Scope &amp; Opportunity</span>
+                    <h2 class="sec-title">Scope of BSc Food Technology</h2>
+                    <p>The food processing industry in India is one of the largest sectors, contributing significantly to the country's GDP. With the government's focus on "Make in India" and the growing demand for packaged and processed foods, trained food technologists are in high demand across diverse sectors.</p>
+                    <ul class="scope-list">
+                        <li><i class="fas fa-check-circle"></i> India's food processing industry is growing at 11% annually and is expected to reach $535 billion by 2025-26.</li>
+                        <li><i class="fas fa-check-circle"></i> Career roles in quality control, production management, R&amp;D, food safety auditing and regulatory compliance.</li>
+                        <li><i class="fas fa-check-circle"></i> Growing opportunities in nutraceuticals, functional foods and organic segments with international prospects.</li>
+                        <li><i class="fas fa-check-circle"></i> Government initiatives like PMKSY are creating massive job opportunities in food processing.</li>
+                        <li><i class="fas fa-check-circle"></i> Graduates can pursue higher studies or start their own food ventures.</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="600">
+                    <div class="scope-img">
+                        <img src="images/msc-food-1.webp" alt="Food Technology laboratory at Guru Nanak College">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CAREER BENEFITS ==================== -->
+    <section class="sec ft-benefits" id="ft-careers">
+        <div class="container">
+            <div class="sec-head">
+                <span class="sec-eyebrow">Career Benefits</span>
+                <h2 class="sec-title">Career Benefits of BSc Food Technology</h2>
+                <p class="sec-sub">A degree that opens doors to FMCG companies, quality labs, research organisations and food start-ups across the globe.</p>
+            </div>
+            <div class="benefit-grid">
+                <div class="benefit-card" data-aos="fade-up" data-aos-duration="400">
+                    <i class="fas fa-briefcase"></i>
+                    <h6>Diverse Career Paths</h6>
+                    <p>Graduates work in FMCG companies, food processing units, quality control labs and research organisations worldwide.</p>
+                </div>
+                <div class="benefit-card" data-aos="fade-up" data-aos-duration="450">
+                    <i class="fas fa-shield-alt"></i>
+                    <h6>Food Safety &amp; Quality</h6>
+                    <p>Rising awareness and strict regulations drive demand for professionals skilled in FSSAI, HACCP and ISO standards.</p>
+                </div>
+                <div class="benefit-card" data-aos="fade-up" data-aos-duration="500">
+                    <i class="fas fa-box"></i>
+                    <h6>Processing &amp; Packaging</h6>
+                    <p>Deep knowledge of preservation, packaging technology and shelf-life extension — crucial for the modern food industry.</p>
+                </div>
+                <div class="benefit-card" data-aos="fade-up" data-aos-duration="550">
+                    <i class="fas fa-flask"></i>
+                    <h6>Product Development</h6>
+                    <p>Work in product development, sensory evaluation and nutritional analysis across diverse food sectors.</p>
+                </div>
+                <div class="benefit-card" data-aos="fade-up" data-aos-duration="400">
+                    <i class="fas fa-microscope"></i>
+                    <h6>Hands-on Training</h6>
+                    <p>Practical training on processing equipment, analytical instruments and modern testing methodologies.</p>
+                </div>
+                <div class="benefit-card" data-aos="fade-up" data-aos-duration="450">
+                    <i class="fas fa-leaf"></i>
+                    <h6>Emerging Domains</h6>
+                    <p>Expertise in nutraceuticals, functional foods and food biotechnology opens innovative career paths.</p>
+                </div>
+                <div class="benefit-card" data-aos="fade-up" data-aos-duration="500">
+                    <i class="fas fa-store"></i>
+                    <h6>Entrepreneurship</h6>
+                    <p>Explore food start-ups, bakery units, dairy processing and organic ventures with government support schemes.</p>
+                </div>
+                <div class="benefit-card" data-aos="fade-up" data-aos-duration="550">
+                    <i class="fas fa-globe"></i>
+                    <h6>Sustainable Practices</h6>
+                    <p>Training on green technology prepares students for the growing focus on responsibility in the food industry.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ELIGIBILITY & FEES ==================== -->
+    <section class="sec ft-eligibility" id="ft-eligibility">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-8">
+                    <span class="sec-eyebrow">Admissions</span>
+                    <h2>BSc Food Technology<br>Eligibility &amp; Fee Details</h2>
+                    <table class="ft-fee-table">
+                        <thead>
+                            <tr>
+                                <th>Parameter</th>
+                                <th>Details</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Program Duration</strong></td>
+                                <td>3 Years (6 Semesters)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Eligibility</strong></td>
+                                <td>10+2 with Physics, Chemistry, Biology/Mathematics with minimum 50% aggregate</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Admission Mode</strong></td>
+                                <td>Merit-based / Entrance Exam</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Annual Fee</strong></td>
+                                <td>Contact Admissions Office</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h2 class="mt-5" id="ft-scholarships">BSc Food Technology<br>Scholarships</h2>
+                    <p>Guru Nanak College offers merit-based and need-based scholarships to deserving students pursuing BSc Food Technology.</p>
+                    <table class="ft-fee-table">
+                        <thead>
+                            <tr>
+                                <th>Scholarship Category</th>
+                                <th>Criteria</th>
+                                <th>Benefit</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Merit Scholarship</td>
+                                <td>Above 90% in 10+2</td>
+                                <td>Up to 50% fee waiver</td>
+                            </tr>
+                            <tr>
+                                <td>Academic Excellence</td>
+                                <td>Above 80% in 10+2</td>
+                                <td>Up to 25% fee waiver</td>
+                            </tr>
+                            <tr>
+                                <td>Sports Scholarship</td>
+                                <td>State/National level sportsperson</td>
+                                <td>Special fee concession</td>
+                            </tr>
+                            <tr>
+                                <td>Need-Based Aid</td>
+                                <td>Economically weaker section</td>
+                                <td>As per college policy</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="col-lg-4">
+                    <div class="ft-sidebar">
+                        <div class="ft-edu-box" data-aos="fade-left" data-aos-duration="500">
+                            <h3>Education That Empowers</h3>
+                            <p class="mt-3 mb-4">Opportunities That <strong>Transform</strong></p>
+                            <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc light">Apply Today <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="ft-side-links">
+                            <h5>Quick Links</h5>
+                            <a href="#ft-about"><i class="fas fa-angle-right me-2"></i> About Programme</a>
+                            <a href="#ft-highlights"><i class="fas fa-angle-right me-2"></i> Programme Highlights</a>
+                            <a href="#ft-eligibility"><i class="fas fa-angle-right me-2"></i> Eligibility &amp; Fees</a>
+                            <a href="#ft-scholarships"><i class="fas fa-angle-right me-2"></i> Scholarships</a>
+                            <a href="#ft-careers"><i class="fas fa-angle-right me-2"></i> Career Benefits</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PLACEMENT ==================== -->
+    <section class="ft-placement" id="ft-placement">
+        <div class="container">
+            <div class="sec-head">
+                <span class="sec-eyebrow">Placements</span>
+                <h2 class="sec-title">Our Placement Highlights</h2>
+                <p class="sec-sub" style="color: rgba(255,255,255,.8)">A dedicated placement cell that connects our students with the country's leading food and FMCG brands.</p>
+            </div>
+            <div class="pl-grid" data-aos="fade-up" data-aos-duration="600">
+                <div class="pl-stat">
+                    <div class="num">8 <span>LPA</span></div>
+                    <div class="lbl">Highest Package</div>
+                </div>
+                <div class="pl-stat">
+                    <div class="num">4.5 <span>LPA</span></div>
+                    <div class="lbl">Average Package</div>
+                </div>
+                <div class="pl-stat">
+                    <div class="num">90<span>%</span></div>
+                    <div class="lbl">Placement Rate</div>
+                </div>
+            </div>
+            <p class="pl-note">Our graduates work with</p>
+            <div class="marquee">
+                <div class="marquee-track">
+                    <span class="company-chip">Nestl&eacute;</span>
+                    <span class="company-chip">ITC Limited</span>
+                    <span class="company-chip">Amul</span>
+                    <span class="company-chip">Britannia</span>
+                    <span class="company-chip">Parle Products</span>
+                    <span class="company-chip">Mother Dairy</span>
+                    <span class="company-chip">Dabur</span>
+                    <span class="company-chip">Godrej Foods</span>
+                    <span class="company-chip">Haldiram's</span>
+                    <span class="company-chip">Patanjali</span>
+                    <!-- duplicate for seamless loop -->
+                    <span class="company-chip">Nestl&eacute;</span>
+                    <span class="company-chip">ITC Limited</span>
+                    <span class="company-chip">Amul</span>
+                    <span class="company-chip">Britannia</span>
+                    <span class="company-chip">Parle Products</span>
+                    <span class="company-chip">Mother Dairy</span>
+                    <span class="company-chip">Dabur</span>
+                    <span class="company-chip">Godrej Foods</span>
+                    <span class="company-chip">Haldiram's</span>
+                    <span class="company-chip">Patanjali</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== INFRASTRUCTURE CAROUSEL ==================== -->
+    <section class="sec ft-infra" id="ft-infra">
+        <div class="container">
+            <div class="sec-head left">
+                <span class="sec-eyebrow">Campus &amp; Infrastructure</span>
+                <h2 class="sec-title">World-Class Facilities for Practical Learning</h2>
+                <p class="sec-sub">Modern laboratories, libraries and industry-grade equipment that bring classroom theory to life.</p>
+            </div>
+            <div class="gnc-carousel" data-carousel>
+                <div class="cc-nav">
+                    <button type="button" data-prev aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                    <button type="button" data-next aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="gnc-cc-track" data-track>
+                    <div class="infra-card" data-aos="fade-up" data-aos-duration="400"><img src="upload/infra/1l.webp" alt="Food Processing Lab"><div class="infra-cap">Food Processing Lab</div></div>
+                    <div class="infra-card" data-aos="fade-up" data-aos-duration="450"><img src="upload/infra/2l.webp" alt="Microbiology Lab"><div class="infra-cap">Microbiology Lab</div></div>
+                    <div class="infra-card" data-aos="fade-up" data-aos-duration="500"><img src="upload/infra/3l.webp" alt="Quality Testing Lab"><div class="infra-cap">Quality Testing Lab</div></div>
+                    <div class="infra-card" data-aos="fade-up" data-aos-duration="550"><img src="upload/infra/4l.webp" alt="Research Facility"><div class="infra-cap">Research Facility</div></div>
+                    <div class="infra-card" data-aos="fade-up" data-aos-duration="400"><img src="upload/infra/5l.webp" alt="Central Library"><div class="infra-cap">Central Library</div></div>
+                    <div class="infra-card" data-aos="fade-up" data-aos-duration="450"><img src="upload/infra/6l.webp" alt="Smart Classrooms"><div class="infra-cap">Smart Classrooms</div></div>
+                    <div class="infra-card" data-aos="fade-up" data-aos-duration="500"><img src="upload/infra/7l.webp" alt="Campus Infrastructure"><div class="infra-cap">Campus Infrastructure</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== VISION & MISSION ==================== -->
+    <section class="ft-vision" id="ft-vision">
+        <div class="container">
+            <div class="row g-5 align-items-stretch">
+                <div class="col-lg-7" data-aos="fade-right" data-aos-duration="600">
+                    <div class="vision-card">
+                        <h3>Vision</h3>
+                        <p>To be a centre of excellence in food technology education, fostering innovation and research that contributes to a healthier, safer, and more sustainable food system while producing industry-ready professionals equipped with scientific knowledge and ethical values.</p>
+
+                        <h3 class="mt-4">Mission</h3>
+                        <p>The Mission of the Department of Food Technology, Guru Nanak College is to:</p>
+                        <ul class="mission-list">
+                            <li>Design industry-oriented curriculum aligned with global food science standards and latest technological innovations.</li>
+                            <li>Develop students' analytical, technical and research competencies through state-of-the-art laboratory training.</li>
+                            <li>Facilitate industry partnerships for internships, industrial training and placement opportunities.</li>
+                            <li>Promote innovation and entrepreneurship in food processing through incubation support and mentorship.</li>
+                            <li>Instil ethical values and social responsibility towards food safety and sustainable food systems.</li>
+                        </ul>
+                        <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc mt-4">Apply Today <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-5" data-aos="fade-left" data-aos-duration="600">
+                    <div class="vision-img">
+                        <img src="images/campus-life.webp" alt="Guru Nanak College Campus Life">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS CAROUSEL ==================== -->
+    <section class="sec ft-testimonials" id="ft-testimonials">
+        <div class="container">
+            <div class="sec-head left">
+                <span class="sec-eyebrow">Student Voices</span>
+                <h2 class="sec-title">What Our Students Say</h2>
+            </div>
+            <div class="gnc-carousel" data-carousel>
+                <div class="cc-nav">
+                    <button type="button" data-prev aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                    <button type="button" data-next aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="gnc-cc-track" data-track>
+                    <article class="testi-card" data-aos="fade-up" data-aos-duration="400">
+                        <i class="fas fa-quote-left"></i>
+                        <p>The food processing labs and the hands-on training gave me the confidence to crack my first campus interview. The faculty genuinely cares about each student's growth.</p>
+                        <div class="testi-person">
+                            <img src="upload/infra/testi-1.webp" alt="Student">
+                            <div><h6>Nikita Sharma</h6><span>BSc Food Technology</span></div>
+                        </div>
+                    </article>
+                    <article class="testi-card" data-aos="fade-up" data-aos-duration="500">
+                        <i class="fas fa-quote-left"></i>
+                        <p>From industry visits to a full semester internship, the programme is truly industry-focused. I learnt HACCP and FSSAI compliance in a practical way.</p>
+                        <div class="testi-person">
+                            <img src="upload/infra/testi-2.webp" alt="Student">
+                            <div><h6>Aditya Verma</h6><span>BSc Food Technology</span></div>
+                        </div>
+                    </article>
+                    <article class="testi-card" data-aos="fade-up" data-aos-duration="600">
+                        <i class="fas fa-quote-left"></i>
+                        <p>The mentorship I received helped me publish my first research paper as an undergraduate. The department really encourages innovation and research.</p>
+                        <div class="testi-person">
+                            <img src="upload/infra/testi-3.webp" alt="Student">
+                            <div><h6>Ritika Rana</h6><span>BSc Food Technology</span></div>
+                        </div>
+                    </article>
+                    <article class="testi-card" data-aos="fade-up" data-aos-duration="400">
+                        <i class="fas fa-quote-left"></i>
+                        <p>Modern instruments in the quality testing lab made learning exciting. I feel job-ready and well-prepared for the food industry.</p>
+                        <div class="testi-person">
+                            <img src="upload/infra/testi-4.webp" alt="Student">
+                            <div><h6>Karan Negi</h6><span>BSc Food Technology</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== HOW TO APPLY ==================== -->
+    <section class="sec ft-howto" id="ft-apply">
+        <div class="container">
+            <div class="sec-head">
+                <span class="sec-eyebrow">Admission Process</span>
+                <h2 class="sec-title">How to Apply?</h2>
+                <p class="sec-sub">Three simple steps to secure your seat in the BSc Food Technology programme.</p>
+            </div>
+            <div class="step-row">
+                <div class="step-card" data-aos="fade-up" data-aos-duration="400">
+                    <div class="step-num">STEP 01</div>
+                    <div class="step-ico"><i class="fas fa-user-plus"></i></div>
+                    <h5>Register Online</h5>
+                    <p>Visit application.gnc.edu.in and register with your basic details to create an account.</p>
+                </div>
+                <div class="step-card" data-aos="fade-up" data-aos-duration="500">
+                    <div class="step-num">STEP 02</div>
+                    <div class="step-ico"><i class="fas fa-file-alt"></i></div>
+                    <h5>Fill Application</h5>
+                    <p>Complete the application form with your academic details and upload the required documents.</p>
+                </div>
+                <div class="step-card" data-aos="fade-up" data-aos-duration="600">
+                    <div class="step-num">STEP 03</div>
+                    <div class="step-ico"><i class="fas fa-graduation-cap"></i></div>
+                    <h5>Get Admission</h5>
+                    <p>Based on your merit and eligibility, receive your admission offer and confirm your seat.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA BANNER ==================== -->
+    <section class="ft-cta">
+        <div class="container text-center" data-aos="zoom-in" data-aos-duration="500">
+            <h3>Start Your Career in Food Technology</h3>
+            <p>Join Guru Nanak College and become a part of India's growing food processing revolution.</p>
+            <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc light">APPLY NOW FOR 2026 <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal for Video -->
+    <div id="bmritMediaModal" class="bmrit-modal-backdrop" role="dialog" aria-modal="true" aria-label="Food Technology Media Preview">
+        <div class="bmrit-modal-box">
+            <button type="button" id="bmritModalClose" class="bmrit-modal-close" aria-label="Close modal">&times;</button>
+            <div id="bmritVideoWrap" class="ratio ratio-16x9 d-none">
+                <iframe id="bmritVideoFrame" src="about:blank" title="GNC Food Technology Video" allow="autoplay; encrypted-media" allowfullscreen></iframe>
             </div>
         </div>
     </div>
-</section>
 
-<!-- ============ CTA BANNER ============ -->
-<section class="cta-banner">
-    <h2 class="reveal">Ready to Shape the Future <br>of Public Health?</h2>
-    <p class="reveal delay-1">Join hundreds of aspiring public health leaders at Guru Nanak College, Dehradun — where education meets real-world impact.</p>
-    <div class="reveal delay-2">
-        <a href="https://application.gnc.edu.in/" target="_blank" class="btn-white-cta">
-            <i class="fas fa-paper-plane"></i> Apply Now
-        </a>
-        <a href="upload/pdf/MPH.pdf" target="_blank" class="btn-outline-cta">
-            <i class="fas fa-download"></i> Download Brochure
-        </a>
-    </div>
-</section>
-</main>
-<?php require "testimoni-2.php"; ?>
-<?php require "application-process.php"; ?>
-<?php require "common/footer.php"; ?>
+    <?php require("common/footer.php"); ?>
 
-<!-- ===================== JS ===================== -->
-<script>
-// Scroll Reveal
-const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale');
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-        if (e.isIntersecting) {
-            e.target.classList.add('active');
-            observer.unobserve(e.target);
-        }
-    });
-}, { threshold: 0.12 });
-revealEls.forEach(el => observer.observe(el));
+    <!-- AOS Animation Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, duration: 700, offset: 90, easing: 'ease-out-cubic' });
 
-// Counter Animation
-function animateCounters() {
-    document.querySelectorAll('.count').forEach(counter => {
-        const target = parseInt(counter.getAttribute('data-target'));
-        const suffix = counter.textContent.includes('%') ? '%' : '+';
-        let current = 0;
-        const step = target / 80;
-        const timer = setInterval(() => {
-            current += step;
-            if (current >= target) {
-                counter.textContent = target + suffix;
-                clearInterval(timer);
-            } else {
-                counter.textContent = Math.floor(current) + suffix;
+        // Generic card carousels (scroll-snap + prev/next)
+        (function () {
+            document.querySelectorAll("[data-carousel]").forEach(function (car) {
+                var track = car.querySelector("[data-track]");
+                if (!track) return;
+                function stepWidth() {
+                    var first = track.querySelector(":scope > *");
+                    if (!first) return 320;
+                    var gap = parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap) || 22;
+                    return first.getBoundingClientRect().width + gap;
+                }
+                var prev = car.querySelector("[data-prev]");
+                var next = car.querySelector("[data-next]");
+                if (prev) prev.addEventListener("click", function () { track.scrollBy({ left: -stepWidth(), behavior: "smooth" }); });
+                if (next) next.addEventListener("click", function () { track.scrollBy({ left: stepWidth(), behavior: "smooth" }); });
+            });
+        })();
+
+        // Video Lightbox Modal
+        (function () {
+            var modal = document.getElementById("bmritMediaModal");
+            var closeBtn = document.getElementById("bmritModalClose");
+            var videoWrap = document.getElementById("bmritVideoWrap");
+            var videoFrame = document.getElementById("bmritVideoFrame");
+
+            function closeModal() {
+                if (!modal) return;
+                modal.classList.remove("open");
+                if (videoFrame) videoFrame.setAttribute("src", "about:blank");
+                if (videoWrap) videoWrap.classList.add("d-none");
             }
-        }, 20);
-    });
-}
-const statsObserver = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-        if (e.isIntersecting) { animateCounters(); statsObserver.disconnect(); }
-    });
-}, { threshold: 0.3 });
-const statsEl = document.querySelector('.stats-strip');
-if (statsEl) statsObserver.observe(statsEl);
 
-// Semester Tabs
-function showSem(id, btn) {
-    document.querySelectorAll('.sem-content').forEach(c => c.classList.remove('active'));
-    document.querySelectorAll('.sem-btn').forEach(b => b.classList.remove('active'));
-    document.getElementById(id).classList.add('active');
-    btn.classList.add('active');
-}
+            document.querySelectorAll("[data-video-id]").forEach(function (trigger) {
+                trigger.addEventListener("click", function () {
+                    var vidId = trigger.getAttribute("data-video-id");
+                    if (!vidId || !modal || !videoWrap || !videoFrame) return;
+                    videoWrap.classList.remove("d-none");
+                    videoFrame.setAttribute("src", "https://www.youtube.com/embed/" + encodeURIComponent(vidId) + "?autoplay=1&rel=0");
+                    modal.classList.add("open");
+                });
+            });
 
-// Fee Tabs
-function showFeeTab(id, btn) {
-    document.querySelectorAll('.fee-tab-content').forEach(c => c.classList.remove('active'));
-    document.querySelectorAll('.fee-tab-btn').forEach(b => b.classList.remove('active'));
-    document.getElementById(id).classList.add('active');
-    btn.classList.add('active');
-}
-
-// Parallax hero
-window.addEventListener('scroll', () => {
-    const hero = document.querySelector('.mph-hero');
-    if (hero) {
-        const scrolled = window.pageYOffset;
-        hero.style.backgroundPositionY = scrolled * 0.4 + 'px';
-    }
-});
-</script>
+            if (closeBtn) closeBtn.addEventListener("click", closeModal);
+            if (modal) {
+                modal.addEventListener("click", function (ev) {
+                    if (ev.target === modal) closeModal();
+                });
+            }
+            document.addEventListener("keydown", function (ev) {
+                if (ev.key === "Escape") closeModal();
+            });
+        })();
+    </script>
 </body>
+
 </html>

@@ -3,12 +3,12 @@
 
 <head>
      <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College | Best B.Sc Microbiology College in Dehradun Uttarakhand</title>
+    <title>B.Sc Microbiology College in Dehradun, Uttarakhand 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Best B.Sc Microbiology college in Dehradun, Uttarakhand. Guru Nanak College offers top faculty, cutting-edge labs and research-driven microbiology education.">
     <meta property="og:locale" content="en_US"/>
     <meta property="og:type" content="website"/>
-    <meta property="og:title" content="Guru Nanak College | Best B.Sc Microbiology College in Dehradun Uttarakhand" />
+    <meta property="og:title" content="B.Sc Microbiology College in Dehradun, Uttarakhand 2027 | GNC" />
     <meta property="og:description" content="Best B.Sc Microbiology college in Dehradun, Uttarakhand. Guru Nanak College offers top faculty, cutting-edge labs and research-driven microbiology education." />
     <meta property="og:site_name" content="GNC Dehradun"/>
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
@@ -34,119 +34,92 @@
         /* --- GNC BBA HERO SECTION --- */
         .gnc-bba-hero {
             position: relative;
-            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('upload/hero/13.webp') no-repeat center center;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/l-a/Bsc-microbiology.webp') no-repeat center center;
             background-size: cover;
-            padding: 270px 0 80px; 
+            padding: 145px 0 70px;
             color: #fff;
         }
-        .gnc-bba-hero .play-btn { width: 45px; height: 45px; background: var(--gnc-orange); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 15px; }
-        .gnc-bba-hero .hero-sub { font-size: 14px; font-weight: bold; background: rgba(255,255,255,0.2); padding: 2px 10px; display: inline-block; margin-bottom: 10px; }
-        .gnc-bba-hero h1 { font-size: calc(1.8rem + 1.5vw); font-weight: 400; line-height: 1.1; margin: 20px 0; }
-
-        .gnc-bba-form-card { background: #fff; padding: 30px; border-radius: 12px; color: #333; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
-        .gnc-bba-form-card h4 { font-weight: bold; }
-        .gnc-bba-form-card h4 span { color: var(--gnc-orange); display: block; font-size: 24px; font-weight: bold; }
-        .gnc-bba-btn-apply { background: var(--gnc-orange); color: #fff; width: 100%; border: none; padding: 12px; border-radius: 4px; font-weight: bold; }
-
-        .gnc-bba-partners { display: flex; align-items: center; margin-top: 40px; gap: 30px; }
-        .gnc-bba-partners img { height: 50px; }
+        .gnc-bba-hero h2 { font-size: clamp(1.125rem, 1.4vw, 1.375rem); }
+        .gnc-bba-hero p { font-size: 0.875rem; }
+        .gnc-bba-hero h1 { font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 700; line-height: 1.2; margin: 16px 0 20px; }
+        .gnc-bba-hero .gnc-mb-cta .btn { font-size: 0.875rem; padding: 10px 24px; }
 
         @media (max-width: 991px) {
             .gnc-bba-hero { padding-top: 150px; }
         }
 
-        /* Internal Styles for copied sections */
-        .gnc-mb-recruiters { padding: 50px 0 68px; position: relative; }
-        .gnc-mb-title-block h6 { font-family: var(--alt-font); font-weight: 700; font-size: 14px; color: #0f9af1; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; }
-        .gnc-mb-recruit-item { width: 150px; height: 60px; margin-right: 20px; padding: 0 20px; display: flex; align-items: center; justify-content: center; }
-        .gnc-mb-recruit-item img { width: 100%; height: 100%; object-fit: contain;  transition: all 0.3s ease; }
-        
+        /* About the Programme Section */
+        .gnc-mb-about-prog { background: #fff; padding: 72px 0; font-family: var(--alt-font); }
+        .gnc-mb-about-prog h2 { font-size: clamp(1.75rem, 2.5vw, 2.35rem); font-weight: 600; line-height: 1.2; color: #111; margin: 0 0 8px; }
+        .gnc-mb-about-prog h2 span { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-weight: 400; color: var(--gnc-orange); }
+        .gnc-mb-about-sub { font-size: 0.95rem; color: #444; font-weight: 500; margin-bottom: 24px; }
+        .gnc-mb-about-text { font-size: 0.9rem; line-height: 1.7; color: #555; border-left: 2px solid #ececec; padding-left: 20px; margin: 0; }
+        .gnc-mb-about-img { border-radius: 14px; overflow: hidden; box-shadow: 0 12px 30px rgba(0,0,0,0.08); }
+        .gnc-mb-about-img img { width: 100%; height: 100%; max-height: 380px; object-fit: cover; display: block; }
 
+        /* Career Benefits & Campus Recruitment Sections */
+        .gnc-mb-career-sec { background: #f5f5f5; padding: 72px 0; font-family: var(--alt-font); }
+        .gnc-mb-career-sec h2,
+        .gnc-mb-campus-recruit h2 { font-size: clamp(1.75rem, 2.5vw, 2.25rem); font-weight: 700; line-height: 1.2; color: #111; margin: 0 0 24px; }
+        .gnc-mb-career-desc,
+        .gnc-mb-recruit-desc { font-size: 0.92rem; line-height: 1.65; color: #555; margin: 0; }
+        .gnc-mb-career-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+        .gnc-mb-career-btn-primary { background: var(--gnc-orange); color: #fff; border: 1.5px solid var(--gnc-orange); border-radius: 4px; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 11px 20px; display: inline-flex; align-items: center; gap: 10px; text-decoration: none; transition: opacity 0.2s ease; }
+        .gnc-mb-career-btn-primary:hover { color: #fff; opacity: 0.9; }
+        .gnc-mb-career-btn-outline { background: transparent; color: #111; border: 1.5px solid #222; border-radius: 4px; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 11px 20px; display: inline-flex; align-items: center; gap: 10px; text-decoration: none; transition: background 0.2s ease, color 0.2s ease; }
+        .gnc-mb-career-btn-outline:hover { background: #111; color: #fff; }
+        .gnc-mb-career-statement { font-size: clamp(1.25rem, 1.9vw, 1.65rem); line-height: 1.45; font-weight: 500; color: #111; margin: 56px 0 48px; max-width: 1050px; }
+        .gnc-mb-stat-value { font-size: clamp(1.75rem, 2.5vw, 2.25rem); font-weight: 800; color: var(--gnc-orange); line-height: 1.1; margin-bottom: 10px; }
+        .gnc-mb-stat-line { width: 24px; height: 2px; background: #222; margin-bottom: 8px; }
+        .gnc-mb-stat-label { font-size: 12px; color: #555; font-weight: 500; }
 
-        .gnc-mb-content-sec { position: relative; }
-        .gnc-mb-heading h3 { color: var(--bs-black); font-family: var(--alt-font)!important; font-size:30px; line-height: 44px; font-weight: 800; margin-bottom: 20px; }
-        
-        .gnc-mb-heading h3.position-relative::after { content: ""; position: absolute; bottom: 0; left: 0; background: var(--bs-black); height: 1px; width: 40px; }
-        .gnc-mb-heading h4 { color: var(--bs-black); font-family: var(--alt-font)!important; font-size: 20px; line-height: 24px; font-weight: 700; }
-        .gnc-mb-heading p { color: var(--bs-black); font-family: var(--alt-font)!important; font-size: 16px; line-height: 24px; font-weight: 300; margin-bottom: 24px; }
-        
+        .gnc-mb-campus-recruit { background: #fff; padding: 72px 0; font-family: var(--alt-font); }
+        .gnc-mb-recruit-grid { display: grid; grid-template-columns: repeat(8, 1fr); gap: 18px 24px; align-items: center; margin-top: 48px; }
+        .gnc-mb-recruit-logo { height: 64px; display: flex; align-items: center; justify-content: center; padding: 6px; }
+        .gnc-mb-recruit-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
         .gnc-mb-cta .btn { padding: 12px 30px; font-weight: 700; border-radius: 6px; transition: all 0.3s ease; position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; }
         .btn-primary { background-color: var(--gnc-orange); border-color: var(--gnc-orange); color: #fff; border: 1px solid var(--gnc-orange); }
-        
         .btn-outline { background-color: transparent; border: 1px solid var(--bs-black); color: var(--bs-black); }
 
-        .gnc-mb-main-img img, .gnc-mb-exchange-img img { width: 100%; border-radius: 5px; box-shadow: 0 15px 40px rgba(0,0,0,0.1); }
-        .gnc-mb-main-img img { height: 670px; object-fit: cover; }
-        .gnc-mb-exchange-img img { width: 100%; height: 100%; object-fit: cover; border-radius: 5px; }
+        /* Career Scope Section (Dark Grid Layout) */
+        .gnc-mb-scope-sec {
+            position: relative;
+            background: linear-gradient(rgba(15, 18, 24, 0.86), rgba(15, 18, 24, 0.92)), url('upload/infra/life-allied.webp') no-repeat center center;
+            background-size: cover;
+            padding: 72px 0 60px;
+            color: #fff;
+            font-family: var(--alt-font);
+        }
+        .gnc-mb-scope-sec h2 { font-size: clamp(1.75rem, 2.5vw, 2.35rem); font-weight: 700; line-height: 1.2; color: #fff; margin: 0 0 12px; }
+        .gnc-mb-scope-sub { font-size: 0.9rem; color: rgba(255,255,255,0.72); margin: 0; }
+        .gnc-mb-scope-study-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin-bottom: 16px; }
+        .gnc-mb-scope-study-label { font-size: 11px; color: rgba(255,255,255,0.65); display: block; }
+        .gnc-mb-scope-study-val { font-size: 13px; font-weight: 600; color: #fff; }
+        .gnc-mb-scope-school-badge { font-size: 12px; font-weight: 700; color: #fff; line-height: 1.25; border-left: 3px solid var(--gnc-orange); padding-left: 10px; }
+        .gnc-mb-scope-pills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+        .gnc-mb-scope-pill { background: rgba(255,255,255,0.08); border-radius: 8px; padding: 12px 16px; display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 600; color: #fff; }
+        .gnc-mb-scope-pill i { color: var(--gnc-orange); font-size: 18px; width: 22px; text-align: center; }
 
-        .gnc-mb-advantage { background: var(--bs-white); position: relative; height: 570px; background-repeat: no-repeat; background-size: cover; padding-top: 205px; overflow: visible; margin-top: 300px; background-image: url('upload/about-bg.webp'); }
-        .gnc-mb-advantage::before { content: ""; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(103,39,70,.9); z-index: 0; }
-        .gnc-mb-advantage * { position: relative; z-index: 1; }
-        /* .gnc-mb-advantage .gnc-mb-heading h3 { color: #fff; } */
-        .gnc-mb-advantage .gnc-mb-heading h3::after { background: #fff; }
+        .gnc-mb-scope-tabs { display: flex; flex-wrap: wrap; gap: 36px; border-bottom: 1px solid rgba(255,255,255,0.12); margin: 44px 0 28px; }
+        .gnc-mb-scope-tab { background: none; border: none; padding: 0 0 12px; font-size: 1.05rem; font-weight: 700; color: rgba(255,255,255,0.5); cursor: pointer; position: relative; transition: color 0.2s ease; }
+        .gnc-mb-scope-tab.active { color: #fff; }
+        .gnc-mb-scope-tab.active::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--gnc-orange); }
 
-        .gnc-mb-overlap { margin-top: -505px; position: relative; z-index: 2; }
-        .gnc-mb-adv-slider { margin-top: 60px; }
-        .gnc-mb-adv-card { width: 320px; min-height: 460px; height: auto; margin-right: 16px; position: relative; border-radius: 10px; padding: 36px 30px 100px; background: var(--bs-white); box-shadow: 0 20px 40px rgba(0,0,0,0.2); transition: all 0.3s ease; display: flex; flex-direction: column; }
-        .gnc-mb-adv-card:hover { transform: translateY(-10px); }
-        .gnc-mb-adv-card h4 { color: var(--bs-black); font-family: var(--alt-font)!important; font-size: 20px; line-height: 24px; font-weight: 700; margin-bottom: 24px; }
-        .gnc-mb-adv-card p { color: var(--bs-black); font-family: var(--alt-font)!important; font-size: 14px; line-height: 22px; font-weight: 300; margin-bottom: 0; flex-grow: 1; }
-        .gnc-mb-adv-card span { color: rgba(255,255,255,.2); font-family: var(--alt-font)!important; font-size: 80px; line-height: 1; font-weight: 800; position: absolute; bottom: 36px; left: 30px; opacity: .5; background: -webkit-linear-gradient(#faf3e0 21%, #5e2440); background-clip: border-box; -webkit-background-clip: text; -webkit-text-fill-color: transparent; transition: color .35s; z-index: 0; }
-        .gnc-mb-adv-card:hover span { color: rgba(255,255,255,.3); }
-
-        .gnc-mb-adv-slider .flickity-prev-next-button { width: 50px; height: 50px; background: rgba(255, 255, 255, 0.2); border: 1px solid rgba(255, 255, 255, 0.4); color: #fff; transition: all 0.3s ease; border-radius: 50%; z-index: 10; top: -60px; transform: none; }
-        .gnc-mb-adv-slider .flickity-prev-next-button:hover { background: #fff; color: #6a112c; }
-        .gnc-mb-adv-slider .flickity-prev-next-button.previous { right: 80px; left: auto; }
-        .gnc-mb-adv-slider .flickity-prev-next-button.next { right: 20px; }
-
-        .gnc-mb-promo { margin-top: -120px; overflow: visible; padding: 40px 0; position: relative; z-index: 25; }
-        .gnc-mb-promo-card { background: var(--bs-white); border-radius: 6px 6px 0 0; padding: 60px; border: none; box-shadow: 0 10px 30px rgba(0,0,0,0.1); position: relative; }
-        .gnc-mb-promo-txt h3, .gnc-mb-promo-txt h4 { font-family: var(--alt-font) !important; font-style: normal; color: var(--bs-black) !important; margin-bottom: 0; }
-        .gnc-mb-promo-txt h3 { font-size: 30px; font-weight: 800; line-height: 1.2; }
-        .gnc-mb-promo-txt h4 { font-weight: normal; font-size: 24px; color: var(--gnc-orange) !important; margin-bottom: 5px; }
-        .gnc-mb-promo-bg { position: absolute; left: 10%; bottom: 0; background-repeat: no-repeat; background-size: contain; background-position: bottom; width: 340px; height: 480px; z-index: 2; opacity: 1; pointer-events: none; }
-        .gnc-mb-promo-card .card-body { position: relative; z-index: 5; padding: 0 !important; }
-
-        .gnc-mb-partners { 
-            display: grid; 
-            grid-template-columns: repeat(4, 1fr); 
-            gap: 20px; 
-            margin-top: 0; /* Removed margin to align top with image */
-            height: 100%;
-            align-content: stretch;
-        }
-        .gnc-mb-partner-logo { 
-            width: 100%; 
-            aspect-ratio: 1 / 1; 
-            padding: 15px; 
-            border-radius: 5px; 
-            border: 1px solid #eee; 
-            background: #fff; 
-            display: flex; 
-            align-items: center; 
-            justify-content: center; 
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05); 
-            transition: all 0.3s ease; 
-        }
-        /* Flickity styles for slider mode */
-        .gnc-mb-partners.flickity-enabled {
-            display: block;
-        }
-        .gnc-mb-partners.flickity-enabled .gnc-mb-partner-logo {
-            width: 150px;
-            margin-right: 15px;
-        }
-        /* Flickity watchCSS for mobile slider */
-        .gnc-mb-partners:after {
-            content: 'flickity';
-            display: none;
-        }
-        @media (min-width: 992px) {
-            .gnc-mb-partners:after {
-                content: '';
-            }
-           
-        }
+        .gnc-mb-scope-panel { display: none; }
+        .gnc-mb-scope-panel.active { display: block; }
+        .gnc-mb-scope-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+        .gnc-mb-scope-card { background: rgba(255,255,255,0.08); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.25s ease, background 0.25s ease; }
+        .gnc-mb-scope-card:hover { transform: translateY(-4px); background: rgba(255,255,255,0.12); }
+        .gnc-mb-scope-card img { width: 100%; height: 185px; object-fit: cover; display: block; }
+        .gnc-mb-scope-card-body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex-grow: 1; }
+        .gnc-mb-scope-card-tag { font-size: 12px; color: rgba(255,255,255,0.7); margin-bottom: 4px; }
+        .gnc-mb-scope-card-title { font-size: 1.05rem; font-weight: 700; color: #fff; margin: 0 0 12px; line-height: 1.3; }
+        .gnc-mb-scope-card-arrow { color: var(--gnc-orange); font-size: 18px; text-decoration: none; margin-top: auto; display: inline-flex; align-items: center; }
+        .gnc-mb-scope-card-arrow:hover { color: #fff; }
 
         /* --- Why Join GNC Section --- */
         #gnc-forestry-why {
@@ -342,76 +315,19 @@
             }
         }
 
-        .gnc-mb-partner-logo:hover { 
-            transform: translateY(-5px); 
-            box-shadow: 0 8px 20px rgba(0,0,0,0.1); 
-            border-color: var(--gnc-orange); 
-        }
-        .gnc-mb-partner-logo img { 
-            width: 100%; 
-            height: 100%; 
-            object-fit: contain; 
-        }
-
-        .gnc-mb-exchange-img img { 
-            width: 100%; 
-            height: 100%; 
-            object-fit: cover; 
-            border-radius: 5px; 
-        }
-
-        .ps-188 { margin-left: 6%; }
-        .responsive-container { padding-left: 10%; padding-right: 10%; }
-
         /* Responsive Adjustments */
-        @media (max-width: 1599px) {
-            .ps-188 { margin-left: 2%; }
-            .responsive-container { padding-left: 5%; padding-right: 5%; }
-        }
-        @media (max-width: 1199px) {
-            .gnc-mb-heading h3 { font-size: 32px; line-height: 1.2; }
-            .responsive-container { padding-left: 30px; padding-right: 30px; }
-            .gnc-mb-adv-card { width: 300px; min-height: 415px; height: auto; padding: 30px 30px 80px; }
-            .gnc-mb-adv-card span { font-size: 56px; bottom: 30px; }
-            .gnc-mb-adv-slider .flickity-prev-next-button.previous { left: -7%; }
-            .gnc-mb-adv-slider .flickity-prev-next-button.next { right: 3.5%; }
-            .gnc-mb-content-sec .col-lg-6 { margin-bottom: 40px; }
-            .gnc-mb-main-img img { height: auto; width: 100%; margin-top: 30px; }
-            .gnc-mb-exchange-img img { height: auto; min-height: 500px; width: 100%; margin-top: 30px; }
-            .gnc-mb-promo-card { padding: 40px; }
-            .gnc-mb-promo-bg { width: 220px; height: 320px; left: 5%; }
-            .gnc-mb-promo-txt h3 { font-size: 24px; }
-            .gnc-mb-promo-txt h4 { font-size: 20px; }
-            .gnc-mb-partners { grid-template-columns: repeat(3, 1fr); gap: 15px; }
-        }
-        @media (max-width: 991px) {
-            .gnc-mb-heading h3 { font-size: 28px; line-height: 1.2; }
-            .gnc-mb-partners { grid-template-columns: repeat(4, 1fr); }
-            .gnc-mb-exchange-img img { min-height: auto; height: 400px; }
-            .gnc-mb-promo{display:none;}
-        }
         @media (max-width: 767px) {
-            .gnc-mb-heading h3 { font-size: 24px; line-height: 1.2; }
-            .responsive-container { padding-left: 15px; padding-right: 15px; }
-            .gnc-mb-advantage { height: auto; padding-bottom: 80px; padding-top: 60px; }
-            .gnc-mb-overlap { margin-top: 0; }
-            .gnc-mb-adv-card { width: 280px; min-height: 350px; padding-bottom: 60px; }
-            .gnc-mb-adv-card h4 { font-size: 18px; line-height: 1.3; }
-            
-            .gnc-mb-partners { grid-template-columns: repeat(3, 1fr); gap: 10px; }
-            .gnc-mb-partner-logo { padding: 10px; }
-            .gnc-mb-exchange-img img { height: 350px; }
-            .gnc-bba-hero { padding-top: 150px; padding-bottom: 60px; }
-            .gnc-bba-hero h1 { font-size: 28px; }
-            .gnc-mb-advantage{margin-top:20px;}
+            .gnc-mb-scope-grid { grid-template-columns: repeat(2, 1fr); }
+            .gnc-mb-recruit-grid { grid-template-columns: repeat(4, 1fr); gap: 16px; }
+            .gnc-bba-hero { min-height: auto; padding: 115px 0 56px; }
+            .gnc-bba-hero h1 { font-size: 1.5rem; }
+        }
+        @media (max-width: 575px) {
+            .gnc-mb-scope-pills { grid-template-columns: 1fr; }
+            .gnc-mb-scope-grid { grid-template-columns: 1fr; }
         }
         @media (max-width: 480px) {
-            .gnc-mb-partners { grid-template-columns: repeat(2, 1fr); }
-        }
-
-        @media (min-width: 1200px) and (max-width: 1400px) {
-            .gnc-mb-promo-bg { width: 280px; height: 400px; left: 5%; }
-            .gnc-mb-promo-card { padding: 50px 80px; }
+            .gnc-mb-recruit-grid { grid-template-columns: repeat(2, 1fr); }
         }
 
         /* Smooth scrolling */
@@ -638,6 +554,125 @@
             line-height: 1;
         }
 
+        /* --- How to Apply Section --- */
+        .gnc-mb-apply-sec {
+            background: #fafafa;
+            padding: 72px 0 80px;
+            font-family: var(--alt-font);
+        }
+        .gnc-mb-apply-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 24px;
+            margin-bottom: 56px;
+            flex-wrap: wrap;
+        }
+        .gnc-mb-apply-header h2 {
+            font-size: clamp(1.85rem, 2.8vw, 2.5rem);
+            font-weight: 800;
+            color: #111;
+            margin: 0;
+        }
+        .gnc-mb-apply-sub {
+            max-width: 440px;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #555;
+            margin: 0;
+        }
+        .gnc-mb-apply-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+        .gnc-mb-apply-card {
+            position: relative;
+            background: #fff;
+            border-radius: 16px;
+            padding: 36px 28px 52px;
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.06);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .gnc-mb-apply-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 42px rgba(0, 0, 0, 0.09);
+        }
+        .gnc-mb-apply-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 24px;
+            right: 92px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, rgba(255, 87, 34, 0.75));
+        }
+        .gnc-mb-apply-icon-ring {
+            position: absolute;
+            top: -30px;
+            right: 24px;
+            width: 68px;
+            height: 68px;
+            border-radius: 50%;
+            background: #fff;
+            border: 1.5px solid rgba(255, 87, 34, 0.28);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 6px 18px rgba(255, 87, 34, 0.14);
+        }
+        .gnc-mb-apply-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background: var(--gnc-orange);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+        .gnc-mb-apply-step {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 600;
+            color: #555;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+            margin-bottom: 6px;
+        }
+        .gnc-mb-apply-title {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: #111;
+            margin: 0 0 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+        }
+        .gnc-mb-apply-text {
+            font-size: 0.88rem;
+            line-height: 1.65;
+            color: #555;
+            margin: 0 0 10px;
+        }
+        .gnc-mb-apply-num {
+            position: absolute;
+            bottom: 14px;
+            right: 24px;
+            font-size: 2.75rem;
+            font-weight: 800;
+            color: rgba(255, 87, 34, 0.14);
+            line-height: 1;
+            pointer-events: none;
+            user-select: none;
+        }
+        @media (max-width: 991px) {
+            .gnc-mb-apply-grid {
+                grid-template-columns: 1fr;
+                gap: 48px;
+            }
+        }
+
     </style>
 
 
@@ -691,51 +726,66 @@
         </div>
     </section>
     <?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
-    <section class="gnc-mb-recruiters">
+    <section class="gnc-mb-about-prog">
         <div class="container">
-            <div class="row">
-                <div class="col-md-12">
-                    <div class="gnc-mb-title-block text-center">
-                        <h6>Our Leading Recruiters</h6>
-                    </div>
+            <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-6">
+                    <h2>About the <span>Programme</span></h2>
+                    <p class="gnc-mb-about-sub">B.Sc. Microbiology (School of Life &amp; Allied Sciences)</p>
+                    <p class="gnc-mb-about-text">The three-year Bachelor of Science in Microbiology program at the School of Life &amp; Allied Sciences, Guru Nanak College, Dehradun, is an undergraduate course designed for students fascinated by the world of microorganisms and their impact on humans, animals, plants, and the environment. Covering key branches including immunology, virology, bacteriology, mycology, and molecular biology, the curriculum combines strong theoretical foundations with hands-on laboratory training, diagnostic techniques, and research-driven learning. Under the mentorship of distinguished faculty, students gain practical expertise in microbial systems, biotechnology, and quality control—preparing them for rewarding careers in pharmaceuticals, clinical research, healthcare, food safety, and public health.</p>
                 </div>
-                <div class="col-md-12">
-                    <div class="gnc-mb-recruit-slider mt-4">
-                        <?php
-                        // PHP Loop to display recruiter logos from 31 to 63
-                        for ($i = 31; $i <= 63; $i++) {
-                            $imgNum = ($i == 53) ? 32 : $i; 
-                            echo '<div class="gnc-mb-recruit-item">
-                                    <img src="upload/' . $imgNum . '.webp" alt="Guru Nanak College Recruitments" loading="lazy" width="auto" height="auto">
-                                  </div>';
-                        }
-                        ?>
+                <div class="col-lg-6">
+                    <div class="gnc-mb-about-img">
+                        <img src="images/l-a/microbilogy-head.webp" alt="B.Sc. Microbiology at Guru Nanak College" loading="lazy">
                     </div>
                 </div>
             </div>
         </div>
     </section>
- <section class="gnc-mb-content-sec">
+
+    <section class="gnc-mb-career-sec">
         <div class="container">
-            <div class="row flex-cr gx-lg-5">
-                <div class="col-lg-6">
-                    <div class="gnc-mb-main-img position-relative">
-                        <img src="upload/biotech-head.webp" alt="Department big side image" width="auto" height="auto">
-                    </div>                 
-                </div>
+            <div class="row align-items-start g-4">
                 <div class="col-lg-5">
-                    <div class="gnc-mb-heading pe-55">
-                        <h3 data-aos="fade-up" data-aos-duration="500" class="position-relative">Guru Nanak College - Best B.Sc Microbiology College in Dehradun, Uttarakhand</h3>
-                        <p>The Bachelor of Science in Microbiology program at the School of Life & Allied Sciences, Guru Nanak College, Dehradun, is an undergraduate course designed for students fascinated by the world of microorganisms and their impact on humans, animals, plants, and the environment.It covers various branches of microbiology, including immunology, virology, bacteriology, mycology, and molecular biology.</p>
-						<p>The program equips students with the expertise needed to solve complex biological problems. From developing life-saving antibiotics to ensuring the safety of our food and water, microbiology graduates play a crucial role in modern science. Under the mentorship of distinguished faculty with rich research experience, students gain real-world insights into microbial systems, immunology, and advanced biotechnological practices.</p>
-                        <h4>Scope</h4>
-						<p>The microbiology sector is vital for global health and industrial progress. With advancements in genetic engineering, vaccine development, and environmental remediation, the field offers immense career opportunities in pharmaceuticals, food & beverage industries, clinical research, and public health sectors.</p>
+                    <h2>Benefits of choosing<br>Microbiology as a Career</h2>
+                    <div class="gnc-mb-career-actions">
+                        <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="gnc-mb-career-btn-primary">
+                            APPLY NOW <span aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a href="upload/pdf/BSc-Microbiology.pdf" target="_blank" rel="noopener noreferrer" class="gnc-mb-career-btn-outline">
+                            DOWNLOAD BROCHURE <span aria-hidden="true">&rarr;</span>
+                        </a>
                     </div>
-                    <div class="mt-2 gnc-mb-cta text-center text-lg-start" data-aos="fade-left" data-aos-duration="500">
-                        <a href="https://application.gnc.edu.in/" class="btn btn-primary" target="_blank">Apply Now</a>
-                    </div>                      
-                </div>                
-            </div>   
+                </div>
+                <div class="col-lg-6 offset-lg-1">
+                    <p class="gnc-mb-career-desc">A career in Microbiology offers limitless opportunities in a rapidly growing scientific and healthcare sector. With expanding demand in pharmaceuticals, clinical diagnostics, biotechnology, and food safety, skilled microbiologists are sought after worldwide. From medical research and vaccine development to quality control, environmental sustainability, and industrial bioprocessing, graduates work across healthcare, pharma, and research institutions.</p>
+                </div>
+            </div>
+
+            <p class="gnc-mb-career-statement">At Guru Nanak College, the School of Life &amp; Allied Sciences aims to transform students into skilled scientific pioneers by equipping them with industry-ready skills and providing hands-on laboratory learning and real-world exposure. Through experienced mentors, advanced instrumentation, and an innovation-driven curriculum, we nurture bright minds to carve out a distinct identity in microbiology and life sciences.</p>
+
+            <div class="row g-4">
+                <div class="col-6 col-lg-3">
+                    <div class="gnc-mb-stat-value" data-target="95" data-suffix="%">95%</div>
+                    <div class="gnc-mb-stat-line"></div>
+                    <div class="gnc-mb-stat-label">Placement Assistance</div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="gnc-mb-stat-value" data-target="80" data-suffix="+">80+</div>
+                    <div class="gnc-mb-stat-line"></div>
+                    <div class="gnc-mb-stat-label">Recruiting Partners</div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="gnc-mb-stat-value" data-target="6" data-suffix=" LPA">6 LPA</div>
+                    <div class="gnc-mb-stat-line"></div>
+                    <div class="gnc-mb-stat-label">Highest Package Offered</div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="gnc-mb-stat-value" data-target="100" data-suffix="%">100%</div>
+                    <div class="gnc-mb-stat-line"></div>
+                    <div class="gnc-mb-stat-label">Practical Lab Exposure</div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -970,79 +1020,67 @@
         </div>
     </div>
 
-   <section class="gnc-mb-advantage" style="background-image:url(upload/infra/life-allied.webp);">
-        <div class="gnc-mb-overlap">
-            <div class="container">
-                <div class="gnc-mb-heading text-center" data-aos="fade-right" data-aos-duration="500">
-                    <h3>B.Sc. Microbiology Career Scope</h3>
-                </div>           
-            </div>
-            <div class="ps-188 position-relative">
-                <div class="gnc-mb-adv-slider">
-                    <div class="gnc-mb-adv-card">
-                        <h4>Clinical Microbiologist</h4>
-                        <p>Work in high-tech hospitals and diagnostic laboratories to identify infectious diseases. You will support critical patient care by performing advanced microbial analysis on clinical samples, using state-of-the-art diagnostic equipment to ensure accurate medical reporting and effective treatment strategies for complex infections.</p> 
-                        <span>01</span>
-                    </div> 
-                    <div class="gnc-mb-adv-card">
-                        <h4>Research Scientist</h4>
-                        <p>Contribute to groundbreaking scientific discoveries in the fields of microbiology, biotechnology, and immunology. You will lead lab-based research projects, innovate new microbial technologies, and publish findings that advance our understanding of life sciences and contribute to the development of next-generation medical solutions.</p> 
-                        <span>02</span>
-                    </div> 
-                    <div class="gnc-mb-adv-card">
-                        <h4>Pharmaceutical Industry Expert</h4>
-                        <p>Join the frontline of global healthcare by working in drug development, vaccine production, and rigorous clinical trials. You will collaborate with leading pharmaceutical companies to ensure the efficacy and safety of life-saving medications, helping to bring innovative biotech products from the lab to the global market.</p> 
-                        <span>03</span>
-                    </div> 
-                    <div class="gnc-mb-adv-card">
-                        <h4>Quality Control Analyst</h4>
-                        <p>Ensure the highest safety and quality standards across the food, beverage, and pharmaceutical industries. You will be responsible for conducting rigorous microbial testing and audits, maintaining strict regulatory compliance, and protecting public health by preventing contamination in essential consumer products.</p> 
-                        <span>04</span>
-                    </div> 
-                    <div class="gnc-mb-adv-card">
-                        <h4>Biotechnologist</h4>
-                        <p>Apply cutting-edge microbiological techniques in high-growth biotechnology sectors. Your work will involve genetic engineering, bio-processing, and industrial research to create sustainable solutions in agriculture, medicine, and environmental science, pushing the boundaries of what is possible with microbial systems.</p> 
-                        <span>05</span>
-                    </div>      
-                    <div class="gnc-mb-adv-card">
-                        <h4>Healthcare & Lab Technician</h4>
-                        <p>Play a vital role in the healthcare ecosystem by assisting in complex diagnostics and sample analysis. You will manage laboratory operations in hospitals, pathology centers, and specialized clinics, ensuring that diagnostic procedures are executed with precision to support doctors in making life-saving decisions.</p> 
-                        <span>06</span>
-                    </div>  
-                    <div class="gnc-mb-adv-card">
-                        <h4>Academics & Higher Education</h4>
-                        <p>Inspire the next generation of scientists by pursuing a career in academia. After completing M.Sc. or Ph.D. studies, you can serve as a lecturer or professor, leading academic research departments and contributing as a subject matter expert to the ever-evolving field of microbiological education.</p> 
-                        <span>07</span>
-                    </div>  
-                    <div class="gnc-mb-adv-card">
-                        <h4>Global Career Opportunities</h4>
-                        <p>Take your skills to the international stage with growing global demand for microbiology experts. Explore rewarding careers in international research institutes, global health organizations like WHO, and multinational biotech firms, contributing to global health security and scientific innovation across borders.</p> 
-                        <span>08</span>
+    <section class="gnc-mb-scope-sec">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <h2>B.Sc. Microbiology<br>Career Scope &amp; Pathways</h2>
+                    <p class="gnc-mb-scope-sub">Explore High-Demand Career Opportunities &amp; Industry Roles</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="gnc-mb-scope-study-row">
+                        <div>
+                            <span class="gnc-mb-scope-study-label">Level of Study:</span>
+                            <span class="gnc-mb-scope-study-val">Under-Graduate Program (3 Years)</span>
+                        </div>
+                        <div class="gnc-mb-scope-school-badge">School of Life &amp;<br>Allied Sciences</div>
+                    </div>
+                    <div class="gnc-mb-scope-pills">
+                        <div class="gnc-mb-scope-pill"><i class="fas fa-microscope"></i><span>Clinical Microbiology</span></div>
+                        <div class="gnc-mb-scope-pill"><i class="fas fa-flask"></i><span>Research &amp; Diagnostics</span></div>
+                        <div class="gnc-mb-scope-pill"><i class="fas fa-pills"></i><span>Pharmaceuticals &amp; QC</span></div>
+                        <div class="gnc-mb-scope-pill"><i class="fas fa-dna"></i><span>Biotechnology &amp; Labs</span></div>
                     </div>
                 </div>
-            </div>           
-        </div>           
-    </section>
+            </div>
 
-    <section class="gnc-mb-promo">  
-        <div class="container">
-            <div class="row responsive-container">
-                <div class="col-xl-12">
-                    <div class="card gnc-mb-promo-card">
-                        <div class="card-body p-0">
-                            <div class="row align-items-center justify-content-end">
-                                <div class="col-sm-8 col-md-6 col-lg-5 d-flex align-items-center position-relative gnc-mb-promo-info">
-                                    <div class="gnc-mb-promo-txt">
-                                        <h4 data-aos="fade-right" data-aos-duration="500">Build Skills That Matter</h4>
-                                        <h3 data-aos="fade-left" data-aos-duration="500">Turn Knowledge Into Action.</h3>
-                                    </div>
-                                </div>
-                                <div class="col-sm-4 col-md-4 col-lg-2 text-sm-end gnc-mb-cta">
-                                <a href="https://application.gnc.edu.in/" target="_blank" class="btn btn-primary" data-aos="fade-left" data-aos-duration="500">Apply Now</a>
-                                </div>
-                            </div>
+            <div class="gnc-mb-scope-tabs" role="tablist">
+                <button type="button" class="gnc-mb-scope-tab active" data-scope-target="scope-tab-core" role="tab" aria-selected="true">Core Career Pathways</button>
+            </div>
+
+            <div id="scope-tab-core" class="gnc-mb-scope-panel active">
+                <div class="gnc-mb-scope-grid">
+                    <div class="gnc-mb-scope-card">
+                        <img src="images/l-a/clinical-microbiologist.webp" alt="Clinical Microbiologist" loading="lazy">
+                        <div class="gnc-mb-scope-card-body">
+                            <span class="gnc-mb-scope-card-tag">B.Sc. Microbiology</span>
+                            <h4 class="gnc-mb-scope-card-title">Clinical Microbiologist</h4>
+                            <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="gnc-mb-scope-card-arrow" aria-label="Apply for Clinical Microbiologist pathway">&rarr;</a>
                         </div>
-                        <div class="gnc-mb-promo-bg lazy-bg" data-aos="fade-up" data-aos-duration="500" style="background-image: url('images/student.png');" data-bg="images/student.png"></div>
+                    </div>
+                    <div class="gnc-mb-scope-card">
+                        <img src="images/l-a/sls-2.webp" alt="Research Scientist" loading="lazy">
+                        <div class="gnc-mb-scope-card-body">
+                            <span class="gnc-mb-scope-card-tag">B.Sc. Microbiology</span>
+                            <h4 class="gnc-mb-scope-card-title">Research Scientist</h4>
+                            <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="gnc-mb-scope-card-arrow" aria-label="Apply for Research Scientist pathway">&rarr;</a>
+                        </div>
+                    </div>
+                    <div class="gnc-mb-scope-card">
+                        <img src="images/l-a/sls-3.webp" alt="Pharmaceutical Industry Expert" loading="lazy">
+                        <div class="gnc-mb-scope-card-body">
+                            <span class="gnc-mb-scope-card-tag">B.Sc. Microbiology</span>
+                            <h4 class="gnc-mb-scope-card-title">Pharmaceutical Expert</h4>
+                            <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="gnc-mb-scope-card-arrow" aria-label="Apply for Pharmaceutical Expert pathway">&rarr;</a>
+                        </div>
+                    </div>
+                    <div class="gnc-mb-scope-card">
+                        <img src="images/l-a/qc-analyst-microbiology.webp" alt="Quality Control Analyst" loading="lazy">
+                        <div class="gnc-mb-scope-card-body">
+                            <span class="gnc-mb-scope-card-tag">B.Sc. Microbiology</span>
+                            <h4 class="gnc-mb-scope-card-title">Quality Control Analyst</h4>
+                            <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="gnc-mb-scope-card-arrow" aria-label="Apply for Quality Control Analyst pathway">&rarr;</a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1073,15 +1111,15 @@
 
             <div class="gnc-forestry-mosaic-col">
                 <div class="mosaic-tall">
-                    <img src="images/microbio-11.webp" alt="Microbiology Research" width="auto" height="auto">
+                    <img src="images/l-a/microbio-11.webp" alt="Microbiology Research" width="auto" height="auto">
                     <div class="mosaic-overlay"></div>
                 </div>
                 <div class="mosaic-stacked">
                     <div class="mosaic-square">
-                        <img src="images/gnc-s-83.jpeg" alt="Lab Session" width="auto" height="auto">
+                        <img src="images/l-a/gnc-s-83.jpeg" alt="Lab Session" width="auto" height="auto">
                     </div>
                     <div class="mosaic-square">
-                        <img src="images/gnc-s-84.jpeg" alt="Student Group" width="auto" height="auto">
+                        <img src="images/l-a/gnc-s-84.jpeg" alt="Student Group" width="auto" height="auto">
                     </div>
                 </div>
             </div>
@@ -1090,59 +1128,25 @@
     </div>
 </section>
 
-    <section class="gnc-mb-content-sec">
+    <section class="gnc-mb-campus-recruit">
         <div class="container">
-            <div class="responsive-container">
-                <div class="gnc-mb-heading mb-40x text-center text-lg-start" data-aos="fade-left" data-aos-duration="500">
-                    <h3><small>Our Global Partner Network</small></h3>
-                </div> 
-                <div class="row align-items-stretch mt-4 justify-content-between gx-lg-5">
-                    <div class="col-lg-7">
-                        <div class="gnc-mb-partners gnc-mb-partner-slider h-100">
-                            <div class="gnc-mb-partner-logo">
-                                <img src="upload/Corporate-Partners/cp (1).webp" alt="Partner University" width="auto" height="auto">                                    
-                            </div>
-                            <div class="gnc-mb-partner-logo">
-                                <img src="upload/Corporate-Partners/cp (2).webp" alt="Partner University" width="auto" height="auto">                                    
-                            </div> 
-                            <div class="gnc-mb-partner-logo">
-                                <img src="upload/Corporate-Partners/cp (3).webp" alt="Partner University" width="auto" height="auto">                                    
-                            </div> 
-                            <div class="gnc-mb-partner-logo">
-                                <img src="upload/Corporate-Partners/cp (4).webp" alt="Partner University" width="auto" height="auto">                                    
-                            </div> 
-                            <div class="gnc-mb-partner-logo">
-                                <img src="upload/Corporate-Partners/cp (5).webp" alt="Partner University" width="auto" height="auto">                                    
-                            </div>
-                            <div class="gnc-mb-partner-logo">
-                                <img src="upload/Corporate-Partners/cp (6).webp" alt="Partner University" width="auto" height="auto">                                    
-                            </div> 
-                            <div class="gnc-mb-partner-logo">
-                                <img src="upload/Corporate-Partners/cp (7).webp" alt="Partner University" width="auto" height="auto">
-                            </div>
-                            <div class="gnc-mb-partner-logo">
-                                <img src="upload/Corporate-Partners/cp (8).webp" alt="Partner University" width="auto" height="auto">                                    
-                            </div>
-                            <div class="gnc-mb-partner-logo">
-                                <img src="upload/Corporate-Partners/cp (9).webp" alt="Partner University" width="auto" height="auto">                                    
-                            </div>
-                            <div class="gnc-mb-partner-logo">
-                                <img src="upload/Corporate-Partners/cp (10).webp" alt="Partner University" width="auto" height="auto">                                    
-                            </div>
-                            <div class="gnc-mb-partner-logo">
-                                <img src="upload/Corporate-Partners/cp (35).webp" alt="Partner University" width="auto" height="auto">                                    
-                            </div>
-                            <div class="gnc-mb-partner-logo">
-                                <img src="upload/Corporate-Partners/cp (37).webp" alt="Partner University" width="auto" height="auto">                                    
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-5">
-                        <div class="gnc-mb-exchange-img position-relative h-100">
-                            <img src="upload/hero/sls-41.webp" alt="Semester Exchange" class="w-100 h-100 object-fit-cover" width="auto" height="auto">
-                        </div>
-                    </div>
+            <div class="row align-items-start g-4">
+                <div class="col-lg-5">
+                    <h2 class="mb-0">Campus<br>Recruitment</h2>
                 </div>
+                <div class="col-lg-6 offset-lg-1">
+                    <p class="gnc-mb-recruit-desc">Leading recruiters recognize the scientific excellence and industry-readiness of our graduates. Through strong corporate partnerships, hands-on laboratory training, and research-driven education, the School of Life &amp; Allied Sciences prepares students to excel in dynamic microbiology, healthcare, and biotechnology careers worldwide.</p>
+                </div>
+            </div>
+
+            <div class="gnc-mb-recruit-grid">
+                <?php
+                for ($i = 31; $i <= 46; $i++) {
+                    echo '<div class="gnc-mb-recruit-logo">
+                            <img src="upload/' . $i . '.webp" alt="Guru Nanak College Recruitments" loading="lazy" width="auto" height="auto">
+                          </div>';
+                }
+                ?>
             </div>
         </div>
     </section>
@@ -1411,35 +1415,52 @@
             }
         });
 
-        // Flickity Slider Initializations
-        $('.gnc-mb-recruit-slider').flickity({
-            cellAlign: 'left',
-            pageDots: false,
-            autoPlay: true,
-            contain: true,
-            freeScroll: true,            
-            prevNextButtons: false            
+        // Career Scope Tabs
+        $('.gnc-mb-scope-tab').on('click', function () {
+            var targetId = $(this).data('scope-target');
+            $('.gnc-mb-scope-tab').removeClass('active').attr('aria-selected', 'false');
+            $(this).addClass('active').attr('aria-selected', 'true');
+            $('.gnc-mb-scope-panel').removeClass('active');
+            $('#' + targetId).addClass('active');
         });
 
+        // Career Stats Counter on Scroll
+        (function() {
+            var stats = document.querySelectorAll('.gnc-mb-stat-value[data-target]');
+            if (!stats.length) return;
 
-        $('.gnc-mb-adv-slider').flickity({
-            cellAlign: 'left',
-            pageDots: false,
-            autoPlay: true,
-            draggable: true,            
-            freeScroll: true,
-            contain: true            
-        });
+            function animateStat(el) {
+                var target = parseInt(el.dataset.target, 10);
+                var suffix = el.dataset.suffix || '';
+                var duration = 1400;
+                var start = null;
 
-        $('.gnc-mb-partner-slider').flickity({
-            cellAlign: 'left',
-            pageDots: true,
-            autoPlay: true,
-            groupCells: true,
-            contain: true,
-            prevNextButtons: false,
-            watchCSS: true
-        });
+                function step(ts) {
+                    if (!start) start = ts;
+                    var progress = Math.min((ts - start) / duration, 1);
+                    var eased = 1 - Math.pow(1 - progress, 3);
+                    el.textContent = Math.round(eased * target) + suffix;
+                    if (progress < 1) {
+                        requestAnimationFrame(step);
+                    } else {
+                        el.textContent = target + suffix;
+                    }
+                }
+                requestAnimationFrame(step);
+            }
+
+            if ('IntersectionObserver' in window) {
+                var statObserver = new IntersectionObserver(function(entries, obs) {
+                    entries.forEach(function(entry) {
+                        if (entry.isIntersecting) {
+                            animateStat(entry.target);
+                            obs.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.35 });
+                stats.forEach(function(stat) { statObserver.observe(stat); });
+            }
+        })();
 
         // AOS Initialization
         AOS.init();
@@ -1484,7 +1505,46 @@
             });
         });
     </script>
-    <?php require "application-process.php"; ?>
+    <section class="gnc-mb-apply-sec">
+        <div class="container">
+            <div class="gnc-mb-apply-header">
+                <h2>How to Apply?</h2>
+                <p class="gnc-mb-apply-sub">A simple and streamlined process to begin your B.Sc. Microbiology journey at Guru Nanak College, Dehradun.</p>
+            </div>
+
+            <div class="gnc-mb-apply-grid">
+                <div class="gnc-mb-apply-card">
+                    <div class="gnc-mb-apply-icon-ring">
+                        <div class="gnc-mb-apply-icon"><i class="fas fa-clipboard-list"></i></div>
+                    </div>
+                    <span class="gnc-mb-apply-step">Step 1</span>
+                    <h3 class="gnc-mb-apply-title">Signup</h3>
+                    <p class="gnc-mb-apply-text">Create your account and complete the registration process to reserve your place for the program. Enter your basic details to get started quickly and securely.</p>
+                    <span class="gnc-mb-apply-num">01</span>
+                </div>
+
+                <div class="gnc-mb-apply-card">
+                    <div class="gnc-mb-apply-icon-ring">
+                        <div class="gnc-mb-apply-icon"><i class="fas fa-laptop-file"></i></div>
+                    </div>
+                    <span class="gnc-mb-apply-step">Step 2</span>
+                    <h3 class="gnc-mb-apply-title">Application Form</h3>
+                    <p class="gnc-mb-apply-text">Fill in the required information, submit your application form, and upload necessary documents for review, processing, and verification.</p>
+                    <span class="gnc-mb-apply-num">02</span>
+                </div>
+
+                <div class="gnc-mb-apply-card">
+                    <div class="gnc-mb-apply-icon-ring">
+                        <div class="gnc-mb-apply-icon"><i class="fas fa-paper-plane"></i></div>
+                    </div>
+                    <span class="gnc-mb-apply-step">Step 3</span>
+                    <h3 class="gnc-mb-apply-title">Admission</h3>
+                    <p class="gnc-mb-apply-text">Our team will review your application and documents. Once approved, complete the fee payment and begin your academic journey with us.</p>
+                    <span class="gnc-mb-apply-num">03</span>
+                </div>
+            </div>
+        </div>
+    </section>
     <?php require("common/footer.php"); ?>
 </body>
 

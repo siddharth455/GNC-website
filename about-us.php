@@ -377,7 +377,7 @@
                         <div class="gnc-image-shape"></div>
                         <img src="upload/infra/img-3.webp" alt="GNC Campus" class="gnc-image-main" width="auto" height="auto">
                         <div class="gnc-image-experience">
-                            <span>16+</span>
+                            <span>17+</span>
                             <p class="m-0">Years of Academic <br> Excellence</p>
                         </div>
                     </div>

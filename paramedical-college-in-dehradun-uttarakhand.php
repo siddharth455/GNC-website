@@ -2039,7 +2039,7 @@
         <div class="why-gnc-grid">
             <div class="why-card">
                 <i class="fas fa-award"></i>
-                <span>16+ Years of Academic Excellence</span>
+                <span>17+ Years of Academic Excellence</span>
             </div>
             <div class="why-card">
                 <i class="fas fa-university"></i>

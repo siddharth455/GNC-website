@@ -452,7 +452,7 @@
             <div class="row g-5 align-items-center">
                 <div class="col-lg-7">
                     <h6 class="text-gnc-blue fw-black uppercase mb-2">School of Agriculture Sciences</h6>
-                    <h2 class="fw-black mb-4 display-6">Best B.Sc Agriculture College in Dehradun, Uttarakhand – GNC</h2>
+                    <h1 class="fw-black mb-4 display-6">School of Agriculture Sciences, Guru Nanak College – Best Agriculture College in Dehradun, Uttarakhand</h1>
                     <div class="accent-bar mb-4"></div>
                     <div class="text-secondary leading-relaxed space-y-4">
                         <p>Welcome to the School of Agriculture Science at Guru Nanak College, Dehradun. Our esteemed institution offers a wide range of programs including B.Sc. in Agriculture, B.Sc. in Forestry, and M.Sc. degrees in Agronomy, Seed Science and Technology, and Horticulture. These programs are meticulously designed to meet the evolving demands of the agricultural sector.</p>
@@ -873,7 +873,7 @@
         </div>
     </section>
 
-    <?php require __DIR__ . "/common/agri-placements.php"; ?>
+    <?php require __DIR__ . "/agri-placements.php"; ?>
 
     <!-- Standardized CSS -->
     <style>

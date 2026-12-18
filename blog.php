@@ -239,6 +239,28 @@ nursing education in North India.',
     'image' => 'images/gnc-og-banner.jpg',
     'featured' => false
   ],
+  [
+    'id' => 31,
+    'title' => 'BCA (Bachelor of Computer Applications) in Dehradun 2027 – Course, Fees, Syllabus and Careers',
+    'url' => 'bca-computer-applications-course-dehradun',
+    'date' => '2026-12-03',
+    'excerpt' => 'BCA (Bachelor of Computer Applications) in Dehradun 2027: eligibility, fees, syllabus, skills, careers and how to choose a computer applications college.',
+    'author' => ['name' => 'GNC Admissions Team'],
+    'tags' => ['BCA'],
+    'image' => 'upload/blog/bca-2027.webp',
+    'featured' => false
+  ],
+  [
+    'id' => 32,
+    'title' => 'Top M.Sc Horticulture Colleges in Uttarakhand 2027 – Eligibility, Fees, Syllabus and Careers',
+    'url' => 'msc-horticulture-colleges-uttarakhand',
+    'date' => '2026-12-03',
+    'excerpt' => 'Top M.Sc Horticulture colleges in Uttarakhand for 2027: eligibility, fees, syllabus, specialisations, careers and how to choose. Admission open at GNC Dehradun.',
+    'author' => ['name' => 'GNC Admissions Team'],
+    'tags' => ['Agriculture', 'Horticulture'],
+    'image' => 'upload/blog/msc-horticulture-2027.webp',
+    'featured' => false
+  ],
 ];
 
 // Sort posts by date (newest first)

@@ -898,6 +898,54 @@
 }
 </script>
     <?php require_once __DIR__ . '/common/head.php'; ?>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is GNM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "General Nursing and Midwifery: a three-year diploma that prepares students to work as staff nurses in hospitals and community health settings."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the eligibility for GNM at GNC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "10+2 with English and at least 40% marks from a recognised board. Candidates from NIOS or a State Open School are also eligible, as are students with 40% in a vocational ANM course from an INC-recognised school."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is GNC\u2019s GNM course INC approved?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Guru Nanak College is an Indian Nursing Council approved institution."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the GNM fee at Guru Nanak College?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\u20b91,25,000 per year as the total package fee in the 2026\u201327 fee structure. Hostel is charged separately."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I choose GNM or B.Sc Nursing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GNM is a three-year diploma and B.Sc Nursing is a four-year degree. Compare the two in our B.Sc Nursing vs GNM guide."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <?php require "common/header.php"; ?>
@@ -1430,6 +1478,80 @@
   </div>
 </section>
 
+<!-- ============ SEO FAQ SECTION ============ -->
+<section class="py-5" style="background:#f8f9fa;">
+  <div class="container" style="max-width:860px;">
+    <h2 class="fw-bold text-center mb-4">GNM Nursing in Dehradun &ndash; FAQs</h2>
+    <div class="accordion" id="seoFaqAccordion">
+
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="seoFaqHead1">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#seoFaq1" aria-expanded="true" aria-controls="seoFaq1">
+            What is GNM?
+          </button>
+        </h3>
+        <div id="seoFaq1" class="accordion-collapse collapse show" aria-labelledby="seoFaqHead1" data-bs-parent="#seoFaqAccordion">
+          <div class="accordion-body">
+            General Nursing and Midwifery: a three-year diploma that prepares students to work as staff nurses in hospitals and community health settings.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="seoFaqHead2">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#seoFaq2" aria-expanded="false" aria-controls="seoFaq2">
+            What is the eligibility for GNM at GNC?
+          </button>
+        </h3>
+        <div id="seoFaq2" class="accordion-collapse collapse" aria-labelledby="seoFaqHead2" data-bs-parent="#seoFaqAccordion">
+          <div class="accordion-body">
+            10+2 with English and at least 40% marks from a recognised board. Candidates from NIOS or a State Open School are also eligible, as are students with 40% in a vocational ANM course from an INC-recognised school.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="seoFaqHead3">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#seoFaq3" aria-expanded="false" aria-controls="seoFaq3">
+            Is GNC&rsquo;s GNM course INC approved?
+          </button>
+        </h3>
+        <div id="seoFaq3" class="accordion-collapse collapse" aria-labelledby="seoFaqHead3" data-bs-parent="#seoFaqAccordion">
+          <div class="accordion-body">
+            Yes. Guru Nanak College is an Indian Nursing Council approved institution.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="seoFaqHead4">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#seoFaq4" aria-expanded="false" aria-controls="seoFaq4">
+            What is the GNM fee at Guru Nanak College?
+          </button>
+        </h3>
+        <div id="seoFaq4" class="accordion-collapse collapse" aria-labelledby="seoFaqHead4" data-bs-parent="#seoFaqAccordion">
+          <div class="accordion-body">
+            &#8377;1,25,000 per year as the total package fee in the 2026&ndash;27 fee structure. Hostel is charged separately.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="seoFaqHead5">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#seoFaq5" aria-expanded="false" aria-controls="seoFaq5">
+            Should I choose GNM or B.Sc Nursing?
+          </button>
+        </h3>
+        <div id="seoFaq5" class="accordion-collapse collapse" aria-labelledby="seoFaqHead5" data-bs-parent="#seoFaqAccordion">
+          <div class="accordion-body">
+            GNM is a three-year diploma and B.Sc Nursing is a four-year degree. Our <a href="/bsc-nursing-vs-gnm-which-is-right-for-you">B.Sc Nursing vs GNM guide</a> compares the two.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
 
 <script>
   // ─── SCROLL PROGRESS ───────────────────────────────────────────

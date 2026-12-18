@@ -262,66 +262,23 @@ document.getElementById('gnc-chat-btn').addEventListener('click', function () {
         $(this).addClass('active');
     });
 
-    const header = document.querySelector("header");
-    const toggleClass = "sticky";
-
-    window.addEventListener("scroll", () => {
-        const currentScroll = window.pageYOffset;
-        if (currentScroll > 150) {
-            header.classList.add(toggleClass);
-        } else {
-            header.classList.remove(toggleClass);
-        }
-    });
-
-    var scrolling;
-    var position = 0;
-    var delta = 5;
-    var hh = $('header').outerHeight();
-    var dh = $(document).height();
-    var wh = $(window).height();
-
-
-    $(window).scroll(function(event) {
-        scrolling = true;
-    });
-
-    setInterval(function() {
-        if (scrolling) {
-            scrollFunction();
-            scrolling = false;
-        }
-    }, 250);
-
-    function scrollFunction() {
-        var st = $(this).scrollTop();
-
-        if (Math.abs(position - st) <= delta)
-            return;
-
-        if (st > position && st > hh) {
-            $('header').removeClass('scroll-down').addClass('scroll-up');
-            $('.head-notifications h6').slideUp(200);
-            $('.head-notifications .slick-slide').slideUp(200);
-            $(".footer-fixed-bar").slideDown(200);
-        } else {
-            if (st + wh < dh) {
-                $('header').removeClass('scroll-up').addClass('scroll-down');
-                $('.head-notifications h6').slideDown(200);
-                $('.head-notifications .slick-slide').slideDown(200);
-                $(".footer-fixed-bar").slideUp(200);
+    const headerEl = document.querySelector("header");
+    if (headerEl) {
+        let stickyTick = false;
+        let lastSticky = false;
+        window.addEventListener("scroll", () => {
+            if (!stickyTick) {
+                stickyTick = true;
+                requestAnimationFrame(() => {
+                    const shouldStick = window.pageYOffset > 150;
+                    if (shouldStick !== lastSticky) {
+                        lastSticky = shouldStick;
+                        headerEl.classList.toggle("sticky", shouldStick);
+                    }
+                    stickyTick = false;
+                });
             }
-        }
-
-        if (st > position && st > hh && $(window).width() < 768) {
-            $('.mob-lower').slideUp(200);
-        } else {
-            if (st + wh < dh && $(window).width() < 768) {
-                $('.mob-lower').slideDown(200);
-            }
-        }
-
-        position = st;
+        }, { passive: true });
     }
 </script>
 
@@ -555,37 +512,40 @@ document.getElementById('gnc-chat-btn').addEventListener('click', function () {
             $(this).addClass('active');
         });
 
-        // Sticky header on scroll
+        // Sticky header helper (throttled & guarded for smooth scrolling)
         const header = $('header');
-        const toggleClass = "sticky";
+        const hasScrollTargets = $('.head-notifications, .footer-fixed-bar, .mob-lower').length > 0;
+        if (header.length && hasScrollTargets) {
+            let position = 0;
+            const delta = 5;
+            const hh = header.outerHeight() || 0;
+            let scrollRaf = false;
 
-
-        // Hide/show elements on scroll
-        let position = 0;
-        const delta = 5;
-        const hh = header.outerHeight();
-        const wh = $(window).height();
-        const dh = $(document).height();
-
-        $(window).scroll(function() {
-            let st = $(this).scrollTop();
-            if (Math.abs(position - st) > delta) {
-                if (st > position && st > hh) {
-                    header.removeClass('scroll-down').addClass('scroll-up');
-                    $('.head-notifications h6, .head-notifications .slick-slide').slideUp(200);
-                    $('.footer-fixed-bar').slideDown(200);
-                    if ($(window).width() < 768) $('.mob-lower').slideUp(200);
-                } else {
-                    if (st + wh < dh) {
-                        header.removeClass('scroll-up').addClass('scroll-down');
-                        $('.head-notifications h6, .head-notifications .slick-slide').slideDown(200);
-                        $('.footer-fixed-bar').slideUp(200);
-                        if ($(window).width() < 768) $('.mob-lower').slideDown(200);
+            window.addEventListener('scroll', function() {
+                if (scrollRaf) return;
+                scrollRaf = true;
+                requestAnimationFrame(function() {
+                    const st = window.pageYOffset || 0;
+                    if (Math.abs(position - st) > delta) {
+                        const wh = window.innerHeight;
+                        const dh = document.documentElement.scrollHeight;
+                        if (st > position && st > hh) {
+                            header.removeClass('scroll-down').addClass('scroll-up');
+                            $('.head-notifications h6, .head-notifications .slick-slide').slideUp(200);
+                            $('.footer-fixed-bar').slideDown(200);
+                            if (window.innerWidth < 768) $('.mob-lower').slideUp(200);
+                        } else if (st + wh < dh) {
+                            header.removeClass('scroll-up').addClass('scroll-down');
+                            $('.head-notifications h6, .head-notifications .slick-slide').slideDown(200);
+                            $('.footer-fixed-bar').slideUp(200);
+                            if (window.innerWidth < 768) $('.mob-lower').slideDown(200);
+                        }
+                        position = st;
                     }
-                }
-                position = st;
-            }
-        });
+                    scrollRaf = false;
+                });
+            }, { passive: true });
+        }
 
         // Navbar toggler
         $('.navbar-toggler').click(function() {

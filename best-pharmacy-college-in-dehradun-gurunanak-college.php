@@ -7,6 +7,7 @@
     <meta property="og:title" content="Best Pharmacy College in Dehradun – Gurunanak College" />
   <meta name="description" content="Best Pharmacy College in Dehradun – Gurunanak College. D.Pharm, B.Pharm, PCI approval, labs, placements and more." />
   <link rel="icon" href="images/logog.webp">
+  <link rel="canonical" href="https://gnc.edu.in/pharmacy-college-in-dehradun-uttarakhand" />
 
   <!-- JSON-LD for SEO -->
   <script type="application/ld+json">
@@ -119,7 +120,7 @@
         </nav>
 
         <article class="post-body" id="post-content">
-          <p>Are you looking to build a successful career in the field of pharmacy? Do you dream of learning under expert faculty, using state-of-the-art labs, and studying in a serene and inspiring location? If your answer is yes, then Gurunanak College, Dehradun, is your ideal destination – proudly ranked among the best pharmacy colleges in Dehradun.</p>
+          <p>Are you looking to build a successful career in the field of pharmacy? Do you dream of learning under expert faculty, using state-of-the-art labs, and studying in a serene and inspiring location? If your answer is yes, then Gurunanak College, Dehradun, is your ideal destination – proudly ranked among the best pharmacy colleges in Dehradun.For the latest details on <a href="/pharmacy-college-in-dehradun-uttarakhand">D.Pharm and B.Pharm admission 2027</a>, visit our main pharmacy page.</p>
 
           <h2 id="why-choose">Why Choose Gurunanak College for Pharmacy?</h2>
 

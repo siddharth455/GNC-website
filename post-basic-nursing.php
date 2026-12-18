@@ -4,7 +4,7 @@
  <link rel="icon" type="image/webp" href="images/logog.webp">
     <title>Best Post Basic B.Sc Nursing College in Dehradun | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College, the top Post Basic Nursing college in Dehradun, Uttarakhand. Known for its comprehensive curriculum, expert faculty, and state-of-the-art clinical training, Guru Nanak College prepares future nursing professionals to excel in the healthcare industry with compassion and excellence.">
+    <meta name="description" content="Post Basic B.Sc Nursing admission 2027 at Guru Nanak College, Dehradun. Two-year programme for GNM nurses with clinical training. Check eligibility and fees.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Best Post Basic B.Sc Nursing College in Dehradun | GNC" />

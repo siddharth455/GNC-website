@@ -388,7 +388,7 @@ $pad = fn($n) => str_pad($n, 2, '0', STR_PAD_LEFT);
               <?php if ($alt === 'Guru Nanak College') continue; ?>
               <div class="h3d-orbit__item"><img src="<?= $src ?>" alt="<?= $e($alt) ?>" width="80" height="80" loading="lazy"></div>
             <?php endforeach; ?>
-            <div class="h3d-orbit__core"><img src="images/logo.webp" alt="Guru Nanak College logo" width="200" height="80"></div>
+            <div class="h3d-orbit__core"><img src="assets/img/gnc-logo-header.webp" alt="Guru Nanak College logo" width="200" height="80"></div>
           </div>
         </div>
       </div>

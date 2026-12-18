@@ -1,1313 +1,1199 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-<link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>B.Sc Optometry College in Dehradun | Admission 2027 | GNC</title>
+    <link rel="icon" type="image/webp" href="images/logog.webp">
+    <title>B.Sc Optometry College in Dehradun | Optometry Admission 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Optometry college admission 2027 in Dehradun. B.Sc Optometry at Guru Nanak College with clinical training and experienced faculty. Check eligibility and apply.">
-    <meta property="og:locale" content="en_US" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="B.Sc Optometry College in Dehradun | Admission 2027 | GNC" />
-    <meta property="og:description" content="Optometry college admission 2027 in Dehradun. B.Sc Optometry at Guru Nanak College with clinical training and experienced faculty. Check eligibility and apply." />
-    <meta property="og:site_name" content="GNC Dehradun" />
-    <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
-    <meta property="og:image" content="https://gnc.edu.in/images/gnc-og-banner.jpg">
+    <meta name="description" content="Optometry admission 2027 in Dehradun at Guru Nanak College. Bachelor of Optometry with modern labs and clinical training. Check eligibility and apply.">
+    <meta property="og:locale" content="en_US"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:title" content="B.Sc Optometry College in Dehradun | Optometry Admission 2027 | GNC"/>
+    <meta property="og:description" content="Optometry admission 2027 in Dehradun at Guru Nanak College. Bachelor of Optometry with modern labs and clinical training. Check eligibility and apply." />
+    <meta property="og:site_name" content="GNC Dehradun"/>
+    <meta property="article:publisher" content="https://www.facebook.com/gncmh"/>
+    <meta property="og:image" content="https://gnc.edu.in/upload/about-us-head.webp"/>
     <meta property="og:image:width" content="1200"/>
     <meta property="og:image:height" content="630"/>
     <meta property="og:image:type" content="image/webp"/>
-    <link rel="stylesheet" href="css/programs.css"/>
-    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <style>
-          
-            
-    
-            
-            :root {
-                --primary: #0f172a;
-                /* Deep Navy */
-                --accent: #fb7b1c;
-                /* Crimson Red */
-                --glass: rgba(255, 255, 255, 0.95);
-            }
-
-
-            /* Hero Styling */
-            .hero-section {
-                padding: 30px 0 80px 0;
-                background: linear-gradient(135deg, #fff 0%, #f1f5f9 100%);
-            }
-
-            .breadcrumb-custom {
-                font-size: 0.75rem;
-                letter-spacing: 1px;
-                color: var(--accent);
-                font-weight: 700;
-            }
-
-            /* Icon Grid */
-            .quick-nav-card {
-                background: white;
-                border-radius: 20px;
-                padding: 30px;
-                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
-                margin-top: -60px;
-                z-index: 10;
-                position: relative;
-            }
-
-            .icon-wrapper {
-                width: 60px;
-                height: 60px;
-                background: #fff1f1;
-                color: var(--accent);
-                border-radius: 15px;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                font-size: 1.5rem;
-                margin: 0 auto 15px;
-                transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            }
-
-            .icon-item:hover .icon-wrapper {
-                background: var(--accent);
-                color: white;
-                transform: translateY(-10px) rotate(5deg);
-            }
-
-            /* Feature Section */
-            .content-zone {
-                background: var(--primary);
-                padding: 120px 0;
-                clip-path: ellipse(150% 100% at 50% 100%);
-            }
-
-            .premium-card {
-                background: var(--glass);
-                border: 1px solid rgba(255, 255, 255, 0.2);
-                backdrop-filter: blur(10px);
-                border-radius: 24px;
-                padding: 40px;
-                height: 100%;
-                transition: all 0.3s ease;
-            }
-
-            .premium-card:hover {
-                transform: scale(1.02);
-                box-shadow: 0 30px 60px rgba(0, 0, 0, 0.2);
-            }
-
-            .list-item {
-                padding: 12px 0;
-                border-bottom: 1px solid #eee;
-                display: flex;
-                align-items: center;
-                font-weight: 500;
-                font-size: 0.95rem;
-            }
-
-            .list-item i {
-                color: var(--accent);
-                margin-right: 15px;
-                font-size: 0.8rem;
-            }
-
-            .action-btn {
-                background: var(--primary);
-                color: white;
-                border-radius: 50px;
-                padding: 12px 30px;
-                font-weight: 700;
-                border: none;
-                transition: 0.3s;
-                margin-top: 20px;
-            }
-
-            .action-btn:hover {
-                background: var(--accent);
-                transform: translateX(5px);
-            }
-
-            /* Scroll Animation Class */
-            .reveal {
-                opacity: 0;
-                transform: translateY(30px);
-                transition: 0.8s all ease;
-            }
-
-            .reveal.active {
-                opacity: 1;
-                transform: translateY(0);
-            }
-
-            .action-btn {
-                display: inline-block;
-                padding: 10px 20px;
-                background: #fb7b1c;
-                color: #fff;
-                border-radius: 5px;
-                text-decoration: none;
-                transition: 0.3s;
-            }
-
-            .action-btn:hover {
-                background: #0f9af1;
-                color: #fff;
-            }
-            /* Kalpana Chawla Scholarship & Bento Grid */
-   .gnc-simple-bento * {
-    box-sizing: border-box;
-    border-radius: 0 !important;
-    margin: 0;
-    padding: 0;
-    border: none !important; 
-    box-shadow: none !important; 
-}
-
-.gnc-bento-container {
-    max-width: 1350px;
-    margin: 0 auto;
-    padding: 0 20px;
-    display: grid;
-    grid-template-columns: 1fr 1.2fr; 
-    gap: 20px;
-}
-
-.gnc-bento-item {
-    padding: 45px;
-    display: flex;
-    flex-direction: column;
-}
-
-.gnc-bento-ian {
-    color: white;
-}
-
-.bg-light-grey { background-color: #f7f9fb; }
-.bg-very-light { background-color: #fafafa; }
-
-.gnc-simple-bento h2 {
-    font-size: clamp(1.8rem, 2.2vw, 2.5rem);
-    font-weight: 800;
-    text-transform: uppercase;
-    line-height: 1.1;
-    margin-bottom: 25px;
-    letter-spacing: -1px;
-}
-
-.text-blue { color: rgb(3, 175, 255); }
-.text-orange { color: rgb(251, 123, 28); }
-
-.gnc-simple-bento p {
-    font-size: 1.05rem;
-    line-height: 1.8;
-    color: var(--text-gray);
-    margin-bottom: 20px;
-}
-
-.gnc-arrow-list {
-    list-style: none;
-    margin-top: 10px;
-}
-
-.gnc-arrow-list li {
-    font-size: 0.95rem;
-    color: #fff;
-    padding: 12px 0;
-    display: flex;
-    align-items: flex-start;
-    border-bottom: 1px solid rgba(255,255,255,0.1) !important; 
-}
-
-.gnc-arrow-list li::before {
-    content: "→";
-    color: rgb(3, 175, 255);
-    font-weight: bold;
-    margin-right: 12px;
-}
-
-/* Right side stacker */
-.right-stack {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-.gnc-simple-btn {
-    background-color: var(--gnc-red);
-    color: white !important;
-    padding: 12px 30px;
-    border-radius: 5px !important;
-    text-decoration: none;
-    font-weight: 700;
-    text-transform: uppercase;
-    display: inline-block;
-    font-size: 0.85rem;
-    transition: 0.3s;
-    width: fit-content;
-}
-
-@media (max-width: 1024px) {
-    .gnc-bento-container {
-        grid-template-columns: 1fr;
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://gnc.edu.in/best-bsc-optometry-college-in-dehradun#bsc-optometry-service",
+      "serviceType": "Bachelor of Optometry (B.Optom)",
+      "name": "B.Sc Optometry Course in Dehradun",
+      "url": "https://gnc.edu.in/best-bsc-optometry-college-in-dehradun",
+      "provider": { "@id": "https://gnc.edu.in/#organization" },
+      "description": "Bachelor of Optometry (B.Optom) at Guru Nanak College, Dehradun develops skilled eye care professionals with expertise in vision science, refraction, contact lens fitting, and ocular disease diagnosis through clinical training.",
+      "areaServed": { "@type": "State", "name": "Uttarakhand" },
+      "availableChannel": { "@type": "ServiceChannel", "serviceLocation": { "@type": "Place", "name": "On-Campus Undergraduate Education" } },
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.2", "reviewCount": "29", "bestRating": "5", "worstRating": "1" }
     }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      "name": "Bachelor of Optometry (B.Optom)",
+      "description": "4-year professional degree program in vision care, ocular disease diagnosis, clinical optometry, and contact lens practice at Guru Nanak College, Dehradun.",
+      "provider": { "@id": "https://gnc.edu.in/#organization" },
+      "hasCourseInstance": { "@type": "CourseInstance", "duration": "P4Y", "courseMode": "Full-time", "location": "Dehradun, Uttarakhand" }
+    }
+    </script>
+
+<style>
+
+
+:root {
+    --gnc-navy: #21337d;
+    --gnc-green: #61b239;
+    --gnc-blue: #0f9af1;
+    --gnc-orange: #fb7b1c;
+    --gnc-dark: #0f172a;
+    --text-dark: #1e293b;
+    --text-body: #475569;
+    --text-muted: #64748b;
+    --bg-light: #f8fafc;
+    --bg-section: #f1f5f9;
+    --white: #ffffff;
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --shadow-card: 0 4px 24px rgba(0,0,0,0.06);
+    --shadow-hover: 0 12px 40px rgba(0,0,0,0.12);
+    --transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
 }
 
-.gnc-bmrit-wrapper {
-    background: linear-gradient(180deg, #ffffff 0%, #f0f7ff 100%);
-    padding: 20px 0;
+/* Reset & Base */
+.gnc-course-page { font-family: 'Plus Jakarta Sans', sans-serif; color: var(--text-dark); line-height: 1.7; }
+.gnc-course-page *, .gnc-course-page *::before, .gnc-course-page *::after { box-sizing: border-box; }
+.gnc-course-page p { color: var(--text-body); font-size: 1.05rem; margin-bottom: 1rem; }
+.gnc-course-page img { max-width: 100%; height: auto; }
+.gnc-course-page section { overflow: hidden; }
+
+/* Container */
+.gnc-container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+.gnc-container-wide { max-width: 1400px; margin: 0 auto; padding: 0 24px; }
+
+/* Section Spacing */
+.gnc-section { padding: 90px 0; }
+.gnc-section-sm { padding: 60px 0; }
+
+
+.gnc-sec-heading { margin-bottom: 50px; }
+.gnc-sec-heading .gnc-label {
+    display: inline-block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 2.5px; color: var(--gnc-orange); margin-bottom: 12px;
+}
+.gnc-sec-heading h2 {
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 800; line-height: 1.15;
+    color: var(--text-dark); margin: 0;
+}
+.gnc-sec-heading h2 span { color: var(--gnc-blue); }
+.gnc-sec-heading p.gnc-sub {
+    font-size: 1.1rem; color: var(--text-muted); margin-top: 16px; max-width: 680px;
+}
+.gnc-sec-heading.text-center p.gnc-sub { margin-left: auto; margin-right: auto; }
+.gnc-sec-heading.text-white h2, .gnc-sec-heading.text-white .gnc-label,
+.gnc-sec-heading.text-white p.gnc-sub { color: #fff; }
+.gnc-sec-heading.text-white .gnc-label { color: var(--gnc-green); }
+.gnc-sec-heading.text-white h2 span { color: var(--gnc-green); }
+
+/* ---- HERO BANNER ---- */
+.gnc-hero-banner {
+    position: relative;
+    z-index: 2;
+    min-height: 620px;
+    background:
+        linear-gradient(100deg, rgba(6,19,50,0.62) 0%, rgba(8,25,62,0.46) 55%, rgba(10,31,74,0.30) 100%),
+        url('upload/hero/opto-banner.webp') no-repeat center center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
     overflow: hidden;
+    padding: 145px 0 70px;
+}
+.gnc-hero-banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(6,19,50,0.55) 0%, rgba(6,19,50,0.4) 40%, rgba(6,19,50,0.12) 66%, transparent 80%);
+    pointer-events: none;
+}
+.gnc-hero-inner {
+    position: relative; z-index: 2; width: 100%; padding: 0;
+}
+.gnc-hero-breadcrumb {
+    display: flex; align-items: center; gap: 8px; margin-bottom: 20px;
+    font-size: 0.8rem; font-weight: 600; color: rgba(255,255,255,0.6);
+    text-transform: uppercase; letter-spacing: 1.5px;
+}
+.gnc-hero-breadcrumb a { color: rgba(255,255,255,0.6); text-decoration: none; transition: var(--transition); }
+.gnc-hero-breadcrumb a:hover { color: var(--gnc-green); }
+.gnc-hero-breadcrumb .sep { color: var(--gnc-green); }
+.gnc-hero-dept {
+    display: inline-block; padding: 5px 12px; border: 0;
+    border-radius: 4px; font-size: 0.75rem; font-weight: 600; color: #fff;
+    letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 12px;
+    background: rgba(255,255,255,0.18);
+}
+.gnc-hero-title {
+    font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 800; color: #fff;
+    line-height: 1.2; margin: 16px 0 20px;
+}
+.gnc-hero-title small { display: block; font-size: clamp(0.8125rem, 1vw, 0.875rem); font-weight: 400; color: rgba(255,255,255,0.7); margin-top: 8px; }
+.gnc-hero-banner .gnc-hero-desc { font-size: 1.05rem; color: #fff; max-width: 560px; margin-bottom: 28px; line-height: 1.7; }
+/* Keep hero copy legible now that the banner photo shows through */
+.gnc-hero-breadcrumb,
+.gnc-hero-dept,
+.gnc-hero-name,
+.gnc-hero-school,
+.gnc-hero-title,
+.gnc-hero-desc,
+.gnc-hero-btns a {
+    text-shadow: 0 1px 3px rgba(2,8,23,0.95), 0 2px 16px rgba(2,8,23,0.8);
+}
+.gnc-hero-form, .gnc-hero-form * { text-shadow: none; }
+.gnc-hero-btns .gnc-btn-primary {
+    background: var(--gnc-orange);
+}
+.gnc-hero-btns .gnc-btn-primary:hover {
+    background: #e06508;
+}
+.gnc-hero-btns .gnc-btn-outline {
+    border: 0;
+    background: var(--gnc-blue);
+}
+.gnc-hero-name {
+    color: #ffffff;
+    font-size: clamp(1.125rem, 1.4vw, 1.375rem);
+    font-weight: 500;
+    margin: 0;
+}
+.gnc-hero-banner .gnc-hero-school {
+    color: #ffffff;
+    font-size: 0.875rem;
+    font-weight: 700;
+    margin: 12px 0 0;
+}
+.gnc-hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+.gnc-btn-primary {
+    display: inline-flex; align-items: center; gap: 8px; padding: 14px 32px;
+    background: var(--gnc-green); color: #fff; font-weight: 700; font-size: 0.9rem;
+    text-decoration: none; border-radius: var(--radius-sm); border: none; cursor: pointer;
+    text-transform: uppercase; letter-spacing: 0.5px; transition: var(--transition);
+}
+.gnc-btn-primary:hover { background: #4fa02e; transform: translateY(-2px); box-shadow: 0 8px 25px rgba(97,178,57,0.35); color: #fff; }
+.gnc-btn-outline {
+    display: inline-flex; align-items: center; gap: 8px; padding: 14px 32px;
+    background: transparent; color: #fff; font-weight: 700; font-size: 0.9rem;
+    text-decoration: none; border-radius: var(--radius-sm); border: 2px solid rgba(255,255,255,0.3);
+    text-transform: uppercase; letter-spacing: 0.5px; transition: var(--transition); cursor: pointer;
+}
+.gnc-btn-outline:hover { border-color: #fff; background: rgba(255,255,255,0.08); color: #fff; }
+.gnc-hero-form {
+    position: relative;
+    z-index: 5;
+    background: var(--white);
+    border-radius: 14px;
+    padding: 0;
+    box-shadow: 0 22px 54px rgba(4,15,42,0.42);
+    max-width: 390px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.25);
+}
+.gnc-hero-form h4 { font-size: 1.1rem; font-weight: 800; color: var(--gnc-navy); margin: 0; padding: 18px 20px 4px; }
+.gnc-hero-form p { font-size: 0.8rem; color: var(--text-muted); margin: 0; padding: 0 20px 14px; }
+.gnc-hero-form #ee-form-6 {
+    position: static !important;
+    display: block !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    transform: none !important;
+}
+.gnc-hero-form .ee-form-header {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 52px !important;
+    margin: 0 !important;
+    padding: 12px 16px !important;
+    border-radius: 0 !important;
+    background: linear-gradient(90deg, var(--gnc-blue), var(--gnc-navy)) !important;
 }
 
-.fw-extrabold { font-weight: 800; }
+/* ---- QUICK STATS STRIP ---- */
+.gnc-stats-strip {
+    background: var(--white); margin-top: -40px; position: relative; z-index: 10;
+    border-radius: var(--radius-lg); box-shadow: var(--shadow-card);
+    padding: 0; overflow: hidden;
+}
+.gnc-stats-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+}
+.gnc-stat-item {
+    padding: 28px 24px; text-align: center;
+    border-right: 1px solid #f0f0f0; transition: var(--transition);
+}
+.gnc-stat-item:last-child { border-right: none; }
+.gnc-stat-item:hover { background: var(--bg-light); }
+.gnc-stat-icon {
+    width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 12px; font-size: 1.3rem; color: var(--white);
+}
+.gnc-stat-icon.blue { background: var(--gnc-blue); }
+.gnc-stat-icon.navy { background: var(--gnc-navy); }
+.gnc-stat-icon.green { background: var(--gnc-green); }
+.gnc-stat-icon.orange { background: var(--gnc-orange); }
+.gnc-stat-item h5 { font-size: 0.95rem; font-weight: 800; color: var(--text-dark); margin: 0 0 4px; }
+.gnc-stat-item span { font-size: 0.8rem; color: var(--text-muted); font-weight: 500; }
 
-/* Career Grid - No Blank Space */
-.career-glass-grid {
+
+.gnc-about-sec { background: var(--white); }
+.gnc-about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+.gnc-about-content h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 800; line-height: 1.2; margin-bottom: 24px; }
+.gnc-about-content h2 span { color: var(--gnc-blue); }
+.gnc-hod-card {
+    background: linear-gradient(135deg, var(--bg-light) 0%, #e8f4fd 100%);
+    border-radius: var(--radius-md); padding: 32px; border-left: 4px solid var(--gnc-blue);
+}
+.gnc-hod-card .quote-icon { font-size: 2rem; color: var(--gnc-blue); opacity: 0.3; margin-bottom: 12px; }
+.gnc-hod-card blockquote { font-size: 0.95rem; font-style: italic; color: var(--text-body); line-height: 1.8; margin: 0 0 20px; }
+.gnc-hod-card .hod-name { font-weight: 800; color: var(--text-dark); font-size: 0.95rem; }
+.gnc-hod-card .hod-title { font-size: 0.8rem; color: var(--gnc-blue); font-weight: 600; }
+
+
+.gnc-edge-sec {
+    background: linear-gradient(135deg, var(--gnc-navy) 0%, #0d1740 100%);
+    position: relative;
+}
+.gnc-edge-sec::before {
+    content: ''; position: absolute; inset: 0;
+    background: url('upload/infra/student-3.webp') center/cover no-repeat; opacity: 0.06;
+}
+.gnc-edge-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+    position: relative; z-index: 2;
+}
+.gnc-edge-item {
+    padding: 32px; border: 1px solid rgba(255,255,255,0.08); border-radius: var(--radius-md);
+    transition: var(--transition); position: relative;
+}
+.gnc-edge-item:hover { background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.15); transform: translateY(-4px); }
+.gnc-edge-num {
+    font-size: 2.5rem; font-weight: 800; color: rgba(255,255,255,0.08); line-height: 1;
+    margin-bottom: 12px; font-family: 'Plus Jakarta Sans', sans-serif;
+}
+.gnc-edge-item h4 { font-size: 1rem; font-weight: 700; color: #fff; margin-bottom: 8px; }
+.gnc-edge-item p { font-size: 0.85rem; color: rgba(255,255,255,0.6); margin: 0; line-height: 1.6; }
+
+/* ---- FEE STRUCTURE SECTION ---- */
+.gnc-fee-sec { background: var(--white); }
+.gnc-fee-layout { display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 40px; align-items: start; }
+.gnc-fee-tabs {
+    display: flex; gap: 4px; background: var(--bg-section); padding: 4px; border-radius: var(--radius-sm);
+    margin-bottom: 28px; width: fit-content;
+}
+.gnc-fee-tab {
+    padding: 10px 24px; border-radius: 6px; font-size: 0.85rem; font-weight: 700;
+    color: var(--text-muted); background: transparent; border: none; cursor: pointer; transition: var(--transition);
+}
+.gnc-fee-tab.active { background: var(--gnc-navy); color: #fff; box-shadow: 0 4px 12px rgba(33,51,125,0.25); }
+.gnc-fee-table { width: 100%; border-collapse: separate; border-spacing: 0; border-radius: var(--radius-sm); overflow: hidden; border: 1px solid #e2e8f0; }
+.gnc-fee-table thead th {
+    background: var(--gnc-navy); color: #fff; font-size: 0.8rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.5px; padding: 14px 18px; text-align: left;
+}
+.gnc-fee-table tbody td {
+    padding: 14px 18px; font-size: 0.9rem; color: var(--text-body); border-bottom: 1px solid #f1f5f9;
+}
+.gnc-fee-table tbody tr:last-child td { border-bottom: none; }
+.gnc-fee-table tbody tr:hover { background: #f8fafc; }
+.gnc-fee-table tbody td strong { color: var(--text-dark); }
+
+.gnc-fee-sidebar {
+    display: flex; flex-direction: column; gap: 20px;
+}
+.gnc-fee-video {
+    border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-card);
+    aspect-ratio: 16/9;
+}
+.gnc-fee-video iframe { width: 100%; height: 100%; border: none; }
+.gnc-fee-note {
+    background: var(--bg-light); border-radius: var(--radius-md); padding: 24px;
+    border-left: 4px solid var(--gnc-orange);
+}
+.gnc-fee-note h5 { font-size: 0.9rem; font-weight: 800; color: var(--text-dark); margin-bottom: 12px; }
+.gnc-fee-note ul { padding-left: 18px; margin: 0; }
+.gnc-fee-note li { font-size: 0.85rem; color: var(--text-body); margin-bottom: 8px; line-height: 1.6; }
+
+/* ---- CURRICULUM SECTION ---- */
+.gnc-curriculum-sec { background: var(--bg-section); }
+.gnc-accord-item {
+    background: var(--white); border-radius: var(--radius-md); margin-bottom: 12px;
+    border: 1px solid #e2e8f0; overflow: hidden; transition: var(--transition);
+}
+.gnc-accord-item.active { border-color: var(--gnc-blue); box-shadow: 0 4px 20px rgba(15,154,241,0.1); }
+.gnc-accord-header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 28px; cursor: pointer; transition: var(--transition);
+}
+.gnc-accord-header:hover { background: #fafbfc; }
+.gnc-accord-header h4 { font-size: 1rem; font-weight: 700; color: var(--text-dark); margin: 0; display: flex; align-items: center; gap: 12px; }
+.gnc-accord-header .yr-badge {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 32px; height: 32px; border-radius: 8px; background: var(--gnc-blue);
+    color: #fff; font-size: 0.75rem; font-weight: 800;
+}
+.gnc-accord-toggle {
+    width: 32px; height: 32px; border-radius: 50%; border: 2px solid #e2e8f0;
+    display: flex; align-items: center; justify-content: center; transition: var(--transition);
+    color: var(--text-muted); font-size: 0.8rem; background: none;cursor:pointer;
+}
+.gnc-accord-item.active .gnc-accord-toggle { background: var(--gnc-blue); border-color: var(--gnc-blue); color: #fff; transform: rotate(180deg); }
+.gnc-accord-body { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
+.gnc-accord-item.active .gnc-accord-body { max-height: 600px; }
+.gnc-accord-inner {
+    padding: 0 28px 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 24px;
+}
+.gnc-subj-chip {
+    display: flex; align-items: center; gap: 10px; padding: 10px 16px;
+    background: var(--bg-light); border-radius: var(--radius-sm); font-size: 0.88rem;
+    color: var(--text-body); font-weight: 500;
+}
+.gnc-subj-chip i { color: var(--gnc-green); font-size: 0.7rem; }
+
+/* ---- CAREER SECTION ---- */
+.gnc-career-sec { background: var(--white); }
+.gnc-career-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+}
+.gnc-career-card {
+    background: var(--white); border: 1px solid #e8edf3; border-radius: var(--radius-md);
+    padding: 32px 24px; transition: var(--transition); position: relative; overflow: hidden;
+}
+.gnc-career-card::before {
+    content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 3px;
+    background: linear-gradient(90deg, var(--gnc-blue), var(--gnc-green)); transform: scaleX(0);
+    transform-origin: left; transition: transform 0.4s ease;
+}
+.gnc-career-card:hover::before { transform: scaleX(1); }
+.gnc-career-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-6px); border-color: transparent; }
+.gnc-career-icon {
+    width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem; margin-bottom: 18px; color: var(--white);
+}
+.gnc-career-icon.bg-blue { background: var(--gnc-blue); }
+.gnc-career-icon.bg-navy { background: var(--gnc-navy); }
+.gnc-career-icon.bg-green { background: var(--gnc-green); }
+.gnc-career-icon.bg-orange { background: var(--gnc-orange); }
+.gnc-career-card h4 { font-size: 0.95rem; font-weight: 700; color: var(--text-dark); margin-bottom: 8px; }
+.gnc-career-card p { font-size: 0.85rem; color: var(--text-muted); margin: 0; line-height: 1.5; }
+
+/* ---- BEST PRACTICES / INNOVATION ---- */
+.gnc-innovation-sec { background: var(--bg-section); }
+.gnc-innov-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 0; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-card); }
+.gnc-innov-left { background: var(--white); padding: 48px; }
+.gnc-innov-right { background: var(--bg-light); padding: 48px; border-left: 1px solid #e8edf3; }
+.gnc-practice-item {
+    display: flex; align-items: center; gap: 14px; padding: 14px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+.gnc-practice-item:last-child { border-bottom: none; }
+.gnc-practice-check {
+    width: 24px; height: 24px; border-radius: 50%; background: rgba(97,178,57,0.1);
+    color: var(--gnc-green); display: flex; align-items: center; justify-content: center;
+    font-size: 0.6rem; flex-shrink: 0;
+}
+.gnc-practice-item span { font-size: 0.9rem; font-weight: 500; color: var(--text-body); }
+.gnc-empower-card {
+    background: var(--white); border: 1px solid #e8edf3; border-radius: var(--radius-sm);
+    padding: 18px; margin-bottom: 14px; transition: var(--transition);
+    display: flex; align-items: center; gap: 16px;
+}
+.gnc-empower-card:hover { border-color: var(--gnc-blue); transform: translateX(6px); }
+.gnc-empower-icon {
+    width: 42px; height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center;
+    font-size: 1rem; flex-shrink: 0; color: var(--gnc-orange); background: rgba(251,123,28,0.1);
+}
+.gnc-empower-card h5 { font-size: 0.85rem; font-weight: 700; color: var(--text-dark); margin: 0 0 2px; }
+.gnc-empower-card p { font-size: 0.78rem; color: var(--text-muted); margin: 0; }
+.gnc-mini-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px; }
+.gnc-mini-stat {
+    text-align: center; padding: 14px; background: var(--white); border: 1px solid #e8edf3; border-radius: var(--radius-sm);
+}
+.gnc-mini-stat .num { display: block; font-size: 1.3rem; font-weight: 800; color: var(--gnc-blue); }
+.gnc-mini-stat .label { font-size: 0.7rem; text-transform: uppercase; font-weight: 700; color: var(--text-muted); letter-spacing: 0.5px; }
+
+/* ---- WHY GNC SECTION ---- */
+.gnc-why-sec {
+    position: relative;
+    background: linear-gradient(80deg, rgba(11,87,138,0.95) 40%, rgba(33,51,125,0.85)), url('upload/programs/optometry.webp') center/cover no-repeat;
+    color: #fff;
+}
+.gnc-why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.gnc-why-content h2 { font-size: clamp(1.6rem,3vw,2.2rem); font-weight: 800; color: #fff; margin-bottom: 20px; line-height: 1.2; }
+.gnc-why-content p { color: rgba(255,255,255,0.8); }
+.gnc-check-list { list-style: none; padding: 0; margin: 24px 0 32px; }
+.gnc-check-list li {
+    display: flex; align-items: flex-start; gap: 12px; padding: 10px 0;
+    color: rgba(255,255,255,0.9); font-size: 0.95rem; font-weight: 500;
+}
+.gnc-check-list li i { color: var(--gnc-green); margin-top: 4px; font-size: 0.8rem; }
+.gnc-why-image { position: relative; }
+.gnc-why-image img { border-radius: var(--radius-lg); box-shadow: 0 20px 50px rgba(0,0,0,0.3); }
+
+/* ---- SCHOLARSHIP SECTION ---- */
+.gnc-scholar-sec { background: var(--white); }
+.gnc-scholar-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.gnc-scholar-card {
+    padding: 36px; border-radius: var(--radius-md); border: 1px solid #e8edf3;
+    transition: var(--transition);
+}
+.gnc-scholar-card:hover { box-shadow: var(--shadow-card); }
+.gnc-scholar-card.highlight { background: var(--gnc-blue); border-color: var(--gnc-blue); color: #fff; }
+.gnc-scholar-card.highlight h4, .gnc-scholar-card.highlight p { color: #fff; }
+.gnc-scholar-card.highlight p { opacity: 0.85; }
+.gnc-scholar-card h4 { font-size: 1.1rem; font-weight: 800; margin-bottom: 12px; }
+.gnc-scholar-card p { font-size: 0.9rem; line-height: 1.7; }
+
+/* ---- QUESTIONS, ANSWERED (2-Col FAQ) ---- */
+#gnc-faq-wrapper.optometry-faq-sec {
+    background: #ffffff;
+    padding: 84px 0;
+    border-top: 1px solid #e8edf3;
+}
+.optometry-faq-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-    height: 100%;
+    grid-template-columns: minmax(260px, 0.78fr) minmax(0, 1.35fr);
+    gap: 52px;
+    align-items: start;
 }
-
-.career-node {
-    background: white;
-    border: 1px solid #e1e8f0;
-    padding: 25px;
-    border-radius: 20px;
+.optometry-faq-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gnc-orange);
+    margin-bottom: 12px;
+}
+.optometry-faq-eyebrow::before {
+    content: "";
+    width: 24px;
+    height: 2px;
+    background: var(--gnc-orange);
+}
+.optometry-faq-heading {
+    font-size: clamp(1.85rem, 3vw, 2.5rem);
+    font-weight: 800;
+    line-height: 1.15;
+    color: var(--gnc-navy);
+    margin: 0 0 16px;
+}
+.optometry-faq-heading span { color: var(--gnc-orange); }
+.optometry-faq-desc {
+    font-size: 0.94rem;
+    color: #52607a;
+    margin: 0;
+}
+.optometry-faq-contact {
+    margin: 22px 0 24px;
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    box-shadow: 0 5px 15px rgba(15, 154, 241, 0.05);
+    gap: 12px;
+}
+.optometry-faq-contact-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.92rem;
+    color: var(--text-dark);
+}
+.optometry-faq-contact-row i {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #f5f7fb;
+    color: var(--gnc-blue);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.optometry-faq-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--gnc-orange);
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(251, 123, 28, 0.26);
+}
+.optometry-faq-list { border-top: 1px solid #e2e8f0; }
+.optometry-faq-list .gnc-faq-item {
+    border: 0;
+    border-bottom: 1px solid #e2e8f0;
+    border-radius: 0;
+    margin: 0;
+}
+.optometry-faq-list .gnc-faq-item summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 4px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--gnc-navy);
+    cursor: pointer;
+}
+.optometry-faq-list .gnc-faq-item summary::-webkit-details-marker { display: none; }
+.optometry-faq-list .gnc-faq-item summary::after {
+    content: "+";
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #f5f7fb;
+    color: var(--gnc-orange);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+}
+.optometry-faq-list .gnc-faq-item[open] summary::after {
+    content: "−";
+    background: var(--gnc-orange);
+    color: #ffffff;
+}
+.optometry-faq-answer {
+    padding: 0 4px 20px;
+    font-size: 0.94rem;
+    color: #52607a;
+    line-height: 1.7;
 }
 
-.career-node:hover {
-    background: #0f9af1;
-    border-color: #0f9af1;
-    transform: translateY(-10px);
+/* ---- CTA BANNER ---- */
+.gnc-cta-banner {
+    background: linear-gradient(135deg, var(--gnc-navy), #162158);
+    text-align: center; padding: 60px 24px;
 }
+.gnc-cta-banner h3 { font-size: clamp(1.4rem,3vw,2rem); font-weight: 800; color: #fff; margin-bottom: 12px; }
+.gnc-cta-banner p { color: rgba(255,255,255,0.7); margin-bottom: 28px; font-size: 1.05rem; }
 
-.career-node:hover .node-text h6, 
-.career-node:hover .node-text span { color: white !important; }
-
-.node-icon {
-    width: 45px; height: 45px;
-    background: #fb7b1c;
-    color: white;
-    border-radius: 10px;
-    display: flex; align-items: center; justify-content: center;
-    margin-bottom: 15px;
-    font-size: 1.2rem;
+/* ---- RESPONSIVE ---- */
+@media (max-width: 1024px) {
+    .gnc-about-grid, .gnc-fee-layout, .gnc-why-grid, .gnc-scholar-grid { grid-template-columns: 1fr; gap: 32px; }
+    .gnc-innov-grid { grid-template-columns: 1fr; }
+    .gnc-innov-right { border-left: none; border-top: 1px solid #e8edf3; }
+    .gnc-edge-grid { grid-template-columns: repeat(2, 1fr); }
+    .gnc-career-grid { grid-template-columns: repeat(2, 1fr); }
 }
-
-.node-text h6 { font-weight: 700; margin-bottom: 5px; color: #0f9af1; }
-.node-text span { font-size: 0.75rem; color: #64748b; }
-
-/* Benefits Card */
-.gnc-benefits-card {
-    background: white;
-    border-radius: 25px;
-    overflow: hidden;
-    height: 100%;
-    border: 1px solid #e1e8f0;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
-}
-
-.benefits-image-wrapper {
-    position: relative;
-    height: 360px;
-}
-
-.benefits-image-wrapper img { width: 100%; height: 100%; object-fit: cover; }
-
-.benefits-overlay {
-    position: absolute; bottom: 0; left: 0; right: 0;
-    background: linear-gradient(transparent, #fb7b1c);
-    padding: 20px; color: white;
-}
-
-.benefit-row {
-    display: flex; gap: 15px; margin-bottom: 15px;
-}
-
-.benefit-row i { color: #0f9af1; font-size: 1.2rem; margin-top: 3px; }
-.benefit-row p { font-size: 0.85rem; margin-bottom: 0; color: #475569; }
-
-/* ANIMATION STATES */
-.bmr-reveal { opacity: 0; transform: translateY(50px); transition: 0.8s all ease; }
-.bmr-item { opacity: 0; transform: scale(0.9); transition: 0.6s all ease; }
-
-.is-active { opacity: 1 !important; transform: translate(0) scale(1) !important; }
-
 @media (max-width: 768px) {
-    .career-glass-grid { grid-template-columns: 1fr; }
+    .optometry-faq-grid { grid-template-columns: 1fr; gap: 32px; }
+    .gnc-hero-banner { padding: 115px 0 56px; }
+    .gnc-stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .gnc-stat-item:nth-child(2) { border-right: none; }
+    .gnc-edge-grid, .gnc-career-grid { grid-template-columns: 1fr; }
+    .gnc-accord-inner { grid-template-columns: 1fr; }
+    .gnc-section { padding: 60px 0; }
+    .gnc-hero-banner { min-height: auto; }
+    .gnc-hero-inner { padding: 40px 0; }
+    .gnc-hero-form { max-width: 100%; margin-top: 32px; }
+    .gnc-innov-left, .gnc-innov-right { padding: 28px; }
 }
-        /* Student Empowerment Cards */
-        .empower-card {
-            background: #ffffff;
-            border: 1px solid #edf2f7;
-            border-radius: 12px;
-            transition: all 0.3s ease;
-        }
-
-        .empower-card:hover {
-            transform: translateX(10px);
-            border-color: #fb7b1c;
-            background: #fffcfc;
-        }
-
-        .icon-box-small {
-            width: 40px;
-            height: 40px;
-            background: #fee2e2;
-            color: #fb7b1c;
-            border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.1rem;
-        }
-
-        /* Collab Logo Styling */
-        .collab-logo {
-            height: 25px;
-            filter: grayscale(1) contrast(0.5);
-            opacity: 0.6;
-            transition: 0.3s;
-        }
-
-        .collab-logo:hover {
-            filter: grayscale(0) contrast(1);
-            opacity: 1;
-        }
-
-        /* Text density utility */
-        .x-small {
-            font-size: 0.75rem;
-            line-height: 1.3;
-        }
-
-        /* Container & Heading */
-        .cu-innovation-section .accent-line {
-            width: 5px;
-            height: 30px;
-            background-color: #fb7b1c;
-        }
-
-        .cu-innovation-section .x-small {
-            font-size: 0.75rem;
-        }
-
-        /* Practice List */
-        .cu-innovation-section .practice-row {
-            padding: 12px 0;
-            border-bottom: 1px solid #f0f0f0;
-        }
-
-        .cu-innovation-section .check-icon {
-            width: 20px;
-            height: 20px;
-            background: #fee2e2;
-            color: #fb7b1c;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 9px;
-        }
-
-        /* Placement & Testimonial */
-        .cu-innovation-section .assessment-quote {
-            background: #f8fafc;
-            border: 1px dashed #cbd5e1;
-        }
-
-        .cu-innovation-section .collab-logo {
-            height: 30px;
-            filter: grayscale(1);
-            opacity: 0.6;
-            transition: 0.3s;
-        }
-
-        .cu-innovation-section .collab-logo:hover {
-            filter: grayscale(0);
-            opacity: 1;
-        }
-
-        /* ANIMATION CLASSES */
-        .scroll-reveal {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: all 0.8s ease-out;
-        }
-
-        .scroll-item {
-            opacity: 0;
-            transform: translateX(-20px);
-            transition: all 0.5s ease-out;
-        }
-
-        /* State when visible */
-        .is-visible {
-            opacity: 1 !important;
-            transform: translate(0) !important;
-        }
-
-        .gradient-text {
-            background: linear-gradient(90deg, #fff, #9ca3af);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            font-weight: 800;
-        }
-
-        .text-theme {
-            color: #fb7b1c !important;
-        }
-
-        .why-join-blue {
-            background: linear-gradient(90deg, rgb(11, 87, 138) 30%, rgba(30, 34, 82, .1)), url('upload/B-opto.webp') !important;
-            background-size: cover !important;
-            background-position: center !important;
-        }
-        
+@media (max-width: 480px) {
+    .gnc-fee-panel { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .gnc-fee-table { min-width: 480px; }
+    .gnc-stats-grid { grid-template-columns: 1fr; }
+    .gnc-stat-item { border-right: none; border-bottom: 1px solid #f0f0f0; }
+    .gnc-stat-item:last-child { border-bottom: none; }
+    .gnc-hero-btns { flex-direction: column; }
+}
 </style>
-    
-    
-    
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Course",
-  "name": "Bachelor of Optometry (B.Optom)",
-  "description": "4-year professional degree program in vision care, ocular disease diagnosis, clinical optometry, and contact lens practice at Guru Nanak College, Dehradun.",
-  "provider": { "@id": "https://gnc.edu.in/#organization" },
-  "hasCourseInstance": {
-    "@type": "CourseInstance",
-    "duration": "P4Y",
-    "courseMode": "Full-time",
-    "location": "Dehradun, Uttarakhand"
-  }
-}
-</script>
     <?php require_once __DIR__ . '/common/head.php'; ?>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is B.Sc Optometry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A four-year undergraduate course that trains eye care professionals to test vision, prescribe glasses and contact lenses, and spot eye conditions that need a doctor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long is B.Sc Optometry at GNC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Four years."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the eligibility for B.Sc Optometry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "10+2 from a recognised board with at least 45% marks (40% for SC/ST)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can I do after B.Sc Optometry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Work as an optometrist in eye hospitals, clinics and optical chains, join a lens or eyewear company, or open your own practice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I study optometry in Dehradun?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At Guru Nanak College's School of Paramedical Sciences, Jhajhra, Chakrata Road, Dehradun."
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
-    <?php
-    require "common/header.php";
-    ?>
-    <section class="pageBanner-inner">
-        <div style="background-image: url('upload/optometry-head.webp'); background-repeat: no-repeat; background-size: cover;">
-            <div class="pageBanner-inner_in">
-                <div class="container">
-                    <div class="row align-items-center">
-                        <div class="col-lg-6 col-xl-7">
-                            <div class="pageBanner-inner__content inner-content head-sm text-md-start">
-                                <div class="upper-banner-content">
-                                    <div class="pb-flex d-flex align-items-center justify-content-center justify-content-lg-start mt-3">
-                                        <h5 class=" text-white border-right me-3 pe-3 mb-0">Bachelor of</h5>
-                                    </div>
-                                    <h3 class="mb-1 mt-3">Optometry (B. Optom)</small></h3>
-                                </div>
-                                <a href="https://application.gnc.edu.in/" target="_blank" class="cu-btn cu-btn-100 text-center mt-2 mb-2">
-                                    Apply Now
+<?php require "common/header.php"; ?>
 
-                                </a>
-                                <!-- <a href="upload/pdf/opto.pdf" target="_blank" id="printButton1" target="_blank" class="cu-btn cu-btn-100 cu-btn-white bg-danger text-center mt-0">
-                                    Download Brochure
-                                </a> -->
-                            </div>
-                        </div>
+<div class="gnc-course-page">
+
+<!-- ============ HERO BANNER ============ -->
+<section class="gnc-hero-banner">
+    <div class="gnc-hero-inner">
+        <div class="gnc-container">
+            <div style="display:grid; grid-template-columns: minmax(0, 1.35fr) minmax(320px, 390px); gap: 48px; align-items:center;">
+                <div>
+                    <div class="gnc-hero-dept" data-aos="fade-right" data-aos-duration="500">Best B.Sc Optometry College in Dehradun, Uttarakhand</div>
+                    <h2 class="gnc-hero-name" data-aos="fade-right" data-aos-duration="550">Guru Nanak College</h2>
+                    <p class="gnc-hero-school" data-aos="fade-right" data-aos-duration="575">(School of Paramedical Sciences)</p>
+                    <h1 class="gnc-hero-title" data-aos="fade-right" data-aos-duration="600">
+                        Bachelor of Optometry (B.Optom) - Admission 2027
+                    </h1>
+                    <p class="gnc-hero-desc" data-aos="fade-right" data-aos-duration="700">
+                        A 4-year professional degree in vision care, equipping students with skills in refraction, contact lens fitting, ocular disease diagnosis, and clinical optometry practice.
+                    </p>
+                    <div class="gnc-hero-btns" data-aos="fade-up" data-aos-duration="800">
+                        <a href="https://application.gnc.edu.in/" target="_blank" class="gnc-btn-primary">
+                            Apply Now <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="upload/pdf/opto.pdf" target="_blank" class="gnc-btn-outline">
+                            <i class="fa-solid fa-download"></i> Download Brochure
+                        </a>
                     </div>
-                    <div class="internal-form">
-                        <span id="ee-form-6">
-                            <script src="https://eeconfigstaticfiles.blob.core.windows.net/staticfiles/applycbc/ee-form-widget/form-6/widget.js"></script>
-                        </span>
-                    </div>
+                </div>
+                <div class="gnc-hero-form" data-aos="fade-left" data-aos-duration="700">
+                    <span id="ee-form-6">
+                        <script src="https://eeconfigstaticfiles.blob.core.windows.net/staticfiles/applycbc/ee-form-widget/form-6/widget.js" defer></script>
+                    </span>
                 </div>
             </div>
         </div>
-    </section>
-    
-    <!-- Hero Section -->
-
-  <section class="hero-section">
-            <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-lg-7 animate__animated animate__fadeIn">
-                        <span class="breadcrumb-custom text-uppercase">Department of Paramedical Sciences</span>
-                        <h1 class="display-6 fw-300 my-1">Best B.Sc Optometry College in Dehradun, <span style="color:var(--accent)">Uttarakhand</span> – Guru Nanak College</h1>
-                        <p class="lead text-muted"> Bachelor of Science in Optometry (BSc Optometry) is a four-year 
-                            undergraduate program designed to train
-                        students to become eye care professionals who provide services such as vision testing, prescribing
-                        eyeglasses or contact lenses, and diagnosing and treating eye conditions. Optometry is a healthcare field
-                        that focuses on the prevention, diagnosis, and treatment of visual problems and disorders.</p>
-                       
-
-                     
-                    </div>
-                   <div class="col-lg-5 text-end animate__animated animate__fadeInRight">
-    <div class="premium-card text-start shadow-sm" style="border-left: 5px solid var(--accent)">
-        <i class="fa-solid mb-3 text-muted"></i>
-        <p class="fst-italic text-secondary">
-        “ The B.Sc. Optometry program is designed to develop skilled eye care professionals with a strong understanding of vision science and clinical practices. Through hands-on training in refraction, ocular diseases, contact lens fitting, and advanced diagnostic techniques, students are prepared to deliver quality eye care and support ophthalmic treatments in modern healthcare environments.”
-        </p>
-        <h6 class="mb-0 fw-bold">Dr. Aslam Ahmed</h6>
-        <h6 class="mb-0 fw-bold">Head of Department</h6>
-    </div>
-</div>
-                </div>
-            </div>
-        </section>
-    
-           <div class="container">
-            <div class="quick-nav-card shadow">
-                <div class="row text-center g-4">
-                    <?php
-                    $nav = [
-                        ['icon' => 'fa-globe', 'title' => 'Global Ops'],
-                        ['icon' => 'fa-shuffle', 'title' => 'Exchange'],
-                        ['icon' => 'fa-piggy-bank', 'title' => 'Financing'],
-                        ['icon' => 'fa-graduation-cap', 'title' => 'Grant Aid'],
-                        ['icon' => 'fa-paper-plane', 'title' => 'Apply']
-                    ];
-                    foreach ($nav as $n):
-                    ?>
-                        <div class="col icon-item">
-                            <div class="icon-wrapper shadow-sm">
-                                <i class="fa-solid <?php echo $n['icon']; ?>"></i>
-                            </div>
-                            <p class="small fw-bold mb-0"><?php echo $n['title']; ?></p>
-                        </div>
-                    <?php endforeach; ?>
-                </div>
-            </div>
-        </div>
-        <?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
-
-        <section class="content-zone">
-            <div class="container">
-                <div class="row g-5">
-
-                    <div class="col-lg-4 reveal">
-                        <div class="premium-card">
-                            <h3 class="fw-800 mb-4">Academic <br><span class="text-muted">Edge</span></h3>
-                            <div class="list-item"><i class="fa-solid fa-circle"></i> Industry-Integrated Syllabus</div>
-                            <div class="list-item"><i class="fa-solid fa-circle"></i> Industry-focused programs</div>
-                            <div class="list-item"><i class="fa-solid fa-circle"></i> Modern labs and infrastructure.</div>
-                            <div class="list-item" style="border:none"><i class="fa-solid fa-circle"></i> Practical and skill-based learning</div>
-                            <button class="action-btn" onclick="window.location.href='academic-overview'">
-                                Explore More <i class="fa-solid fa-arrow-right ms-2"></i>
-                            </button>
-                        </div>
-                    </div>
- 
-                    <div class="col-lg-4 reveal">
-                        <div class="premium-card">
-                            <h3 class="fw-800 mb-4">Financial <br><span class="text-muted">Support</span></h3>
-                            <div class="list-item"><i class="fa-solid fa-check-double"></i> Merit-Based Fee Waivers</div>
-                            <div class="list-item"><i class="fa-solid fa-check-double"></i> Uttarakhand Domicile</div>
-                            <div class="list-item"><i class="fa-solid fa-check-double"></i> Sports Category</div>
-                            <div class="list-item" style="border:none"><i class="fa-solid fa-check-double"></i> Social Service (NCC/NSS)</div>
-                            <button class="action-btn" onclick="window.location.href='scholarships'">
-                                View Schemes <i class="fa-solid fa-arrow-right ms-2"></i>
-                            </button>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 reveal">
-                        <div class="premium-card" style="background: rgba(255,255,255,0.05); color: white; border: 1px solid rgba(255,255,255,0.1);">
-                            <h3 class="fw-800 mb-4 text-white">Department <br>At A Glance</h3>
-                            <div class="row g-2">
-                                <?php
-                                $tags = ['Clinical Labs', 'Patents', 'Alumni', 'Workshops', 'Camps', 'Seminars'];
-                                foreach ($tags as $tag):
-                                ?>
-                                    <div class="col-6">
-                                        <div class="p-2 rounded border border-secondary text-center small" style="background: rgba(255,255,255,0.05)">
-                                            <?php echo $tag; ?>
-                                        </div>
-                                    </div>
-                                <?php endforeach; ?>
-                            </div>
-                            <div class="mt-4 pt-4 border-top border-secondary">
-                                <p class="small opacity-75">Join GNC, 700+ students already shaping the future of medicine.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-        <script>
-            const reveals = document.querySelectorAll(".reveal");
-
-            function handleScroll() {
-                const windowHeight = window.innerHeight;
-
-                reveals.forEach((el) => {
-                    const elementTop = el.getBoundingClientRect().top;
-                    const elementBottom = el.getBoundingClientRect().bottom;
-
-                    // When element enters viewport
-                    if (elementTop < windowHeight - 100 && elementBottom > 100) {
-                        el.classList.add("active");
-                    } else {
-                        // 🔥 Force reset when leaving screen (both directions)
-                        el.classList.remove("active");
-                    }
-                });
-            }
-
-            // Run on scroll
-            window.addEventListener("scroll", handleScroll);
-
-            // Run once on load
-            handleScroll();
-        </script>
-        <?php require "rankingbanner.php"; ?>
-   
-
-
-    <section class="gnc-bmrit-section py-5" style="background-color: #ffffff; color: var(--text-dark);">
-        
-
-        <div class="container">
-            <div class="flex-container">
-                <!-- Left Data Column -->
-                <div class="col-data">
-                    <h2>Eligibility & Fee Details</h2>
-                    <a href="upload/pdf/fee/Bsc Opto.jpeg" target="_blank" id="printButton1" target="_blank" class="btn-download">Download Fee Structure</a>
-
-                    <!-- Clickable Tabs Navigation -->
-                    <ul class="nav nav-tabs" id="gncTabs" role="tablist">
-                        <li class="nav-item">
-                            <button class="nav-link active" id="fee-tab" data-bs-toggle="tab" data-bs-target="#fee-content" type="button" role="tab">Fee Structure</button>
-                        </li>
-                        <li class="nav-item">
-                            <button class="nav-link" id="other-tab" data-bs-toggle="tab" data-bs-target="#other-content" type="button" role="tab">Other Fees</button>
-                        </li>
-                    </ul>
-
-                    <div class="tab-content" id="gncTabsContent">
-                        <!-- Tab 1: Fee Structure -->
-                        <div class="tab-pane fade show active" id="fee-content" role="tabpanel">
-                            <p><strong>Eligibility</strong></p>
-                            <p style="font-size: 0.9rem; line-height: 1.5;">The students who have passed 10+2 or had given senior secondary examination with Maths/Biology/Agriculture from any recognized board.</p>
-                            
-                            <p style="font-size: 0.9rem; line-height: 1.5;">The minimum percentage required is 45% for GENERAL/OBC and 40% for ST/SC.</p>
-     
-                            <h5>All India Quota (Amount of fee details in INR)</h5>
-                            <div class="table-responsive">
-                                <table>
-                                    <thead>
-                                        <tr>
-                                            <th>Year</th>
-                                            <th>Heads</th>
-                                            <th>Course Fee (Per Year)</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr>
-                                            <td rowspan="4" style="vertical-align: middle;">1st Year</td>
-                                            <td>Fee</td>
-                                            <td>65,000 /- (Included Power Degree Fee)</td>
-                                        </tr>
-                                        <tr>
-                                            <td>Students Diversity Scholarship</td>
-                                            <td>-</td>
-                                        </tr>
-                                        <tr>
-                                            <td>Merit Scholarship</td>
-                                            <td>-</td>
-                                        </tr>
-                                        <tr>
-                                            <td><strong>Net Academic Fee</strong></td>
-                                            <td><strong>65,000 /- (Included Power Degree Fee)</strong></td>
-                                        </tr>
-                                    </tbody>
-                                </table>
-                            </div>
-
-                            <h5>Merit-Based Scholarships Based on 12th-grade marks applicable first year only</h5>
-                            <div class="table-responsive">
-                                <table>
-                                    <thead>
-                                        <tr>
-                                            <th>Uttarakhand Domicile</th>
-                                            <th>65-75%</th>
-                                            <th>75-85%</th>
-                                            <th>85-95%</th>
-                                            <th>95% and above</th>
-                                            <th>Sports Category</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr>
-                                            <td>10%</td>
-                                            <td>10%</td>
-                                            <td>15%</td>
-                                            <td>20%</td>
-                                            <td>Tuition fee waiver (TFW)</td>
-                                            <td>10%</td>
-                                        </tr>
-                                    </tbody>
-                                </table>
-                            </div>
-                        </div>
-
-                        <!-- Tab 2: Other Fees -->
-                        <div class="tab-pane fade" id="other-content" role="tabpanel">
-                            <h5>One Time Payable Charges in 1st Year (INR)</h5>
-                            <div class="table-responsive">
-                                <table>
-                                    <thead>
-                                        <tr>
-                                            <th>Admission Fee</th>
-                                            <th>Registration Fee</th>
-                                            <th>Uniform</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr>
-                                            <td>8,000</td>
-                                            <td>1,200</td>
-                                            <td>5,999</td>
-                                        </tr>
-                                    </tbody>
-                                </table>
-                            </div>
-
-                            <h5>Other Charges Per Year (INR)</h5>
-                            <div class="table-responsive">
-                                <table>
-                                    <thead>
-                                        <tr>
-                                            <th>Examination Fee</th>
-                                            <th>Lab, Library, Medical Consultation & Ambulance Service</th>
-                                            <th>ERP Membership</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr>
-                                            <td>(Theory Internal / External, Practical Internal / External) As per the University/Board/College Norms Payable</td>
-                                            <td>4,800</td>
-                                            <td>1,500</td>
-                                        </tr>
-                                    </tbody>
-                                </table>
-                            </div>
-
-                            <h5>Optional Fee Par Year (INR)</h5>
-                            <div class="table-responsive">
-                                <table>
-                                    <thead>
-                                        <tr>
-                                            <th>Categories</th>
-                                            <th>Without Package</th>
-                                            <th>With Package</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr>
-                                            <td>Four Sharing Room</td>
-                                            <td>65,000</td>
-                                            <td>58,000</td>
-                                        </tr>
-                                        <tr>
-                                            <td>Three Sharing Room</td>
-                                            <td>78,000</td>
-                                            <td>70,000</td>
-                                        </tr>
-                                        <tr>
-                                            <td>Two Sharing Room</td>
-                                            <td>90,000</td>
-                                            <td>80,000</td>
-                                        </tr>
-                                        <tr>
-                                            <td>Single Room</td>
-                                            <td>1,20,000</td>
-                                            <td>1,10,000</td>
-                                        </tr>
-                                        <tr>
-                                            <td colspan="2">Hostel Enrollment & Furnishing Fee: Rs.5,000/- (To be paid once)</td>
-                                            <td>Laundry Charges: Rs.4800/- Per Year</td>
-                                        </tr>
-                                    </tbody>
-                                </table>
-                            </div>
-                        </div>
-                    </div>
-
-                   
-                </div>
-
-                <!-- Right Video Column -->
-                <div class="col-video">
-                    <div class="video-wrapper">
-                        <iframe src="https://www.youtube.com/embed/RqpEYUvQKG4?autoplay=1&mute=1&playlist=RqpEYUvQKG4&loop=1" title="BSC Optometry Program Video" allowfullscreen></iframe>
-                    </div>
-                   
-                      <div class="note-box">
-                        <h4 style="font-size: 1.1rem; font-weight: 800; margin-bottom: 15px; color: var(--text-dark);">Note:</h4>
-                        <ul style="padding-left: 20px; font-size: 1rem; color: var(--text-gray);">
-                            <li style="margin-bottom: 10px;">These scholarships are available in addition to merit-based scholarships:
-                                <ol style="margin-top: 8px;">
-                                    <li>10% scholarship on Tuition Fee (after merit scholarship) to Girl Candidate (only in 1st year).</li>
-                                    <li>10% scholarship on Tuition Fee (after merit scholarship) to Orphan (only in 1st year).</li>
-                                    <li>10% scholarship on Tuition Fee (after merit scholarship) to Sibling of Guru Nanak College (only in 1st year).</li>
-                                </ol>
-                            </li>
-                            <li>Merit-based scholarships can be combined with other scholarships (e.g., Uttarakhand Domicile, Girl Child, etc.) upon approval.</li>
-                        </ul>
-                    </div>
-                     
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Include Bootstrap JS (Required for the tabs to click/switch) -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Kalpana Chawla Section -->
-   
-   
-<section class="gnc-simple-bento" style="background-color: #ffffff; padding-bottom:20px;">
-    
-
-    <div class="gnc-bento-container">
-        
-       
-        <div class="gnc-bento-item" data-aos="fade-up" data-aos-duration="600" style="background-color: rgb(3 175 255)">
-            <h2 class="gnc-bento-ian">Important Academic Notes</h2>
-            <ul class="gnc-arrow-list ">
-                <li>Examination Fees: External as per the University/Board/ College Norms Payable.</li>
-                <li>Career Development, Recruitment & Entrepreneurship: Ref - Power Degree by Career Buddy Club.</li>
-                <li>Dissertation Charges: Rs.5,000/- (To be paid in final year) Shall be Applicable for selected courses as per the university curriculum.</li>
-                <li>Transportation Fee (Optional): Applicable for transportation to and from Dehradun city & around for day scholars as per distance.</li>
-                <li>Transportation Fee (Optional): Applicable for internship/clinical posting/On-Job Training for both hostellers & day scholars.</li>
-                <li>Package seats are offered for the complete duration of course only.</li>
-            </ul>
-        </div>
-
-        <!-- RIGHT COLUMN STACK -->
-        <div class="right-stack">
-            
-            <!-- RIGHT TOP RECTANGLE: KALPANA CHAWLA -->
-            <div class="gnc-bento-item bg-very-light" data-aos="fade-right" data-aos-duration="800">
-                <h2 class="text-orange">Kalpana Chawla Scholarship</h2>
-                <p><strong>A special opportunity for top-performing 5% students:</strong></p>
-                <p>Eligibility: students, who perform the best in calendar year, 10% or 20% based on the student's internal marks and 75% attendance each year will be awarded scholarship to those meritorious students.</p>
-            </div>
-
-            <!-- RIGHT BOTTOM RECTANGLE: ADMISSION PROCEDURE -->
-            <div class="gnc-bento-item bg-light-grey" style="flex: 1;" data-aos="fade-right" data-aos-duration="800">
-                <h3 class="">Admission Procedure</h3>
-                <p>Admission to our program is determined by a merit-based selection process, which takes into account the marks obtained in the qualifying examination.</p>
-                <p>Additionally, the university conducts Counselling with all applicants to assess their eligibility for admission.</p>
-                <a href="https://application.gnc.edu.in/" target="_blank" class="gnc-simple-btn">Apply Now <i class="fas fa-arrow-right ms-2"></i></a>
-            </div>
-
-        </div>
-
     </div>
 </section>
 
-  
-  <!-- Academic Innovation  -->
-<section class="cu-innovation-section my-5">
-    <div class="container-fluid px-lg-5">
+<!-- ============ QUICK STATS STRIP ============ -->
+<?php if (is_file(__DIR__ . '/common/breadcrumb.php')) { require_once __DIR__ . '/common/breadcrumb.php'; gnc_breadcrumb(); } ?>
 
-        <div class="text-center mb-5 scroll-reveal">
-            <div class="text-center mb-5">
-                <h6 class="text-uppercase tracking-widest text-theme fw-bold">Academic Innovation</h6>
-                <h2 class="display-3 gradient-text">Excellence Redefined</h2>
+<!-- ============ ABOUT THE PROGRAM ============ -->
+<section class="gnc-about-sec gnc-section">
+    <div class="gnc-container">
+        <div class="gnc-about-grid">
+            <div class="gnc-about-content" data-aos="fade-right" data-aos-duration="600">
+                <div class="gnc-sec-heading">
+                    <span class="gnc-label">About the Program</span>
+                    <h2>B.Sc Optometry College in Dehradun, <span>Uttarakhand</span> &mdash; Guru Nanak College</h2>
+                </div>
+                <p>Bachelor of Science in Optometry (B.Sc Optometry) is a four-year professional degree that prepares students to become eye care professionals who provide services such as vision testing, prescribing eyeglasses or contact lenses, and diagnosing and treating eye conditions. The program covers anatomy, physiology, optics, pharmacology, binocular vision, and clinical optometry.</p>
+                <p>Choosing the best B.Sc Optometry college in Dehradun ensures quality clinical training with modern vision labs, while best optometry college in Uttarakhand offers hands-on experience with advanced eye testing and diagnostic equipment in a progressive academic environment.</p>
+            </div>
+            <div data-aos="fade-left" data-aos-duration="700">
+                <div class="gnc-hod-card">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <blockquote>
+                        The B.Sc Optometry program is designed to develop skilled eye care professionals with a strong understanding of vision science and clinical practices. Through hands-on training in refraction, ocular diseases, contact lens fitting, and advanced diagnostic techniques, students are prepared to deliver quality eye care and support ophthalmic treatments in modern healthcare environments.
+                    </blockquote>
+                    <div class="hod-name">Dr. Aslam Ahmed</div>
+                    <div class="hod-title">Head of Department</div>
+                </div>
             </div>
         </div>
+    </div>
+</section>
 
-        <div class="row g-0 shadow-lg rounded-4 overflow-hidden border scroll-reveal">
+<!-- ============ WHY GNC - EDGE SECTION (Dark, Numbered Grid) ============ -->
+<section class="gnc-edge-sec gnc-section">
+    <div class="gnc-container">
+        <div class="gnc-sec-heading text-center text-white" data-aos="fade-up" data-aos-duration="500">
+            <span class="gnc-label">The GNC Edge</span>
+            <h2>Why Students Choose <span>Guru Nanak College</span></h2>
+            <p class="gnc-sub">Our program goes beyond textbooks. Here's what sets us apart in paramedical education.</p>
+        </div>
+        <div class="gnc-edge-grid">
+            <?php
+            $edges = [
+                ['num'=>'01','title'=>'Industry-Integrated Syllabus','desc'=>'Curriculum designed with input from leading ophthalmologists, optometrists and eye care industry professionals.'],
+                ['num'=>'02','title'=>'Advanced Vision Labs','desc'=>'Fully-equipped optometry labs with modern refraction, slit-lamp, fundus camera and contact lens fitting equipment.'],
+                ['num'=>'03','title'=>'Clinical Hospital Training','desc'=>'Guaranteed clinical rotations at eye hospitals and vision care centres for hands-on patient experience.'],
+                ['num'=>'04','title'=>'Expert Faculty','desc'=>'Learn from experienced optometrists, ophthalmologists and vision science specialists with clinical expertise.'],
+                ['num'=>'05','title'=>'Merit-Based Scholarships','desc'=>'Up to full tuition fee waiver for top performers, plus Kalpana Chawla Scholarship for the best 5%.'],
+                ['num'=>'06','title'=>'100% Placement Assistance','desc'=>'Dedicated placement cell with training in interview skills, resume building and industry connect.'],
+            ];
+            foreach ($edges as $i => $edge): ?>
+            <div class="gnc-edge-item" data-aos="fade-up" data-aos-duration="500" data-aos-delay="<?= $i * 100 ?>">
+                <div class="gnc-edge-num"><?= $edge['num'] ?></div>
+                <h4><?= $edge['title'] ?></h4>
+                <p><?= $edge['desc'] ?></p>
+            </div>
+            <?php endforeach; ?>
+        </div>
+    </div>
+</section>
 
-            <div class="col-lg-7 bg-white p-4 p-md-5">
-                <div class="d-flex align-items-center mb-4">
-                    <div class="accent-line me-3"></div>
-                    <h3 class="fw-bold m-0 h4">Faculty's Best Practices</h3>
+<?php require "rankingbanner.php"; ?>
+
+<!-- ============ FEE STRUCTURE ============ -->
+<section class="gnc-fee-sec gnc-section" id="fees">
+    <div class="gnc-container">
+        <div class="gnc-sec-heading" data-aos="fade-up">
+            <span class="gnc-label">Fees &amp; Eligibility</span>
+            <h2>B.Sc Optometry Fee Structure &amp; <span>Admission Details</span></h2>
+        </div>
+        <div class="gnc-fee-layout">
+            <div data-aos="fade-right" data-aos-duration="600">
+                <!-- Fee Tabs -->
+                <div class="gnc-fee-tabs" id="feeTabBtns">
+                    <button class="gnc-fee-tab active" onclick="switchFeeTab(0)">Course Fee</button>
+                    <button class="gnc-fee-tab" onclick="switchFeeTab(1)">Other Charges</button>
+                    <button class="gnc-fee-tab" onclick="switchFeeTab(2)">Hostel Fee</button>
                 </div>
 
-                <div class="practice-list-container">
-                    <?php
-                    $practices = [
-                        "Focus on clinical optometry skills and patient eye examination techniques.",
-                        "Evidence-based practice in vision care and optical science.",
-                        "Case-based learning for diagnosing refractive and ocular disorders.",
-                        "Integrated learning combining theory with clinical eye care.",
-                        "Use of advanced diagnostic instruments like slit lamps and retinoscopes.",
-                        "Peer learning and patient case discussions.",
-                        "Outcome-based vision correction and treatment planning.",
-                        "Experienced faculty with strong clinical and academic expertise."
-                    ];
-                    foreach ($practices as $index => $text):
-                    ?>
-                        <div class="practice-row d-flex align-items-center scroll-item">
-                            <span class="check-icon"><i class="fa-solid fa-check"></i></span>
-                            <p class="mb-0 ms-3 fw-semibold text-secondary small"><?php echo $text; ?></p>
-                        </div>
+                <!-- Tab 0: Course Fee -->
+                <div class="gnc-fee-panel" id="feePanel0">
+                    <div style="margin-bottom:20px;">
+                        <h5 style="font-size:0.9rem;font-weight:700;color:var(--text-dark);margin-bottom:8px;">Eligibility</h5>
+                        <p style="font-size:0.88rem;">Students who have passed 10+2 with Maths/Biology/Agriculture from any recognized board. Minimum 45% for General/OBC and 40% for ST/SC.</p>
+                    </div>
+
+                    <h5 style="font-size:0.9rem;font-weight:700;color:var(--text-dark);margin-bottom:12px;">All India Quota (Amount in INR)</h5>
+                    <table class="gnc-fee-table">
+                        <thead><tr><th>Year</th><th>Heads</th><th>Course Fee (Per Year)</th></tr></thead>
+                        <tbody>
+                            <tr><td rowspan="4" style="vertical-align:middle;font-weight:700;">1st Year</td><td>Fee</td><td>65,000 /- (Incl. Power Degree Fee)</td></tr>
+                            <tr><td>Students Diversity Scholarship</td><td>-</td></tr>
+                            <tr><td>Merit Scholarship</td><td>-</td></tr>
+                            <tr><td><strong>Net Academic Fee</strong></td><td><strong>65,000 /- (Incl. Power Degree Fee)</strong></td></tr>
+                        </tbody>
+                    </table>
+
+                    <h5 style="font-size:0.9rem;font-weight:700;color:var(--text-dark);margin:24px 0 12px;">Merit-Based Scholarships (Based on 12th-grade marks, 1st year only)</h5>
+                    <table class="gnc-fee-table">
+                        <thead><tr><th>Uttarakhand Domicile</th><th>65-75%</th><th>75-85%</th><th>85-95%</th><th>95%+</th><th>Sports</th></tr></thead>
+                        <tbody><tr><td>10%</td><td>10%</td><td>15%</td><td>20%</td><td>TFW</td><td>10%</td></tr></tbody>
+                    </table>
+                    <div style="margin-top:16px;">
+                        <a href="upload/pdf/fee/Bsc Opto.jpeg" target="_blank" class="gnc-btn-primary" style="font-size:0.8rem;padding:10px 24px;">
+                            <i class="fa-solid fa-download"></i> Download Full Fee Structure
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tab 1: Other Charges -->
+                <div class="gnc-fee-panel" id="feePanel1" style="display:none;">
+                    <h5 style="font-size:0.9rem;font-weight:700;color:var(--text-dark);margin-bottom:12px;">One Time Payable Charges in 1st Year (INR)</h5>
+                    <table class="gnc-fee-table">
+                        <thead><tr><th>Admission Fee</th><th>Registration Fee</th><th>Uniform</th></tr></thead>
+                        <tbody><tr><td>8,000</td><td>1,200</td><td>5,999</td></tr></tbody>
+                    </table>
+                    <h5 style="font-size:0.9rem;font-weight:700;color:var(--text-dark);margin:24px 0 12px;">Other Charges Per Year (INR)</h5>
+                    <table class="gnc-fee-table">
+                        <thead><tr><th>Examination Fee</th><th>Lab, Library, Medical &amp; Ambulance</th><th>ERP Membership</th></tr></thead>
+                        <tbody><tr><td>As per University/Board/College Norms</td><td>4,800</td><td>1,500</td></tr></tbody>
+                    </table>
+                </div>
+
+                <!-- Tab 2: Hostel Fee -->
+                <div class="gnc-fee-panel" id="feePanel2" style="display:none;">
+                    <h5 style="font-size:0.9rem;font-weight:700;color:var(--text-dark);margin-bottom:12px;">Hostel Fee Per Year (INR)</h5>
+                    <table class="gnc-fee-table">
+                        <thead><tr><th>Room Type</th><th>Without Package</th><th>With Package</th></tr></thead>
+                        <tbody>
+                            <tr><td>Four Sharing</td><td>65,000</td><td>58,000</td></tr>
+                            <tr><td>Three Sharing</td><td>78,000</td><td>70,000</td></tr>
+                            <tr><td>Two Sharing</td><td>90,000</td><td>80,000</td></tr>
+                            <tr><td>Single Room</td><td>1,20,000</td><td>1,10,000</td></tr>
+                            <tr><td colspan="2"><strong>Hostel Enrollment &amp; Furnishing:</strong> Rs. 5,000 (one time)</td><td><strong>Laundry:</strong> Rs. 4,800/year</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="gnc-fee-sidebar" data-aos="fade-left" data-aos-duration="700">
+                <div class="gnc-fee-video">
+                    <iframe src="https://www.youtube.com/embed/RqpEYUvQKG4?autoplay=1&mute=1&playlist=RqpEYUvQKG4&loop=1" title="B.Sc Optometry Program Video" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <div class="gnc-fee-note">
+                    <h5><i class="fa-solid fa-circle-info" style="color:var(--gnc-orange);margin-right:6px;"></i> Important Notes</h5>
+                    <ul>
+                        <li>10% scholarship on Tuition Fee to Girl Candidate (1st year only).</li>
+                        <li>10% scholarship on Tuition Fee to Orphan (1st year only).</li>
+                        <li>10% scholarship on Tuition Fee to Sibling of GNC student (1st year only).</li>
+                        <li>Merit-based scholarships can be combined with other scholarships upon approval.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CURRICULUM / SUBJECTS ============ -->
+<section class="gnc-curriculum-sec gnc-section mb-0" id="curriculum">
+    <div class="gnc-container">
+        <div class="gnc-sec-heading text-center" data-aos="fade-up">
+            <span class="gnc-label">Program Curriculum</span>
+            <h2>Year-wise <span>Subject Breakdown</span></h2>
+            <p class="gnc-sub">Structured learning from vision science fundamentals to advanced clinical optometry across 4 years.</p>
+        </div>
+
+        <?php
+        $curriculum = [
+            ['year'=>'1st','label'=>'Y1','title'=>'Foundation Year','subjects'=>['Human Anatomy','Human Physiology','Biochemistry','Geometric &amp; Physical Optics','Psychology','Microbiology','English Communication','Computer Applications']],
+            ['year'=>'2nd','label'=>'Y2','title'=>'Clinical Sciences','subjects'=>['Visual Optics','Ocular Anatomy &amp; Physiology','Pharmacology','Pathology','Clinical Refraction','Ophthalmic Instruments','Optometric Dispensing','Community Ophthalmology']],
+            ['year'=>'3rd','label'=>'Y3','title'=>'Advanced Optometry','subjects'=>['Binocular Vision &amp; Orthoptics','Contact Lens Practice','Ocular Disease &amp; Therapeutics','Pediatric Optometry','Low Vision Aids','Investigative Optometry','Research Methodology','Clinical Practicum']],
+            ['year'=>'4th','label'=>'Y4','title'=>'Specialization &amp; Clinical','subjects'=>['Advanced Contact Lenses','Neuro-Ophthalmology','Geriatric Optometry','Optical Business Management','Advanced Clinical Optometry','Hospital Rotation &amp; Internship','Research Project &amp; Dissertation','Professional Ethics &amp; Practice']],
+        ];
+        foreach ($curriculum as $i => $yr): ?>
+        <div class="gnc-accord-item <?= $i===0?'active':'' ?>" data-aos="fade-up" data-aos-delay="<?= $i*100 ?>">
+            <div class="gnc-accord-header" onclick="toggleAccord(this)">
+                <h4><span class="yr-badge"><?= $yr['label'] ?></span> <?= $yr['title'] ?> &mdash; <?= $yr['year'] ?> Year</h4>
+                <button class="gnc-accord-toggle"><i class="fa-solid fa-chevron-down"></i></button>
+            </div>
+            <div class="gnc-accord-body">
+                <div class="gnc-accord-inner">
+                    <?php foreach ($yr['subjects'] as $subj): ?>
+                    <div class="gnc-subj-chip"><i class="fa-solid fa-circle-check"></i> <?= $subj ?></div>
                     <?php endforeach; ?>
                 </div>
+            </div>
+        </div>
+        <?php endforeach; ?>
 
-                <div class="assessment-quote mt-4 p-3 rounded-3 scroll-item">
-                    <p class="mb-0 x-small text-muted">
-                        <i class="fa-solid fa-circle-info text-theme me-2"></i>
+        
+    </div>
+</section>
+
+<!-- ============ CAREER PROSPECTS ============ -->
+<section class="gnc-career-sec gnc-section pt-0" id="careers">
+    <div class="gnc-container">
+        <div class="gnc-sec-heading text-center" data-aos="fade-up">
+            <span class="gnc-label">Career Outcomes</span>
+            <h2>Career Prospects After <span>B.Sc Optometry</span></h2>
+            <p class="gnc-sub">Shape the future of vision care and eye health with diverse career pathways.</p>
+        </div>
+        <div class="gnc-career-grid">
+            <?php
+            $careers = [
+                ['icon'=>'fa-eye','bg'=>'bg-blue','title'=>'Clinical Optometrist','desc'=>'Conducting comprehensive eye exams and prescribing corrective lenses in hospitals and clinics.'],
+                ['icon'=>'fa-glasses','bg'=>'bg-navy','title'=>'Contact Lens Specialist','desc'=>'Fitting and managing contact lenses for vision correction and therapeutic purposes.'],
+                ['icon'=>'fa-hospital','bg'=>'bg-green','title'=>'Hospital Optometrist','desc'=>'Working in ophthalmology departments assisting in diagnosis and treatment of eye conditions.'],
+                ['icon'=>'fa-eye-dropper','bg'=>'bg-orange','title'=>'Vision Therapist','desc'=>'Providing therapy for visual disorders, eye coordination issues, and binocular vision problems.'],
+                ['icon'=>'fa-industry','bg'=>'bg-blue','title'=>'Optical Industry Professional','desc'=>'Working with optical companies in lens manufacturing, quality control, and technical sales.'],
+                ['icon'=>'fa-chalkboard-user','bg'=>'bg-navy','title'=>'Optometry Lecturer','desc'=>'Teaching and mentoring future optometry students in academic institutions.'],
+            ];
+            foreach ($careers as $i => $c): ?>
+            <div class="gnc-career-card" data-aos="fade-up" data-aos-delay="<?= $i * 80 ?>">
+                <div class="gnc-career-icon <?= $c['bg'] ?>"><i class="fa-solid <?= $c['icon'] ?>"></i></div>
+                <h4><?= $c['title'] ?></h4>
+                <p><?= $c['desc'] ?></p>
+            </div>
+            <?php endforeach; ?>
+        </div>
+    </div>
+</section>
+
+<!-- ============ ACADEMIC INNOVATION ============ -->
+<section class="gnc-innovation-sec gnc-section">
+    <div class="gnc-container">
+        <div class="gnc-sec-heading text-center" data-aos="fade-up">
+            <span class="gnc-label">Academic Innovation</span>
+            <h2>Excellence <span>Redefined</span></h2>
+        </div>
+        <div class="gnc-innov-grid" data-aos="fade-up" data-aos-duration="700">
+            <div class="gnc-innov-left">
+                <div style="display:flex;align-items:center;gap:12px;margin-bottom:28px;">
+                    <div style="width:4px;height:28px;background:var(--gnc-orange);border-radius:2px;"></div>
+                    <h3 style="font-size:1.15rem;font-weight:800;margin:0;">Faculty&rsquo;s Best Practices</h3>
+                </div>
+                <?php
+                $practices = [
+                    "Focus on clinical optometry skills and patient eye examination techniques.",
+                    "Evidence-based practice in vision care and optical science.",
+                    "Case-based learning with real patient eye conditions.",
+                    "Integrated learning combining theory with clinical eye care.",
+                    "Training on advanced ophthalmic instruments and diagnostic tools.",
+                    "Peer learning and collaborative clinical case discussions.",
+                    "Outcome-based vision correction and treatment planning.",
+                    "Experienced faculty with clinical and industry expertise."
+                ];
+                foreach ($practices as $p): ?>
+                <div class="gnc-practice-item">
+                    <div class="gnc-practice-check"><i class="fa-solid fa-check"></i></div>
+                    <span><?= $p ?></span>
+                </div>
+                <?php endforeach; ?>
+
+                <div style="margin-top:24px;padding:16px;background:var(--bg-light);border-radius:var(--radius-sm);border:1px dashed #cbd5e1;">
+                    <p style="font-size:0.82rem;margin:0;color:var(--text-muted);">
+                        <i class="fa-solid fa-circle-info" style="color:var(--gnc-orange);margin-right:6px;"></i>
                         <strong>Assessment Methods:</strong> Clinical eye examinations, practical demonstrations, case presentations, viva, and continuous evaluation.
                     </p>
                 </div>
             </div>
-
-            <div class="col-lg-5 bg-light border-start p-4 p-md-5 d-flex flex-column justify-content-between">
-                <div>
-                    <h4 class="fw-bold mb-4">Student Empowerment</h4>
-
-                    <div class="empower-card mb-3 p-3 scroll-item shadow-sm">
-                        <div class="d-flex align-items-center">
-                            <div class="icon-box-small me-3">
-                                <i class="fa-solid fa-bed-pulse"></i>
-                            </div>
-                            <div>
-                                <h6 class="fw-bold mb-0 small">Clinical Exposure</h6>
-                                <p class="x-small text-muted mb-0">Hands-on eye examinations in hospitals and vision care clinics.</p>
-                            </div>
-                        </div>
+            <div class="gnc-innov-right">
+                <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:20px;">Student Empowerment</h4>
+                <div class="gnc-empower-card">
+                    <div class="gnc-empower-icon"><i class="fa-solid fa-bed-pulse"></i></div>
+                    <div>
+                        <h5>Clinical Eye Care Exposure</h5>
+                        <p>Hands-on eye examinations in hospitals and vision care clinics.</p>
                     </div>
-
-                    <div class="empower-card mb-3 p-3 scroll-item shadow-sm">
-                        <div class="d-flex align-items-center">
-                            <div class="icon-box-small me-3">
-                                <i class="fa-solid fa-certificate"></i>
-                            </div>
-                            <div>
-                                <h6 class="fw-bold mb-0 small">Specialized Certifications</h6>
-                                <p class="x-small text-muted mb-0">Training in contact lenses, refraction, and optical dispensing.</p>
-                            </div>
-                        </div>
+                </div>
+                <div class="gnc-empower-card">
+                    <div class="gnc-empower-icon"><i class="fa-solid fa-certificate"></i></div>
+                    <div>
+                        <h5>Specialized Certifications</h5>
+                        <p>Training in contact lenses, refraction techniques, and optical dispensing workshops.</p>
                     </div>
-
-                    <div class="empower-card mb-4 p-3 scroll-item shadow-sm">
-                        <div class="d-flex align-items-center">
-                            <div class="icon-box-small me-3">
-                                <i class="fa-solid fa-handshake-angle"></i>
-                            </div>
-                            <div>
-                                <h6 class="fw-bold mb-0 small">Community Outreach</h6>
-                                <p class="x-small text-muted mb-0">Organizing eye camps and vision screening programs.</p>
-                            </div>
-                        </div>
+                </div>
+                <div class="gnc-empower-card">
+                    <div class="gnc-empower-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+                    <div>
+                        <h5>Community Outreach</h5>
+                        <p>Organizing free eye camps and vision screening programs in rural areas.</p>
                     </div>
-
-                    <div class="empower-card mb-4 p-3 scroll-item shadow-sm">
-                        <div class="d-flex align-items-center">
-                            <div class="icon-box-small me-3">
-                                <div class="bg-danger-light">
-                                    <i class="fa-solid fa-microscope"></i>
-                                </div>
-                            </div>
-                            <div>
-                                <h6 class="fw-bold mb-0 small">Research & Innovation</h6>
-                                <p class="x-small text-muted mb-0">Encouraging research in vision science and eye care technologies.</p>
-                            </div>
-                        </div>
+                </div>
+                <div class="gnc-empower-card">
+                    <div class="gnc-empower-icon"><i class="fa-solid fa-microscope"></i></div>
+                    <div>
+                        <h5>Research &amp; Innovation</h5>
+                        <p>Encouraging research in vision science and eye care technologies.</p>
                     </div>
-
-                    <div class="row g-2 scroll-item">
-                        <div class="col-6">
-                            <div class="p-2 border rounded-3 bg-white text-center">
-                                <span class="d-block fw-bold text-theme h5 mb-0">8+</span>
-                                <span class="x-small text-uppercase fw-bold text-muted">Vision Labs</span>
-                            </div>
-                        </div>
-                        <div class="col-6">
-                            <div class="p-2 border rounded-3 bg-white text-center">
-                                <span class="d-block fw-bold text-theme h5 mb-0">100%</span>
-                                <span class="x-small text-uppercase fw-bold text-muted">Clinical Training</span>
-                            </div>
-                        </div>
+                </div>
+                <div class="gnc-mini-stats">
+                    <div class="gnc-mini-stat">
+                        <span class="num">10+</span><span class="label">Vision Labs</span>
                     </div>
-
+                    <div class="gnc-mini-stat">
+                        <span class="num">100%</span><span class="label">Hands-on Training</span>
+                    </div>
                 </div>
             </div>
-
         </div>
     </div>
 </section>
 
-<!-- Career prospects -->
-<section class="gnc-bmrit-wrapper">
-    <div class="container-fluid px-lg-5">
-        
-        <div class="text-center mb-5 bmr-reveal">
-            <h2 class="fw-extrabold display-5 mb-2" style="color: #0f9af1;">Career Prospects After B.Sc Optometry</h2>
-            <p class="fw-bold text-uppercase tracking-wider" style="color: #fb7b1c;">Build a Career in Vision Care & Eye Health</p>
-        </div>
-
-        <div class="row g-4">
-            <div class="col-lg-6 bmr-reveal">
-                <div class="career-glass-grid">
-
-                    <div class="career-node bmr-item">
-                        <div class="node-icon"><i class="fa-solid fa-eye"></i></div>
-                        <div class="node-text">
-                            <h6>Optometrist</h6>
-                            <span>Conduct eye exams and prescribe corrective lenses.</span>
-                        </div>
-                    </div>
-
-                    <div class="career-node bmr-item">
-                        <div class="node-icon"><i class="fa-solid fa-glasses"></i></div>
-                        <div class="node-text">
-                            <h6>Contact Lens Specialist</h6>
-                            <span>Fit and manage contact lenses for vision correction.</span>
-                        </div>
-                    </div>
-
-                    <div class="career-node bmr-item">
-                        <div class="node-icon"><i class="fa-solid fa-hospital-user"></i></div>
-                        <div class="node-text">
-                            <h6>Clinical Optometrist</h6>
-                            <span>Work in hospitals assisting in diagnosis and treatment of eye conditions.</span>
-                        </div>
-                    </div>
-
-                    <div class="career-node bmr-item">
-                        <div class="node-icon"><i class="fa-solid fa-eye-dropper"></i></div>
-                        <div class="node-text">
-                            <h6>Vision Therapist</h6>
-                            <span>Provide therapy for visual disorders and eye coordination issues.</span>
-                        </div>
-                    </div>
-
-                    <div class="career-node bmr-item">
-                        <div class="node-icon"><i class="fa-solid fa-industry"></i></div>
-                        <div class="node-text">
-                            <h6>Optical Industry Professional</h6>
-                            <span>Work with optical companies in lens manufacturing and sales.</span>
-                        </div>
-                    </div>
-
-                    <div class="career-node bmr-item">
-                        <div class="node-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
-                        <div class="node-text">
-                            <h6>Optometry Lecturer</h6>
-                            <span>Teach and mentor future optometry students.</span>
-                        </div>
-                    </div>
-
+<!-- ============ WHY JOIN GNC ============ -->
+<section class="gnc-why-sec gnc-section">
+    <div class="gnc-container">
+        <div class="gnc-why-grid">
+            <div class="gnc-why-content" data-aos="fade-right" data-aos-duration="600">
+                <div class="gnc-sec-heading text-white">
+                    <span class="gnc-label">Why GNC for B.Sc Optometry</span>
+                    <h2>Why Join Guru Nanak College For B.Sc Optometry in <span>Dehradun?</span></h2>
                 </div>
+                <p>Optometry, part of Guru Nanak College's School of Paramedical Sciences, Dehradun, focuses on excellence in eye care education. Our goal is to develop skilled optometry professionals ready to deliver quality vision care globally.</p>
+                <ul class="gnc-check-list">
+                    <li><i class="fa-solid fa-check"></i> A well-stocked, centrally managed library.</li>
+                    <li><i class="fa-solid fa-check"></i> Modern laboratories equipped with the latest technology.</li>
+                    <li><i class="fa-solid fa-check"></i> Highly qualified and experienced faculty.</li>
+                    <li><i class="fa-solid fa-check"></i> Innovative teaching methods combining traditional and modern techniques.</li>
+                    <li><i class="fa-solid fa-check"></i> Value-based education focusing on critical thinking and research capacity.</li>
+                    <li><i class="fa-solid fa-check"></i> Extensive placement training for successful healthcare careers.</li>
+                </ul>
+                <a href="https://application.gnc.edu.in/" target="_blank" class="gnc-btn-primary">
+                    Apply Now <i class="fa-solid fa-arrow-right"></i>
+                </a>
             </div>
-
-            <div class="col-lg-6 bmr-reveal">
-                <div class="gnc-benefits-card bmr-item">
-                    <div class="benefits-image-wrapper">
-                        <img src="upload/hero/radio-4.webp" alt="Optometry Training" width="auto" height="auto">
-                        <div class="benefits-overlay">
-                            <h3 class="fw-bold">Why GNC for B.Sc Optometry?</h3>
-                        </div>
-                    </div>
-                    <div class="benefits-content p-4">
-                        <div class="benefit-row">
-                            <i class="fa-solid fa-circle-check"></i>
-                            <p><strong>Advanced Vision Labs:</strong> Practice with modern eye testing and diagnostic equipment.</p>
-                        </div>
-                        <div class="benefit-row">
-                            <i class="fa-solid fa-circle-check"></i>
-                            <p><strong>Clinical Training:</strong> Real-world exposure in hospitals and eye care centers.</p>
-                        </div>
-                        <div class="benefit-row">
-                            <i class="fa-solid fa-circle-check"></i>
-                            <p><strong>Expert Faculty:</strong> Learn from experienced optometrists and vision care specialists.</p>
-                        </div>
-                    </div>
-                </div>
+            <div class="gnc-why-image" data-aos="fade-left" data-aos-duration="700">
+                <img src="upload/hero/op-03.webp" alt="Optometry Students at GNC Dehradun" width="auto" height="auto" loading="lazy">
             </div>
-
         </div>
     </div>
 </section>
 
-   <!-- IINTEGRATED SECTION  -->
-     <!-- <section class="acp-section">
-       <div class="container">
-        <div class="row">
-            
-            <div class="col-lg-4 student-image-col">
-                <div class="red-vertical-bar"></div>
-                <img src="upload/infra/student-1.webp" alt="GNC Optometry Students" class="student-img-cutout" width="auto" height="auto">
+<!-- ============ SCHOLARSHIPS ============ -->
+<section class="gnc-scholar-sec gnc-section-sm" id="scholarships">
+    <div class="gnc-container">
+        <div class="gnc-sec-heading text-center" data-aos="fade-up">
+            <span class="gnc-label">Financial Support</span>
+            <h2>Scholarships &amp; <span>Academic Notes</span></h2>
+        </div>
+        <div class="gnc-scholar-grid">
+            <div class="gnc-scholar-card highlight" data-aos="fade-right" data-aos-duration="600">
+                <h4><i class="fa-solid fa-award" style="margin-right:8px;"></i> Kalpana Chawla Scholarship</h4>
+                <p><strong>A special opportunity for top-performing 5% students:</strong></p>
+                <p>Students who perform the best in calendar year, 10% or 20% based on the student's internal marks and 75% attendance each year will be awarded scholarship to those meritorious students.</p>
             </div>
-    
-            
-            <div class="col-lg-5 ps-lg-4 acp-text-padding acp-content-col" style="padding-left: 3.5rem !important;">
-                <h3>Career Opportunities in <br>Optometry (BSc Optometry)</h3>
-                <p>College is providing high-tech well-equipped laboratories and advanced medical equipment. This allows students to gain practical experience in a real- world setting, preparing them for their future careers. GNC has strong industry partnerships that provide students with opportunities for internships and placements in leading healthcare institutions.</p>
-                <p>This ensures that students gain exposure to the latest technologies and trends in the field, making them highly sought-after professionals. Education at an affordable cost is its highlight.ience and holistic approach. Education at an affordable cost is its highlight.</p>
-            </div>
-
-            
-            <div class="col-lg-3 salient-features-col" style="padding-bottom: 2rem;">
-                <h6 class="fw-bold mb-4" style="font-size: 1rem;">Curriculum & Training</h6>
-                <ul class="feature-list">
-                    <li><i class="fas fa-check"></i>
-                        <div><b>Foundations:</b> The curriculum of a BSc Optometry program typically includes courses in anatomy and physiology.</div>
-                    </li>
-                    <li><i class="fas fa-check"></i>
-                        <div><b>Core Sciences:</b> In-depth study of optics and pharmacology essential for eye care professionals.</div>
-                    </li>
-                    <li><i class="fas fa-check"></i>
-                        <div><b>Ocular Health:</b> Specialized courses in binocular vision and the study of ocular disease.</div>
-                    </li>
-                    <li><i class="fas fa-check"></i>
-                        <div><b>Clinical Practice:</b> Students receive clinical training in optometry procedures and techniques.</div>
-                    </li>
-                    <li><i class="fas fa-check"></i>
-                        <div><b>Specialized Skills:</b> Hands-on training including refraction and contact lens fitting.</div>
-                    </li>
-                    <li><i class="fas fa-check"></i>
-                        <div><b>Rehabilitation:</b> Focused training on visual rehabilitation to prepare students for clinical excellence.</div>
-                    </li>
+            <div class="gnc-scholar-card" data-aos="fade-left" data-aos-duration="600">
+                <h4><i class="fa-solid fa-clipboard-list" style="color:var(--gnc-orange);margin-right:8px;"></i> Important Academic Notes</h4>
+                <ul style="padding-left:18px;margin:0;">
+                    <li style="font-size:0.88rem;margin-bottom:8px;color:var(--text-body);">Examination Fees: External as per University/Board/College Norms.</li>
+                    <li style="font-size:0.88rem;margin-bottom:8px;color:var(--text-body);">Career Development via Power Degree by Career Buddy Club.</li>
+                    <li style="font-size:0.88rem;margin-bottom:8px;color:var(--text-body);">Dissertation Charges: Rs. 5,000 (final year, selected courses).</li>
+                    <li style="font-size:0.88rem;margin-bottom:8px;color:var(--text-body);">Transportation Fee (optional): As per distance for day scholars.</li>
+                    <li style="font-size:0.88rem;color:var(--text-body);">Package seats offered for complete course duration only.</li>
                 </ul>
             </div>
         </div>
     </div>
-</section> -->
+</section>
 
-    <!-- BLUE BANNER SECTION: WHY JOIN GNC BMRIT -->
-      <section class="why-join-blue">
-    <div class="container">
-        <div class="row">
+<?php require "application-process.php"; ?>
 
-            <div class="col-lg-8">
-                <div class="why-join-content">
-                    <h3>Why Join Guru Nank College For Bachelor of Optometry (BSc Optometry) in Dehradun?</h3>
-                    <p>Optometry, part of Guru Nanak College's School of Paramedical Sciences, Dehradun, focuses on excellence in health sciences education.</p>
-
-                    <p>Our goal is to develop skilled professionals ready to face global healthcare challenges.
-                       The campus is designed with advanced educational facilities, ensuring a comprehensive learning experience.</p>
-
-                    <ul class="check-list-white">
-                        <li class="d-flex align-items-start mb-3">
-                            
-                            <div class="ms-3">
-                                <p class="mb-0"><b>Students benefit from :</b></p>
-                            </div>
-                        </li>
-
-                        <li class="d-flex align-items-start mb-3">
-                            <i class="fas fa-check mt-1"></i>
-                            <div class="ms-3">
-                                <p class="mb-0">A well-stocked, centrally managed library.</p>
-                            </div>
-                        </li>
-
-                        <li class="d-flex align-items-start mb-3">
-                            <i class="fas fa-check mt-1"></i>
-                            <div class="ms-3">
-                                <p class="mb-0">Modern laboratories equipped with the latest technology.</p>
-                            </div>
-                        </li>
-
-                        <li class="d-flex align-items-start mb-3">
-                            <i class="fas fa-check mt-1"></i>
-                            <div class="ms-3">
-                                <p class="mb-0">Highly qualified and experienced faculty.</p>
-                            </div>
-                        </li>
-
-                        <li class="d-flex align-items-start mb-3">
-                            <i class="fas fa-check mt-1"></i>
-                            <div class="ms-3">
-                                <p class="mb-0">Innovative teaching methods that combine traditional and modern techniques.</p>
-                            </div>
-                        </li>
-
-                        <li class="d-flex align-items-start mb-3">
-                            <i class="fas fa-check mt-1"></i>
-                            <div class="ms-3">
-                                <p class="mb-0">We emphasize value-based education, focusing on developing critical thinking, problem-solving skills, and a capacity for innovation and research.</p>
-                            </div>
-                        </li>
-
-                        <li class="d-flex align-items-start mb-3">
-                            <i class="fas fa-check mt-1"></i>
-                            <div class="ms-3">
-                                <p class="mb-0">Recognizing the importance of career readiness, we offer extensive placement training to prepare our students for successful careers in the healthcare sector.</p>
-                            </div>
-                        </li>
-                    </ul>
-
-                    <a href="https://application.gnc.edu.in/" target="_blank" class="btn-apply-white">Apply Now <i class="fas fa-arrow-right ms-2"></i></a>
-                </div>
-            </div>
+<!-- ============ CTA BANNER ============ -->
+<section class="gnc-cta-banner">
+    <div class="gnc-container">
+        <h3 data-aos="fade-up">Ready to Begin Your Career in Optometry?</h3>
+        <p data-aos="fade-up" data-aos-delay="100">Join 700+ students already shaping the future of vision care and eye health at Guru Nanak College, Dehradun.</p>
+        <div data-aos="fade-up" data-aos-delay="200" style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+            <a href="https://application.gnc.edu.in/" target="_blank" class="gnc-btn-primary">Apply Now <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="contact" class="gnc-btn-outline">Contact Us <i class="fa-solid fa-phone"></i></a>
         </div>
     </div>
 </section>
 
+<!-- ============ QUESTIONS, ANSWERED (SEO FAQ + 2-Col Layout) ============ -->
+<section id="gnc-faq-wrapper" class="optometry-faq-sec">
+    <div class="gnc-container">
+        <div class="optometry-faq-grid">
+            <div data-aos="fade-up">
+                <div class="optometry-faq-eyebrow">FAQ</div>
+                <h2 class="optometry-faq-heading">Questions, <span>answered</span></h2>
+                <p class="optometry-faq-desc">
+                    Secure your seat for B.Sc Optometry Admission 2027 at Guru Nanak College, Dehradun. Apply now or book a campus visit to begin your eye care career.
+                </p>
+                <div class="optometry-faq-contact">
+                    <div class="optometry-faq-contact-row">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <small style="display:block;color:#52607a;font-size:0.74rem;">Admission Helpline</small>
+                            <strong>7300900900</strong>
+                        </div>
+                    </div>
+                    <div class="optometry-faq-contact-row">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <small style="display:block;color:#52607a;font-size:0.74rem;">Email Support</small>
+                            <strong>info@gnc.edu.in</strong>
+                        </div>
+                    </div>
+                </div>
+                <a href="https://application.gnc.edu.in/" target="_blank" rel="noopener noreferrer" class="optometry-faq-btn">
+                    <span>Apply Now</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="optometry-faq-list" data-aos="fade-up" data-aos-delay="80">
+                <details class="gnc-faq-item" open>
+                    <summary>What is B.Sc Optometry?</summary>
+                    <div class="optometry-faq-answer">A four-year undergraduate course that trains eye care professionals to test vision, prescribe glasses and contact lenses, and spot eye conditions that need a doctor.</div>
+                </details>
+                <details class="gnc-faq-item">
+                    <summary>How long is B.Sc Optometry at GNC?</summary>
+                    <div class="optometry-faq-answer">Four years.</div>
+                </details>
+                <details class="gnc-faq-item">
+                    <summary>What is the eligibility for B.Sc Optometry?</summary>
+                    <div class="optometry-faq-answer">10+2 from a recognised board with at least 45% marks (40% for SC/ST).</div>
+                </details>
+                <details class="gnc-faq-item">
+                    <summary>What can I do after B.Sc Optometry?</summary>
+                    <div class="optometry-faq-answer">Work as an optometrist in eye hospitals, clinics and optical chains, join a lens or eyewear company, or open your own practice.</div>
+                </details>
+                <details class="gnc-faq-item">
+                    <summary>Where can I study optometry in Dehradun?</summary>
+                    <div class="optometry-faq-answer">At Guru Nanak College's School of Paramedical Sciences, Jhajhra, Chakrata Road, Dehradun.</div>
+                </details>
+            </div>
+        </div>
+    </div>
+</section>
+</div><!-- .gnc-course-page -->
 
-    <!-- INTEGRATED SECTION END -->
-   <?php require "application-process.php"; ?>
-    <?php require "testimoni-2.php"; ?>
-    <?php require "common/footer.php"; ?>
-   
-    <script>
-    const bmrObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('is-active');
-                const items = entry.target.querySelectorAll('.bmr-item');
-                items.forEach((item, index) => {
-                    setTimeout(() => item.classList.add('is-active'), index * 150);
-                });
-            } else {
-                // This removes classes when you scroll away so they re-animate
-                entry.target.classList.remove('is-active');
-                const items = entry.target.querySelectorAll('.bmr-item');
-                items.forEach(item => item.classList.remove('is-active'));
-            }
-        });
-    }, { threshold: 0.1 });
+<?php require "testimoni-2.php"; ?>
+<?php require "common/footer.php"; ?>
 
-    document.querySelectorAll('.bmr-reveal').forEach(el => bmrObserver.observe(el));
+<script>
+// Initialize AOS
+AOS.init({ once: true, duration: 600 });
+
+// Fee tab switching
+function switchFeeTab(idx) {
+    document.querySelectorAll('.gnc-fee-panel').forEach((p, i) => p.style.display = i === idx ? 'block' : 'none');
+    document.querySelectorAll('.gnc-fee-tab').forEach((t, i) => t.classList.toggle('active', i === idx));
+}
+
+// Curriculum accordion
+function toggleAccord(header) {
+    const item = header.parentElement;
+    const wasActive = item.classList.contains('active');
+    // Close all first
+    document.querySelectorAll('.gnc-accord-item').forEach(el => el.classList.remove('active'));
+    if (!wasActive) item.classList.add('active');
+}
+
+// FAQ accordion
+function toggleFaq(btn) {
+    const item = btn.parentElement;
+    const wasActive = item.classList.contains('active');
+    document.querySelectorAll('.gnc-faq-item').forEach(el => el.classList.remove('active'));
+    if (!wasActive) item.classList.add('active');
+}
 </script>
-        <script>
-            document.addEventListener("DOMContentLoaded", function() {
-                const observerOptions = {
-                    threshold: 0.15 // Trigger when 15% of the element is visible
-                };
 
-                const observer = new IntersectionObserver((entries) => {
-                    entries.forEach(entry => {
-                        if (entry.isIntersecting) {
-                            // Add visible class
-                            entry.target.classList.add("is-visible");
-
-                            // If it's the main container, animate children with delay
-                            const items = entry.target.querySelectorAll('.scroll-item');
-                            items.forEach((item, index) => {
-                                setTimeout(() => {
-                                    item.classList.add("is-visible");
-                                }, index * 100);
-                            });
-                        }
-                    });
-                }, observerOptions);
-
-                // Observe elements
-                document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
-            });
-        </script>
-
+<!-- Hero form responsive override -->
+<style>
+@media (max-width: 991px) {
+    .gnc-hero-banner > .gnc-hero-inner > .gnc-container > div {
+        grid-template-columns: 1fr !important;
+    }
+    .gnc-hero-form { max-width: 100% !important; }
+    section.gnc-section-sm > .gnc-container > div[style*="grid-template-columns:repeat(4"] {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+@media (max-width: 576px) {
+    section.gnc-section-sm > .gnc-container > div[style*="grid-template-columns:repeat(4"] {
+        grid-template-columns: 1fr !important;
+    }
+}
+</style>
 
 </body>
-
 </html>

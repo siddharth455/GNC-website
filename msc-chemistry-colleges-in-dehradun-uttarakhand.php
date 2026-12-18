@@ -3,12 +3,12 @@
 
 <head>
     <link rel="icon" type="image/webp" href="images/logog.webp">
-    <title>Guru Nanak College | Best M.Sc Chemistry College in Dehradun Uttarakhand</title>
+    <title>M.Sc Chemistry College in Dehradun, Uttarakhand 2027 | GNC</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guru Nanak College, Dehradun’s best M.Sc. Chemistry college. With an innovative curriculum, expert faculty, and advanced research opportunities, the college shapes future leaders in chemistry.">
+    <meta name="description" content="M.Sc Chemistry admission 2027 at Guru Nanak College, Dehradun. Two-year programme with advanced labs and research training. Check eligibility, fees and apply.">
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Guru Nanak College | Best M.Sc Chemistry College in Dehradun Uttarakhand" />
+    <meta property="og:title" content="M.Sc Chemistry College in Dehradun, Uttarakhand 2027 | GNC" />
     <meta property="og:description" content="Guru Nanak College, Dehradun’s best M.Sc. Chemistry college. With an innovative curriculum, expert faculty, and advanced research opportunities, the college shapes future leaders in chemistry." />
     <meta property="og:site_name" content="GNC Dehradun" />
     <meta property="article:publisher" content="https://www.facebook.com/gncmh" />
@@ -184,17 +184,33 @@
         /* --- Hero Section --- */
         .gnc-mb-hero {
             position: relative;
-            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/msc-chem.webp') no-repeat center center;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/l-a/msc-chem.webp') no-repeat center center;
             background-size: cover;
-            padding: 270px 0 80px;
+            padding: 145px 0 70px;
             color: #fff;
         }
 
+        .gnc-mb-hero h2 {
+            font-size: clamp(1.125rem, 1.4vw, 1.375rem);
+        }
+
+        .gnc-mb-hero p {
+            font-size: 0.875rem;
+        }
+
         .gnc-mb-hero .gnc-mb-hero-h1 {
-            font-size: calc(1.8rem + 1.5vw);
-            font-weight: 400;
-            line-height: 1.1;
-            margin: 20px 0;
+            font-size: clamp(1.5rem, 2.5vw, 2rem);
+            font-weight: 700;
+            line-height: 1.2;
+            margin: 16px 0 20px;
+        }
+
+        .gnc-mb-hero .btn-gnc {
+            font-size: 0.875rem;
+            padding: 10px 24px;
         }
 
         /* --- Form Widget --- */
@@ -390,7 +406,7 @@
             padding-top: 205px;
             overflow: visible;
             margin-top: 300px;
-            background-image: url('upload/about-bg.webp');
+            background-image: url('images/l-a/about-bg.webp');
         }
 
         .gnc-mb-advantage::before {
@@ -829,7 +845,7 @@
             position: relative;
             width: 100%;
             height: 100vh;
-            background-image: url('images/gnc-campus.jpg');
+            background-image: url('images/l-a/gnc-campus.jpg');
             background-size: cover;
             background-position: center;
             display: flex;
@@ -1124,8 +1140,13 @@
         }
 
         @media (max-width: 767px) {
+            .gnc-mb-hero {
+                min-height: auto;
+                padding: 115px 0 56px;
+            }
+
             .gnc-mb-hero .gnc-mb-hero-h1 {
-                font-size: 28px;
+                font-size: 1.5rem;
             }
 
             .gnc-mb-advantage {
@@ -1204,7 +1225,7 @@
                         <a href="https://application.gnc.edu.in/" target="_blank" class="btn-gnc btn-gnc-primary">
                             APPLY NOW
                         </a>
-                        <a href="upload/pdf/MSc-Chemistry.pdf" target="_blank" class="btn-gnc btn-gnc-primary">
+                        <a href="/upload/pdf/MSc-Chemistry.pdf" target="_blank" class="btn-gnc btn-gnc-primary">
                             Download Brochure
                         </a>
                     </div>
@@ -1249,7 +1270,7 @@
                 <div class="row g-5 align-items-center">
                     <div class="col-lg-6">
                         <div class="content-img">
-                            <img src="images/msc-chem-1.webp" alt="Laboratory Infrastructure" width="auto" height="auto">
+                            <img src="images/l-a/msc-chem-1.webp" alt="Laboratory Infrastructure" width="auto" height="auto">
                         </div>
                     </div>
                     <div class="col-lg-6">
@@ -1579,7 +1600,7 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="gnc-mb-promo-bg lazy-bg" data-aos="fade-up" data-aos-duration="500" data-bg="images/student.png"></div>
+                        <div class="gnc-mb-promo-bg lazy-bg" data-aos="fade-up" data-aos-duration="500" data-bg="images/l-a/student.png"></div>
                     </div>
                 </div>
             </div>
@@ -1617,15 +1638,15 @@
 
                 <div class="gnc-mb-why-mosaic-col">
                     <div class="gnc-mb-why-mosaic-tall">
-                        <img src="images/msc-chem-3.webp" alt="Chemistry Research" width="auto" height="auto">
+                        <img src="images/l-a/msc-chem-3.webp" alt="Chemistry Research" width="auto" height="auto">
                     </div>
 
                     <div class="gnc-mb-why-mosaic-stacked">
                         <div class="gnc-mb-why-mosaic-square">
-                            <img src="upload/hero/21.webp" alt="Chemistry Lab Session" width="auto" height="auto">
+                            <img src="images/l-a/21.webp" alt="Chemistry Lab Session" width="auto" height="auto">
                         </div>
                         <div class="gnc-mb-why-mosaic-square">
-                            <img src="images/msc-chem-4.webp" alt="Chemistry Students" width="auto" height="auto">
+                            <img src="images/l-a/msc-chem-4.webp" alt="Chemistry Students" width="auto" height="auto">
                         </div>
                     </div>
                 </div>
@@ -1667,7 +1688,7 @@
                     </div>
                     <div class="col-lg-5">
                         <div class="gnc-mb-exchange-img position-relative h-100">
-                            <img src="images/msc-chem-2.webp" alt="Chemistry program"
+                            <img src="images/l-a/msc-chem-2.webp" alt="Chemistry program"
                                 class="w-100 h-100 object-fit-cover" width="auto" height="auto">
                         </div>
                     </div>
@@ -1740,7 +1761,7 @@
                                 <a href="https://gnc.edu.in/campus-life" class="gnc-mb-feature-btn">EXPLORE →</a>
                             </div>
                             <div class="gnc-mb-feature-img">
-                                <img src="images/campus-life.webp" alt="Campus Life" width="auto" height="auto">
+                                <img src="images/l-a/campus-life.webp" alt="Campus Life" width="auto" height="auto">
                             </div>
                         </div>
                     </div>
@@ -1753,7 +1774,7 @@
                                 <a href="https://gnc.edu.in/scholarships" class="gnc-mb-feature-btn">VIEW →</a>
                             </div>
                             <div class="gnc-mb-feature-img">
-                                <img src="upload/infra/placement.webp" alt="Scholarships" width="auto" height="auto">
+                                <img src="images/l-a/placement.webp" alt="Scholarships" width="auto" height="auto">
                             </div>
                         </div>
                     </div>
@@ -1770,7 +1791,7 @@
                                     →</a>
                             </div>
                             <div class="gnc-mb-feature-img">
-                                <img src="images/stude-84.jpeg" alt="Placements" width="auto" height="auto">
+                                <img src="images/l-a/stude-84.jpeg" alt="Placements" width="auto" height="auto">
                             </div>
                         </div>
                     </div>
@@ -1784,7 +1805,7 @@
                                     →</a>
                             </div>
                             <div class="gnc-mb-feature-img">
-                                <img src="upload/infra/gnc.webp" alt="Academic Overview" width="auto" height="auto">
+                                <img src="images/l-a/gnc.webp" alt="Academic Overview" width="auto" height="auto">
                             </div>
                         </div>
                     </div>

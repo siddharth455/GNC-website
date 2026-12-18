@@ -21,8 +21,6 @@
     <!-- Apply form widget (preconnect for faster load) -->
     <link rel="preconnect" href="https://eeconfigstaticfiles.blob.core.windows.net" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <style>
         :root {
@@ -1813,8 +1811,6 @@ Unlike a study tour, this is long-term career development pathway that prepares 
 
     <?php require "common/footer.php" ?>
 
-    <!-- Bootstrap Bundle with Popper -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
     <script>
         document.addEventListener("DOMContentLoaded", function() {

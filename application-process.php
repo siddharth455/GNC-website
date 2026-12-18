@@ -1,254 +1,349 @@
 <style>
-    .aboutProgram {
-        margin-bottom: 30px;
+    .ap-section {
+        padding: 50px 0;
+        background: #fff;
+        margin-bottom: 10px;
     }
-
-    .aboutProgram.main h1,
-    .aboutProgram h2 {
-        font-size: 26px;
-        line-height: 26px;
-        margin-bottom: 15px;
-        margin-top: 15px;
-        vertical-align: bottom;
+    .ap-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
     }
-
-    .aboutProgram h3 {
-        font-size: 20px;
-        line-height: 20px;
-        margin: 20px 0 10px;
-    }
-
-    .aboutProgram h3.af-title {
-        font-size: 22px;
-        line-height: 22px;
-        margin-bottom: 20px;
-    }
-
-    .steps ul,
-    .title-number {
+    .ap-row {
         display: flex;
+        gap: 40px;
+        align-items: stretch;
     }
 
-    .steps ul {
-        list-style-type: none;
-        margin: 0;
-        padding: 0;
-        justify-content: space-between;
+    /* ── Left Column ── */
+    .ap-left {
+        flex: 1;
+        min-width: 0;
+    }
+    .ap-heading {
+        font-size: 28px;
+        font-weight: 800;
+        color: #1a1a2e;
+        margin: 0 0 30px;
+        text-align: center;
+    }
+
+    /* Step indicators */
+    .ap-steps-nav {
+        display: flex;
+        justify-content: center;
+        gap: 0;
         position: relative;
+        margin-bottom: 32px;
+        padding: 0 10px;
     }
-
-    .steps {
-        padding: 40px 20px 10px;
-        position: relative;
-        z-index: 1;
-    }
-
-    .stepss span:after {
-        position: absolute;
-        content: "";
-        height: 2px;
-        width: 130%;
-        left: 135%;
-        transform: translateX(-50%);
-        background: #9999993d;
-        z-index: 9;
-        top: 22px;
-    }
-
-    .steps ul li {
-        position: relative;
-        z-index: 99;
-        text-indent: unset !important;
-        opacity: 1 !important;
-        width: auto !important;
-        height: auto !important;
-        background-color: transparent !important;
-        border-top: 0 !important;
-        border-bottom: 0 !important;
-    }
-
-    .steps ul li a {
+    .ap-step-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
         cursor: pointer;
+        flex: 1;
+        position: relative;
+        background: none;
+        border: none;
+        padding: 0;
     }
-
-    .steps ul .active .title-number {
-        color: #fff;
-        background: rgb(3 175 255);
+    /* Connector line between steps */
+    .ap-step-item:not(:last-child)::after {
+        content: '';
+        position: absolute;
+        top: 22px;
+        left: calc(50% + 24px);
+        width: calc(100% - 48px);
+        height: 2px;
+        background: #e0e0e0;
+        z-index: 0;
     }
-
-    .title-text {
-        display: block;
-        font-size: 12px;
-        line-height: 18px;
-        padding-bottom: 5px;
-        color: black;
-        margin-top: 10px;
-        white-space: nowrap;
-        font-weight: bold;
-        text-align: center;
+    .ap-step-item.active:not(:last-child)::after {
+        background: #0f9af1;
     }
-
-    .title p {
-        font-size: 16px;
-        line-height: 18px;
-        padding-bottom: 8px;
-        color: #333;
-        text-align: center;
-    }
-
-    .title-number {
-        font-size: 14px;
+    .ap-step-num {
         width: 44px;
         height: 44px;
         border-radius: 50%;
-        border: 4px solid #f8f9fa;
-        background: #e9ecef;
-        color: #6c757d;
+        display: flex;
         align-items: center;
         justify-content: center;
-        margin: 0 auto;
-        transition: all 0.2s ease-in-out;
-    }
-
-    /* Button styling */
-    a.bfit-btn {
-        display: inline-block;
-        padding: 12px 25px;
-        text-decoration: none;
-        color: white !important;
-        font-weight: bold;
-        border-radius: 5px;
-        text-align: center;
+        font-size: 14px;
+        font-weight: 700;
+        border: 3px solid #e0e0e0;
+        background: #f8f9fa;
+        color: #999;
+        position: relative;
+        z-index: 2;
         transition: all 0.3s ease;
-        margin-right: 10px;
+    }
+    .ap-step-item.active .ap-step-num {
+        background: #0f9af1;
+        border-color: #0f9af1;
+        color: #fff;
+        box-shadow: 0 4px 14px rgba(15,154,241,0.35);
+    }
+    .ap-step-label {
+        font-size: 11px;
+        font-weight: 700;
+        color: #999;
+        margin-top: 8px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+    .ap-step-item.active .ap-step-label {
+        color: #0f9af1;
+    }
+    .ap-step-title {
+        font-size: 12px;
+        color: #555;
+        margin-top: 3px;
+        text-align: center;
+        line-height: 1.3;
     }
 
-    a.bfit-btn.red-bg {
-        background-color: rgb(3 175 255);
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    /* Step content area */
+    .ap-step-content {
+        display: none;
+        animation: apFadeIn 0.4s ease;
+    }
+    .ap-step-content.active {
+        display: block;
+    }
+    @keyframes apFadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    .ap-step-content h3 {
+        font-size: 20px;
+        font-weight: 700;
+        color: #1a1a2e;
+        margin: 0 0 10px;
+    }
+    .ap-step-content p {
+        font-size: 15px;
+        color: #555;
+        line-height: 1.65;
+        margin: 0;
     }
 
-    a.bfit-btn.red-bg:hover {
-        background-color: rgb(251 123 28);
-        box-shadow: 0 6px 12px rgba(3, 175, 255, 0.3);
+    /* ── Right Column – Dynamic Image ── */
+    .ap-right {
+        flex: 1;
+        min-width: 0;
+        position: relative;
+        border-radius: 14px;
+        overflow: hidden;
+        min-height: 420px;
+    }
+    .ap-img-slide {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        transition: opacity 0.5s ease;
+        background-size: cover;
+        background-position: center;
+    }
+    .ap-img-slide.active {
+        opacity: 1;
+    }
+    /* Dark overlay at bottom for CTA */
+    .ap-img-slide::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 60%;
+        background: linear-gradient(to top, rgba(0,0,0,0.75), transparent);
+    }
+
+    /* CTA content overlaid on image */
+    .ap-cta-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 28px 28px 24px;
+        z-index: 2;
+    }
+    .ap-cta-overlay h3 {
+        color: #fff;
+        font-size: 22px;
+        font-weight: 800;
+        line-height: 1.25;
+        margin: 0 0 8px;
+        text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    .ap-cta-overlay p {
+        color: rgba(255,255,255,0.9);
+        font-size: 14px;
+        line-height: 1.5;
+        margin: 0 0 16px;
+    }
+    .ap-cta-btns {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+    .ap-cta-btn {
+        display: inline-block;
+        padding: 10px 22px;
+        font-size: 14px;
+        font-weight: 700;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 6px;
+        transition: all 0.3s ease;
+    }
+    .ap-cta-btn--primary {
+        background: #0f9af1;
+        box-shadow: 0 4px 12px rgba(15,154,241,0.3);
+    }
+    .ap-cta-btn--primary:hover {
+        background: #fb7b1c;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 16px rgba(251,123,28,0.3);
+    }
+    .ap-cta-btn--secondary {
+        background: rgba(255,255,255,0.15);
+        backdrop-filter: blur(6px);
+        border: 1px solid rgba(255,255,255,0.3);
+    }
+    .ap-cta-btn--secondary:hover {
+        background: rgba(255,255,255,0.25);
         transform: translateY(-2px);
     }
 
-    /* The Image Overlay Container */
-    .image-cta-container {
-        background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.8)), url('upload/infra/sample-1.webp');
-        background-size: cover;
-        background-position: center;
-        border: 1px solid #ddd;
-        border-radius: 8px;
-        min-height: 450px;
-        display: flex;
-        align-items: flex-end; /* Pushes content to bottom */
-        padding: 40px;
-    }
-
-    .cta-content-box {
-        text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
-    }
-
-    @media (max-width: 768px) {
-        .aboutProgram.main h1, .aboutProgram h2, .aboutProgram h3 {
-            font-size: 18px;
-            line-height: 22px;
+    /* ── Responsive ── */
+    @media (max-width: 991px) {
+        .ap-row {
+            flex-direction: column;
+            gap: 24px;
         }
-        .title-number { width: 32px; height: 32px; }
-        .steps { padding: 20px 10px; }
-        .stepss span:after { width: 110%; left: 126%; top: 12px; }
-        .image-cta-container { min-height: 400px; padding: 20px; margin-top: 30px;}
+        .ap-right {
+            min-height: 350px;
+        }
     }
-
-    @media (max-width: 480px) {
-        .title-number { width: 28px; height: 28px; font-size: 12px; }
-        .bfit-btn { width: 100%; margin-bottom: 10px; margin-right: 0; }
+    @media (max-width: 600px) {
+        .ap-section { padding: 30px 0; }
+        .ap-heading { font-size: 22px; margin-bottom: 20px; }
+        .ap-step-num { width: 36px; height: 36px; font-size: 12px; }
+        .ap-right { min-height: 300px; }
+        .ap-cta-overlay { padding: 20px; }
+        .ap-cta-overlay h3 { font-size: 18px; }
+        .ap-cta-btns { flex-direction: column; }
+        .ap-cta-btn { text-align: center; }
     }
 </style>
 
-<section class="white-bg pb-9" style="margin-bottom: 10px;">
-    <div class="container patent-section pt-0">
-        <div class="row pt-4 apply-section">
-            <!-- Left Side: Steps -->
-            <div class="col-lg-6">
-                <div class="row">
-                    <div class="col-12 text-center">
-                        <div class="aboutProgram">
-                            <h2>How to Apply?</h2>
-                        </div>
-                    </div>
-                    <div class="col-12">
-                        <div id="myCarousel5" class="carousel slide" data-bs-ride="carousel">
-                            <div class="steps">
-                                <ul class="carousel-indicators">
-                                    <li data-bs-target="#myCarousel5" data-bs-slide-to="0" class="active">
-                                        <div class="title stepss active">
-                                            <span class="title-number"><i class="fa fa-sign-in"></i></span>
-                                            <span class="title-text">Step 1</span>
-                                            <p>Registration Form</p>
-                                        </div>
-                                    </li>
-                                    <li data-bs-target="#myCarousel5" data-bs-slide-to="1">
-                                        <div class="title stepss">
-                                            <span class="title-number"><i class="fa fa-check"></i></span>
-                                            <span class="title-text">Step 2</span>
-                                            <p>Application Form</p>
-                                        </div>
-                                    </li>
-                                    <li data-bs-target="#myCarousel5" data-bs-slide-to="2">
-                                        <div class="title">
-                                            <span class="title-number"><i class="fa fa-check"></i></span>
-                                            <span class="title-text">Step 3</span>
-                                            <p>Verification &amp; Admission</p>
-                                        </div>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div class="carousel-inner">
-                                <div class="carousel-item active" data-bs-interval="3500">
-                                    <div class="aboutProgram mb-5">
-                                        <h3 class="af-title">Step 1 - Registration Form</h3>
-                                        <p>Apply now and register to secure your spot for an exciting opportunity.</p>
-                                    </div>
-                                </div>
-                                <div class="carousel-item" data-bs-interval="3500">
-                                    <div class="aboutProgram mb-5">
-                                        <h3 class="af-title">Step 2 - Application Form</h3>
-                                        <p>Fill out the information and upload documents for the application processing and verification.</p>
-                                    </div>
-                                </div>
-                                <div class="carousel-item" data-bs-interval="3500">
-                                    <div class="aboutProgram mb-5">
-                                        <h3 class="af-title">Step 3 - Document Verification &amp; Admission</h3>
-                                        <p>Wait for the approval, pay the program fee, and begin your journey with us!</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+<section class="ap-section">
+    <div class="ap-container">
+        <div class="ap-row">
+
+            <!-- ── Left Column: Steps ── -->
+            <div class="ap-left">
+                <h2 class="ap-heading">How to Apply?</h2>
+
+                <!-- Step Navigation -->
+                <div class="ap-steps-nav">
+                    <button class="ap-step-item active" data-step="0">
+                        <span class="ap-step-num"><i class="fa fa-sign-in"></i></span>
+                        <span class="ap-step-label">Step 1</span>
+                        <span class="ap-step-title">Registration</span>
+                    </button>
+                    <button class="ap-step-item" data-step="1">
+                        <span class="ap-step-num"><i class="fa fa-file-text"></i></span>
+                        <span class="ap-step-label">Step 2</span>
+                        <span class="ap-step-title">Application</span>
+                    </button>
+                    <button class="ap-step-item" data-step="2">
+                        <span class="ap-step-num"><i class="fa fa-check-circle"></i></span>
+                        <span class="ap-step-label">Step 3</span>
+                        <span class="ap-step-title">Verification</span>
+                    </button>
+                </div>
+
+                <!-- Step Content Panels -->
+                <div class="ap-step-content active" data-panel="0">
+                    <h3>Step 1 — Registration Form</h3>
+                    <p>Begin your journey by filling out the online registration form. Provide your basic details, choose your preferred program, and create your applicant profile. This takes just a few minutes and secures your spot in the admission pipeline.</p>
+                </div>
+                <div class="ap-step-content" data-panel="1">
+                    <h3>Step 2 — Application Form</h3>
+                    <p>Complete the detailed application by uploading your academic documents, marksheets, and identity proof. Fill in your educational background, achievements, and preferences. Our team reviews every application carefully to ensure a smooth process.</p>
+                </div>
+                <div class="ap-step-content" data-panel="2">
+                    <h3>Step 3 — Document Verification &amp; Admission</h3>
+                    <p>Once your documents are verified by our admissions team, you'll receive your offer letter. Pay the program fee online or at the campus, complete the enrollment formalities, and officially begin your academic journey at Guru Nanak College!</p>
+                </div>
+            </div>
+
+            <!-- ── Right Column: Dynamic Image + CTA ── -->
+            <div class="ap-right">
+                <!-- Step 1 image — Guru Nanak College main building exterior -->
+                <div class="ap-img-slide active" data-img="0"
+                     style="background-image: url('upload/infra/college-building.webp');">
+                </div>
+                <!-- Step 2 image — elegant college building interior -->
+                <div class="ap-img-slide" data-img="1"
+                     style="background-image: url('upload/campus-tour.webp');">
+                </div>
+                <!-- Step 3 image — students exploring campus outdoors -->
+                <div class="ap-img-slide" data-img="2"
+                     style="background-image: url('upload/admissions-head.webp');">
+                </div>
+
+                <!-- CTA overlay (always visible) -->
+                <div class="ap-cta-overlay">
+                    <h3>Aspire to Inspire:<br>Master Your Field<br>at Guru Nanak College!</h3>
+                    <p>Take the first step towards a bright future. Apply now and join a community dedicated to academic excellence.</p>
+                    <div class="ap-cta-btns">
+                        <a href="https://application.gnc.edu.in/" class="ap-cta-btn ap-cta-btn--primary">Apply Today</a>
+                        <a href="upload/Brochure_.pdf" class="ap-cta-btn ap-cta-btn--secondary">Download Brochure</a>
                     </div>
                 </div>
             </div>
 
-            <!-- Right Side: Image with Content Overlaid -->
-            <div class="offset-lg-1 col-lg-5 image-cta-container">
-                <div class="cta-content-box">
-                    <div class="aboutProgram text-white">
-                        <h2 style="color:white; font-weight: 800; font-size: 30px; line-height: 1.2; margin-bottom: 15px;">
-                            Aspire to Inspire:<br> Master Your Field <br>at Guru Nanak College!
-                        </h2>
-                        <p style="color: rgba(255,255,255,0.9); font-size: 16px; line-height: 1.5;">
-                            Take the first step towards a bright future at Guru Nanak College Dehradun. 
-                            Apply Now and join a community dedicated to academic excellence and personal growth!
-                        </p>
-                    </div>
-                    <div class="mt-4">
-                        <a href="https://application.gnc.edu.in/" class="bfit-btn red-bg">Apply Today</a>
-                        <a href="upload/Brochure_.pdf" class="bfit-btn red-bg">Download Brochure</a>
-                    </div>
-                </div>
-            </div>
         </div>
     </div>
 </section>
+
+<script>
+(function(){
+    const steps = document.querySelectorAll('.ap-step-item');
+    const panels = document.querySelectorAll('.ap-step-content');
+    const imgs = document.querySelectorAll('.ap-img-slide');
+    let current = 0;
+    let autoTimer;
+
+    function goTo(idx) {
+        steps.forEach(s => s.classList.remove('active'));
+        panels.forEach(p => p.classList.remove('active'));
+        imgs.forEach(i => i.classList.remove('active'));
+
+        steps[idx].classList.add('active');
+        panels[idx].classList.add('active');
+        imgs[idx].classList.add('active');
+        current = idx;
+    }
+
+    // Click navigation
+    steps.forEach(btn => {
+        btn.addEventListener('click', function(){
+            clearInterval(autoTimer);
+            goTo(parseInt(this.dataset.step));
+            startAuto();
+        });
+    });
+
+    // Auto-rotate every 4 seconds
+    function startAuto() {
+        autoTimer = setInterval(function(){
+            goTo((current + 1) % steps.length);
+        }, 4000);
+    }
+    startAuto();
+})();
+</script>

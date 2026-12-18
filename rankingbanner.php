@@ -1,5 +1,3 @@
-<!-- Include AOS CSS in your <head> if not already present -->
-<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
 <section class="ranking-sec gnc-legacy-integration">
     <div class="container px-188 px-1399 h-100">
@@ -118,8 +116,6 @@
 }
 </style>
 
-<!-- Include AOS JS at the end of your body -->
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script>
   AOS.init({
       once: false, // Animation happens every time you scroll up/down

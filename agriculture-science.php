@@ -108,6 +108,36 @@
             margin-bottom: 24px;
             text-align: justify;
         }
+
+        /* --- Agriculture About: image collage + text --- */
+        .agri-collage {
+            display: grid;
+            grid-template-columns: 1.35fr 1fr;
+            grid-template-rows: repeat(2, 1fr);
+            gap: 16px;
+            height: 100%;
+            min-height: 440px;
+        }
+        .agri-collage-img { border-radius: 12px; overflow: hidden; }
+        .agri-collage-main { grid-row: span 2; }
+        .agri-collage-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s cubic-bezier(.22,1,.36,1); }
+        .agri-collage-img:hover img { transform: scale(1.05); }
+        .agri-about-text h2 {
+            font-size: clamp(1.6rem, 2.4vw, 2.15rem);
+            font-weight: 800;
+            line-height: 1.28;
+            color: #111;
+            margin: 0 0 20px;
+        }
+        .agri-about-text .agri-title-line { display: block; width: 44px; height: 3px; background: #111; margin: 0 0 26px; }
+        .agri-about-text p { font-size: 15px; line-height: 1.85; color: #5a5a5a; margin-bottom: 20px; text-align: left; }
+        .agri-about-text .gnc-agri-btnsGroup { margin-top: 28px; }
+        @media (max-width: 991.98px) {
+            .agri-collage { height: auto; min-height: 380px; margin-bottom: 36px; }
+        }
+        @media (max-width: 575.98px) {
+            .agri-collage { min-height: 260px; gap: 10px; }
+        }
            /* --- Agriculture Edge Section Styles --- */
         
            .gnc-agri-edge-sec {
@@ -255,14 +285,78 @@
         /* --- GNC BBA HERO SECTION --- */
         .gnc-bba-hero {
             position: relative;
-            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('upload/hero/agri-4.webp') no-repeat center center;
+            z-index: 2;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: url('upload/hero/B.Sc.-agriculture.webp') no-repeat center center;
             background-size: cover;
-            padding: 270px 0 80px; 
+            padding: 150px 0 80px;
             color: #fff;
         }
+        /* Light, left-weighted overlay so the banner stays clearly visible */
+        .gnc-bba-hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(100deg, rgba(6, 26, 14, 0.88) 0%, rgba(6, 26, 14, 0.60) 45%, rgba(6, 26, 14, 0.12) 100%);
+            z-index: 0;
+        }
+        .gnc-bba-hero .container { position: relative; z-index: 1; }
+        .gnc-bba-hero h2 {
+            font-size: clamp(1.35rem, 1.9vw, 1.75rem);
+            font-weight: 400;
+            line-height: 1.3;
+            margin: 0;
+            color: #fff;
+        }
+        .gnc-bba-hero h2 b { font-weight: 700; }
+        .gnc-bba-hero h1 {
+            font-size: clamp(1.6rem, 2.8vw, 2.6rem);
+            font-weight: 700;
+            line-height: 1.18;
+            margin: 18px 0 0;
+            color: #fff;
+        }
+        .gnc-bba-hero p { font-size: 0.95rem; }
         .gnc-bba-hero .play-btn { width: 45px; height: 45px; background: var(--gnc-orange); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 15px; }
         .gnc-bba-hero .hero-sub { font-size: 14px; font-weight: bold; background: rgba(255,255,255,0.2); padding: 2px 10px; display: inline-block; margin-bottom: 10px; }
-        .gnc-bba-hero h1 { font-size: calc(1.8rem + 1.5vw); font-weight: 400; line-height: 1.1; margin: 20px 0; }
+        /* Hero enquiry form card (overrides shared all-styles.css absolute rules) */
+        .gnc-bba-hero .bmrit-hero-form-card {
+            position: relative;
+            z-index: 3;
+            width: 100%;
+            max-width: 390px;
+            margin-left: auto;
+            background: #fff;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 22px 54px rgba(4, 15, 42, 0.42);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+        }
+        .gnc-bba-hero .bmrit-hero-form-card #ee-form-6,
+        .gnc-bba-hero .bmrit-hero-form-card #ee-form-6[id] {
+            position: static !important;
+            display: block !important;
+            width: 100% !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            left: auto !important;
+            right: auto !important;
+            top: auto !important;
+            bottom: auto !important;
+            transform: none !important;
+            z-index: 1 !important;
+        }
+        .gnc-bba-hero .bmrit-hero-form-card .ee-form-header {
+            width: 100% !important;
+            height: auto !important;
+            min-height: 52px !important;
+            margin: 0 !important;
+            padding: 12px 16px !important;
+            border-radius: 0 !important;
+            background: linear-gradient(90deg, var(--gnc-blue), #21337d) !important;
+        }
 
         .gnc-bba-form-card { background: #fff; padding: 30px; border-radius: 12px; color: #333; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
         .gnc-bba-form-card h4 span { color: var(--gnc-orange); display: block; font-size: 24px; font-weight: bold; }
@@ -329,7 +423,8 @@
             .gnc-bba-scope-img { float: none; width: 100%; margin: 20px 0; }
             .gnc-bba-list { padding-left: 15px; }
             .gnc-bba-list li { font-size: 13px; }
-            .gnc-bba-hero { padding-top: 150px; } /* Slightly less padding on mobile */
+            .gnc-bba-hero { min-height: auto; padding: 120px 0 60px; }
+            .gnc-bba-hero .bmrit-hero-form-card { margin: 18px auto 0; }
         }
 
 
@@ -360,23 +455,21 @@
     <div class="container">
         <div class="row align-items-center">
             <div class="col-lg-7">
-                
-                
                 <h2 class="fw-light">Department of <br><b>Agriculture Science</b></h2>
                 <p class="mt-4 mb-0 fw-bold">(B.Sc. Agriculture)</p>
                 <h1>Bachelor of <br>Science in Agriculture <br> at Guru Nanak College</h1>
                 <div class="mt-4 d-flex gap-2">
                    <a href="https://application.gnc.edu.in/" target="_blank"> <button class="btn px-4 py-2 fw-bold text-white" style="background: var(--gnc-orange);">APPLY NOW</button></a>
                     <?php if (is_file(__DIR__ . '/upload/pdf/B.Sc_Agriculture.pdf')) { /* shown once the brochure is uploaded */ ?>
-                    <a href="upload/pdf/B.Sc_Agriculture.pdf" target="_blank">
+                    <a href="/upload/pdf/B.Sc_Agriculture.pdf" target="_blank">
                         <button class="btn px-4 py-2 fw-bold text-white" style="background: var(--gnc-blue);">Download Brochure</button>
                     </a>
                     <?php } ?>
                 </div>
                 
             </div>
-            <div class="col-md-6 col-lg-5 col-xl-3 order-last order-sm-last">
-                        <div class="internal-form">
+            <div class="col-md-6 col-lg-5 order-last order-sm-last">
+                        <div class="bmrit-hero-form-card">
                            <span id="ee-form-6">
                             <script src="https://eeconfigstaticfiles.blob.core.windows.net/staticfiles/applycbc/ee-form-widget/form-6/widget.js" defer></script>
                         </span>
@@ -389,30 +482,33 @@
 
     <section class="gnc-agri-about-sec">
         <div class="container gnc-agri-px-188">
-            <div class="row gnc-agri-flex-cr">
-                <div class="col-12" data-aos="fade-up" data-aos-duration="600">
-                    <div class="gnc-agri-subHeading text-center text-md-start">
-                        <h2 class="mb-4">Guru Nanak College - Best B.sc Agriculture College in Dehradun, Uttarakhand<br> </h2>
+            <div class="row gnc-agri-flex-cr align-items-center">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="600">
+                    <div class="agri-collage">
+                        <div class="agri-collage-img agri-collage-main">
+                            <img src="images/agri-1.webp" alt="B.Sc Agriculture students at Guru Nanak College Dehradun" loading="lazy">
+                        </div>
+                        <div class="agri-collage-img">
+                            <img src="images/agri-2.webp" alt="Agriculture field training" loading="lazy">
+                        </div>
+                        <div class="agri-collage-img">
+                            <img src="upload/hero/agri-3.webp" alt="Modern agricultural practices" loading="lazy">
+                        </div>
                     </div>
                 </div>
-                <div class="col-md-6" data-aos="fade-right" data-aos-delay="200" data-aos-duration="600">
-                    <div class="gnc-agri-subHeading text-center text-md-start">
-                        <p class="text-muted">The Bachelor of Science in Agriculture (B.Sc. Agriculture) is an essential undergraduate program for those interested in the vast and dynamic field of agriculture. This four-year course at Guru Nanak College, recognized as one of the best B.Sc. Agriculture colleges in Dehradun, Uttarakhand, is designed to provide an in-depth understanding of agricultural sciences along with the latest technologies used in the sector. The curriculum encompasses a wide range of subjects including crop production, agricultural economics, horticulture, animal husbandry, and soil science, ensuring a strong academic foundation.</p>
-                         <p class="text-muted">Students enrolled in the B.Sc. Agriculture program at GNC Dehradun acquire comprehensive knowledge of agricultural practices, sustainable farming methods, and the efficient management of natural resources. The course also emphasizes key areas such as agricultural biotechnology, agribusiness management, and environmental sustainability, helping students stay aligned with modern agricultural advancements. A strong focus on practical learning—through fieldwork, internships, and project-based training—ensures that students gain real-world exposure and develop the skills needed to address current agricultural challenges.</p>   
-                    </div>   
-                    <div class="mt-5 gnc-agri-btnsGroup text-center text-md-start">
-                        <a href="https://application.gnc.edu.in/" class="btn btn-primary gnc-agri-btn-hoverEffect px-4 py-2 fw-bold" target="_blank" style="background: var(--gnc-orange); border: none;">Apply Now <img src="images/long-arrow-right.png" alt="Button Arrow" width="22" class="ms-2" height="auto"></a>
-                    </div>                                          
-                </div> 
-                <div class="col-md-6" data-aos="fade-left" data-aos-delay="400" data-aos-duration="600">
-                    <div class="gnc-agri-subHeading text-center text-md-start mt-4 mt-md-0">
-                        <p class="text-muted">Graduates of the B.Sc. Agriculture program from Guru Nanak College are well-prepared to explore diverse career opportunities across various sectors. They can pursue roles in government agricultural departments, research institutions, agribusiness companies, food processing industries, and non-governmental organizations. Furthermore, students have the option to continue their education through advanced programs such as M.Sc. Agriculture, MBA in Agribusiness, or specialized research courses, enabling them to further enhance their expertise and career prospects in the agricultural domain.</p>
-                    </div> 
-                    <div class="gnc-agri-about-cov text-center text-md-start mt-4">
-                        <img src="images/agri-1.webp" alt="Agriculture Images" class="img-fluid rounded shadow-sm" width="auto" height="auto">
+                <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200" data-aos-duration="600">
+                    <div class="agri-about-text">
+                        <h2>Best B.Sc Agriculture College in Dehradun, Uttarakhand</h2>
+                        <span class="agri-title-line"></span>
+                        <p>The Bachelor of Science in Agriculture (B.Sc. Agriculture) is an essential undergraduate program for those interested in the vast and dynamic field of agriculture. This four-year course at Guru Nanak College, recognized as one of the best B.Sc. Agriculture colleges in Dehradun, Uttarakhand, is designed to provide an in-depth understanding of agricultural sciences along with the latest technologies used in the sector. The curriculum encompasses a wide range of subjects including crop production, agricultural economics, horticulture, animal husbandry, and soil science, ensuring a strong academic foundation.</p>
+                        <p>Students enrolled in the B.Sc. Agriculture program at GNC Dehradun acquire comprehensive knowledge of agricultural practices, sustainable farming methods, and the efficient management of natural resources. The course also emphasizes key areas such as agricultural biotechnology, agribusiness management, and environmental sustainability, helping students stay aligned with modern agricultural advancements. A strong focus on practical learning—through fieldwork, internships, and project-based training—ensures that students gain real-world exposure and develop the skills needed to address current agricultural challenges.</p>
+                        <p>Graduates of the B.Sc. Agriculture program from Guru Nanak College are well-prepared to explore diverse career opportunities across various sectors. They can pursue roles in government agricultural departments, research institutions, agribusiness companies, food processing industries, and non-governmental organizations. Furthermore, students have the option to continue their education through advanced programs such as M.Sc. Agriculture, MBA in Agribusiness, or specialized research courses.</p>
+                        <div class="gnc-agri-btnsGroup text-center text-md-start">
+                            <a href="https://application.gnc.edu.in/" class="btn btn-primary gnc-agri-btn-hoverEffect px-4 py-2 fw-bold" target="_blank" style="background: var(--gnc-orange); border: none;">Apply Now <img src="images/long-arrow-right.png" alt="Button Arrow" width="22" class="ms-2" height="auto"></a>
+                        </div>
                     </div>
-                </div>                 
-            </div>   
+                </div>
+            </div>
         </div>
     </section>
 
@@ -762,7 +858,7 @@
                 <!-- Left Data Column -->
                 <div class="col-data">
                     <h2>Eligibility & Fee Details</h2>
-                    <a href="upload/pdf/fee/Bsc Agriculture.jpeg" target="_blank" id="printButton1" target="_blank"
+                    <a href="/upload/pdf/fee/Bsc Agriculture.jpeg" target="_blank" id="printButton1" target="_blank"
                         class="btn-download">Download Fee Structure</a>
 
                     <!-- Clickable Tabs Navigation -->
@@ -1145,7 +1241,7 @@
                         APPLY NOW
                         <img src="images/long-arrow-right.png" alt="arrow" width="auto" height="auto">
                     </a>
-                    <a href="upload/pdf/B.Sc_Agriculture.pdf" class="btn-kc-outline">
+                    <a href="/upload/pdf/B.Sc_Agriculture.pdf" class="btn-kc-outline">
                         DOWNLOAD BROCHURE <span class="arrow">→</span>
                     </a>
                 </div>
@@ -1789,6 +1885,8 @@
             }
         }
     </style>
+
+    <?php require __DIR__ . "/agri-placements.php"; ?>
 
  <!-- GNC FAQ & ASSISTANCE SECTION START -->
 <section id="gnc-faq-wrapper">
